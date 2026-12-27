@@ -36,4 +36,4 @@ agy plugin install https://github.com/partme-ai/full-aigc-plugins/tree/verify-ai
 agy plugin list --json
 ```
 
-ZCode 对 GitHub 源码归档有 200 MiB 上限，归档不含重复的 Antigravity 专用 ZIP 和批量目录。该宿主通过 Git 克隆上面的分支路径，或按清单读取同仓 ZIP。重新生成、检查所有宿主包时请使用完整 Git 克隆。
+ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个条目。源码归档仅分发标准预览包及原始正式包。Codex 请用上面的 Git 市场命令直接同步兼容副本。Antigravity通过 Git 克隆上面的分支路径，或按清单读取同仓 ZIP。重新生成、检查所有宿主包时请使用完整 Git 克隆。

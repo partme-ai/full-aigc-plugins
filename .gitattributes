@@ -11,3 +11,5 @@ antigravity/bulk/** -text
 /antigravity/*.zip export-ignore
 # agy 从 Git 克隆批量目录。通用归档仍保留完整的标准插件及 Codex 兼容副本。
 /antigravity/bulk export-ignore
+# ZCode 上限 20,000 个 ZIP 条目。Codex 使用 Git 克隆读取兼容副本。
+/plugins/codex export-ignore
