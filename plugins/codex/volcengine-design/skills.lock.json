@@ -17,10 +17,10 @@
       "dest": "skills/",
       "sha256": {
         "volcengine-asr-transcribe": "7a61c29de717684222e736a77a01c133b39b1cc7141311a1293a5eaecc0dcf3e",
-        "volcengine-audio-spec": "8630376dfc2cb8c95670f9bfa4714a2317831c251067170e78377e4143d537fc",
+        "volcengine-audio-spec": "7f1d4b5a21fa4bc06a3ecc120b8247bf1ca4edd7bc0486403addd2ad0006385a",
         "volcengine-design-use": "74c2a26d423a92547e7800578c6d93a520078ca3813e3966866ce24bc4937551",
-        "volcengine-image-generation": "24a3c8cb54ebf15269719046d9d9a9eb61689a6ede994c7bd8cae076709344c1",
-        "volcengine-tts-narration": "a987172ab6ef4a02cfd5c076a6f54f0377eeb2eefc2148c3131ed999734bcffa",
+        "volcengine-image-generation": "7a9e3af6758d80488896d58f2bc893acb84436bdb7b0922418002610a0a16377",
+        "volcengine-tts-narration": "3c299c26a3aba9ced292b089669d34648b53c38e78b0d47fb3ec855d2e07137b",
         "volcengine-video-generation": "9d75f4ae158e43a23e276569b367dcc338fbfa2dde2464bb61d523f1da846475"
       }
     }

@@ -1,10 +1,11 @@
 ---
 name: dreamina-visual-target
-description: 需要整理产品广告的视觉验收目标时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“把“更高级”改成可检查的视觉要求。” Obtain the target image for a visual-quality loop when the user has not supplied one — generate it with the approved paid image tool, or baseline-refine from an existing artifact so the target converges instead of diverging. Use when the user asks to "iterate to a target", has no reference image, says "帮我定个目标图", "生成目标图", "对标图", "target image", "goal image", or when a visual loop needs a target but `lock_target` has nothing to lock. Enforces the anti-concept-art discipline (the target is a screenshot-exact rendering to compare against, NOT a stylized interpretation) and fail-closed behavior without paid-generation approval. NEVER generates without the user's explicit approval — target generation is a paid submission. Do not use for judging (that is `dreamina-vision-judge`).
+description: 需要整理产品广告的视觉验收目标时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“把“更高级”改成可检查的视觉要求。”视觉评审缺少目标图时，先从已授权素材确认基准，再判断能否精修得到目标。生成目标图可能产生费用，不能把候选成片倒推成原始要求。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 把“更高级”改成可检查的视觉要求。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 客户说商品图要清爽，怎么让两个人判断一致？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -1,10 +1,11 @@
 ---
 name: maya-inspect
-description: 需要核查当前场景中的模型层级时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“同名车轮节点有四个，怎么只查左前轮？” Read-only inspection of an authorized Autodesk Maya scene before any export or render. Produces a Codex scene receipt covering cameras, playback range, current time, resolution, active model panel, display mode, materials, references, namespaces, callbacks, and unknown plug-ins. Use when the user asks what a Maya scene contains, which cameras exist, what the frame range is, whether a scene has references or unknown plug-ins, or wants a dry-run inventory before exporting. Never mutates the scene, never loads plug-ins, never writes selection or current time. For exporting a preview use maya-export-preview instead; for a failure or missing-module question use maya-diagnose. 需要核查当前场景中的模型层级时使用。
+description: 需要核查当前场景中的模型层级时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“同名车轮节点有四个，怎么只查左前轮？”需要在导出前只读检查已授权的 Maya 场景、相机、时间范围或依赖时使用。未获授权不打开场景，不写入工程。
 license: Apache-2.0 — see LICENSE
 ---
 > [中文示例 · 同名车轮节点有四个，怎么只查左前轮？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 相机列表里有默认相机和镜头机，怎么知道该检查哪个？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

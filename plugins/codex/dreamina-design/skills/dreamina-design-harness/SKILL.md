@@ -1,9 +1,10 @@
 ---
 name: dreamina-design-harness
-description: 需要判断现有参考图该走哪个即梦入口时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“工作台里既有提示词入口又有生成工具，哪个能接这张图？” Dreamina Design invocation spec for WorkBuddy - the image/video generation CLI (trusted_cli), text2image/image2image/text2video/image2video families across cli/opencli/prompt variants, shot annotation, video evaluation, and the paid submit-once gates with real submit_id verification. Read this before any Dreamina generation task. 需要判断现有参考图该走哪个即梦入口时使用。
+description: 需要判断现有参考图该走哪个即梦入口时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“工作台里既有提示词入口又有生成工具，哪个能接这张图？”在 WorkBuddy 选择即梦图像或视频生成方式、确认费用及评审路径时使用。声音任务交由画布能力处理，长片中断时先查续跑条件。
 ---
 > [中文示例 · 工作台里既有提示词入口又有生成工具，哪个能接这张图？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 只想把素材转成生成要求，工具却提示要上传，继续吗？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

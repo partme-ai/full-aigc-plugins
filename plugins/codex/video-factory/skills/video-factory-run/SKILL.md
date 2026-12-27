@@ -1,13 +1,14 @@
 ---
 name: video-factory-run
-description: 需要复核批准的剪辑方案和输入是否一致时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“计划批准后，素材目录里的同名文件换了版本。” Use when a validated VideoPlan has an explicit matching rough-cut or final-cut approval and should be rendered, collected, and recorded without automatic retry. 需要复核批准的剪辑方案和输入是否一致时使用。
+description: 需要复核批准的剪辑方案和输入是否一致时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“计划批准后，素材目录里的同名文件换了版本。”视频剪辑计划已校验，且有与当前版本和阶段相符的明确批准时使用。按批准范围渲染、收集产物和记录回执，失败时不自动重试。
 ---
 > [中文示例 · 计划批准后，素材目录里的同名文件换了版本。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 计划里用的是 12 秒镜头，现在同名素材只有 9 秒，继续吗？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露受访人联系方式、录制地点与未播画面。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Run an approved edit
+# 执行已批准的剪辑计划
 
 ## When to use · 前置条件
 

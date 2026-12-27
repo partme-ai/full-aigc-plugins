@@ -1,10 +1,11 @@
 ---
 name: maya-diagnose
-description: 需要排查场景打开后材质丢失时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“换电脑后模型通体灰，原来的文件还在。” Diagnose Autodesk Maya plugin failures without installing anything. Classifies a Maya error, stack trace, or module-import failure into one of MAYA_NOT_FOUND, ABI_MISMATCH, MODULE_LOAD_FAILED, PATH_INVALID, or PYTHON_NOT_FOUND, and reports the observed Maya version, Python version, module path count, and redacted diagnostics. Use when the user reports a Maya error, asks why the plugin is failing, shares a ModuleNotFoundError, hits a Chinese-path problem, or sees a Python version mismatch between Maya and the host. Never installs packages, never modifies Maya's module search path, never rewrites the user environment, and never proposes a fix it did not verify. For exporting a preview use maya-export-preview instead; for a scene inventory use maya-inspect. 需要排查场景打开后材质丢失时使用。
+description: 需要排查场景打开后材质丢失时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“换电脑后模型通体灰，原来的文件还在。”Maya 报错、模块导入失败或插件无法加载时，根据错误栈区分程序缺失、二进制接口不匹配和模块故障，给出验证方法，不安装软件。
 license: Apache-2.0 — see LICENSE
 ---
 > [中文示例 · 换电脑后模型通体灰，原来的文件还在。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 导出时提示找不到相机，场景中却有同名节点？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

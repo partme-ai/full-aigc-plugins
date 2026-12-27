@@ -1,9 +1,10 @@
 ---
 name: blender-harness
-description: 需要核对建模到渲染各阶段结果时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“材质已通过，构图还在改，怎样安排下一轮？” Launch a managed Blender harness session and dispatch structured JSON commands through harness_cli.py. Covers session bootstrap, the closed request envelope (protocolVersion/sessionId/requestId/transactionId/command/arguments/expectedSceneRevision), receipt verification, error codes, capability maturity levels and background jobs. Use this skill for ANY task that needs to create, modify, inspect or export Blender content. 需要核对建模到渲染各阶段结果时使用。
+description: 需要核对建模到渲染各阶段结果时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“材质已通过，构图还在改，怎样安排下一轮？”需要启动受管的 Blender 会话、提交结构化命令或核对协议、会话与请求标识时，使用 harness_cli.py。普通界面操作建议无须建立会话。
 ---
 > [中文示例 · 材质已通过，构图还在改，怎样安排下一轮？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 场景过审后又换了单位，缓存和成片还能用吗？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

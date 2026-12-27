@@ -1,28 +1,28 @@
 ---
 name: volcengine-image-generation
-description: '需要复查生成图片的细节一致性时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“要求三张产品图的瓶盖都是蓝色，第二张却变成黑色。” Generate images with Doubao Seedream via Ark /images/generations: text2image, reference-guided editing, sequential 组图. Use for 生图 tasks on Volcengine.'
+description: 需要复查生成图片的细节一致性时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“要求三张产品图的瓶盖都是蓝色，第二张却变成黑色。”通过方舟 Seedream 从文字生成图像，使用参考图编辑或生成组图时使用。先核实模型、尺寸和授权，下载后核对文件与请求记录。
 license: Apache-2.0
 ---
 > [中文示例 · 要求三张产品图的瓶盖都是蓝色，第二张却变成黑色。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 图片里包装正面是中文，侧面是小字，能只核对大标题吗？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露访问令牌、录音中的个人信息及临时资源地址。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Seedream — Image Generation
+# 使用 Seedream 生成图片
 
-Client: `scripts/volcengine_ark.py image` (OpenAI images shape, model
-`doubao-seedream-4-0-250828`).
+使用 `scripts/volcengine_ark.py image`。接口兼容 OpenAI 图像请求结构，模型为 `doubao-seedream-4-0-250828`。
 
-## Workflow
+## 图像生成
 
-1. Preflight: `ARK_API_KEY` present.
+1. 先核实 `ARK_API_KEY` 是否已配置，不输出实际值。
 2. `python3 scripts/volcengine_ark.py image --prompt "…" --size 2048x2048 --download out/`
-3. Reference-guided editing/组图: `--reference img1.png [img2.png] --seq`.
-4. Report saved paths + model + size.
+3. 按参考图编辑或生成组图可用 `--reference img1.png [img2.png] --seq`.
+4. 核实并报告保存位置、模型和图像尺寸。
 
-## Notes
+## 使用提示
 
-- `--seq` enables sequential 组图 (auto); text-key consistency across the set.
+- `--seq` 启用自动连续组图。检查各图关键文字的一致性。
 - b64 与 url 两种响应都落盘处理；不落盘时输出完整 JSON。
 
 <!-- QUALITY_CONTRACT_START -->

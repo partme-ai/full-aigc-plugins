@@ -1,6 +1,6 @@
 {
   "name": "blender-design",
-  "version": "0.16.3-preview.20261227.10",
+  "version": "0.16.3-preview.20261227.11",
   "private": true,
   "type": "module",
   "main": "./dsh/lib/index.js",

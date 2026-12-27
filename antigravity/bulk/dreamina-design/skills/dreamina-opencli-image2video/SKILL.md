@@ -1,10 +1,11 @@
 ---
 name: dreamina-opencli-image2video
-description: 需要确认页面首帧与生成设置时使用即梦设计的此项技能。用户明确选择网页 OpenCLI 路径时使用，不跨入口重复提交。具体核对场景为“网页端要让这张图动起来，上传后只显示文字卡片。” Use when the user is a standard (non-VIP) Jimeng member without the dreamina CLI and needs image-to-video on jimeng.jianying.com. opencli jimeng has no image2video, frames2video, or multimodal subcommands. Pair with dreamina-prompt-image2video for incremental motion prompts, manual mode selection on the Jimeng web UI, and opencli history for verification. Never invoke dreamina or jimeng-cli execution skills. 需要确认页面首帧与生成设置时使用。
+description: 需要确认页面首帧与生成设置时使用即梦设计的此项技能。用户明确选择网页 OpenCLI 路径时使用，不跨入口重复提交。具体核对场景为“网页端要让这张图动起来，上传后只显示文字卡片。”即梦普通会员需用已有图片制作视频时使用。opencli 没有直接的图生视频命令，在网页手动选择模式并核对首帧，使用历史记录验证结果，不调用原生客户端。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 网页端要让这张图动起来，上传后只显示文字卡片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 网页上传了两张图片，想让第一张成为开头，第二张成为结尾？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

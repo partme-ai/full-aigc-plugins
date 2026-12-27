@@ -1,6 +1,6 @@
 {
   "name": "full-aigc-plugins",
-  "version": "0.1.0-preview.20261227.10",
+  "version": "0.1.0-preview.20261227.11",
   "description": "通过 Full AIGC 市场提供图像、短片、三维、内容制作和工程设计能力。",
   "mcpServers": {
     "partme_blender": {

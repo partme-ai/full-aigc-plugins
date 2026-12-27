@@ -1,10 +1,11 @@
 ---
 name: volcengine-audio-spec
-description: 需要检查音频文件是否满足输入要求时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“扩展名是 WAV，接口为什么还拒收？” Spec knowledge for 豆包语音 credential families, audio formats, limits, and speaker resources. Use when debugging auth failures, choosing audio formats, or picking speakers.
+description: 需要检查音频文件是否满足输入要求时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“扩展名是 WAV，接口为什么还拒收？”排查豆包语音鉴权、选择音频格式、核对限制和音色资源时使用。区分语音识别与合成的资源标识，不把方舟凭据用于语音服务。
 license: Apache-2.0
 ---
 > [中文示例 · 扩展名是 WAV，接口为什么还拒收？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 双声道录音需要单声道输入，直接改后缀行吗？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露访问令牌、录音中的个人信息及临时资源地址。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

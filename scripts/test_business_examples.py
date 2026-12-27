@@ -65,3 +65,33 @@ class BusinessExamplesTest(unittest.TestCase):
                         with self.assertRaises(ValueError):
                             original_entry(dest / "SKILL.md", cases)
                         file.write_bytes(raw)
+
+    def test_chinese_triggers(self):
+        import yaml
+
+        english = []
+        for p in BASE.glob("*/skills/*/SKILL.md"):
+            value = yaml.safe_load(p.read_text(encoding="utf-8").split("---", 2)[1])["description"]
+            if re.search(r"(?:[a-zA-Z]{2,} ){5,}", value):
+                english.append(p.parent.name)
+        self.assertEqual(english, [])
+        for key, words in {
+            "dreamina-opencli-image2video": ("手动", "历史"),
+            "volcengine-tts-narration": ("分句", "采样率"),
+            "volcengine-image-generation": ("参考图", "组图"),
+            "maya-use": ("分流", "不启动"),
+        }.items():
+            entry, = BASE.glob(f"*/skills/{key}/SKILL.md")
+            raw = entry.read_text(encoding="utf-8")
+            for word in words:
+                self.assertIn(word, raw[:1700])
+            self.assertIn("](operation.original.md)", raw)
+            self.assertTrue(entry.with_name("operation.original.md").is_file())
+
+    def test_context(self):
+        for name in ("social", "copy-editing", "copywriting", "content-strategy", "product-marketing"):
+            entry = BASE / "content-factory/skills" / name / "SKILL.md"
+            opening = entry.read_text(encoding="utf-8")[:1350]
+            self.assertIn(".agents/product-marketing.md", opening)
+            self.assertIn("项目不可读", opening)
+            self.assertIn("未找到", opening)

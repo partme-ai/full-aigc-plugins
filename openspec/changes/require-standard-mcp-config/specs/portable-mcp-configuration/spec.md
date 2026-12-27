@@ -78,3 +78,9 @@
 #### Scenario: Choose the right skill from a concrete request
 - **WHEN** 使用者需要区分相邻功能、根据已有材料判断或拒绝超范围操作
 - **THEN** 每项技能提供实际请求、依据、可直接使用的答复及相邻需求的去向。三类边界各列三个具体例子，单项使用不依赖其他技能文件。中文入口保留所有原有业务指导和原参数，检查时可逐字还原。
+
+#### Scenario: Preserve original routing while explaining use in Chinese
+
+- **WHEN** a packaged entry includes an English routing paragraph
+- **THEN** explain that decision in Chinese before invocation, retain the complete previous entry and verify its original digest
+- **AND** require content tasks to distinguish a readable positioning file, an absent file and an unavailable project without inventing product facts

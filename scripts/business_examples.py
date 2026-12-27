@@ -22,9 +22,12 @@ def table(filename, key):
 EXAMPLES = table("business-examples.tsv", "skill")
 LIMITS = table("nearby-tasks.tsv", "plugin")
 NOTES = table("operating-notes.tsv", "skill")
+TRIGGERS = table("chinese-triggers.tsv", "skill")
+ARCHIVED = NOTES.keys() | TRIGGERS.keys()
 ARCHIVE = "operation.original.md"
 DOC = "references/examples.md"
-if not NOTES.keys() <= EXAMPLES.keys() or PROFILES.keys() != LIMITS.keys():
+if (not ARCHIVED <= EXAMPLES.keys() or NOTES.keys() & TRIGGERS.keys()
+        or PROFILES.keys() != LIMITS.keys()):
     raise ValueError("业务场景范围与市场不一致")
 
 
@@ -74,8 +77,76 @@ def example(skill, raw, cases):
 """
 
 
+CONTEXT = {
+    "content-strategy": "按认知、考虑、决策、实施逐阶段核对关键词。补上实施后的使用问题，例如首次导入、团队培训与常见失败，并列出每类问题的依据。",
+    "copy-editing": "快改时先给可用文案和删改依据，再指出原句缺少的具体收益、证据和按钮落点。",
+    "copywriting": "完整首页要交代如何使用，并单列客户证据。缺少可核实的评价时只列取证需求，不编写客户引语。",
+    "product-marketing": "询问是先按现有资料起草，还是逐节访谈。确认合并内容和写入范围后再保存，复查未改章节与原件一致。",
+    "social": "同时说明如何批量备稿，例如周五选三个真实事件，集中整理获准素材和草稿，再按发布时间分别核实事实。",
+}
+
+
+def local_entry(name, raw, nav):
+    _, header, body = raw.split("---", 2)
+    meta = yaml.safe_load(header)
+    user_request = body.split("> [中文示例 · ", 1)[1].split("](examples/decision.md)", 1)[0]
+    marker = f"具体核对场景为“{user_request}”"
+    prefix, found, _ = meta["description"].partition(marker)
+    if not found:
+        raise ValueError(f"需核实原触发条件 {name}")
+    meta["description"] = prefix + marker + TRIGGERS[name]["when"] + "。"
+    data = yaml.safe_dump(meta, allow_unicode=True, sort_keys=False, width=3000)
+    first, after = body.lstrip("\n").split("\n", 1)
+    if name == "volcengine-tts-narration":
+        after = after.replace("# Doubao TTS — Narration", "# 豆包语音合成旁白").replace(
+            "Client: `scripts/volcengine_tts.py` (v3 unidirectional, resource 10029).",
+            "调用 `scripts/volcengine_tts.py`，使用第三版单向接口和资源 10029。"
+        ).replace("## Workflow", "## 旁白合成", 1).replace(
+            "Preflight credentials (same family as ASR).",
+            "先核实语音服务所需凭据是否已配置。它和语音识别使用同一类凭据，不要在对话中提交密钥。"
+        ).replace(
+            "Long text: chunk by sentence (~300 chars per call) and concatenate, or let the\n"
+            "   caller split by `volcengine-asr-transcribe` utterance boundaries for 翻配.",
+            "长文分句，每次约 300 字符，按顺序拼接。做翻配时也可按 `volcengine-asr-transcribe` 的话语边界切分。"
+        ).replace("Verify: file exists, bytes > 0; report speaker/format/sample_rate.",
+                  "确认文件存在、大小大于零，报告音色、格式和采样率（`speaker`、`format`、`sample_rate`）。"
+        ).replace("## Speaker discipline", "## 音色选择")
+    if name == "volcengine-image-generation":
+        after = after.replace("# Seedream — Image Generation", "# 使用 Seedream 生成图片").replace(
+            "Client: `scripts/volcengine_ark.py image` (OpenAI images shape, model\n"
+            "`doubao-seedream-4-0-250828`).",
+            "使用 `scripts/volcengine_ark.py image`。接口兼容 OpenAI 图像请求结构，模型为 `doubao-seedream-4-0-250828`。"
+        ).replace("## Workflow", "## 图像生成", 1).replace(
+            "Preflight: `ARK_API_KEY` present.", "先核实 `ARK_API_KEY` 是否已配置，不输出实际值。"
+        ).replace("Reference-guided editing/组图:", "按参考图编辑或生成组图可用").replace(
+            "Report saved paths + model + size.", "核实并报告保存位置、模型和图像尺寸。"
+        ).replace("## Notes", "## 使用提示").replace(
+            "`--seq` enables sequential 组图 (auto); text-key consistency across the set.",
+            "`--seq` 启用自动连续组图。检查各图关键文字的一致性。"
+        )
+    titles = {
+        "video-factory-judge": "评审视频工厂成片",
+        "video-factory-plan": "制定视频剪辑方案",
+        "video-factory-run": "执行已批准的剪辑计划",
+        "video-factory-recover": "恢复中断的视频任务",
+        "video-factory-use": "选择视频工厂功能",
+    }
+    if name in titles:
+        after = re.sub(r"^# [^\n]+", "# " + titles[name], after, count=1, flags=re.M)
+    link = f"> [对照原始触发条件、命令与完整工作流]({ARCHIVE})。下方保留操作步骤，参数有疑问时查阅原文。\n"
+    return f"---\n{data}---\n{first}\n{nav}{link}{after}"
+
+
 def navigation(name):
-    return f"> [更多场景与判断依据 · {EXAMPLES[name]['question']}]({DOC})\n"
+    context = ""
+    if name in CONTEXT:
+        context = (
+            "> 处理实际项目时，先在授权范围内检查 `.agents/product-marketing.md`，再查 `.claude/product-marketing.md` "
+            "和这两个目录的旧名 `product-marketing-context.md`。有文件时先读现有版本。"
+            "查过却未找到时，按已给事实起草并标明缺项。项目不可读时明确说明未查证，不虚构产品能力或声称已写入。"
+            + CONTEXT[name] + "\n"
+        )
+    return f"> [更多场景与判断依据 · {EXAMPLES[name]['question']}]({DOC})\n" + context
 
 
 def assemble(skill, raw):
@@ -85,6 +156,8 @@ def assemble(skill, raw):
     nav = navigation(name)
     start = raw.index("> [中文示例 · ")
     end = raw.index("\n", start) + 1
+    if name in TRIGGERS:
+        return local_entry(name, raw, nav)
     if name not in NOTES:
         return raw[:end] + nav + raw[end:]
     note = NOTES[name]
@@ -142,7 +215,7 @@ def attach_business(skill, cases):
     body = assemble(skill, raw)
     if len(body.splitlines()) >= 500 or len(body.split("---", 2)[2].encode()) >= 24000:
         raise ValueError(f"安装入口超出宿主范围 {name}")
-    if name in NOTES:
+    if name in ARCHIVED:
         with (skill.parent / ARCHIVE).open("xb") as f:
             f.write(raw.encode())
     with (skill.parent / DOC).open("xb") as f:
@@ -153,7 +226,7 @@ def attach_business(skill, cases):
 def original_entry(skill, cases):
     text = skill.read_text(encoding="utf-8")
     name = skill.parent.name
-    if name in NOTES:
+    if name in ARCHIVED:
         raw = (skill.parent / ARCHIVE).read_text(encoding="utf-8")
     else:
         raw = text.replace(navigation(name), "", 1)

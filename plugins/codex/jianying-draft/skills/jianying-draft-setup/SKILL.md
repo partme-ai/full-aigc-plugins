@@ -1,10 +1,11 @@
 ---
 name: jianying-draft-setup
-description: 需要诊断本机草稿运行时能力时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“能打开剪映，为什么工具没有识别到草稿？” Diagnose the Rust jianying CLI, media tools, draft roots, configuration profile, and native runtime readiness without silently installing or mutating the host. 需要诊断本机草稿运行时能力时使用。
+description: 需要诊断本机草稿运行时能力时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“能打开剪映，为什么工具没有识别到草稿？”诊断剪映 Rust 命令行、媒体工具、草稿根目录和配置时使用。先报告路径及版本，区分工具缺失、路径错误和权限不足。
 license: Apache-2.0
 ---
 > [中文示例 · 能打开剪映，为什么工具没有识别到草稿？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 能列出草稿目录，写入预览却报权限不足？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

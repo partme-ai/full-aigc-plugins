@@ -41,7 +41,11 @@ MARKETS = (
     ".codebuddy-plugin/marketplace.json",
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
-BUILD = "preview.20261227.10"
+BUILD = "preview.20261227.11"
+LOCALIZED = {
+    "blender-design", "content-factory", "dreamina-design", "image-factory",
+    "jianying-draft", "maya-design", "minimax-design", "video-factory", "volcengine-design",
+}
 
 
 def read(path):
@@ -292,7 +296,8 @@ def adapt(root):
         raise ValueError(f"{root.name} 与清单不一致")
     display = iface.get("displayName") or doc.get("displayName") or root.name
     original = doc["version"].split("+")[0]
-    version = original + ("." if "-" in original else "-") + BUILD
+    build = BUILD if root.name in LOCALIZED else "preview.20261227.10"
+    version = original + ("." if "-" in original else "-") + build
     doc.update(
         {"$schema": schema("plugin"), "displayName": display, "version": version}
     )

@@ -1,10 +1,11 @@
 ---
 name: jianying-draft-export-prep
-description: 需要核对导出前还有哪些未就绪项时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“准备导出前必须检查什么，先别点导出。” Prepare proxy or native JianYing exports through Rust capability, runtime, approval, and artifact gates without confusing preview output with final delivery. 需要核对导出前还有哪些未就绪项时使用。
+description: 需要核对导出前还有哪些未就绪项时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“准备导出前必须检查什么，先别点导出。”准备剪映代理预览或原生导出时，先核实本机命令行与宿主导出能力，再检查媒体、输出设置和目标路径。预检通过不等于已生成成片。
 license: Apache-2.0
 ---
 > [中文示例 · 准备导出前必须检查什么，先别点导出。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 准备导出竖屏，原片有横竖两种比例怎么检查？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

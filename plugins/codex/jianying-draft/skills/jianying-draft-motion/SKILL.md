@@ -1,10 +1,11 @@
 ---
 name: jianying-draft-motion
-description: 需要核对关键帧位置和动画曲线时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“图片移到一半突然跳回左边。” Plan JianYing transforms, keyframes, animations, speed changes, and frame quantization through Rust timeline capabilities with explicit partial-capability and playback gates. 需要核对关键帧位置和动画曲线时使用。
+description: 需要核对关键帧位置和动画曲线时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“图片移到一半突然跳回左边。”需要为剪映片段设置位置、缩放、关键帧、动画或变速时使用。先固定时基和锚点，检查首尾值、插值与音画同步。
 license: Apache-2.0
 ---
 > [中文示例 · 图片移到一半突然跳回左边。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 缩放开始慢结束快，是关键帧偏了还是缓动？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -1,6 +1,6 @@
 {
   "name": "dreamina-design",
-  "version": "0.8.3-preview.20261227.10",
+  "version": "0.8.3-preview.20261227.11",
   "private": true,
   "type": "module",
   "main": "./dsh/lib/index.js",

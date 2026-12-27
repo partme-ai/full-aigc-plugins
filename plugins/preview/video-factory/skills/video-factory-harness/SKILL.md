@@ -1,9 +1,10 @@
 ---
 name: video-factory-harness
-description: '需要核查粗剪批准后哪些镜头需要重渲染时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“粗剪已批准，只替换第三个镜头的图片。” Video Factory calling spec: the Node CLI surface (probe/analyze/validate-plan/quote/run/review-sync/episode-*), the rough→human-review→final approval gate, hard rules from verification records, and delivery discipline. Read this before producing or cutting any video. 需要核查粗剪批准后哪些镜头需要重渲染时使用。'
+description: 需要核查粗剪批准后哪些镜头需要重渲染时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“粗剪已批准，只替换第三个镜头的图片。”视频工厂需要核实探测、分析、计划校验、估算、运行、同步审阅或分集命令时使用。先分清粗剪批准、人工审阅和终版批准，未获对应许可不渲染。
 ---
 > [中文示例 · 粗剪已批准，只替换第三个镜头的图片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 已批准成片计划，替换片头后哪些验收要重做？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露受访人联系方式、录制地点与未播画面。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -16,7 +16,7 @@
       "commit": "db74dab136267ec44551d10dfe034321811ae61b",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/blender-design",
-      "version": "0.16.3-preview.20261227.10",
+      "version": "0.16.3-preview.20261227.11",
       "skills": 38
     },
     "comfy-design": {
@@ -32,7 +32,7 @@
       "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/content-factory",
-      "version": "1.0.0-rc.6.preview.20261227.10",
+      "version": "1.0.0-rc.6.preview.20261227.11",
       "skills": 8
     },
     "dreamina-canvas": {
@@ -48,7 +48,7 @@
       "commit": "15f25dccad8981d0afc994cf13aa40ff1e9789ac",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/dreamina-design",
-      "version": "0.8.3-preview.20261227.10",
+      "version": "0.8.3-preview.20261227.11",
       "skills": 24
     },
     "dreamina-novel": {
@@ -72,7 +72,7 @@
       "commit": "20d0d8c84620081b775d9c1854b698d25ffb9e1b",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/image-factory",
-      "version": "0.9.3-preview.20261227.10",
+      "version": "0.9.3-preview.20261227.11",
       "skills": 10
     },
     "jianyingcraft": {
@@ -88,7 +88,7 @@
       "commit": "18de4cc9935008190bcf816d1b8573e284470014",
       "org": "partme-ai",
       "path": "./plugins/preview/jianying-draft",
-      "version": "0.29.8-preview.20261227.10",
+      "version": "0.29.8-preview.20261227.11",
       "skills": 24
     },
     "maya-design": {
@@ -96,7 +96,7 @@
       "commit": "28c50fa4150ef39683c75d518cee34d22dff66e5",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/maya-design",
-      "version": "0.2.3-preview.20261227.10",
+      "version": "0.2.3-preview.20261227.11",
       "skills": 6
     },
     "minimax-design": {
@@ -104,7 +104,7 @@
       "commit": "aa34af20f3673a20327524bab3e1ba26b755ecf0",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/minimax-design",
-      "version": "0.5.3-preview.20261227.10",
+      "version": "0.5.3-preview.20261227.11",
       "skills": 14
     },
     "video-factory": {
@@ -112,7 +112,7 @@
       "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/video-factory",
-      "version": "0.5.3-preview.20261227.10",
+      "version": "0.5.3-preview.20261227.11",
       "skills": 9
     },
     "volcengine-design": {
@@ -120,7 +120,7 @@
       "commit": "96eb2287181d776341de1b03b5015c5f78109638",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/volcengine-design",
-      "version": "0.2.3-preview.20261227.10",
+      "version": "0.2.3-preview.20261227.11",
       "skills": 7
     },
     "xuanji": {

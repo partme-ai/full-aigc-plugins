@@ -5,7 +5,7 @@
   },
   "volcengine-audio-spec": {
     "source": "b6d06c83bab5dd0cedf96b2e510023cf63f267be624ac78375a7acac4f59260c",
-    "packaged": "4f5f16d0da2d873f2f287b1a1eb8fefe979e9f445fbf0066b7a6b402fc8eb6e6"
+    "packaged": "c8cfbfeb39460738b269e1fc84571c48d593cfae8d76b62b80ee33afe50d339e"
   },
   "volcengine-design-use": {
     "source": "f975a365ff26b40dd2ef14eb09facc4263395c07948a4f1a0b78289c5faa011d",
@@ -13,15 +13,15 @@
   },
   "volcengine-harness": {
     "source": "1e0310f7e1fd426c28704d2a6d226deba36b81b8f3716ff4a48422e299b21e83",
-    "packaged": "b937d6564b0682fef350d5b0f59eca0fcdafb772a5d76a076b2eb4a2256da661"
+    "packaged": "cfcc2f1d3376f2bd415c07a74af974d336c4e8d628530a660d9874cddd3053b0"
   },
   "volcengine-image-generation": {
     "source": "5de1db0233accd7699f377a9b700c13c3fc960f1e15031f0bb930a95e4d2dae5",
-    "packaged": "18f8ef1fb2b09b6c1fa83b6d36a44d49c3cb9acd8fe0b630ca59e9cdc491c276"
+    "packaged": "58a8b567043f8bf465022cbedb5a4031713c247e3abce2bb2154696d43c23b0e"
   },
   "volcengine-tts-narration": {
     "source": "84393a01a03bbcc80165a86b0d3ba80c5fcd4d8cfede52f9617ee6f484360371",
-    "packaged": "1ab30b9e3f269a03cebfac63e92fd9163615aefc3714234772aa4de5f33d3f21"
+    "packaged": "293927016dc1e1ec76145b1b8d14a178b64302c46246ede6f4d5a87d7ed9abb9"
   },
   "volcengine-video-generation": {
     "source": "b79f2f58cc865251c24400c79432369a087cf71673f18090c713eb5a8ec1d52e",

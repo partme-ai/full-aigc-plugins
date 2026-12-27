@@ -1,26 +1,26 @@
 ---
 name: volcengine-tts-narration
-description: '需要检查中文旁白的数字读音时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“型号 A10 和数量 10 在旁白里要用不同读法。” Generate narration audio with Doubao TTS v3: speaker selection, long-text chunking, deterministic download. Use when a video needs 解说配音/旁白 or any text-to-speech.'
+description: 需要检查中文旁白的数字读音时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“型号 A10 和数量 10 在旁白里要用不同读法。”用豆包语音合成旁白时，先选已授权音色和输出格式。长文本按语义分句，翻配按原话语边界切分。合成后核对文件、音色、格式与采样率。
 license: Apache-2.0
 ---
 > [中文示例 · 型号 A10 和数量 10 在旁白里要用不同读法。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · “2026 年”和订单尾号“2026”要怎么试读？](references/examples.md)
+> [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露访问令牌、录音中的个人信息及临时资源地址。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Doubao TTS — Narration
+# 豆包语音合成旁白
 
-Client: `scripts/volcengine_tts.py` (v3 unidirectional, resource 10029).
+调用 `scripts/volcengine_tts.py`，使用第三版单向接口和资源 10029。
 
-## Workflow
+## 旁白合成
 
-1. Preflight credentials (same family as ASR).
+1. 先核实语音服务所需凭据是否已配置。它和语音识别使用同一类凭据，不要在对话中提交密钥。
 2. `python3 scripts/volcengine_tts.py --text "<解说词>" --speaker zh_female_cancan_mars_bigtts --format mp3 --output narration.mp3`
-3. Long text: chunk by sentence (~300 chars per call) and concatenate, or let the
-   caller split by `volcengine-asr-transcribe` utterance boundaries for 翻配.
-4. Verify: file exists, bytes > 0; report speaker/format/sample_rate.
+3. 长文分句，每次约 300 字符，按顺序拼接。做翻配时也可按 `volcengine-asr-transcribe` 的话语边界切分。
+4. 确认文件存在、大小大于零，报告音色、格式和采样率（`speaker`、`format`、`sample_rate`）。
 
-## Speaker discipline
+## 音色选择
 
 - 音色名以官方音色列表为准，不编造；默认 `zh_female_cancan_mars_bigtts`。
 - 男声推荐 `zh_male_chunhou_mars_bigtts`；具体音色让用户选或按文案风格指定。
