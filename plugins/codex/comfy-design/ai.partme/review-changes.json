@@ -1,0 +1,58 @@
+{
+  "comfy-design-loop": {
+    "source": "99614f0eb06ca31d9b96a58fade590ef804fd283291047f16ba047f750941aa7",
+    "packaged": "3f71e3561be62658ca773ecb31af48f45a623e009798cf5f667bf3a649b8e411"
+  },
+  "comfy-generate-3d": {
+    "source": "200c284b50c103b284f67a7ce228d9c5d0d97dfd17046d0a08028cdcc4bc10f6",
+    "packaged": "3ada96a0f1796a8731b81df279b4f3b7a2c1cdc7799c35a9b9d063927d95ab89"
+  },
+  "comfy-generate-audio": {
+    "source": "563a5f5686c72190fe23b9da271c6308bcabef20f7c8e4a6108c652b931d1281",
+    "packaged": "5145b0abcd2b3ef094d271dd1cc7fe186f78be91550932950279d30940ad72d7"
+  },
+  "comfy-generate-image": {
+    "source": "f141280ae1733069f21200ce77c8916b4a2c1128732572bda76c3195a46dca3c",
+    "packaged": "d165b83f4a0de6918299d7dfc14c1d3d7a9610f446cbb190385ea868b291936e"
+  },
+  "comfy-generate-video": {
+    "source": "bcc60a2bc7d3bc400db4425ab9760803f0d7f888785c59717f7d6f32d0e00cb3",
+    "packaged": "62639226686c07367ee55c7879112a7fa2f8fe80db3e3a231d7ffe7b793fbc44"
+  },
+  "comfy-harness": {
+    "source": "0bdc90accd5ae77cb5918c5a3d77ea5ffb4612683df8334bec32e780ab374af0",
+    "packaged": "178e1e852fc291b0fd05e9431fb446a74e64b5535681715b4278b56c55deebba"
+  },
+  "comfy-help": {
+    "source": "b1ee9cd32441b6f3cb6e25269501cdd9433a93421069aea967afea52db5a5bde",
+    "packaged": "8151c78bbd6e6dc20c80f82135a49ad7165d043c22acf6360021ce78132a7bb6"
+  },
+  "comfy-local-setup": {
+    "source": "00ce78cedec0e9ab30621e00e99086a9bba0844355619bfd45f407a22775d444",
+    "packaged": "9219c947a7aab3f4ff4c9fdaa3dfb8a5f3085c0cf1fce6c780397ee657678cdb"
+  },
+  "comfy-remove-background": {
+    "source": "bb9f171e3317685a18d8c824d2ca1167f8bb31712ee1210b7b2c9e5160ac45c7",
+    "packaged": "8b33854a7a8dbe1126e4f521ab03df7cf275cb08f9f0c8b5d9bb0c3dedd7f595"
+  },
+  "comfy-search-models": {
+    "source": "13081e7da678059daf8057a725a5e92886c805a559ac4d4797c8707e896069ef",
+    "packaged": "56dd3d54f7ceafc52dc391646ba438f36ef2db1a6272d3d8207eef79e3c61f36"
+  },
+  "comfy-search-nodes": {
+    "source": "13f85f8150f292506598bafd9b959050f633fc7b4695dfc6b3217c5706329a71",
+    "packaged": "857dc3cfcace37e99988c2b104099ecb7a222b74ccbeedcfd520d483a0a3c430"
+  },
+  "comfy-search-templates": {
+    "source": "664183d6f269222649671a5a93444b252fa4bc880834a47c7cfeeb8fec83d8f7",
+    "packaged": "90c4912079d5b4b58a68da602472e51fe65578b596f68e876b10357f87f77af7"
+  },
+  "comfy-upscale-image": {
+    "source": "fc605d8497bda3ced7755d95d6d4475e6ab2963981f34050f98db617e13bc990",
+    "packaged": "afd2ba29f55ed34636bf64b05e519ff659cc2bf00ae96b8699e500977e9e4c25"
+  },
+  "technique-combine-people": {
+    "source": "811683e79857109838e9142e917787b310b7ce03c2a50f311842dddc7d48ed02",
+    "packaged": "93e9d3325d45fb41dd497fd9105dc4232538ebdeb36e269de5834cc826736aec"
+  }
+}

@@ -3,11 +3,14 @@
 import argparse
 import hashlib
 import re
+import shutil
 import subprocess
+import tempfile
 import zipfile
 from pathlib import Path
 
 from build_preview import HOSTS, MARKETS, check_skill, local_file, read
+from host_preview import CODEX, codex_copy, google_layout
 from jsonschema import Draft202012Validator
 from preview_integrity import verify_lock
 from stage_preview import REF, REPO, SUBDIR
@@ -16,6 +19,14 @@ from stage_preview import REF, REPO, SUBDIR
 def require(value, message):
     if not value:
         raise ValueError(message)
+
+
+def file_hashes(folder):
+    return {
+        f.relative_to(folder): hashlib.sha256(f.read_bytes()).digest()
+        for f in folder.rglob("*")
+        if f.is_file()
+    }
 
 
 def verify(root, schemas):
@@ -35,9 +46,17 @@ def verify(root, schemas):
             source = item["source"]
             if relative == MARKETS[1]:
                 require(
-                    source == {"source": "local", "path": path},
+                    source == {"source": "local", "path": f"./{CODEX}/{name}"},
                     name + " Codex 来源不符",
                 )
+                with tempfile.TemporaryDirectory() as tmp:
+                    expected = Path(tmp) / name
+                    codex_copy(root / path, expected)
+                    actual = root / CODEX / name
+                    require(
+                        file_hashes(expected) == file_hashes(actual),
+                        name + " Codex 副本不一致",
+                    )
             elif relative == MARKETS[2]:
                 require(
                     source == f"{REPO}/tree/{REF}/{path[2:]}", name + " Kimi 来源不符"
@@ -54,10 +73,16 @@ def verify(root, schemas):
                     == source["sha256"],
                     name + " ZIP 摘要不符",
                 )
-                with zipfile.ZipFile(package) as z:
+                with (
+                    zipfile.ZipFile(package) as z,
+                    tempfile.TemporaryDirectory() as tmp,
+                ):
+                    expected = Path(tmp) / name
+                    shutil.copytree(root / path, expected)
+                    google_layout(expected)
                     for f in z.namelist():
                         require(
-                            z.read(f) == local_file(root / path, f).read_bytes(),
+                            z.read(f) == local_file(expected, f).read_bytes(),
                             name + " ZIP 不一致 " + f,
                         )
                     for f in (root / path).glob("skills/*/SKILL.md"):

@@ -1,0 +1,20 @@
+{
+  "name": "dreamina-canvas",
+  "version": "0.6.2-preview.20261227.1",
+  "description": "在即梦画布上编排节点与时间线：免费保存和付费运行分开，产物下载带校验。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/dreamina-canvas-plugin",
+  "repository": "https://github.com/full-aigc-plugins/dreamina-canvas-plugin",
+  "keywords": [
+    "dreamina",
+    "canvas",
+    "creative-workflow",
+    "timeline",
+    "codex"
+  ],
+  "skills": "./skills/"
+}

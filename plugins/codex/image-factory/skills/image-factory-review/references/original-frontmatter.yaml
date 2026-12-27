@@ -1,0 +1,3 @@
+
+name: image-factory-review
+description: Use when a governed Factory round needs an independent dimensioned critique of its generated images, when convergence across rounds must be shown with named-dimension evidence, or when a single opaque advisory score cannot direct the next rewrite. Writes the machine-readable advisory document that `evaluate` and `optimize` consume; the user-facing verdict stays with `image-factory-judge`.

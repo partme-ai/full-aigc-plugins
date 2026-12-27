@@ -1,0 +1,13 @@
+{
+  "name": "dreamina-design",
+  "version": "0.8.3-preview.20261227.1",
+  "description": "即梦文生图、图生图和文生视频：提示词、分镜标注与镜头评审走同一条链路。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "repository": "https://github.com/full-aigc-plugins/dreamina-design-plugin",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "Dreamina（即梦绘图与视频）"
+}

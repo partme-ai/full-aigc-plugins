@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "jianyingcraft-editor": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/ui/dist/adapter.mjs"
+      ]
+    }
+  }
+}

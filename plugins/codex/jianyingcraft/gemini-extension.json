@@ -1,0 +1,13 @@
+{
+  "name": "jianyingcraft",
+  "version": "0.1.0-preview.20261227.1",
+  "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
+  "mcpServers": {
+    "jianyingcraft-editor": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/ui/dist/adapter.mjs"
+      ]
+    }
+  }
+}

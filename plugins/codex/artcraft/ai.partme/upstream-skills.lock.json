@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "artcraft-skills",
+      "repo": "https://github.com/full-aigc-skills/artcraft-skills.git",
+      "ref": "v0.1.0-dev.113",
+      "sha": "23ccb7002b6b393bddaeba3fcb582e1cd833e5b8",
+      "skills": [
+        "artcraft-use",
+        "artcraft-cli",
+        "artcraft-cli-setup",
+        "artcraft-cli-plan",
+        "artcraft-cli-execute",
+        "artcraft-cli-assets",
+        "artcraft-cli-revise",
+        "artcraft-cli-recover",
+        "artcraft-cli-deliver",
+        "artcraft-cli-review",
+        "artcraft-harness"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "artcraft-use": "1c0b777ed8c44caa0563a41f906b61f77027690c80711d04c511c6e83ccd954f",
+        "artcraft-cli": "76234bd317e9a26e0fabed8d9625c7cc1008dd03b1d774ee271898cf8adb0c89",
+        "artcraft-cli-setup": "6243b8f38e0d702547e4700c3763bd5b812d3c984030f1868ef9c176ae87c4b4",
+        "artcraft-cli-plan": "9df3ef49f185adc8cd9bb6b054b3abb559e016eb87d238b0441302eb82e0e338",
+        "artcraft-cli-execute": "3ccde65ba2799c3ad729a564780559ddf886fedeb1e41bba07b4267bd29e6e03",
+        "artcraft-cli-assets": "9326f481e892a79647faafc5c53e2505fe0b3d630d0aac7038fdb870aa9bb06e",
+        "artcraft-cli-revise": "bd9008aa0a1277665580a180dae3bd142eeac441dfc51105fdddd5f8f4bfb4d1",
+        "artcraft-cli-recover": "1d3a4df75089f667914e5f718811660b5c5828a92b26025a9ed8a40388bfb7b4",
+        "artcraft-cli-deliver": "b72bfa62173a0e5911a117e18ca76142640e75f764d402cb3520178f5bccd6d8",
+        "artcraft-cli-review": "97f09a7ffbbb9d65e865b97e1f0dfed08d7a602ff36cb94570dc18380589e414",
+        "artcraft-harness": "eb84e3c25d025473b96b56f7c5eaf5d83ae44ae4d1ac27106ec804990c5cc711"
+      }
+    }
+  ]
+}

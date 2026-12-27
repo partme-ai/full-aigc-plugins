@@ -1,0 +1,4 @@
+
+name: artcraft-cli-deliver
+description: 当需要收集原生子工程、素材、计划和证据，移动包后核验时使用 ArtCraft；本技能自带首次安装与公开 CLI 入口。
+license: Apache-2.0

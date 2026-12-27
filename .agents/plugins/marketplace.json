@@ -11,7 +11,7 @@
       "description": "ArtCraft creative workflows with pinned first-use installation and independent skill snapshots; development release, full domain and host acceptance pending.",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/artcraft"
+        "path": "./plugins/codex/artcraft"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -29,7 +29,7 @@
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/blender-design"
+        "path": "./plugins/codex/blender-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -47,7 +47,7 @@
       "description": "一条链路跑完本地 ComfyUI 图、视频、音频与 3D 工作流；云模型只在你明确选择时启用。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/comfy-design"
+        "path": "./plugins/codex/comfy-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -65,7 +65,7 @@
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/content-factory"
+        "path": "./plugins/codex/content-factory"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -83,7 +83,7 @@
       "description": "在即梦画布上编排节点与时间线：免费保存和付费运行分开，产物下载带校验。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/dreamina-canvas"
+        "path": "./plugins/codex/dreamina-canvas"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -101,7 +101,7 @@
       "description": "即梦文生图、图生图和文生视频：提示词、分镜标注与镜头评审走同一条链路。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/dreamina-design"
+        "path": "./plugins/codex/dreamina-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -119,7 +119,7 @@
       "description": "承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/dreamina-novel"
+        "path": "./plugins/codex/dreamina-novel"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -137,7 +137,7 @@
       "description": "嘉立创 EDA / EasyEDA 专业版技能与原生 MCP 接入；本地开发候选。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/easyeda"
+        "path": "./plugins/codex/easyeda"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -155,7 +155,7 @@
       "description": "批量出图先计划再执行：提示词、审批、生成、质量评估与中断恢复，每张图都有回执。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/image-factory"
+        "path": "./plugins/codex/image-factory"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -173,7 +173,7 @@
       "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/jianyingcraft"
+        "path": "./plugins/codex/jianyingcraft"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -191,7 +191,7 @@
       "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/jianying-draft"
+        "path": "./plugins/codex/jianying-draft"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -209,7 +209,7 @@
       "description": "先体检 Maya 场景再导出：只读检查、可逆 Playblast、错误诊断，交接官方即梦上传。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/maya-design"
+        "path": "./plugins/codex/maya-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -227,7 +227,7 @@
       "description": "H3 文生/图生视频：白模首尾帧锚定、可恢复查询与校验下载，凭据走环境变量。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/minimax-design"
+        "path": "./plugins/codex/minimax-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -245,7 +245,7 @@
       "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/video-factory"
+        "path": "./plugins/codex/video-factory"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -263,7 +263,7 @@
       "description": "豆包 ASR 词级时间轴、TTS 旁白、Seedream 生图与 Seedance 生视频，两套凭据分离。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/volcengine-design"
+        "path": "./plugins/codex/volcengine-design"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -281,7 +281,7 @@
       "description": "八字、奇门、紫微、姻缘、风水和塔罗：排盘由脚本校验、引文可追溯，仅供娱乐。",
       "source": {
         "source": "local",
-        "path": "./plugins/preview/xuanji"
+        "path": "./plugins/codex/xuanji"
       },
       "policy": {
         "installation": "AVAILABLE",

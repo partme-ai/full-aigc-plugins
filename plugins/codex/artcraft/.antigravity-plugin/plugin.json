@@ -1,0 +1,13 @@
+{
+  "name": "artcraft",
+  "version": "0.1.0-dev.142.preview.20261227.1",
+  "description": "ArtCraft creative workflows with pinned first-use installation and independent skill snapshots; development release, full domain and host acceptance pending.",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full AIGC Plugins",
+    "url": "https://github.com/full-aigc-plugins"
+  },
+  "repository": "https://github.com/full-aigc-plugins/artcraft-plugin",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "ArtCraft"
+}

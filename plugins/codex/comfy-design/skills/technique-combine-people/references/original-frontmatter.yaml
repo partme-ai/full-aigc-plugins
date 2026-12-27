@@ -1,0 +1,4 @@
+
+name: technique-combine-people
+description: "Combine a user's photo with another person (real or fictional) into a single composite image: $ARGUMENTS"
+license: Apache-2.0

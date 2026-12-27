@@ -18,7 +18,7 @@
       "version": "0.16.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/blender-design.zip",
-        "sha256": "8505222480afe70c5a5e133ef3e2a7ba8d3730f107f7e2e052c30dde534f800f"
+        "sha256": "d3a9cb5d138b2fd6b388b00b5aa061524835d07267ad53049310baf058427ae5"
       }
     },
     {
@@ -58,7 +58,7 @@
       "version": "0.8.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-design.zip",
-        "sha256": "c3a58342abb1390b7623cc3bf5941c851c9cac274baf3eff03effdaa74efa2d3"
+        "sha256": "26a90d27c9deaff6d48826d4656fe90edc081a5bc496eeca5ab4a95fc39c0d64"
       }
     },
     {
@@ -88,7 +88,7 @@
       "version": "0.9.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/image-factory.zip",
-        "sha256": "233da1aa136f0a8df4ec0d14fd218aeb3978c41ea79389f41b2ef5960195e320"
+        "sha256": "3ba519c9815f7f6ebbf7553adc6107f1b54cde4f446ce965e3339adc77ab3212"
       }
     },
     {
@@ -98,7 +98,7 @@
       "version": "0.1.0-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/jianyingcraft.zip",
-        "sha256": "6b6e8769624a8b168040eed8e87d1646f17b1f97ec47513adcbcb644f7d37ada"
+        "sha256": "6eef8e167b451dab12a21c9d1cf10a9f01e01ffa1180101a7fe25975c2b390a5"
       }
     },
     {
@@ -128,7 +128,7 @@
       "version": "0.5.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/minimax-design.zip",
-        "sha256": "2b9851381b3faa0fb11bd1fe29e2d86579ca58568c830c1d00458d7854771707"
+        "sha256": "bcbcae00593c17f1a72327371fc01fb5a79982b127a2a1d27e18e38e0ca7e4f5"
       }
     },
     {

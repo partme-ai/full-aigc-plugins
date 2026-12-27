@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "dreamina_design": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "scripts.dreamina_mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "${PLUGIN_ROOT}"
+      }
+    }
+  }
+}

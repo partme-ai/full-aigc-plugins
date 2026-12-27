@@ -7,6 +7,7 @@ import zipfile
 from pathlib import Path
 
 from build_preview import BASE, MARKETS, ROOT, git, read, write
+from host_preview import CODEX, codex_copy, google_archive
 from preview_integrity import verify_lock
 
 REPO = "https://github.com/partme-ai/full-aigc-plugins"
@@ -129,17 +130,8 @@ def stage(build, out):
             skills=len(list(root.glob("skills/*/SKILL.md"))),
         )
         zip_path = "antigravity/" + name + ".zip"
-        sha = archive(
-            root,
-            out / zip_path,
-            (
-                ".antigravity-plugin",
-                ".mcp.json",
-                "hooks/hooks.json",
-                "AGENTS.md",
-                "commands",
-            ),
-        )
+        codex_copy(root, out / CODEX / name)
+        sha = google_archive(root, out / zip_path, archive)
         google[name] = {
             "name": name,
             "displayName": info["displayName"],
@@ -176,7 +168,7 @@ def stage(build, out):
             name = item[identity]
             src = entries[name]["path"]
             if path == MARKETS[1]:
-                item["source"]["path"] = src
+                item["source"]["path"] = f"./{CODEX}/{name}"
                 iface = item["interface"]
                 item["interface"] = {
                     key: iface[key]

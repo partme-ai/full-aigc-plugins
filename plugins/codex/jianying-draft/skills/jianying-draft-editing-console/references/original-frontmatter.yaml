@@ -1,0 +1,4 @@
+
+name: jianying-draft-editing-console
+description: "Operate JianYing timeline, track, segment, keyframe, session, recording, snapping, linkage, and zoom controls through semantic Rust commands and version-bound runtime controls."
+license: Apache-2.0

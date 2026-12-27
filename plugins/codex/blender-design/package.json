@@ -1,0 +1,14 @@
+{
+  "name": "blender-design",
+  "version": "0.16.3-preview.20261227.1",
+  "private": true,
+  "type": "module",
+  "main": "./dsh/lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  },
+  "icon": "./dsh/icon.png",
+  "description": "Design, review, and export Blender scenes through controlled operations, visual milestones, and recovery checkpoints."
+}
