@@ -466,6 +466,17 @@ def _existing_video_receipt(
     video_path = Path(str(media_path or request["video_path"]))
     if not video_path.is_file():
         raise SceneNotAuthorizedError(f"video_path not found: {video_path}")
+    measured = {}
+    if not all(request.get(k) for k in ("duration_seconds", "frame_rate", "width", "height")):
+        if __package__:
+            from . import media_probe
+        else:
+            import media_probe
+        try:
+            measured = media_probe.probe(video_path)
+        except media_probe.MediaProbeError:
+            # 保留旧版未识别格式的显式参数，后续验收仍须通过 validate_receipt。
+            pass
     return {
         "schema_version": SCHEMA_VERSION,
         "plugin_id": PLUGIN_ID,
@@ -474,10 +485,10 @@ def _existing_video_receipt(
         "media_path": str(video_path),
         "media_format": "video/mp4",
         "media_sha256": _sha256_file(video_path),
-        "duration_seconds": float(request.get("duration_seconds") or 0.0),
-        "frame_rate": float(request.get("frame_rate") or 24.0),
-        "width": int(request.get("width") or 0),
-        "height": int(request.get("height") or 0),
+        "duration_seconds": float(request.get("duration_seconds") or measured.get("duration_seconds", 0.0)),
+        "frame_rate": float(request.get("frame_rate") or measured.get("fps", 24.0)),
+        "width": int(request.get("width") or measured.get("width", 0)),
+        "height": int(request.get("height") or measured.get("height", 0)),
         "file_size_bytes": int(video_path.stat().st_size),
         "restoration_status": "restored",
         "display_mode": "existing_video",

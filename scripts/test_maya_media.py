@@ -1,0 +1,79 @@
+"""用内存生成的 MP4 元数据验证市场分发包，无需 Maya 或 FFmpeg。"""
+import importlib.util
+import shutil
+import struct
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def box(key, data):
+    return struct.pack(">I4s", len(data) + 8, key) + data
+
+
+def movie(scale=12800, runs=((50, 512),), version=0, audio=False, extra=0):
+    def header(key, units):
+        return box(key, bytes([version]) + bytes(11 + 8 * version)
+                   + struct.pack(">IQ" if version else ">II", units, units * 2) + bytes(4))
+
+    def track(kind):
+        dims = box(b"tkhd", bytes(76) + struct.pack(">II", 320 << 16, 180 << 16))
+        handler = box(b"hdlr", bytes(8) + kind + bytes(12))
+        desc = box(b"stsd", struct.pack(">II", 0, 1) + box(b"avc1" if kind == b"vide" else b"mp4a", b""))
+        samples = box(b"stts", struct.pack(">II", 0, len(runs) + extra)
+                      + b"".join(struct.pack(">II", *r) for r in runs))
+        return box(b"trak", dims + box(b"mdia", header(b"mdhd", scale) + handler
+                   + box(b"minf", box(b"stbl", desc + samples))))
+
+    return box(b"moov", header(b"mvhd", 1000) + (track(b"soun") if audio else b"") + track(b"vide"))
+
+
+class MayaMediaTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.video = Path(tmp.name) / "clip.mp4"
+        root = ROOT / "plugins/preview/maya-design"
+        if not root.exists():
+            from build_preview import protect_maya_media
+            root = Path(tmp.name)
+            shutil.copytree(ROOT / "plugins/maya-design/scripts", root / "scripts")
+            protect_maya_media(root)
+        for name in ("media_probe", "maya_bridge"):
+            spec = importlib.util.spec_from_file_location(name, root / "scripts" / (name + ".py"))
+            mod = importlib.util.module_from_spec(spec)
+            with patch.dict(sys.modules, {name: mod}):
+                spec.loader.exec_module(mod)
+            setattr(self, name, mod)
+
+    def test_existing_video(self):
+        self.video.write_bytes(movie())
+        with patch.dict(sys.modules, {"media_probe": self.media_probe}):
+            req = dict(mode="existing_video", video_path=str(self.video), authorize_upload=False)
+            receipt = self.maya_bridge.export_playblast(None, req)
+            self.assertEqual([receipt[k] for k in ("frame_rate", "duration_seconds", "width", "height")],
+                             [25, 2, 320, 180])
+            req["frame_rate"] = 30
+            self.assertEqual(self.maya_bridge.export_playblast(None, req)["frame_rate"], 30)
+
+    def test_video_track_and_clock(self):
+        for v in (0, 1):
+            self.video.write_bytes(movie(30000, [(60, 1001)], v, audio=True))
+            info = self.media_probe.probe(self.video)
+            self.assertEqual(info["codec"], "avc1")
+            self.assertAlmostEqual(info["fps"], 30000 / 1001)
+            self.assertEqual(info["duration_seconds"], 2)
+
+    def test_multi_run(self):
+        self.video.write_bytes(movie(1000, [(20, 25), (30, 50)]))
+        self.assertEqual(self.media_probe.probe(self.video)["fps"], 25)
+
+    def test_invalid_table(self):
+        for data in [movie(extra=1), movie(runs=[]), movie(runs=[(1, 0)]), movie()[:-1]]:
+            with self.subTest(size=len(data)), self.assertRaises(self.media_probe.MediaProbeError):
+                self.video.write_bytes(data)
+                self.media_probe.probe(self.video)

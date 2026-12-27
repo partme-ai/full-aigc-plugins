@@ -50,6 +50,7 @@ jobs:
           node --test scripts/portable-mcp-config.test.mjs
           python -B -m unittest discover -s scripts -p test_preview.py
           python -B -m unittest discover -s scripts -p test_minimax_preflight.py
+          python -B -m unittest discover -s scripts -p test_maya_media.py
           python -B scripts/check_preview.py . --schemas .
           python -B scripts/check_preview_channels.py
           python -B scripts/gemini_market.py

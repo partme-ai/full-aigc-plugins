@@ -96,7 +96,7 @@
       "commit": "28c50fa4150ef39683c75d518cee34d22dff66e5",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/maya-design",
-      "version": "0.2.3-preview.20261227.6",
+      "version": "0.2.3-preview.20261227.8",
       "skills": 6
     },
     "minimax-design": {

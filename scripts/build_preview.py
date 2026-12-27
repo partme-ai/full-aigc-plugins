@@ -43,6 +43,7 @@ MARKETS = (
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
 BUILD = "preview.20261227.6"
 GUIDE_BUILD = "preview.20261227.7"
+MEDIA_BUILD = "preview.20261227.8"
 
 
 def read(path):
@@ -196,6 +197,27 @@ def protect_minimax_preflight(root):
         raise ValueError("MiniMax 预检补丁结果与已测版本不符")
 
 
+def protect_maya_media(root):
+    """在市场包内校正 Maya 的视频回执，来源或结果变化时停止。"""
+    def hashes():
+        return [hashlib.sha256((root / "scripts" / f).read_bytes()).hexdigest()
+                for f in ("maya_bridge.py", "media_probe.py")]
+
+    if hashes() != [
+        "a3c204e7df3b41115d85bb11f2120584d5aa25d1b449f0ad30fc0aa06e4f831a",
+        "4406fd684a0d78e89c2a73a7c7c7badf7076580129d85a9abb8fd9f07a3496d9",
+    ]:
+        raise ValueError("Maya 视频来源已变更，请重新核对补丁")
+    patch = Path(__file__).resolve().parent / "templates/maya-media.patch"
+    subprocess.run(["git", "apply", "--no-index", "--unidiff-zero", patch],
+                   cwd=root, check=True)
+    if hashes() != [
+        "690c33290d5d6b370370f8778b35bc971d3b24948dde0a617a9fd5fc52596e6e",
+        "f8f9cc4695e7a7ed9558453fa8fd73753fef83693e83c0d3b4de8d390ebeb1de",
+    ]:
+        raise ValueError("Maya 补丁结果与已测版本不符")
+
+
 def adapt(root):
     skills = sorted(root.glob("skills/*/SKILL.md"))
     if not skills:
@@ -208,6 +230,8 @@ def adapt(root):
         if change:
             changes[file.parent.name] = change
             check_skill(file)
+    if root.name == "maya-design":
+        protect_maya_media(root)
     if root.name == "minimax-design":
         protect_minimax_preflight(root)
     if root.name == "blender-design":
@@ -264,6 +288,8 @@ def adapt(root):
     display = iface.get("displayName") or doc.get("displayName") or root.name
     original = doc["version"].split("+")[0]
     build = GUIDE_BUILD if root.name in ("easyeda", "content-factory") else BUILD
+    if root.name == "maya-design":
+        build = MEDIA_BUILD
     version = original + ("." if "-" in original else "-") + build
     doc.update(
         {"$schema": schema("plugin"), "displayName": display, "version": version}

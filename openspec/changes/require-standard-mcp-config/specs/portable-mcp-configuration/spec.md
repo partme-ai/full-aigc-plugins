@@ -62,3 +62,7 @@
 #### Scenario: Explain which result can be trusted
 - **WHEN** 用户需要排查问题或比较两个版本
 - **THEN** 技能应区分缺少记录、基准不同与可核查的实际差异，解释具体业务误判与交付限制。新增资料可从入口到达，保留原有业务流程。译文与原说明有差异时阻止未经复核的重新构建。
+
+#### Scenario: Inspect an existing Maya video without starting a DCC
+- **WHEN** 通过市场插件核对已有 MP4，输入未提供帧率、画幅或时长
+- **THEN** 对可读媒体按同一视频轨道的采样数和采样时长计算平均帧率，补齐回执。不得把时间刻度当作有效帧率，拒绝截断或无效的采样表。保留显式填写的字段和不上传的本地流程。
