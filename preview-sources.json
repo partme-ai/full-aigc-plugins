@@ -16,7 +16,7 @@
       "commit": "db74dab136267ec44551d10dfe034321811ae61b",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/blender-design",
-      "version": "0.16.3-preview.20261227.1",
+      "version": "0.16.3-preview.20261227.2",
       "skills": 38
     },
     "comfy-design": {

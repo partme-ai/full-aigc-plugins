@@ -193,3 +193,23 @@ class PreviewTest(unittest.TestCase):
             [p.as_posix() for p in sorted_paths(files)],
             ["README.md", "SKILL.md", "assets/a", "assets-old/x"],
         )
+
+    def test_blender_bootstrap_keeps_stdout_for_protocol(self):
+        import ast
+
+        scripts = self.pkg / "scripts"
+        scripts.mkdir()
+        launcher = scripts / "mcp_bootstrap.py"
+        launcher.write_text(
+            'subprocess.run([*command, "-m", "venv", str(staging)], check=True, timeout=120)\n'
+            'subprocess.run([python, "-m", "pip", "install"], check=True, timeout=300,)\n'
+        )
+        preview.protect_blender_stdio(self.pkg)
+        calls = ast.parse(launcher.read_text()).body
+        for call in calls:
+            values = {k.arg: ast.unparse(k.value) for k in call.value.keywords}
+            self.assertEqual(values.get("stdout"), "sys.stderr")
+            self.assertEqual(values.get("check"), "True")
+        launcher.write_text("unexpected_bootstrap()")
+        with self.assertRaises(ValueError):
+            preview.protect_blender_stdio(self.pkg)

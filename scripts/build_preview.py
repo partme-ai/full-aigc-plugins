@@ -1,6 +1,7 @@
 """为 full-aigc-plugins 的验证分支构建市场。不安装插件，不更新标签。"""
 
 import argparse
+import ast
 import hashlib
 import json
 import re
@@ -145,6 +146,43 @@ def server_map(root):
     return servers
 
 
+def protect_blender_stdio(root):
+    """MCP 只允许向 stdout 写协议消息，首次启动的安装日志走 stderr。"""
+    launcher = root / "scripts/mcp_bootstrap.py"
+    source = launcher.read_text(encoding="utf-8")
+    updated = source
+    tools = set()
+    for call in ast.walk(ast.parse(source)):
+        if not isinstance(call, ast.Call) or ast.unparse(call.func) != "subprocess.run":
+            continue
+        if not call.args or not isinstance(call.args[0], ast.List):
+            continue
+        args = call.args[0].elts
+        if (
+            len(args) < 3
+            or not isinstance(args[2], ast.Constant)
+            or args[2].value not in ("venv", "pip")
+        ):
+            continue
+        tools.add(args[2].value)
+        options = {kw.arg: ast.unparse(kw.value) for kw in call.keywords}
+        if options.get("stdout") == "sys.stderr":
+            continue
+        segment = ast.get_source_segment(source, call)
+        if (
+            "stdout" in options
+            or "capture_output" in options
+            or segment.count("check=True") != 1
+        ):
+            raise ValueError("Blender 启动器已变化，需检查安装日志的输出流")
+        updated = updated.replace(
+            segment, segment.replace("check=True", "stdout=sys.stderr, check=True")
+        )
+    if tools != {"venv", "pip"}:
+        raise ValueError("未识别 Blender 首次启动的依赖安装步骤")
+    launcher.write_text(updated, encoding="utf-8", newline="\n")
+
+
 def adapt(root):
     skills = sorted(root.glob("skills/*/SKILL.md"))
     if not skills:
@@ -158,6 +196,7 @@ def adapt(root):
             changes[file.parent.name] = change
             check_skill(file)
     if root.name == "blender-design":
+        protect_blender_stdio(root)
         skill = root / "skills/blender-ai-replication"
         for doc in skill.rglob("*.md"):
             old = doc.read_text()
@@ -209,7 +248,8 @@ def adapt(root):
         raise ValueError(f"{root.name} 与清单不一致")
     display = iface.get("displayName") or doc.get("displayName") or root.name
     original = doc["version"].split("+")[0]
-    version = original + ("." if "-" in original else "-") + BUILD
+    build = "preview.20261227.2" if root.name == "blender-design" else BUILD
+    version = original + ("." if "-" in original else "-") + build
     doc.update(
         {"$schema": schema("plugin"), "displayName": display, "version": version}
     )

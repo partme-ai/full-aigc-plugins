@@ -178,11 +178,11 @@ def ensure_runtime(plugin_root: Path = PLUGIN_ROOT) -> dict:
         command = _compatible_python()
         shutil.rmtree(staging, ignore_errors=True)
         print(f"PartMe Blender MCP: installing official SDK runtime {version}...", file=sys.stderr, flush=True)
-        subprocess.run([*command, "-m", "venv", str(staging)], check=True, timeout=120)
+        subprocess.run([*command, "-m", "venv", str(staging)], stdout=sys.stderr, check=True, timeout=120)
         staging_python = staging / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
         subprocess.run(
             [str(staging_python), "-m", "pip", "install", "--disable-pip-version-check", "--no-input", str(archive)],
-            check=True, timeout=300,
+            stdout=sys.stderr, check=True, timeout=300,
         )
         destination = root / "venv"
         shutil.rmtree(destination, ignore_errors=True)
