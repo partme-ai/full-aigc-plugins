@@ -1,6 +1,6 @@
 ---
 name: image-factory-use
-description: Use when the user wants to produce a batch of images, run an image production round, or continue an image batch that already exists. Routes to `image-factory-run` for a batch that has not been generated yet, to `image-factory-judge` for a batch with results to evaluate or a next round to plan, and to `image-factory-recover` for a batch whose state is unclear or that was interrupted. This skill only picks the entry point and never performs the work itself. For a single ad-hoc image with no batch plan, no skill in this plugin applies — ask Codex for the image directly. 需要把商品主图和详情图分成两类交付时使用。
+description: 需要把商品主图和详情图分成两类交付时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我有产品照，要换背景，还是从零生成合适？” Use when the user wants to produce a batch of images, run an image production round, or continue an image batch that already exists. Routes to `image-factory-run` for a batch that has not been generated yet, to `image-factory-judge` for a batch with results to evaluate or a next round to plan, and to `image-factory-recover` for a batch whose state is unclear or that was interrupted. This skill only picks the entry point and never performs the work itself. For a single ad-hoc image with no batch plan, no skill in this plugin applies — ask Codex for the image directly. 需要把商品主图和详情图分成两类交付时使用。
 ---
 > [中文示例 · 我有产品照，要换背景，还是从零生成合适？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: blender-managed
-description: Start a non-invasive Blender design session from Codex without installing a Blender Add-on. Use for new projects or when the user wants Codex to launch Blender. 需要核查受管 Blender 实例能否复用时使用。
+description: 需要核查受管 Blender 实例能否复用时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我正在手工改模型，能另开一个会话做预览吗？” Start a non-invasive Blender design session from Codex without installing a Blender Add-on. Use for new projects or when the user wants Codex to launch Blender. 需要核查受管 Blender 实例能否复用时使用。
 ---
 > [中文示例 · 我正在手工改模型，能另开一个会话做预览吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

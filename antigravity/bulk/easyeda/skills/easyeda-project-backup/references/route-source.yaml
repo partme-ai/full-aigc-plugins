@@ -1,0 +1,6 @@
+
+name: easyeda-project-backup
+description: "备份、批量归档或导出 EasyEDA 工程与库，明确目录范围并验证可重新打开。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

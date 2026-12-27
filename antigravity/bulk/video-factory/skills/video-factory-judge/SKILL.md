@@ -1,6 +1,6 @@
 ---
 name: video-factory-judge
-description: Use when a rough or final video needs deterministic media gates, advisory semantic review, and explicit human acceptance or rework labels. 需要检查自动剪辑成片是否满足原方案时使用。
+description: 需要检查自动剪辑成片是否满足原方案时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“一分钟成片看似正常，结尾的免责声明却缺了半句。” Use when a rough or final video needs deterministic media gates, advisory semantic review, and explicit human acceptance or rework labels. 需要检查自动剪辑成片是否满足原方案时使用。
 ---
 > [中文示例 · 一分钟成片看似正常，结尾的免责声明却缺了半句。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

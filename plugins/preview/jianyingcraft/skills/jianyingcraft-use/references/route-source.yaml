@@ -1,0 +1,4 @@
+
+name: jianyingcraft-use
+description: JianyingCraft 统一入口。判断任务类型（剪辑/字幕/多轨/导出）并路由到对应能力；需要可见编辑器时交给 jianyingcraft-editor，需要成片套路时交给 jianyingcraft-scenario-playbooks，字幕与批量出片交给专门技能。
+license: Apache-2.0

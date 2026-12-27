@@ -1,6 +1,6 @@
 ---
 name: easyeda-schematic-design
-description: "将明确的电路需求转成器件、引脚连接与可编辑原理图；适用于 MCU 最小系统、电源和传感器接口设计。"
+description: 需要设计一个 3.3V MCU 与 I2C 传感器接口原理图时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两条线画在同一点，为什么网表没有连接？” 将明确的电路需求转成器件、引脚连接与可编辑原理图；适用于 MCU 最小系统、电源和传感器接口设计。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

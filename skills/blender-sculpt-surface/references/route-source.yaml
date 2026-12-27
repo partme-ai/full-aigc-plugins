@@ -1,0 +1,3 @@
+
+name: blender-sculpt-surface
+description: Create and refine Blender surface detail with topology-bound masks, displacement, foreground sculpt strokes, voxel remesh, Multires, and cleanup modifiers. 需要比较雕刻细节在低分辨率层的保留情况时使用。

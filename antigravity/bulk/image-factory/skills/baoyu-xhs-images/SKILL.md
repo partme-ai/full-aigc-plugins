@@ -1,6 +1,6 @@
 ---
 name: baoyu-xhs-images
-description: Generates infographic image card series with 12 visual styles, 8 layouts, and 3 color palettes. Breaks content into 1-10 cartoon-style image cards optimized for social media engagement. Use when user mentions "小红书图片", "小红书种草", "小绿书", "微信图文", "微信贴图", "image cards", "图片卡片", baoyu-xhs-images, or wants social media infographic series.
+description: 需要复核小红书系列图的阅读顺序时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“小红书笔记八个步骤，首图要让人一眼看懂主题。” Generates infographic image card series with 12 visual styles, 8 layouts, and 3 color palettes. Breaks content into 1-10 cartoon-style image cards optimized for social media engagement. Use when user mentions "小红书图片", "小红书种草", "小绿书", "微信图文", "微信贴图", "image cards", "图片卡片", baoyu-xhs-images, or wants social media infographic series.
 metadata:
   openclaw: '{"homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-xhs-images"}'
   version: 2.0.1

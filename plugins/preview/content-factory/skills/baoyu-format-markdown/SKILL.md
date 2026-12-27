@@ -1,6 +1,6 @@
 ---
 name: baoyu-format-markdown
-description: Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to "format markdown", "beautify article", "add formatting", or improve article layout. Outputs to {filename}-formatted.md. 需要整理公众号稿，保留所有引用和代码时使用。
+description: 需要整理公众号稿，保留所有引用和代码时使用内容工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“整理这篇公众号草稿，代码块里的井号别变成标题。” Formats plain text or markdown files with frontmatter, titles, summaries, headings, bold, lists, and code blocks. Use when user asks to "format markdown", "beautify article", "add formatting", or improve article layout. Outputs to {filename}-formatted.md. 需要整理公众号稿，保留所有引用和代码时使用。
 metadata:
   openclaw: '{"homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-format-markdown", "requires": {"anyBins": ["bun", "npx"]}}'
   version: 1.56.1

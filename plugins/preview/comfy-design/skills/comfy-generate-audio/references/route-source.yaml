@@ -1,0 +1,4 @@
+
+name: comfy-generate-audio
+description: 'Generate audio using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核查生成音频是否满足指定时长时，核对时长、声道和起止静音，排查“只看请求时长忽略实际媒体”。'
+license: Apache-2.0

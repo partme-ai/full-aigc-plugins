@@ -1,6 +1,6 @@
 ---
 name: blender-previs
-description: Use when turning a story or shot list into a color-coded white-model previs video in Blender, producing placeholder blocking, exact cut timing, and a machine-readable geometry-to-role map for downstream Seedance video generation. 需要预演三机位对话的轴线关系时使用。
+description: 需要预演三机位对话的轴线关系时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“一条 5 秒、每秒 24 帧的镜头预演怎么安排？” Use when turning a story or shot list into a color-coded white-model previs video in Blender, producing placeholder blocking, exact cut timing, and a machine-readable geometry-to-role map for downstream Seedance video generation. 需要预演三机位对话的轴线关系时使用。
 ---
 > [中文示例 · 一条 5 秒、每秒 24 帧的镜头预演怎么安排？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: easyeda-special-pcb
-description: "生成 NFC/无线充电线圈、电热膜蛇形线路或 FPC 特殊结构，并核对电气目标和工艺限制。"
+description: 需要在指定区域生成目标阻值的 PCB 电热膜线路时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“异形板有一处内槽，导出后看起来被填满。” 生成 NFC/无线充电线圈、电热膜蛇形线路或 FPC 特殊结构，并核对电气目标和工艺限制。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

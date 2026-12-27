@@ -1,0 +1,4 @@
+
+name: jianyingcraft-resource-transition
+description: 剪映转场官方资源技能。写 action plan 时查真实转场编号（3D空间、上下翻页、叠化、故障…），再映射到 JianyingCraft 的转场命令。当用户说"加转场""片段怎么衔接""要个翻页/叠化/故障效果"时使用。
+license: Apache-2.0

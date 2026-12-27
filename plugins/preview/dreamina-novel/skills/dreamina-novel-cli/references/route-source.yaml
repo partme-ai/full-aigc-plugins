@@ -1,0 +1,4 @@
+
+name: dreamina-novel-cli
+license: Complete terms in LICENSE
+description: 当 Agent 需要用 jimeng-novel 操作即梦短剧画布、账户、模型、节点、素材、报价、运行或恢复时使用；提供 CLI 1.0.1 的公共命令契约、身份和计费边界，具体创作阶段交给短剧任务技能。

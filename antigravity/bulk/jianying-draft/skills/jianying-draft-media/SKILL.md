@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-media
-description: Import, inspect, replace, relink, concatenate, select, download, and verify JianYing video or image materials through released Rust CLI commands and approval-gated native resource adapters. 需要定位草稿中无法加载的媒体时使用。
+description: 需要定位草稿中无法加载的媒体时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“硬盘搬家后三个素材找不到，目录里有两个同名文件。” Import, inspect, replace, relink, concatenate, select, download, and verify JianYing video or image materials through released Rust CLI commands and approval-gated native resource adapters. 需要定位草稿中无法加载的媒体时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 硬盘搬家后三个素材找不到，目录里有两个同名文件。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

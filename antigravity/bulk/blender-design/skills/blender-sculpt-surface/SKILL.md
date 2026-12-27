@@ -1,6 +1,6 @@
 ---
 name: blender-sculpt-surface
-description: Create and refine Blender surface detail with topology-bound masks, displacement, foreground sculpt strokes, voxel remesh, Multires, and cleanup modifiers. 需要比较雕刻细节在低分辨率层的保留情况时使用。
+description: 需要比较雕刻细节在低分辨率层的保留情况时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“高层级雕刻有细纹，回到低层级就不见了。” Create and refine Blender surface detail with topology-bound masks, displacement, foreground sculpt strokes, voxel remesh, Multires, and cleanup modifiers. 需要比较雕刻细节在低分辨率层的保留情况时使用。
 ---
 > [中文示例 · 高层级雕刻有细纹，回到低层级就不见了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

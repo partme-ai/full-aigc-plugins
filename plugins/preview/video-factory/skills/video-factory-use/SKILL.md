@@ -1,6 +1,6 @@
 ---
 name: video-factory-use
-description: Use when a request involves automatic video editing, rough cuts, final cuts, synchronized shot review, media verification, or recovery and must be routed to the correct Video Factory workflow. 需要区分拉片分析与实际剪辑需求时使用。
+description: 需要区分拉片分析与实际剪辑需求时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我有一条成片，想知道镜头怎么切，不需要做新视频。” Use when a request involves automatic video editing, rough cuts, final cuts, synchronized shot review, media verification, or recovery and must be routed to the correct Video Factory workflow. 需要区分拉片分析与实际剪辑需求时使用。
 ---
 > [中文示例 · 我有一条成片，想知道镜头怎么切，不需要做新视频。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

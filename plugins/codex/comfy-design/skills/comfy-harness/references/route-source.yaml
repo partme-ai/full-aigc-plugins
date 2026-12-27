@@ -1,0 +1,3 @@
+
+name: comfy-harness
+description: Comfy 专家团的调用规范：本地优先路由（默认本地 comfy-mcp＝MetaBrain 融合版，云端 comfy-cloud 仅作升级路径）、云端↔本地工具面映射、成本门禁、一次提交原则与产物落盘约定。调用任何 Comfy MCP 工具前使用。

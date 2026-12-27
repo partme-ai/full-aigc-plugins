@@ -1,0 +1,6 @@
+
+name: easyeda-simulation
+description: "对 EasyEDA 原理图使用已有 NGspice、LTspice、SimulIDE 或 CircuitJS 集成做明确目标的电路仿真。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

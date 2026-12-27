@@ -1,6 +1,6 @@
 ---
 name: easyeda-simulation
-description: "对 EasyEDA 原理图使用已有 NGspice、LTspice、SimulIDE 或 CircuitJS 集成做明确目标的电路仿真。"
+description: 需要验证 RC 滤波器截止频率并输出实际曲线时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“仿真曲线是平的，能说明输出稳定吗？” 对 EasyEDA 原理图使用已有 NGspice、LTspice、SimulIDE 或 CircuitJS 集成做明确目标的电路仿真。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

@@ -1,6 +1,6 @@
 ---
 name: easyeda-eprj3
-description: "创建、检查或编辑 EasyEDA 文件夹式 .eprj3 工程，优先通过内置 MCP 操作，直接写格式时核对完整格式依赖。"
+description: 需要创建一个新的 .eprj3 工程骨架，保留原有项目时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“这个 eprj3 是同事发来的唯一副本，怎样先看内容？” 创建、检查或编辑 EasyEDA 文件夹式 .eprj3 工程，优先通过内置 MCP 操作，直接写格式时核对完整格式依赖。
 license: Apache-2.0
 metadata:
   source-kind: official-adapted

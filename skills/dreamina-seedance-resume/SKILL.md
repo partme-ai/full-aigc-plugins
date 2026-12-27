@@ -1,6 +1,6 @@
 ---
 name: dreamina-seedance-resume
-description: Resume a paused Dreamina 3D job from its ledger state. Use when the user wants to continue an in-flight job without re-paying or re-exporting. 需要找回掉线前提交的生成任务时使用。
+description: 需要找回掉线前提交的生成任务时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“Seedance 收到回执但本地中途退出，如何避免重复计费？” Resume a paused Dreamina 3D job from its ledger state. Use when the user wants to continue an in-flight job without re-paying or re-exporting. 需要找回掉线前提交的生成任务时使用。
 metadata:
   type: workflow
   plugin: dreamina-design

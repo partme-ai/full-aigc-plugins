@@ -1,6 +1,6 @@
 ---
 name: image-factory-judge
-description: Use when a batch has been generated and its results need a verdict, when the user asks whether a batch came out right, or when the results should be turned into another round. Runs the deterministic gates, records any advisory score next to the human labels so the two can later be compared, and writes the next round's plan from the items that actually need rework. Use when the user says "check these", "score the batch", or "try again with better prompts". For producing the images in the first place use `image-factory-run`. 需要找出商品图中不符合交付条件的样本时使用。
+description: 需要找出商品图中不符合交付条件的样本时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两张候选图，一张包装文字错，一张背景稍暗，选哪张？” Use when a batch has been generated and its results need a verdict, when the user asks whether a batch came out right, or when the results should be turned into another round. Runs the deterministic gates, records any advisory score next to the human labels so the two can later be compared, and writes the next round's plan from the items that actually need rework. Use when the user says "check these", "score the batch", or "try again with better prompts". For producing the images in the first place use `image-factory-run`. 需要找出商品图中不符合交付条件的样本时使用。
 ---
 > [中文示例 · 两张候选图，一张包装文字错，一张背景稍暗，选哪张？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

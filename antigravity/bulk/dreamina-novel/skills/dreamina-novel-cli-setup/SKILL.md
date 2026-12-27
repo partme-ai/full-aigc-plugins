@@ -1,7 +1,7 @@
 ---
 name: dreamina-novel-cli-setup
 license: Complete terms in LICENSE
-description: 当用户要求安装、升级或检查 jimeng-novel 短剧创作 CLI 与配套 Skill，或遇到 command not found、登录失败时使用；核实已安装版本、PATH、登录与模型可用性。 例如需要检查短剧 CLI 是否具备所需能力时，核对程序版本和模型命令可见性，排查“缺少登录却反复重新安装”。
+description: 需要检查短剧 CLI 是否具备所需能力时使用即梦小说的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“短剧工具能看项目但没有创建分镜的选项。” 当用户要求安装、升级或检查 jimeng-novel 短剧创作 CLI 与配套 Skill，或遇到 command not found、登录失败时使用；核实已安装版本、PATH、登录与模型可用性。 例如需要检查短剧 CLI 是否具备所需能力时，核对程序版本和模型命令可见性，排查“缺少登录却反复重新安装”。
 ---
 > [中文示例 · 短剧工具能看项目但没有创建分镜的选项。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

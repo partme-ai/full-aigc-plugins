@@ -1,6 +1,6 @@
 ---
 name: dreamina-video-evaluator
-description: Use when judging generated Dreamina shot clips against measured gates, producing shot_evaluation.schema.json content only. 需要检查片段是否符合已批准的分镜时使用。
+description: 需要检查片段是否符合已批准的分镜时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“九秒样片里杯子的把手有两帧消失，怎么写评审？” Use when judging generated Dreamina shot clips against measured gates, producing shot_evaluation.schema.json content only. 需要检查片段是否符合已批准的分镜时使用。
 license: Complete terms in LICENSE
 ---
 > [中文示例 · 九秒样片里杯子的把手有两帧消失，怎么写评审？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,0 +1,6 @@
+
+name: easyeda-eprj3
+description: "创建、检查或编辑 EasyEDA 文件夹式 .eprj3 工程，优先通过内置 MCP 操作，直接写格式时核对完整格式依赖。"
+license: Apache-2.0
+metadata:
+  source-kind: official-adapted

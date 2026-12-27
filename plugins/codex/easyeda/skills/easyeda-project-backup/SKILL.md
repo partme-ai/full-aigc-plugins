@@ -1,6 +1,6 @@
 ---
 name: easyeda-project-backup
-description: "备份、批量归档或导出 EasyEDA 工程与库，明确目录范围并验证可重新打开。"
+description: 需要备份指定工程及其库到新的归档目录时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“备份完成后怎样证明能恢复？” 备份、批量归档或导出 EasyEDA 工程与库，明确目录范围并验证可重新打开。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

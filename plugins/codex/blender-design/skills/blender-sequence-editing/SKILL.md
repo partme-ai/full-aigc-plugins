@@ -1,6 +1,6 @@
 ---
 name: blender-sequence-editing
-description: Assemble editable Blender VSE timelines from images, image sequences, scenes, movies, text, and sound, including timing, speed, transitions, audio fades, compositor modifiers, and verified local output. 需要检查序列编辑器中空白区间时使用。
+description: 需要检查序列编辑器中空白区间时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“片段 A 占第 1 到 48 帧，B 从第 51 帧开始，中间黑几帧？” Assemble editable Blender VSE timelines from images, image sequences, scenes, movies, text, and sound, including timing, speed, transitions, audio fades, compositor modifiers, and verified local output. 需要检查序列编辑器中空白区间时使用。
 ---
 > [中文示例 · 片段 A 占第 1 到 48 帧，B 从第 51 帧开始，中间黑几帧？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

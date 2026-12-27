@@ -1,6 +1,6 @@
 ---
 name: paper-collage-explainer-generator
-description: For creators, educators, and social-video editors who need a tactile paper-collage language for narration, knowledge points, opinions, or abstract topics. Users provide source copy, story beats, or a core concept and may specify aspect ratio, duration, palette, and audio needs. The Skill extracts meaning, proposes visual metaphors, prepares a production plan and storyboard, generates approved halftone collage stills, then creates stop-motion clips with paper movement and tactile sound effects, with optional final assembly. By default it keeps collage SFX and does not add BGM, voiceover, or subtitles unless requested. Best for explainers, viewpoints, story visuals, and social B-roll; not for presenter ads, editable layers, complex typography, or prompt-only tasks. 需要复核拼贴讲解中的信息层级时使用。
+description: 需要复核拼贴讲解中的信息层级时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“拼贴科普视频里元素太多，看不出先后关系。” For creators, educators, and social-video editors who need a tactile paper-collage language for narration, knowledge points, opinions, or abstract topics. Users provide source copy, story beats, or a core concept and may specify aspect ratio, duration, palette, and audio needs. The Skill extracts meaning, proposes visual metaphors, prepares a production plan and storyboard, generates approved halftone collage stills, then creates stop-motion clips with paper movement and tactile sound effects, with optional final assembly. By default it keeps collage SFX and does not add BGM, voiceover, or subtitles unless requested. Best for explainers, viewpoints, story visuals, and social B-roll; not for presenter ads, editable layers, complex typography, or prompt-only tasks. 需要复核拼贴讲解中的信息层级时使用。
 compatibility: Portable — runs on any agent harness with shell access. Generation goes through the mmx CLI (Token Plan) and ffmpeg for assembly; no MiniMax Hub canvas required.
 metadata:
   exported-by: MiniMax-hub
@@ -107,24 +107,7 @@ For each line, concept, story, or topic, extract:
 
 For a story topic, split the story into three to six concise beats unless the user specifies a count. Similar beats may share the same design language, but each should have a distinct metaphor, object set, color field, and SFX rhythm.
 
-继续之前必须阅读[审批制作计划与静帧规格（第 2 至 3 步）](references/extended-workflow.md)，按原顺序执行。文中相对路径以本技能根目录为准。
-
-## STEP 4: Gate 2 — Generate and Approve Still Frames
-
-Generate one final still frame per approved segment. The still must look like the completed last frame of the future animation.
-
-Still-frame requirements:
-
-- Use the user-specified aspect ratio; otherwise default to 16:9 landscape
-- Flat bold paper background with subtle fiber texture
-- Three to six large separable object groups, unless the approved storyboard requires slightly more
-- Clear central subject, strong visual hierarchy, generous clean negative space, and visible foreground / midground / background layering
-- Black-and-white halftone photographic cut-outs as the main structure, combined with rich but readable scene props that support the story beat
-- Selective colored cardstock accents only where they clarify hierarchy
-- Warm cream keylines, soft physical paper shadows, refined torn edges, and subtle layered paper seams
-- No readable text, fake letters, numerals, subtitles, UI, watermark, or logos unless explicitly requested
-
-Show the generated still frames to the user and stop for approval before video generation. If a still looks too busy, has mismatched color, too many paper layers, too-flat digital edges, or too much aged/brown paper texture, revise the still before video generation.
+继续之前必须阅读[审批制作计划、静帧规格和静帧成稿（第 2 至 4 步）](references/extended-workflow.md)，按原顺序执行。文中相对路径以本技能根目录为准。
 
 ## STEP 5: Plan the Stop-Motion Assembly
 

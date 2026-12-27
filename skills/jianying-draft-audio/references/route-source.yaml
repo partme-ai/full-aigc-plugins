@@ -1,0 +1,4 @@
+
+name: jianying-draft-audio
+description: Design JianYing audio layers and route local, system, open-source, or cloud TTS safely through the Rust CLI, including probing, volume, fades, sound effects, relinking, approval planning, and playback checks. 需要检查多轨音频是否有重叠削波时使用。
+license: Apache-2.0

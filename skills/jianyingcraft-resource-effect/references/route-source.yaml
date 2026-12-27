@@ -1,0 +1,4 @@
+
+name: jianyingcraft-resource-effect
+description: 剪映画面特效与人物特效资源技能。写 action plan 时查真实特效编号（丁达尔光线、下雨、五彩纸屑、动感爱心…），再映射到 JianyingCraft 的 effects 命令。当用户说"加特效""要光线/下雨/粒子/漫画分屏/人物光环"时使用。
+license: Apache-2.0

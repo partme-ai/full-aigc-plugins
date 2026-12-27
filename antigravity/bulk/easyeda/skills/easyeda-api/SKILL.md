@@ -1,6 +1,6 @@
 ---
 name: easyeda-api
-description: "查询并使用 EasyEDA 专业版 eda.* API，读取对象与引脚、执行原生 invoke，替代官方 Skill 的独立 Bridge 传输。"
+description: 需要查询放置元件 API，读取 R1 的实际引脚坐标时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想列出当前选中的对象，能直接按网上的函数名来吗？” 查询并使用 EasyEDA 专业版 eda.* API，读取对象与引脚、执行原生 invoke，替代官方 Skill 的独立 Bridge 传输。
 license: Apache-2.0
 metadata:
   source-kind: official-adapted

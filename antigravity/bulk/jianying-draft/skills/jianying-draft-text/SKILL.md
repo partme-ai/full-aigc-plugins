@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-text
-description: Create, edit, style, animate, template, inspect, and recover JianYing text elements through released Rust caption primitives and guarded official text-resource routes. 需要检查标题里的数字能否完整显示时使用。
+description: 需要检查标题里的数字能否完整显示时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“标题最后一位价格数字被挤到画外。” Create, edit, style, animate, template, inspect, and recover JianYing text elements through released Rust caption primitives and guarded official text-resource routes. 需要检查标题里的数字能否完整显示时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 标题最后一位价格数字被挤到画外。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

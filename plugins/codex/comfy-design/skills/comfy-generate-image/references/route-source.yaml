@@ -1,0 +1,4 @@
+
+name: comfy-generate-image
+description: 'Generate, edit, or modify an image using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要复核指定种子下的出图差异时，核对模型版本、采样器与种子，排查“工作流变更导致结果不可比”。'
+license: Apache-2.0

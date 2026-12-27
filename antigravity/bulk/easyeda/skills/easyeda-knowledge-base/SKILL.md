@@ -1,6 +1,6 @@
 ---
 name: easyeda-knowledge-base
-description: "在已有 EasyEDA 本地 RAG 知识库中检索设计资料，检查引用来源与更新范围。"
+description: 需要从本地知识库找出这个电源模块的设计依据时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“教程说有这个菜单，我的专业版看不到。” 在已有 EasyEDA 本地 RAG 知识库中检索设计资料，检查引用来源与更新范围。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

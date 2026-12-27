@@ -1,6 +1,6 @@
 ---
 name: baoyu-cover-image
-description: Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. Use when user asks to "generate cover image", "create article cover", or "make cover". 需要检查文章封面被不同平台裁切后的标题时使用。
+description: 需要检查文章封面被不同平台裁切后的标题时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“同一张封面要用在公众号头图和竖版海报，怎么留安全区？” Generates article cover images with 5 dimensions (type, palette, rendering, text, mood) combining 11 color palettes and 7 rendering styles. Supports cinematic (2.35:1), widescreen (16:9), and square (1:1) aspects. Use when user asks to "generate cover image", "create article cover", or "make cover". 需要检查文章封面被不同平台裁切后的标题时使用。
 metadata:
   openclaw: '{"homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-cover-image"}'
   version: 1.117.5

@@ -1,6 +1,6 @@
 ---
 name: blender-inspect
-description: Inspect an active Blender scene read-only before Codex designs, modifies, previews, or exports it. 例如需要列出当前场景的隐藏依赖时，核对集合层级、可见性和外部资源，排查“只统计视口可见对象”。
+description: 需要列出当前场景的隐藏依赖时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“模型没有贴图却在我电脑上显示正常，怎么查？” Inspect an active Blender scene read-only before Codex designs, modifies, previews, or exports it. 例如需要列出当前场景的隐藏依赖时，核对集合层级、可见性和外部资源，排查“只统计视口可见对象”。
 ---
 > [中文示例 · 模型没有贴图却在我电脑上显示正常，怎么查？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

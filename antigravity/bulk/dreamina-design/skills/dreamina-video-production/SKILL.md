@@ -1,6 +1,6 @@
 ---
 name: dreamina-video-production
-description: Use when creating a complete Dreamina video project from a local reference video, including analysis, redesign or authorized replication, batch generation, evaluation, audio, subtitles, composition, recovery, and verified export. 需要定位成片中需要返修的镜头时使用。
+description: 需要定位成片中需要返修的镜头时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“六镜短片只批准制作第一镜样片，接下来做什么？” Use when creating a complete Dreamina video project from a local reference video, including analysis, redesign or authorized replication, batch generation, evaluation, audio, subtitles, composition, recovery, and verified export. 需要定位成片中需要返修的镜头时使用。
 license: Complete terms in LICENSE
 ---
 > [中文示例 · 六镜短片只批准制作第一镜样片，接下来做什么？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

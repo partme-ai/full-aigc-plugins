@@ -1,6 +1,6 @@
 ---
 name: dreamina-canvas-cli-ref2video
-description: 当用户要求即梦画布参考素材视频时使用；仅负责 m2v / first_last_frame 模式的输入、参数校验、草稿与场景验收，公共画布素材、付费运行和恢复由 dreamina-canvas-cli 维护。
+description: 需要核对参考图和首尾帧的顺序时使用即梦画布的此项技能。适用于画布对象或画布命令，不接管旧版任务。具体核对场景为“第一张是结尾，第二张才是开场，顺序怎么填？” 当用户要求即梦画布参考素材视频时使用；仅负责 m2v / first_last_frame 模式的输入、参数校验、草稿与场景验收，公共画布素材、付费运行和恢复由 dreamina-canvas-cli 维护。
 license: Complete terms in LICENSE
 ---
 > [中文示例 · 第一张是结尾，第二张才是开场，顺序怎么填？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

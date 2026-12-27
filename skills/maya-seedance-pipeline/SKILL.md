@@ -1,6 +1,6 @@
 ---
 name: maya-seedance-pipeline
-description: Drive a Maya Playblast through the validated Dreamina 3D pipeline. Use when the user has a Maya scene and wants a Seedance 2.5 render from it. 需要为视频生成准备 Maya 预演素材时使用。
+description: 需要为视频生成准备 Maya 预演素材时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想用 Maya 预演做生成参考，哪个相机的画面能交？” Drive a Maya Playblast through the validated Dreamina 3D pipeline. Use when the user has a Maya scene and wants a Seedance 2.5 render from it. 需要为视频生成准备 Maya 预演素材时使用。
 metadata:
   type: workflow
   plugin: maya-design

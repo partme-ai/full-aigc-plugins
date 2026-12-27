@@ -1,6 +1,6 @@
 ---
 name: minimalist-product-ad-generator
-description: Turn product images and ad requirements into minimalist product ad shorts for e-commerce promotion and product launches. The Skill confirms format and product variants, extracts selling points, writes concise English ad copy, builds product anchors, plans beat-synced typography/storyboards, and generates a clean product film with premium camera language. Not for KOC talking-head ads, general editing, or complex screen demos. 需要检查极简广告中的产品识别度时使用。
+description: 需要检查极简广告中的产品识别度时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“极简白底广告中，白色耳机轮廓快看不见了。” Turn product images and ad requirements into minimalist product ad shorts for e-commerce promotion and product launches. The Skill confirms format and product variants, extracts selling points, writes concise English ad copy, builds product anchors, plans beat-synced typography/storyboards, and generates a clean product film with premium camera language. Not for KOC talking-head ads, general editing, or complex screen demos. 需要检查极简广告中的产品识别度时使用。
 compatibility: Portable — runs on any agent harness with shell access. Generation goes through the mmx CLI (Token Plan) and ffmpeg for assembly; no MiniMax Hub canvas required.
 metadata:
   trigger-words: '["minimalist product ad", "premium product ad", "minimalist product film", "极简产品广告", "高质感产品广告", "产品广告片", "电商产品视频", "新品发布广告"]'

@@ -1,0 +1,6 @@
+
+name: easyeda-schematic-design
+description: "将明确的电路需求转成器件、引脚连接与可编辑原理图；适用于 MCU 最小系统、电源和传感器接口设计。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

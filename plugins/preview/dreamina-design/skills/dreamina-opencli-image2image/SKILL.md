@@ -1,6 +1,6 @@
 ---
 name: dreamina-opencli-image2image
-description: Use when the user is a standard (non-VIP) Jimeng member without the dreamina CLI and needs image-to-image on jimeng.jianying.com. opencli jimeng has no image2image subcommand; only generate, history, new, and workspaces are allowed. Pair with dreamina-prompt-image2image for edit prompts, manual reference upload on the Jimeng web UI in the same browser session, and opencli history for verification. Never invoke dreamina or jimeng-cli execution skills. 需要检查网页修图上传的原件是否正确时使用。
+description: 需要检查网页修图上传的原件是否正确时使用即梦设计的此项技能。用户明确选择网页 OpenCLI 路径时使用，不跨入口重复提交。具体核对场景为“普通账号走网页改图，两个窗口都有上一版门店照片。” Use when the user is a standard (non-VIP) Jimeng member without the dreamina CLI and needs image-to-image on jimeng.jianying.com. opencli jimeng has no image2image subcommand; only generate, history, new, and workspaces are allowed. Pair with dreamina-prompt-image2image for edit prompts, manual reference upload on the Jimeng web UI in the same browser session, and opencli history for verification. Never invoke dreamina or jimeng-cli execution skills. 需要检查网页修图上传的原件是否正确时使用。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 普通账号走网页改图，两个窗口都有上一版门店照片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

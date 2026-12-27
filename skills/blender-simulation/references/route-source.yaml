@@ -1,0 +1,3 @@
+
+name: blender-simulation
+description: Configure and validate Blender rigid-body, collision, cloth, soft-body, smoke, point-cache, and fluid-cache workflows. 需要核对模拟缓存是否来自本轮输入时使用。

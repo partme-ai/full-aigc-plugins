@@ -1,6 +1,6 @@
 ---
 name: volcengine-image-generation
-description: "Generate images with Doubao Seedream via Ark /images/generations: text2image, reference-guided editing, sequential 组图. Use for 生图 tasks on Volcengine."
+description: '需要复查生成图片的细节一致性时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“要求三张产品图的瓶盖都是蓝色，第二张却变成黑色。” Generate images with Doubao Seedream via Ark /images/generations: text2image, reference-guided editing, sequential 组图. Use for 生图 tasks on Volcengine.'
 license: Apache-2.0
 ---
 > [中文示例 · 要求三张产品图的瓶盖都是蓝色，第二张却变成黑色。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

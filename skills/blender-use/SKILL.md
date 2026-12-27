@@ -1,6 +1,6 @@
 ---
 name: blender-use
-description: Route requests to managed or Connector Blender workflows when a user wants Codex to create, modify, review, save, or export a Blender design. 需要判断现有场景该先修材质还是灯光时使用。
+description: 需要判断现有场景该先修材质还是灯光时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“产品一片灰，先改材质还是灯光？” Route requests to managed or Connector Blender workflows when a user wants Codex to create, modify, review, save, or export a Blender design. 需要判断现有场景该先修材质还是灯光时使用。
 ---
 > [中文示例 · 产品一片灰，先改材质还是灯光？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -332,3 +332,35 @@ class PreviewTest(unittest.TestCase):
         self.assertTrue((runtime / "local-state").exists())
         self.assertFalse((source / "local-state").exists())
         self.assertEqual((vendor / ".env").read_text(), "private")
+
+    def test_localized_route_retains_source_and_validates_fallbacks(self):
+        from field_cases import load_cases
+        from local_routes import enrich_route, verify_route
+        import yaml
+
+        folder = self.out / "blender-design/skills/blender-ai-replication"
+        folder.mkdir(parents=True)
+        skill = folder / "SKILL.md"
+        source = "Replicate 《清明上河图》 " + "detail " * 140
+        body = "# 复刻\n保留所有原有流程。\n"
+        skill.write_text("---\nname: blender-ai-replication\ndescription: '" +
+                         source + "'\n---\n" + body, encoding="utf-8")
+        faq = folder / "references/faq-deep.md"
+        faq.parent.mkdir()
+        faq.write_text("原有说明。\n", encoding="utf-8")
+        cases = load_cases()
+        enrich_route(skill, cases)
+        verify_route(skill, cases)
+        text = skill.read_text(encoding="utf-8")
+        desc = yaml.safe_load(text.split("---", 2)[1])["description"]
+        self.assertIn("参考图", desc)
+        self.assertTrue(text.endswith(body))
+        self.assertLessEqual(len(desc), 1024)
+        self.assertIn(source, (folder / "references/route-source.yaml").read_text(encoding="utf-8"))
+        self.assertIn("原有说明", faq.read_text(encoding="utf-8"))
+        self.assertIn("商用", faq.read_text(encoding="utf-8"))
+        with self.assertRaises(ValueError):
+            enrich_route(skill, cases)
+        (folder / "examples/missing-input.md").write_text("空", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            verify_route(skill, cases)

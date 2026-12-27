@@ -1,6 +1,6 @@
 ---
 name: minimax-video-generation
-description: 'Generate videos with MiniMax H3 via the v2 API: t2v, i2v, first/last-frame FL2VA anchored by white-model previs frames, and reference-image mode. Deterministic client, resumable queries, verified download. Prompts are drafted through the vendored h3-prompt-writing skill. 需要核查视频任务是否真正生成完毕时使用。'
+description: '需要核查视频任务是否真正生成完毕时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“视频请求已经返回任务号，是否能把路径发给同事？” Generate videos with MiniMax H3 via the v2 API: t2v, i2v, first/last-frame FL2VA anchored by white-model previs frames, and reference-image mode. Deterministic client, resumable queries, verified download. Prompts are drafted through the vendored h3-prompt-writing skill. 需要核查视频任务是否真正生成完毕时使用。'
 ---
 > [中文示例 · 视频请求已经返回任务号，是否能把路径发给同事？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

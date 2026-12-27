@@ -1,6 +1,6 @@
 ---
 name: blender-recover
-description: Rollback a failed Blender milestone or resume from the latest confirmed checkpoint without replaying uncommitted commands. 需要定位最近可恢复的场景版本时使用。
+description: 需要定位最近可恢复的场景版本时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“崩溃后发现两个自动保存版本，怎么选？” Rollback a failed Blender milestone or resume from the latest confirmed checkpoint without replaying uncommitted commands. 需要定位最近可恢复的场景版本时使用。
 ---
 > [中文示例 · 崩溃后发现两个自动保存版本，怎么选？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,0 +1,6 @@
+
+name: easyeda-api
+description: "查询并使用 EasyEDA 专业版 eda.* API，读取对象与引脚、执行原生 invoke，替代官方 Skill 的独立 Bridge 传输。"
+license: Apache-2.0
+metadata:
+  source-kind: official-adapted

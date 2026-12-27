@@ -1,0 +1,6 @@
+
+name: easyeda-kirouting
+description: "评估或调用已有 KiRouting 桥接，对 EasyEDA PCB 执行外部布线并验证坐标、层和规则转换。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

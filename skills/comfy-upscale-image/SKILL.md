@@ -1,6 +1,6 @@
 ---
 name: comfy-upscale-image
-description: 'Upscale an image using Comfy Cloud: $ARGUMENTS 例如需要检查放大图中的小字和细线时，核对原图局部、放大倍数与边缘细节，排查“放大生成了错误文字”。'
+description: '需要检查放大图中的小字和细线时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“原图 800×600，要求放大两倍并保持比例。” Upscale an image using Comfy Cloud: $ARGUMENTS 例如需要检查放大图中的小字和细线时，核对原图局部、放大倍数与边缘细节，排查“放大生成了错误文字”。'
 license: Apache-2.0
 ---
 > [中文示例 · 原图 800×600，要求放大两倍并保持比例。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

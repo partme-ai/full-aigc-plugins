@@ -1,6 +1,6 @@
 ---
 name: easyeda-mcp-setup
-description: "连接或排查嘉立创 EDA 内置 MCP，诊断 macOS 启动 EPERM、会话为空和原生工具发现问题。"
+description: 需要连接本地专业版，仅验证能否读取工程时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“本地工具端口拒绝连接，要改工程吗？” 连接或排查嘉立创 EDA 内置 MCP，诊断 macOS 启动 EPERM、会话为空和原生工具发现问题。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

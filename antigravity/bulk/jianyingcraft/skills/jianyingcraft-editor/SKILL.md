@@ -1,6 +1,6 @@
 ---
 name: jianyingcraft-editor
-description: 在 Codex、ZCode、Kimi、Claude Code 里打开 JianyingCraft 可见编辑器面板，让 Agent 的剪辑动作实时显示给用户。需要"打开面板""打开编辑器""让我看着剪"时使用。
+description: 需要判断面板是否真的连上剪辑工程时使用剪辑工作台的此项技能。面向独立剪辑工作台，原生草稿应走剪映草稿流程。具体核对场景为“编辑面板能打开，时间线却和选中的工程不一样。” 在 Codex、ZCode、Kimi、Claude Code 里打开 JianyingCraft 可见编辑器面板，让 Agent 的剪辑动作实时显示给用户。需要"打开面板""打开编辑器""让我看着剪"时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 编辑面板能打开，时间线却和选中的工程不一样。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

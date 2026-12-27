@@ -1,6 +1,6 @@
 ---
 name: easyeda-netlist-review
-description: "分析原理图网表、器件连接关系、电源网络和悬空引脚；默认只读检查。"
+description: 需要只读分析原理图，找出供电网络和可能漏接的信号时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两张网表的网络名变了，连接一定也变了吗？” 分析原理图网表、器件连接关系、电源网络和悬空引脚；默认只读检查。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

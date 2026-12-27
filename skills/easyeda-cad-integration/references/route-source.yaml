@@ -1,0 +1,6 @@
+
+name: easyeda-cad-integration
+description: "将 EasyEDA PCB 与 FreeCAD、SolidWorks、Fusion 360 对接，导入 DWG 或使用 Blender 渲染板卡。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

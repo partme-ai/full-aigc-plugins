@@ -60,3 +60,9 @@ ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个�
 ## 中文使用案例
 
 每个技能的 `examples/decision.md` 用一个具体请求说明可交付内容、判断依据和常见误判。请求与答复按技能名维护在 `scripts/field-cases.tsv`。构建会检查技能与案例的一一对应关系，已有资料冲突时停止。示例中的时间、文件或任务号仅为说明，实际操作要使用用户当前的输入和授权。
+
+## 中文入口与场景核验
+
+预览版第 4 次构建在每个技能的描述前给出中文适用条件。旧描述保留在元数据中，若超过 1024 字符则完整移到正文开头，原元数据另存于技能的 `references/route-source.yaml`。所有原有操作正文保留。选择技能时先按媒介、工程和执行入口区分，再按操作判断。即梦提示词、画布、网页 OpenCLI 与旧版命令不会自动互相重试。剪映原生草稿与独立工作台分开处理。
+
+每项技能的 `examples/decision.md` 给出一组具体问答和错误做法。`examples/brief-card.md`、`missing-input.md`、`triage.md`、`clearance.md` 分别覆盖交付偏好、缺项提示、任务分流和对外使用边界。交付示例采用假设输入，不表示实际项目已执行或获得素材授权。修改中文入口时同时核对 `scripts/route-contexts.tsv` 和 `scripts/field-cases.tsv`。

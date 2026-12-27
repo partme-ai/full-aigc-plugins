@@ -1,6 +1,6 @@
 ---
 name: blender-video-recreate
-description: Reconstruct a readable reference video's observable shots, articulated action, contacts, and camera motion as an editable Blender white-model video, then optionally prepare or run an authorized model-video handoff. Use for reference-video recreation, not prose-only original previs or simple video editing. 需要分析参考视频的镜头运动时使用。
+description: 需要分析参考视频的镜头运动时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“如何判断参考镜头是推轨还是变焦？” Reconstruct a readable reference video's observable shots, articulated action, contacts, and camera motion as an editable Blender white-model video, then optionally prepare or run an authorized model-video handoff. Use for reference-video recreation, not prose-only original previs or simple video editing. 需要分析参考视频的镜头运动时使用。
 ---
 > [中文示例 · 如何判断参考镜头是推轨还是变焦？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

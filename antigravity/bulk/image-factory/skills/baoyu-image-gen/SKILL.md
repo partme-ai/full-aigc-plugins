@@ -1,6 +1,6 @@
 ---
 name: baoyu-image-gen
-description: AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. Supports text-to-image, reference images, aspect ratios, and batch generation from saved prompt files. Sequential by default; use batch parallel generation when the user already has multiple prompts or wants stable multi-image throughput. Use when user asks to generate, create, or draw images. 需要判断参考图能否用于这一轮图像生成时使用。
+description: 需要判断参考图能否用于这一轮图像生成时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“指定参考图只借色调，构图不要跟着走。” AI image generation with OpenAI GPT Image 2.5, Azure OpenAI, Google, OpenRouter, DashScope, Z.AI GLM-Image, MiniMax, Jimeng, Seedream, Replicate and Agnes APIs. Supports text-to-image, reference images, aspect ratios, and batch generation from saved prompt files. Sequential by default; use batch parallel generation when the user already has multiple prompts or wants stable multi-image throughput. Use when user asks to generate, create, or draw images. 需要判断参考图能否用于这一轮图像生成时使用。
 metadata:
   openclaw: '{"homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-image-gen", "requires": {"anyBins": ["bun", "npx"]}}'
   version: 2.2.0

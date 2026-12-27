@@ -1,6 +1,6 @@
 ---
 name: dreamina-cli-image2video
-description: 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要检查旧版图生视频任务的输入比例时，核对图像尺寸、模型约束和目标画幅，排查“裁切后主体离开画面”。
+description: 需要检查旧版图生视频任务的输入比例时使用即梦设计的此项技能。针对已有旧版命令行工作流，不自动切换到网页或画布。具体核对场景为“旧版图生视频只剩下首帧和提交号，能恢复吗？” 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要检查旧版图生视频任务的输入比例时，核对图像尺寸、模型约束和目标画幅，排查“裁切后主体离开画面”。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 旧版图生视频只剩下首帧和提交号，能恢复吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

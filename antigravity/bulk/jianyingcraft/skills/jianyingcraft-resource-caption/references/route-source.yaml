@@ -1,0 +1,4 @@
+
+name: jianyingcraft-resource-caption
+description: 剪映字幕样式资源技能。用字体 + 文本动画 + 字幕轨样式组合出字幕观感，并映射到 JianyingCraft 的 captions 命令。当用户说"字幕样式""字幕用什么字体""字幕怎么出现""统一样式/导出SRT"时使用。
+license: Apache-2.0

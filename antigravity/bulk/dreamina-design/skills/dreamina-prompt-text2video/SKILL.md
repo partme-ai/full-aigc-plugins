@@ -1,6 +1,6 @@
 ---
 name: dreamina-prompt-text2video
-description: Use when the user wants to write, refine, or optimize a video-generation prompt for 即梦 (Dreamina/Jimeng) video models (视频3.0 Pro, Doubao Seedance 2.0, Seedance 1.5/1.0, 智能多帧); mentions 文生视频, text2video, 视频提示词, 运镜, camera movement, 生成一段...的视频, 帮我写个视频; describes a scene they want as a video; or supplies a rough scene description. Covers 12 scenario categories with 35 annotated examples, adds explicit motion description and camera direction beyond image prompts, and includes a motion/camera word library plus 7 basic and 6 advanced compound camera techniques with emotional effect mappings.
+description: 需要梳理短镜头提示词的动作顺序时使用即梦设计的此项技能。只编写或修改提示词，不发起生成。具体核对场景为“五秒单镜头表现落叶掉进水里，只写描述。” Use when the user wants to write, refine, or optimize a video-generation prompt for 即梦 (Dreamina/Jimeng) video models (视频3.0 Pro, Doubao Seedance 2.0, Seedance 1.5/1.0, 智能多帧); mentions 文生视频, text2video, 视频提示词, 运镜, camera movement, 生成一段...的视频, 帮我写个视频; describes a scene they want as a video; or supplies a rough scene description. Covers 12 scenario categories with 35 annotated examples, adds explicit motion description and camera direction beyond image prompts, and includes a motion/camera word library plus 7 basic and 6 advanced compound camera techniques with emotional effect mappings.
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 五秒单镜头表现落叶掉进水里，只写描述。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

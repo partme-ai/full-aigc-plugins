@@ -1,6 +1,6 @@
 ---
 name: easyeda-documentation
-description: "根据实际 EasyEDA 工程生成设计说明、统计报告、Markdown/LaTeX 注释或 PLM 对接资料。"
+description: 需要为当前板卡生成含 BOM、接口和供电说明的设计文档时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“交接说明里写了四层，当前工程好像是两层。” 根据实际 EasyEDA 工程生成设计说明、统计报告、Markdown/LaTeX 注释或 PLM 对接资料。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

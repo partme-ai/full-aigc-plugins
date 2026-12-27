@@ -1,0 +1,4 @@
+
+name: comfy-generate-video
+description: 'Generate, edit, or extend a video using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核对生成片段的运动是否连贯时，核对首尾帧、帧率和中段运动，排查“以封面图代替视频审阅”。'
+license: Apache-2.0

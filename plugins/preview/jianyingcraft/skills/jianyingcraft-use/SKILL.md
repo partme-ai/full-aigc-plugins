@@ -1,6 +1,6 @@
 ---
 name: jianyingcraft-use
-description: JianyingCraft 统一入口。判断任务类型（剪辑/字幕/多轨/导出）并路由到对应能力；需要可见编辑器时交给 jianyingcraft-editor，需要成片套路时交给 jianyingcraft-scenario-playbooks，字幕与批量出片交给专门技能。
+description: 需要判断当前需求需要独立工程还是剪映草稿时使用剪辑工作台的此项技能。面向独立剪辑工作台，原生草稿应走剪映草稿流程。具体核对场景为“用户给了剪映工程和一张调整清单，应先开编辑器还是做新片？” JianyingCraft 统一入口。判断任务类型（剪辑/字幕/多轨/导出）并路由到对应能力；需要可见编辑器时交给 jianyingcraft-editor，需要成片套路时交给 jianyingcraft-scenario-playbooks，字幕与批量出片交给专门技能。
 license: Apache-2.0
 ---
 > [中文示例 · 用户给了剪映工程和一张调整清单，应先开编辑器还是做新片？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,0 +1,4 @@
+
+name: jianying-draft-export-prep
+description: Prepare proxy or native JianYing exports through Rust capability, runtime, approval, and artifact gates without confusing preview output with final delivery. 需要核对导出前还有哪些未就绪项时使用。
+license: Apache-2.0

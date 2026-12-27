@@ -1,6 +1,6 @@
 ---
 name: blender-render-compositing
-description: Configure Blender Eevee or Cycles, render passes, color management, material baking, dependency packing, compositor nodes, and verified extended exports. 需要核对合成节点是否影响最终输出时使用。
+description: 需要核对合成节点是否影响最终输出时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“预览有辉光，导出的序列却没有。” Configure Blender Eevee or Cycles, render passes, color management, material baking, dependency packing, compositor nodes, and verified extended exports. 需要核对合成节点是否影响最终输出时使用。
 ---
 > [中文示例 · 预览有辉光，导出的序列却没有。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

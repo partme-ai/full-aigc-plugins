@@ -1,6 +1,6 @@
 ---
 name: comfy-generate-image
-description: 'Generate, edit, or modify an image using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要复核指定种子下的出图差异时，核对模型版本、采样器与种子，排查“工作流变更导致结果不可比”。'
+description: '需要复核指定种子下的出图差异时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想换包装的背景，罐身文字要完全不动。” Generate, edit, or modify an image using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要复核指定种子下的出图差异时，核对模型版本、采样器与种子，排查“工作流变更导致结果不可比”。'
 license: Apache-2.0
 ---
 > [中文示例 · 想换包装的背景，罐身文字要完全不动。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

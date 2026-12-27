@@ -1,6 +1,6 @@
 ---
 name: easyeda-format-skill
-description: "读取或生成 EasyEDA 专业版原理图、PCB、符号、封装的底层记录，处理 DOCHEAD、ticket、Schema 和文档类型差异。"
+description: 需要解释这条 PCB_LINE 记录并按当前格式检查字段时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两个项目都写着 EasyEDA，能共用一个解析器吗？” 读取或生成 EasyEDA 专业版原理图、PCB、符号、封装的底层记录，处理 DOCHEAD、ticket、Schema 和文档类型差异。
 license: Apache-2.0
 metadata:
   source-kind: official-adapted

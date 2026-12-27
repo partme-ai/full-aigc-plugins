@@ -1,6 +1,6 @@
 ---
 name: comfy-generate-3d
-description: 'Generate a 3D model using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核查生成模型能否继续编辑时，核对网格文件、材质与纹理引用，排查“只有预览视频没有模型”。'
+description: '需要核查生成模型能否继续编辑时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“单张正面图能直接做出有准确背面的三维模型吗？” Generate a 3D model using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核查生成模型能否继续编辑时，核对网格文件、材质与纹理引用，排查“只有预览视频没有模型”。'
 license: Apache-2.0
 ---
 > [中文示例 · 单张正面图能直接做出有准确背面的三维模型吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

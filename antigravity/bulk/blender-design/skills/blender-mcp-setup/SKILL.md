@@ -1,6 +1,6 @@
 ---
 name: blender-mcp-setup
-description: Set up or diagnose the plugin-owned Blender MCP connection when Blender is missing, the Add-on is disabled, Start MCP Server has not been clicked, or no guarded Harness session is discoverable. 需要检查 Blender MCP 为什么没有工具时使用。
+description: 需要检查 Blender MCP 为什么没有工具时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“启动时第一行出现安装日志，客户端说 JSON 格式错误。” Set up or diagnose the plugin-owned Blender MCP connection when Blender is missing, the Add-on is disabled, Start MCP Server has not been clicked, or no guarded Harness session is discoverable. 需要检查 Blender MCP 为什么没有工具时使用。
 ---
 > [中文示例 · 启动时第一行出现安装日志，客户端说 JSON 格式错误。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

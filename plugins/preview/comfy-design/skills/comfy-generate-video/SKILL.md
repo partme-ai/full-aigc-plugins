@@ -1,6 +1,6 @@
 ---
 name: comfy-generate-video
-description: 'Generate, edit, or extend a video using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核对生成片段的运动是否连贯时，核对首尾帧、帧率和中段运动，排查“以封面图代替视频审阅”。'
+description: '需要核对生成片段的运动是否连贯时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“四秒镜头按每秒 12 帧生成，导入时按每秒 24 帧播放。” Generate, edit, or extend a video using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核对生成片段的运动是否连贯时，核对首尾帧、帧率和中段运动，排查“以封面图代替视频审阅”。'
 license: Apache-2.0
 ---
 > [中文示例 · 四秒镜头按每秒 12 帧生成，导入时按每秒 24 帧播放。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

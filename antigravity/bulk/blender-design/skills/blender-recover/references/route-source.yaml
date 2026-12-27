@@ -1,0 +1,3 @@
+
+name: blender-recover
+description: Rollback a failed Blender milestone or resume from the latest confirmed checkpoint without replaying uncommitted commands. 需要定位最近可恢复的场景版本时使用。

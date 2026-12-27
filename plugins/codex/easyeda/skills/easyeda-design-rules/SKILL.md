@@ -1,6 +1,6 @@
 ---
 name: easyeda-design-rules
-description: "按明确板厂工艺、叠层和网络要求生成或修改 EasyEDA PCB 线宽、间距、网络类和差分规则。"
+description: 需要为 1A 电源和普通信号分别配置 PCB 规则时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“板厂给了普通线规则，差分网络要沿用吗？” 按明确板厂工艺、叠层和网络要求生成或修改 EasyEDA PCB 线宽、间距、网络类和差分规则。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

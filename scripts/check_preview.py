@@ -11,6 +11,7 @@ from pathlib import Path
 
 from build_preview import HOSTS, MARKETS, check_skill, local_file, read
 from field_cases import load_cases, validate
+from local_routes import verify_route
 from host_preview import CODEX, codex_copy, google_layout
 from jsonschema import Draft202012Validator
 from preview_integrity import verify_lock
@@ -133,6 +134,7 @@ def verify(root, schemas):
         for skill in skills:
             meta = check_skill(skill)
             validate(skill, cases)
+            verify_route(skill, cases)
             require(skill.parent.name not in checked, "技能重复 " + skill.parent.name)
             checked.add(skill.parent.name)
             require(

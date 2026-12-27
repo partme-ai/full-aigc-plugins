@@ -1,58 +1,58 @@
 {
   "3d-animation-short-generator": {
     "source": "01b8fd08a77a19fbb23e05f2af788e036ae56a47e8d6a491454cc59fbbab3cc9",
-    "packaged": "7b4521c3ec143401712950239ac0f6617f9e35a6af943fb658cf03185d83e46c"
+    "packaged": "5c11a9e9ec7cbbc1f2b2b121575355b8fb21a40f2aa21e396eddf24732236370"
   },
   "brand-promo-video-generator": {
     "source": "335072460580f9b9c6bf0cd6c5088d034cb984deb9999fa7f525ed572ff431b7",
-    "packaged": "47bd79b58b0145c63823e5f583e98c5f9092481078d26c3ac5261bcc14749bf3"
+    "packaged": "c5d501c2039e06c4eea37e1770db9447232fa8d3544828acb9adc53ba2d12a93"
   },
   "co-op-game-intro-generator": {
     "source": "451302fc5449cca38ca5016a7d20d24fdb662d2cacb7f62c9ecd234067945561",
-    "packaged": "29d239c85b0dd4a26f1a20f9fa3b08488eab2ab71b9754252d4d61c61e77f556"
+    "packaged": "6e59e3e210fe54048e95c91d45e9b04111af8db218d7a4a2e7aa6c9d31ddac28"
   },
   "h3-prompt-writing": {
     "source": "075030d1a314d1e4373c17f360d6c3b0d6081507f3c9c2637b366eed12d9cd12",
-    "packaged": "df9cdbeb22bd312d96462ceb716a71042c21c8f0dd78210eb3756e36391717bd"
+    "packaged": "d4a9ed8d7f2d7a3955799345c424ba8784a65fec76c2fe37edd1039f6697fcbd"
   },
   "handdrawn-live-video-generator": {
     "source": "7c80b4e52db8bf0671c68f6dc2713337b881ae88e3dd313b75f0c2174949e309",
-    "packaged": "589c2837610dc684251bbdcfdcc8d1a9cf1795224083b898de85fede55eb580f"
+    "packaged": "e1d16a07080266e0ce6d2e9c701e07f2e17d30727ad62b08d23b0514d091afff"
   },
   "minimalist-product-ad-generator": {
     "source": "d0397ee2aa5ba03800423774876a603e87c89ea0faeb70d61c426192ffe5fa00",
-    "packaged": "e6316d822ee3b4f9c0623cc5dd7536afb00454e05b8d2a0e5ad5beb2b4ed8e0e"
+    "packaged": "d5f894b8340bed9a6b5d6d8402469e454b1a7a1eef0d5f3b82ad5bc30e9b7c31"
   },
   "minimax-design-use": {
     "source": "b37acc3e77b9c4e3516821e7db3045bb729dd65bc28e106066a60bc7698b3531",
-    "packaged": "e6028837870edf38e0553e3dc80a39ccd537620bc393c04de5508f0e62ef9a2c"
+    "packaged": "8e19498020bd8e8765cfd16d286192fb493f826519b6902413bae3d6b9ceb6bd"
   },
   "minimax-multimodal-toolkit": {
     "source": "e5764abce608451b5a039a573561dd0a8417a54d2cabdd08db5a8400079d8b08",
-    "packaged": "b50c7b739c02569efa59f45d19fd3d69283076211e621a8e1c359356321d0faf"
+    "packaged": "5b19f0e558b66c2ec3183355c23a85c742ca59af7b92fbf5421b5728b0e91ddd"
   },
   "minimax-music-gen": {
     "source": "c2b3216f4491aa6f8a9018735a627130132cf9ca07194567c8ac918085b554c3",
-    "packaged": "5accf34fe646daaa4745e6bf8c6509c68ca44198ae537bc82ff01bb8c0d79662"
+    "packaged": "088ee58930c6f3e4449edc65e8669e5ac95553bc3f82521ae423a35b271dc23c"
   },
   "minimax-music-playlist": {
     "source": "bfe856aa210b1d8266f585f8084bb942d55c069d3d1254251ae89f9514e42bd9",
-    "packaged": "d60e270967804f6f382724853ddc6ad3141a0d5daef76ad4cf87056c43f2c134"
+    "packaged": "98932e13500e2b80803376a24befc9e13902a4edc8912387ea28d3c8fb40c2d2"
   },
   "minimax-video-generation": {
     "source": "b89cb3952da585cdea2a6847a410e4e6c6776396d27d8dcce54075c85a580212",
-    "packaged": "aaf060c3527caca1c9a1930d4fd867122ff1217e532c588ee40f9062c6b04e05"
+    "packaged": "e71258309dec265efc47a2573e3d06965cc223ee037c2539f4072683aad7a11e"
   },
   "music-video-subtitle-generator": {
     "source": "d5ead1fdf8aadca5e4dcd8df251f592c95ad7096555caa4833d00a69ed756e9d",
-    "packaged": "dddc05fc999721d855678be204729d2acc6eee66bcb348c16bbcf23d9de49529"
+    "packaged": "3d1c0db23662230e95732f597e513676a9e5e8d2897f266481729e52c407eb2e"
   },
   "paper-collage-explainer-generator": {
     "source": "6aa3de04d1dcd7699ba0bafbef4c92f4df94e65d763423633c1c182053686cf7",
-    "packaged": "50a19f5fa480a54766019903b15f8384429e487490e8aa6d866f0a549deecb4d"
+    "packaged": "31fa2055b12a450c8b62b944e7891f0d8e3a22c2bbc394f5550292f90dc38077"
   },
   "papercraft-stop-motion-explainer": {
     "source": "8472af050491dbc6d4c610489145dfbde2bf7a78bcbc50ef01d67e974371d001",
-    "packaged": "67e482dbf1bd48e616f99a82ad4a850ec57811711f92109959f5cabe85c61804"
+    "packaged": "67339fa922750fc711978ef3274ee0a140f2f8d57f1ab3e81087c2ec73f4228c"
   }
 }

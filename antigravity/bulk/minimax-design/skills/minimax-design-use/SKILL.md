@@ -1,6 +1,6 @@
 ---
 name: minimax-design-use
-description: 'Route MiniMax design requests: capability preflight first (mmx CLI login or MINIMAX_API_KEY), then H3 video generation (t2v, i2v, first/last-frame FL2VA), vendored h3-prompt-writing for prompt structure, or mmx toolkit for text, image, speech, and search. 需要从一段品牌文案选择合适的视频入口时使用。'
+description: '需要从一段品牌文案选择合适的视频入口时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“只有品牌文案，想先判断做静态图还是广告片。” Route MiniMax design requests: capability preflight first (mmx CLI login or MINIMAX_API_KEY), then H3 video generation (t2v, i2v, first/last-frame FL2VA), vendored h3-prompt-writing for prompt structure, or mmx toolkit for text, image, speech, and search. 需要从一段品牌文案选择合适的视频入口时使用。'
 ---
 > [中文示例 · 只有品牌文案，想先判断做静态图还是广告片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

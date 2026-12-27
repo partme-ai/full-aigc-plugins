@@ -1,6 +1,6 @@
 ---
 name: comfy-generate-audio
-description: 'Generate audio using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核查生成音频是否满足指定时长时，核对时长、声道和起止静音，排查“只看请求时长忽略实际媒体”。'
+description: '需要核查生成音频是否满足指定时长时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“要一段 12 秒的雨声，结尾能无缝循环。” Generate audio using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核查生成音频是否满足指定时长时，核对时长、声道和起止静音，排查“只看请求时长忽略实际媒体”。'
 license: Apache-2.0
 ---
 > [中文示例 · 要一段 12 秒的雨声，结尾能无缝循环。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

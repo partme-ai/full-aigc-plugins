@@ -41,7 +41,7 @@ MARKETS = (
     ".codebuddy-plugin/marketplace.json",
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
-BUILD = "preview.20261227.3"
+BUILD = "preview.20261227.4"
 
 
 def read(path):

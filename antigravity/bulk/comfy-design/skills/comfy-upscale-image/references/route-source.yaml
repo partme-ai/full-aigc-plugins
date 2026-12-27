@@ -1,0 +1,4 @@
+
+name: comfy-upscale-image
+description: 'Upscale an image using Comfy Cloud: $ARGUMENTS 例如需要检查放大图中的小字和细线时，核对原图局部、放大倍数与边缘细节，排查“放大生成了错误文字”。'
+license: Apache-2.0

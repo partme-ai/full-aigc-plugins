@@ -1,6 +1,6 @@
 ---
 name: blender-hard-surface
-description: Create editable hard-surface, product, mechanical, or prop geometry with registered Blender mesh, modifier, collection, and recipe commands. 需要定位硬表面模型上的不正常高光时使用。
+description: 需要定位硬表面模型上的不正常高光时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“倒角边缘出现断裂高光，要加细分吗？” Create editable hard-surface, product, mechanical, or prop geometry with registered Blender mesh, modifier, collection, and recipe commands. 需要定位硬表面模型上的不正常高光时使用。
 ---
 > [中文示例 · 倒角边缘出现断裂高光，要加细分吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

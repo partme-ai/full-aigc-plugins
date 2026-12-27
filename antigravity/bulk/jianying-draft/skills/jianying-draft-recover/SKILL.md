@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-recover
-description: Recover JianYing Rust jobs and drafts through task inspection, audit, explicit retry, transaction snapshots, and fail-closed handling of ambiguous external operations. 需要恢复前核查已有草稿是否写入完成时使用。
+description: 需要恢复前核查已有草稿是否写入完成时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“草稿写入时提示超时，但修改日期变了。” Recover JianYing Rust jobs and drafts through task inspection, audit, explicit retry, transaction snapshots, and fail-closed handling of ambiguous external operations. 需要恢复前核查已有草稿是否写入完成时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 草稿写入时提示超时，但修改日期变了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

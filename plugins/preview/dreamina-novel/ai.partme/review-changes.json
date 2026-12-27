@@ -1,34 +1,34 @@
 {
   "dreamina-novel-cli": {
     "source": "476e714abd0b5000313f20c727b720eab6de461769e5bf4231e7759d7688b798",
-    "packaged": "a63fe0a35a542a0fdc03a54de31033ea73e35ae9ace9e22851b5b9d516a5d18f"
+    "packaged": "0d21e72c7b1fc5a48e25524e6409f9b13a1d7a5a4470a630e48b9bce093d7491"
   },
   "dreamina-novel-cli-assets": {
     "source": "5f6b59aae88e18c894f081b630a9c057ddcaf17d0473718e4faa6a428fb16dfa",
-    "packaged": "0a7339c34e1334717556581d6147be282ba2c1a10d85a8ac6aac198266837ce5"
+    "packaged": "6261bbf7c16e171e3b00df4c7d49bde44cfec9b1614c8cb5b25e54abd2b5a002"
   },
   "dreamina-novel-cli-post": {
     "source": "edd61678682853590069a095c25bab02d5ecb9a1ff3ba4ad6d3f05ffb028cbc0",
-    "packaged": "28f497b282ec630528f77e27fb861d074d81edd0da8ff185443ffd0c78a3b6ce"
+    "packaged": "54fce48e6a84fc9183b0e48ec60a3e94ae8258a3ed4724db0c24b0184ecd7e57"
   },
   "dreamina-novel-cli-production": {
     "source": "163085ec330d7d182be62a0ac46d4cd641e24e301c0699f4e27bd45a8847fa07",
-    "packaged": "f79e202c13fa2163c6a29509100d3bc4419d873c0d2420c733fab0a858bf9834"
+    "packaged": "92322cec1bf9c184c1d2d651084143bdf8afed69e9b41aa9a2d2a08ee210078f"
   },
   "dreamina-novel-cli-script": {
     "source": "e403754e596a24cd8bf67f97e9bdce75d9fe2f7ce526ecaf06fef9c4ec0f7814",
-    "packaged": "289f8a5303ae8741af303b38c9c6a06f726be2c1e667608d34f3dc7a13a946f1"
+    "packaged": "6a8757ae17c8f335887c98dbe79fe70da04df3782cd6eca8ff1248c9c365eeec"
   },
   "dreamina-novel-cli-setup": {
     "source": "2de5b353fd18087bce8d730c5aa3b9fe5d2b227c2aa069ef17aaf9fa7070871d",
-    "packaged": "8a6816ed3255b19651e0fe8abe8fef35bf0280c0fcac22334701ae1da530c7cb"
+    "packaged": "77ad68401a2159d6c33a29521d4d671063518897197c9112a60c9c225b3ecbd4"
   },
   "dreamina-novel-cli-storyboard": {
     "source": "8555c5ca708478f898f7f772916f4d7a74173ab1b7f2dd1f0098aefd2c54a583",
-    "packaged": "5ae6408efbf5d0b6c908d0a35f882ec554bc14a64b72b76ed92ae1fde15f5061"
+    "packaged": "281e1c78ca252a44c12ebe8d67f7e822b41af5f4e4ac8a08c4a9a078edc2412d"
   },
   "dreamina-novel-use": {
     "source": "aa718888cafd4773f0ea8b147bf3948fa8c2cf1270694e1ec4a2ffb4e1a88c59",
-    "packaged": "9564ca6595cd5deae5021564d52d9e28e95dee6f75f12d2b55cb0f834134ab2c"
+    "packaged": "de5838e7305e2251e998953447773887f47c55b6c1ace348aba67a4aeedf19c1"
   }
 }

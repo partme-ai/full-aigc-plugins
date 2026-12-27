@@ -1,6 +1,6 @@
 ---
 name: comfy-remove-background
-description: 'Remove the background from an image using Comfy Cloud: $ARGUMENTS 例如需要检查半透明边缘是否被抠掉时，核对透明通道和明暗底色对照，排查“白色背景伪装成透明区域”。'
+description: '需要检查半透明边缘是否被抠掉时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“白杯放在白背景上，抠完手柄中间还有白块。” Remove the background from an image using Comfy Cloud: $ARGUMENTS 例如需要检查半透明边缘是否被抠掉时，核对透明通道和明暗底色对照，排查“白色背景伪装成透明区域”。'
 license: Apache-2.0
 ---
 > [中文示例 · 白杯放在白背景上，抠完手柄中间还有白块。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

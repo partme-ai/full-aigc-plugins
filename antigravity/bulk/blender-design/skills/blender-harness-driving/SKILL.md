@@ -1,6 +1,6 @@
 ---
 name: blender-harness-driving
-description: 'Drive the Blender Design Harness from a shell client: launch a session, dispatch the closed request contract, keep the sceneRevision chain coherent, sign action-bound authorizations for gated commands, and verify exported artifacts independently. 需要检查分步驱动场景时卡在哪一步时使用。'
+description: '需要检查分步驱动场景时卡在哪一步时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我已打开两个工程，只能改桌上的蓝杯。” Drive the Blender Design Harness from a shell client: launch a session, dispatch the closed request contract, keep the sceneRevision chain coherent, sign action-bound authorizations for gated commands, and verify exported artifacts independently. 需要检查分步驱动场景时卡在哪一步时使用。'
 ---
 > [中文示例 · 我已打开两个工程，只能改桌上的蓝杯。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: image-factory-review
-description: Use when a governed Factory round needs an independent dimensioned critique of its generated images, when convergence across rounds must be shown with named-dimension evidence, or when a single opaque advisory score cannot direct the next rewrite. Writes the machine-readable advisory document that `evaluate` and `optimize` consume; the user-facing verdict stays with `image-factory-judge`. 需要对照原图检查包装文字是否准确时使用。
+description: 需要对照原图检查包装文字是否准确时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“瓶身标了 250 mL，成品里像是 250 m1，怎么复核？” Use when a governed Factory round needs an independent dimensioned critique of its generated images, when convergence across rounds must be shown with named-dimension evidence, or when a single opaque advisory score cannot direct the next rewrite. Writes the machine-readable advisory document that `evaluate` and `optimize` consume; the user-facing verdict stays with `image-factory-judge`. 需要对照原图检查包装文字是否准确时使用。
 ---
 > [中文示例 · 瓶身标了 250 mL，成品里像是 250 m1，怎么复核？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: easyeda-pcb-layout
-description: "把原理图同步到 PCB，设置板框、固定位置和禁布区，并按功能块布局或检查自动布局结果。"
+description: 需要按 50×40mm 板框布局，USB 接口固定在左边时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“接插件看上去在板边，插头却可能插不进去。” 把原理图同步到 PCB，设置板框、固定位置和禁布区，并按功能块布局或检查自动布局结果。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

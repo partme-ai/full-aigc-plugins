@@ -1,0 +1,4 @@
+
+name: maya-inspect
+description: Read-only inspection of an authorized Autodesk Maya scene before any export or render. Produces a Codex scene receipt covering cameras, playback range, current time, resolution, active model panel, display mode, materials, references, namespaces, callbacks, and unknown plug-ins. Use when the user asks what a Maya scene contains, which cameras exist, what the frame range is, whether a scene has references or unknown plug-ins, or wants a dry-run inventory before exporting. Never mutates the scene, never loads plug-ins, never writes selection or current time. For exporting a preview use maya-export-preview instead; for a failure or missing-module question use maya-diagnose. 需要核查当前场景中的模型层级时使用。
+license: Apache-2.0 — see LICENSE

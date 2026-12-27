@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-schema
-description: Design and validate jianying-job/v2 or compatible plan documents using the Rust domain model, schema gates, microsecond timing, and evidence-aware output contracts. 需要校验剪辑任务描述中的时间字段时使用。
+description: 需要校验剪辑任务描述中的时间字段时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“同一张任务表里时长有 2 秒和 2000 毫秒，算冲突吗？” Design and validate jianying-job/v2 or compatible plan documents using the Rust domain model, schema gates, microsecond timing, and evidence-aware output contracts. 需要校验剪辑任务描述中的时间字段时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 同一张任务表里时长有 2 秒和 2000 毫秒，算冲突吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

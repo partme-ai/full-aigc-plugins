@@ -1,6 +1,6 @@
 ---
 name: blender-export
-description: Export an approved Blender snapshot to verified model, image, video, EXR, USD, or Alembic artifacts using compatible receipt contracts. 需要核对导出模型的轴向和比例时使用。
+description: 需要核对导出模型的轴向和比例时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“导出后模型横倒了，尺寸还大了一百倍。” Export an approved Blender snapshot to verified model, image, video, EXR, USD, or Alembic artifacts using compatible receipt contracts. 需要核对导出模型的轴向和比例时使用。
 ---
 > [中文示例 · 导出后模型横倒了，尺寸还大了一百倍。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

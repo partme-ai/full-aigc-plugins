@@ -1,0 +1,6 @@
+
+name: easyeda-documentation
+description: "根据实际 EasyEDA 工程生成设计说明、统计报告、Markdown/LaTeX 注释或 PLM 对接资料。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

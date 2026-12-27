@@ -1,0 +1,6 @@
+
+name: easyeda-schematic-net-fanout
+description: "按实际引脚方向排列原理图元件、生成电源标识符和信号端口，或修改已有引脚扇出。"
+license: Apache-2.0
+metadata:
+  source-kind: official-adapted

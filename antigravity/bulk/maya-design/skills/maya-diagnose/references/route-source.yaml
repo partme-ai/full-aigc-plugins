@@ -1,0 +1,4 @@
+
+name: maya-diagnose
+description: Diagnose Autodesk Maya plugin failures without installing anything. Classifies a Maya error, stack trace, or module-import failure into one of MAYA_NOT_FOUND, ABI_MISMATCH, MODULE_LOAD_FAILED, PATH_INVALID, or PYTHON_NOT_FOUND, and reports the observed Maya version, Python version, module path count, and redacted diagnostics. Use when the user reports a Maya error, asks why the plugin is failing, shares a ModuleNotFoundError, hits a Chinese-path problem, or sees a Python version mismatch between Maya and the host. Never installs packages, never modifies Maya's module search path, never rewrites the user environment, and never proposes a fix it did not verify. For exporting a preview use maya-export-preview instead; for a scene inventory use maya-inspect. 需要排查场景打开后材质丢失时使用。
+license: Apache-2.0 — see LICENSE

@@ -1,0 +1,4 @@
+
+name: volcengine-audio-spec
+description: "Spec knowledge for 豆包语音 credential families, audio formats, limits, and speaker resources. Use when debugging auth failures, choosing audio formats, or picking speakers."
+license: Apache-2.0

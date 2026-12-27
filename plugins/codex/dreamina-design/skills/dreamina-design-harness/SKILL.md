@@ -1,6 +1,6 @@
 ---
 name: dreamina-design-harness
-description: Dreamina Design invocation spec for WorkBuddy - the image/video generation CLI (trusted_cli), text2image/image2image/text2video/image2video families across cli/opencli/prompt variants, shot annotation, video evaluation, and the paid submit-once gates with real submit_id verification. Read this before any Dreamina generation task. 需要判断现有参考图该走哪个即梦入口时使用。
+description: 需要判断现有参考图该走哪个即梦入口时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“工作台里既有提示词入口又有生成工具，哪个能接这张图？” Dreamina Design invocation spec for WorkBuddy - the image/video generation CLI (trusted_cli), text2image/image2image/text2video/image2video families across cli/opencli/prompt variants, shot annotation, video evaluation, and the paid submit-once gates with real submit_id verification. Read this before any Dreamina generation task. 需要判断现有参考图该走哪个即梦入口时使用。
 ---
 > [中文示例 · 工作台里既有提示词入口又有生成工具，哪个能接这张图？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

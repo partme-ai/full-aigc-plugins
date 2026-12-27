@@ -1,0 +1,4 @@
+
+name: jianyingcraft-editor
+description: 在 Codex、ZCode、Kimi、Claude Code 里打开 JianyingCraft 可见编辑器面板，让 Agent 的剪辑动作实时显示给用户。需要"打开面板""打开编辑器""让我看着剪"时使用。
+license: Apache-2.0

@@ -1,6 +1,6 @@
 ---
 name: blender-design-loop
-description: Build a Blender scene that matches a target image via a closed dream → build → screenshot → critique → iterate loop. Use when the user says "dream loop", "iterate until it matches", "match this screenshot", "visual quality loop", or asks to refine a Blender scene against an in-engine target render. Combines scene.screenshot for capture, blender-harness JSON commands for build, and a fresh-context vision-rubric judge subagent for critique. Sourced from achimala/dream-loop (MIT, © 2026 Anshu Chimala) — pattern only, no code copied. 需要判断场景迭代是否消除了轮廓问题时使用。
+description: 需要判断场景迭代是否消除了轮廓问题时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“第三轮改了灯，瓶肩还是比参考宽，算收敛吗？” Build a Blender scene that matches a target image via a closed dream → build → screenshot → critique → iterate loop. Use when the user says "dream loop", "iterate until it matches", "match this screenshot", "visual quality loop", or asks to refine a Blender scene against an in-engine target render. Combines scene.screenshot for capture, blender-harness JSON commands for build, and a fresh-context vision-rubric judge subagent for critique. Sourced from achimala/dream-loop (MIT, © 2026 Anshu Chimala) — pattern only, no code copied. 需要判断场景迭代是否消除了轮廓问题时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 第三轮改了灯，瓶肩还是比参考宽，算收敛吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

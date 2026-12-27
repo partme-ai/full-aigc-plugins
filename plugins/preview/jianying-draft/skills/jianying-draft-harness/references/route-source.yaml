@@ -1,0 +1,4 @@
+
+name: jianying-draft-harness
+description: Operate the Rust JianYing agent harness across persistent jobs, exact approvals, isolated configuration, MCP transports, recovery, and host-neutral result contracts. 需要复核剪映任务计划能否继续时使用。
+license: Apache-2.0

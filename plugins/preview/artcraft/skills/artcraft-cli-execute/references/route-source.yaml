@@ -1,0 +1,4 @@
+
+name: artcraft-cli-execute
+description: 当需要执行已有 ArtCraft 计划，核对输入版本与并发写入时使用 ArtCraft；本技能自带首次安装与公开 CLI 入口。 例如需要按已批准的任务图继续制作片头时，核对批准范围与实际执行节点，排查“前一节点失败仍启动合成”。
+license: Apache-2.0

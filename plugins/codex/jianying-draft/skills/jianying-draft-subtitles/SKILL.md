@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-subtitles
-description: Import, edit, style, translate, export, and verify JianYing captions through Rust CLI commands while preserving measured timing and evidence boundaries. 需要复核字幕换行与说话人切换时使用。
+description: 需要复核字幕换行与说话人切换时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“两人对话说得很快，一条字幕跨了说话人。” Import, edit, style, translate, export, and verify JianYing captions through Rust CLI commands while preserving measured timing and evidence boundaries. 需要复核字幕换行与说话人切换时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 两人对话说得很快，一条字幕跨了说话人。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-harness
-description: Operate the Rust JianYing agent harness across persistent jobs, exact approvals, isolated configuration, MCP transports, recovery, and host-neutral result contracts. 需要复核剪映任务计划能否继续时使用。
+description: 需要复核剪映任务计划能否继续时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“上一轮已经完成粗剪，现在只想加字幕。” Operate the Rust JianYing agent harness across persistent jobs, exact approvals, isolated configuration, MCP transports, recovery, and host-neutral result contracts. 需要复核剪映任务计划能否继续时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 上一轮已经完成粗剪，现在只想加字幕。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

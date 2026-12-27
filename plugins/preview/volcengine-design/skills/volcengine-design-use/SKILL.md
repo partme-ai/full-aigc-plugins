@@ -1,6 +1,6 @@
 ---
 name: volcengine-design-use
-description: "Router for Volcengine (火山引擎) creation workflows: Doubao ASR transcription with millisecond word timestamps, TTS narration, Seedream image generation, and Seedance video generation (first/last-frame and reference modes). Use when the user wants transcription, narration, image or video generation through Volcengine, or names 豆包/火山引擎/Seedance/Seedream."
+description: '需要判断当前素材适用哪种生成入口时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“给的是一段会议录音，目标是整理文字，选语音合成吗？” Router for Volcengine (火山引擎) creation workflows: Doubao ASR transcription with millisecond word timestamps, TTS narration, Seedream image generation, and Seedance video generation (first/last-frame and reference modes). Use when the user wants transcription, narration, image or video generation through Volcengine, or names 豆包/火山引擎/Seedance/Seedream.'
 license: Apache-2.0
 ---
 > [中文示例 · 给的是一段会议录音，目标是整理文字，选语音合成吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

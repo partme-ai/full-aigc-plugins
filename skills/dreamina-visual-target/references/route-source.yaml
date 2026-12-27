@@ -1,0 +1,4 @@
+
+name: dreamina-visual-target
+description: Obtain the target image for a visual-quality loop when the user has not supplied one — generate it with the approved paid image tool, or baseline-refine from an existing artifact so the target converges instead of diverging. Use when the user asks to "iterate to a target", has no reference image, says "帮我定个目标图", "生成目标图", "对标图", "target image", "goal image", or when a visual loop needs a target but `lock_target` has nothing to lock. Enforces the anti-concept-art discipline (the target is a screenshot-exact rendering to compare against, NOT a stylized interpretation) and fail-closed behavior without paid-generation approval. NEVER generates without the user's explicit approval — target generation is a paid submission. Do not use for judging (that is `dreamina-vision-judge`).
+license: Complete terms in LICENSE.txt

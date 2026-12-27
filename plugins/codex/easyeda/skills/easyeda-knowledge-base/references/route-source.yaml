@@ -1,0 +1,6 @@
+
+name: easyeda-knowledge-base
+description: "在已有 EasyEDA 本地 RAG 知识库中检索设计资料，检查引用来源与更新范围。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

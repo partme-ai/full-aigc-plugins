@@ -1,0 +1,4 @@
+
+name: comfy-search-models
+description: 'Search for ComfyUI models available on Comfy Cloud: $ARGUMENTS 例如需要筛选与现有工作流匹配的模型时，核对模型类型、版本与加载节点，排查“同名模型架构不兼容”。'
+license: Apache-2.0

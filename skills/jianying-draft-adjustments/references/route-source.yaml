@@ -1,0 +1,4 @@
+
+name: jianying-draft-adjustments
+description: Plan and control JianYing exposure, contrast, color, sharpening, vignette, and related adjustment-panel operations through version-bound semantic adapters with before-and-after evidence. 需要核对调节参数是否只作用于指定素材时使用。
+license: Apache-2.0

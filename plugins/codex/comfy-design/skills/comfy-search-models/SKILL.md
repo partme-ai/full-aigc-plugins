@@ -1,6 +1,6 @@
 ---
 name: comfy-search-models
-description: 'Search for ComfyUI models available on Comfy Cloud: $ARGUMENTS 例如需要筛选与现有工作流匹配的模型时，核对模型类型、版本与加载节点，排查“同名模型架构不兼容”。'
+description: '需要筛选与现有工作流匹配的模型时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我找到同名的两个模型，哪个能接到这个工作流？” Search for ComfyUI models available on Comfy Cloud: $ARGUMENTS 例如需要筛选与现有工作流匹配的模型时，核对模型类型、版本与加载节点，排查“同名模型架构不兼容”。'
 license: Apache-2.0
 ---
 > [中文示例 · 我找到同名的两个模型，哪个能接到这个工作流？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

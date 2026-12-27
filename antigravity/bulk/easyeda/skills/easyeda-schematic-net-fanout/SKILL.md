@@ -1,6 +1,6 @@
 ---
 name: easyeda-schematic-net-fanout
-description: "按实际引脚方向排列原理图元件、生成电源标识符和信号端口，或修改已有引脚扇出。"
+description: 需要整理 ESP32 原理图，将电源与信号引脚扇出到网络标识符时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“一个复位信号接了三张图页，怎样列出所有负载？” 按实际引脚方向排列原理图元件、生成电源标识符和信号端口，或修改已有引脚扇出。
 license: Apache-2.0
 metadata:
   source-kind: official-adapted

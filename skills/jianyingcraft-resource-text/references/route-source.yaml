@@ -1,0 +1,4 @@
+
+name: jianyingcraft-resource-text
+description: 剪映文本动画与字体资源技能。写 action plan 时查真实文本入场/出场/循环动画编号（复古打字机、扫光、弹幕滚动…）和字体编号，再映射到 JianyingCraft 的文本/关键帧命令。当用户说"标题动画""字怎么出来""要打字机/扫光/弹幕效果""换字体"时使用。
+license: Apache-2.0

@@ -1,0 +1,3 @@
+
+name: blender-scene-assembly
+description: Organize Blender scenes, collections, object identity, transforms, visibility, and authorized reusable assets without losing editability or provenance. 需要核查多文件场景的重复实例时使用。

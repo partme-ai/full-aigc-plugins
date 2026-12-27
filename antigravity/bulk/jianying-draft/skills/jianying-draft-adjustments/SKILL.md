@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-adjustments
-description: Plan and control JianYing exposure, contrast, color, sharpening, vignette, and related adjustment-panel operations through version-bound semantic adapters with before-and-after evidence. 需要核对调节参数是否只作用于指定素材时使用。
+description: 需要核对调节参数是否只作用于指定素材时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“第二个镜头偏暗，只提亮它，别影响前后。” Plan and control JianYing exposure, contrast, color, sharpening, vignette, and related adjustment-panel operations through version-bound semantic adapters with before-and-after evidence. 需要核对调节参数是否只作用于指定素材时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 第二个镜头偏暗，只提亮它，别影响前后。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

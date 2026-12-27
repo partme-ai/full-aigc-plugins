@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-effects
-description: Discover, parameterize, apply, inspect, remove, and recover JianYing scene, character, and audio effects through released Rust catalogues and bounded timeline ranges. 需要确认转场外的特效没有跨段时使用。
+description: 需要确认转场外的特效没有跨段时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“只让第 2 到 3 秒有闪白，后面还有残留。” Discover, parameterize, apply, inspect, remove, and recover JianYing scene, character, and audio effects through released Rust catalogues and bounded timeline ranges. 需要确认转场外的特效没有跨段时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 只让第 2 到 3 秒有闪白，后面还有残留。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

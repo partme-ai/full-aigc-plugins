@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-editing-console
-description: Operate JianYing timeline, track, segment, keyframe, session, recording, snapping, linkage, and zoom controls through semantic Rust commands and version-bound runtime controls. 需要检查吸附和联动状态时使用。
+description: 需要检查吸附和联动状态时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“拖动主轨后配音也跟着动，怎样只调整画面？” Operate JianYing timeline, track, segment, keyframe, session, recording, snapping, linkage, and zoom controls through semantic Rust commands and version-bound runtime controls. 需要检查吸附和联动状态时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 拖动主轨后配音也跟着动，怎样只调整画面？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

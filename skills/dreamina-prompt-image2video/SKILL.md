@@ -1,6 +1,6 @@
 ---
 name: dreamina-prompt-image2video
-description: "Use when the user has reference image(s) and wants to animate them into a video with 即梦 (Dreamina/Jimeng) Seedance 2.0; mentions \"图生视频\", \"image2video\", \"图片转视频\", \"让这张图动起来\", \"首尾帧\", \"故事板\", \"多帧故事\", \"frames2video\"; or supplies images and asks for a video. Covers 4 sub-modes: single image→video (单图生视频), first-last frame transition (首尾帧), multi-frame storyboard (多帧故事), and multi-modal reference compositing (全能参考), with 18 annotated examples, a mode decision tree, and incremental description vocabulary — the reference supplies visuals, the prompt only describes what moves."
+description: '需要检查两张参考图是否适合作为首尾帧时使用即梦设计的此项技能。只编写或修改提示词，不发起生成。具体核对场景为“根据静帧写一句运镜词，人物站着不动。” Use when the user has reference image(s) and wants to animate them into a video with 即梦 (Dreamina/Jimeng) Seedance 2.0; mentions "图生视频", "image2video", "图片转视频", "让这张图动起来", "首尾帧", "故事板", "多帧故事", "frames2video"; or supplies images and asks for a video. Covers 4 sub-modes: single image→video (单图生视频), first-last frame transition (首尾帧), multi-frame storyboard (多帧故事), and multi-modal reference compositing (全能参考), with 18 annotated examples, a mode decision tree, and incremental description vocabulary — the reference supplies visuals, the prompt only describes what moves.'
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 根据静帧写一句运镜词，人物站着不动。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

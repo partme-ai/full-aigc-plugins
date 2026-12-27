@@ -1,6 +1,6 @@
 ---
 name: easyeda-component-library
-description: "查询、匹配或维护 EasyEDA 器件、符号、封装与扩展属性，包括 AI 建库结果的复核。"
+description: 需要按数据手册检查这个器件的符号和封装引脚映射时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“同型号有两个封装，只看引脚数能选吗？” 查询、匹配或维护 EasyEDA 器件、符号、封装与扩展属性，包括 AI 建库结果的复核。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

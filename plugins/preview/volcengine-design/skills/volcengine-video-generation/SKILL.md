@@ -1,6 +1,6 @@
 ---
 name: volcengine-video-generation
-description: "Generate video with Doubao Seedance via Ark task API: t2v, i2v (first frame), FL2VA (first+last frame — white-model previs anchoring), and reference-image mode; submit-once with persisted task_id, resumable polling, verified download. Use for 生视频 on Volcengine."
+description: '需要追踪异步视频生成进度时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“视频生成超过预期时间，能否换个入口再发？” Generate video with Doubao Seedance via Ark task API: t2v, i2v (first frame), FL2VA (first+last frame — white-model previs anchoring), and reference-image mode; submit-once with persisted task_id, resumable polling, verified download. Use for 生视频 on Volcengine.'
 license: Apache-2.0
 ---
 > [中文示例 · 视频生成超过预期时间，能否换个入口再发？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,6 +1,6 @@
 ---
 name: easyeda-end-to-end
-description: "协调 EasyEDA 原理图设计、PCB 布局布线、DRC/DFM 和制造导出的完整流程，逐阶段验证实际产物。"
+description: 需要从明确的传感器板需求开始，交付可编辑工程和制造文件时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“新板已有原理图和布局，下一步从哪里接？” 协调 EasyEDA 原理图设计、PCB 布局布线、DRC/DFM 和制造导出的完整流程，逐阶段验证实际产物。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

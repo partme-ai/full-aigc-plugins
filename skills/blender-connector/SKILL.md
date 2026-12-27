@@ -1,6 +1,6 @@
 ---
 name: blender-connector
-description: Connect Codex to an already-open Blender window through the pinned PartMe Blender MCP Add-on. 例如需要确认当前连接的是哪一个 Blender 窗口时，核对会话信息与活动场景名称，排查“旧连接仍指向另一个工程”。
+description: 需要确认当前连接的是哪一个 Blender 窗口时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“宿主列出工具了，为什么读不到正在编辑的场景？” Connect Codex to an already-open Blender window through the pinned PartMe Blender MCP Add-on. 例如需要确认当前连接的是哪一个 Blender 窗口时，核对会话信息与活动场景名称，排查“旧连接仍指向另一个工程”。
 ---
 > [中文示例 · 宿主列出工具了，为什么读不到正在编辑的场景？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

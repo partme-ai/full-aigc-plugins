@@ -1,0 +1,6 @@
+
+name: easyeda-pcb-routing
+description: "使用 EasyEDA 内置 autoRouting 布线，设置网络、启用层与规则并验证失败网络和实际连通性。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

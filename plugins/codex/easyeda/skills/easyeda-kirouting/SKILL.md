@@ -1,6 +1,6 @@
 ---
 name: easyeda-kirouting
-description: "评估或调用已有 KiRouting 桥接，对 EasyEDA PCB 执行外部布线并验证坐标、层和规则转换。"
+description: 需要比较 KiRouting 对这个差分接口板的布线结果时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“准备走 KiRouting，板子有一块必须保留的已布线区域。” 评估或调用已有 KiRouting 桥接，对 EasyEDA PCB 执行外部布线并验证坐标、层和规则转换。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

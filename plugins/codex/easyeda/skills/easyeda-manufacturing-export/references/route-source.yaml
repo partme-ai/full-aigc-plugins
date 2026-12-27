@@ -1,0 +1,6 @@
+
+name: easyeda-manufacturing-export
+description: "从已核对的 EasyEDA PCB 导出 Gerber、钻孔、BOM、贴片坐标或 STEP，并检查制造包完整性。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

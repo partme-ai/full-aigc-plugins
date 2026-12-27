@@ -1,6 +1,6 @@
 ---
 name: dreamina-cli-image2image
-description: 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要确认旧版修图任务的输入文件时，核对原图路径与编辑目标，排查“同名素材覆盖原图”。
+description: 需要确认旧版修图任务的输入文件时使用即梦设计的此项技能。针对已有旧版命令行工作流，不自动切换到网页或画布。具体核对场景为“旧版修图报错了，原图和输出都叫封面.png。” 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要确认旧版修图任务的输入文件时，核对原图路径与编辑目标，排查“同名素材覆盖原图”。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 旧版修图报错了，原图和输出都叫封面.png。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

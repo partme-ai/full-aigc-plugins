@@ -1,0 +1,6 @@
+
+name: easyeda-end-to-end
+description: "协调 EasyEDA 原理图设计、PCB 布局布线、DRC/DFM 和制造导出的完整流程，逐阶段验证实际产物。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

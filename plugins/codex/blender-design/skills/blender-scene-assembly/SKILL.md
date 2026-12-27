@@ -1,6 +1,6 @@
 ---
 name: blender-scene-assembly
-description: Organize Blender scenes, collections, object identity, transforms, visibility, and authorized reusable assets without losing editability or provenance. 需要核查多文件场景的重复实例时使用。
+description: 需要核查多文件场景的重复实例时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两个外链文件都带同一张会议桌，怎么去重？” Organize Blender scenes, collections, object identity, transforms, visibility, and authorized reusable assets without losing editability or provenance. 需要核查多文件场景的重复实例时使用。
 ---
 > [中文示例 · 两个外链文件都带同一张会议桌，怎么去重？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

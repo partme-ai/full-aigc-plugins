@@ -1,6 +1,6 @@
 ---
 name: volcengine-audio-spec
-description: "Spec knowledge for 豆包语音 credential families, audio formats, limits, and speaker resources. Use when debugging auth failures, choosing audio formats, or picking speakers."
+description: 需要检查音频文件是否满足输入要求时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“扩展名是 WAV，接口为什么还拒收？” Spec knowledge for 豆包语音 credential families, audio formats, limits, and speaker resources. Use when debugging auth failures, choosing audio formats, or picking speakers.
 license: Apache-2.0
 ---
 > [中文示例 · 扩展名是 WAV，接口为什么还拒收？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,6 +1,6 @@
 ---
 name: blender-asset-library
-description: 从 PolyHaven 等 CC0 资产库为 Blender 场景取材：搜索资产、按体积纪律经 asset.fetch_url 下载、应用 HDRI 环境与 PBR 材质；用户要 HDRI、环境贴图、贴图材质、低模道具或提到 PolyHaven 时使用。
+description: 需要定位场景中丢失的木纹材质时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“素材库里有两把同名椅子，哪一把能给客户改？” 从 PolyHaven 等 CC0 资产库为 Blender 场景取材：搜索资产、按体积纪律经 asset.fetch_url 下载、应用 HDRI 环境与 PBR 材质；用户要 HDRI、环境贴图、贴图材质、低模道具或提到 PolyHaven 时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 素材库里有两把同名椅子，哪一把能给客户改？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

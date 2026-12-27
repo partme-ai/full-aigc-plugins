@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-templates
-description: Inspect, save, list, apply, duplicate, customize, import tracks from, and verify JianYing draft and text-style templates through released Rust template commands. 需要检查模板槽位是否能容纳现有素材时使用。
+description: 需要检查模板槽位是否能容纳现有素材时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“四个视频槽位只有三段素材，能自动套模板吗？” Inspect, save, list, apply, duplicate, customize, import tracks from, and verify JianYing draft and text-style templates through released Rust template commands. 需要检查模板槽位是否能容纳现有素材时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 四个视频槽位只有三段素材，能自动套模板吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,6 +1,6 @@
 ---
 name: comfy-local-setup
-description: 配置本机 Comfy Design 环境：ComfyUI 目标主机（本机或局域网）、可选 Comfy Cloud API Key 与本地 MCP 运行环境自检。首次使用、连接失败、更换目标主机或需要云端升级凭据时使用。
+description: 需要检查本机为什么找不到模型节点时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“浏览器能访问 8188，宿主仍说服务不可达。” 配置本机 Comfy Design 环境：ComfyUI 目标主机（本机或局域网）、可选 Comfy Cloud API Key 与本地 MCP 运行环境自检。首次使用、连接失败、更换目标主机或需要云端升级凭据时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 浏览器能访问 8188，宿主仍说服务不可达。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

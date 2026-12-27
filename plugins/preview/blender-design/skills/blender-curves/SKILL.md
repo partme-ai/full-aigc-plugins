@@ -1,6 +1,6 @@
 ---
 name: blender-curves
-description: Build editable Blender paths, profiles, cables, rails, or curve-driven props using registered curve commands. 需要查找挤出曲线的扭转位置时使用。
+description: 需要查找挤出曲线的扭转位置时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“线缆过弯时突然翻面，截面没有变。” Build editable Blender paths, profiles, cables, rails, or curve-driven props using registered curve commands. 需要查找挤出曲线的扭转位置时使用。
 ---
 > [中文示例 · 线缆过弯时突然翻面，截面没有变。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

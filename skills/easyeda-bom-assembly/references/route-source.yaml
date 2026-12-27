@@ -1,0 +1,6 @@
+
+name: easyeda-bom-assembly
+description: "比较或导出 EasyEDA BOM，使用交互式 BOM 核对装配位号、封装和贴片坐标。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

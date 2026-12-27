@@ -1,6 +1,6 @@
 ---
 name: easyeda-power-integrity
-description: "通过已有 PADEN 或 KiPIDA 扩展评估 PCB 电源分配网络或直流压降，并核对提取模型。"
+description: 需要检查 3.3V 电源从入口到主控的直流压降时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“只给了电源网络截图，能判断压降吗？” 通过已有 PADEN 或 KiPIDA 扩展评估 PCB 电源分配网络或直流压降，并核对提取模型。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

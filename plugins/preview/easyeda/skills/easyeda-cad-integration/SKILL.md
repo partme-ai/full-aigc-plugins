@@ -1,6 +1,6 @@
 ---
 name: easyeda-cad-integration
-description: "将 EasyEDA PCB 与 FreeCAD、SolidWorks、Fusion 360 对接，导入 DWG 或使用 Blender 渲染板卡。"
+description: 需要把当前 PCB 导入 FreeCAD，核对安装孔与外壳时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“机械同事说两个安装孔偏了，导出的板框看着没问题。” 将 EasyEDA PCB 与 FreeCAD、SolidWorks、Fusion 360 对接，导入 DWG 或使用 Blender 渲染板卡。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

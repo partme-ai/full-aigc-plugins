@@ -1,0 +1,4 @@
+
+name: jianyingcraft-shot-timeline
+description: 把创意写成「短剧式分镜时间轴」：每镜一行，同时列出素材/滤镜/特效/文本/贴纸/音频/转场/字幕八类资源，再落成 jianying-cli 的 plan/v1 或面板 action。当用户要"更详细的分镜表/时间轴剧本/每个镜头用哪些素材和特效"时使用。
+license: Apache-2.0

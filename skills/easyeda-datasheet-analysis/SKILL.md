@@ -1,6 +1,6 @@
 ---
 name: easyeda-datasheet-analysis
-description: "从器件数据手册提取引脚、电源、封装尺寸和参考电路，供 EasyEDA 选型、建库或设计验证。"
+description: 需要从这份数据手册提取引脚和推荐供电电路时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两份数据手册给出的引脚表不一致，采用哪份？” 从器件数据手册提取引脚、电源、封装尺寸和参考电路，供 EasyEDA 选型、建库或设计验证。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

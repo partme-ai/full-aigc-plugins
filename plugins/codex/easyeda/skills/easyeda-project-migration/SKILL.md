@@ -1,6 +1,6 @@
 ---
 name: easyeda-project-migration
-description: "将 KiCad 或旧版 EasyEDA 工程转换到目标专业版格式，核对器件、网络、层与几何的迁移损失。"
+description: 需要将这份 KiCad 工程转换为新的嘉立创工程并报告损失时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“旧工程升级后提示部分封装找不到。” 将 KiCad 或旧版 EasyEDA 工程转换到目标专业版格式，核对器件、网络、层与几何的迁移损失。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

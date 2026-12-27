@@ -1,0 +1,4 @@
+
+name: volcengine-image-generation
+description: "Generate images with Doubao Seedream via Ark /images/generations: text2image, reference-guided editing, sequential 组图. Use for 生图 tasks on Volcengine."
+license: Apache-2.0

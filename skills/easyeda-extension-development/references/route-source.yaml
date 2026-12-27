@@ -1,0 +1,6 @@
+
+name: easyeda-extension-development
+description: "开发或调试嘉立创 EDA .eext 扩展，查询目标 SDK 类型、注册菜单或上层接口并打包。"
+license: Apache-2.0
+metadata:
+  source-kind: official-adapted

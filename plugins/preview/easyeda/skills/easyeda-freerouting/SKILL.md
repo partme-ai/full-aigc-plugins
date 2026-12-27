@@ -1,6 +1,6 @@
 ---
 name: easyeda-freerouting
-description: "将 EasyEDA PCB 导出 DSN，调用已有 Freerouting 服务并导入 SES；适用于内置布线之外的备选路径。"
+description: 需要用现有 Freerouting 为 PCB 副本布线，保留原稿时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“外部布线完成后有一份 SES，怎么知道对应哪块板？” 将 EasyEDA PCB 导出 DSN，调用已有 Freerouting 服务并导入 SES；适用于内置布线之外的备选路径。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

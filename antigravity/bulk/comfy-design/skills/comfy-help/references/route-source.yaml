@@ -1,0 +1,4 @@
+
+name: comfy-help
+description: Show the user what they can do with the ComfyUI Cloud MCP tools 例如需要查清当前环境支持哪类工作流时，核对实际可见节点与工具清单，排查“把示例名称当成已安装工具”。
+license: Apache-2.0

@@ -1,6 +1,6 @@
 ---
 name: content-harness
-description: Content Factory's single plugin-local orchestration skill. Use for content production, editing, formatting, detection, delivery, or local Zhuque API Key setup. Resolve the requested task mode first, preserve supplied context, route only the stages needed for that mode, and leave canonical state/approval/delivery authority to the Runtime Kernel. 需要将同一篇采访改写成两个渠道版本时使用。
+description: 需要将同一篇采访改写成两个渠道版本时使用内容工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“选题已确认，引用数据还没找到来源，可以开始排版吗？” Content Factory's single plugin-local orchestration skill. Use for content production, editing, formatting, detection, delivery, or local Zhuque API Key setup. Resolve the requested task mode first, preserve supplied context, route only the stages needed for that mode, and leave canonical state/approval/delivery authority to the Runtime Kernel. 需要将同一篇采访改写成两个渠道版本时使用。
 ---
 > [中文示例 · 选题已确认，引用数据还没找到来源，可以开始排版吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

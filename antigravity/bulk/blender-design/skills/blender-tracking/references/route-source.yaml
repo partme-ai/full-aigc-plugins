@@ -1,0 +1,3 @@
+
+name: blender-tracking
+description: Load approved footage, create normalized Blender tracking markers, solve a foreground camera, set up the scene, and validate reprojection error. 需要查找相机解算误差突增的帧时使用。

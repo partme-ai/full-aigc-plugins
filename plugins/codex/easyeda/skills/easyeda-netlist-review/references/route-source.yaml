@@ -1,0 +1,6 @@
+
+name: easyeda-netlist-review
+description: "分析原理图网表、器件连接关系、电源网络和悬空引脚；默认只读检查。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

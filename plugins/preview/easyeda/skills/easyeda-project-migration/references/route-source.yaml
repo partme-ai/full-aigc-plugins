@@ -1,0 +1,6 @@
+
+name: easyeda-project-migration
+description: "将 KiCad 或旧版 EasyEDA 工程转换到目标专业版格式，核对器件、网络、层与几何的迁移损失。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

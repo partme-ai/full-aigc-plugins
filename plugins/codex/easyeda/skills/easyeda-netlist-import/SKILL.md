@@ -1,6 +1,6 @@
 ---
 name: easyeda-netlist-import
-description: "把已知 EasyEDA 网表重建为原理图，并处理器件查找、引脚映射和部分导入失败。"
+description: 需要把这份 .enet 导入新图页，列出无法匹配的器件时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“导入网表后提示找不到 U7，先加一个器件吗？” 把已知 EasyEDA 网表重建为原理图，并处理器件查找、引脚映射和部分导入失败。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

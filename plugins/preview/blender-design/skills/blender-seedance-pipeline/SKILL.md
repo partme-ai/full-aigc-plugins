@@ -1,6 +1,6 @@
 ---
 name: blender-seedance-pipeline
-description: Drive a Blender preview through the validated Dreamina 3D pipeline. Use when the user has a Blender scene and wants a Seedance 2.5 render from it. 需要检查 3D 预演能否交给视频生成阶段时使用。
+description: 需要检查 3D 预演能否交给视频生成阶段时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“已有三维预演，怎么交给视频生成环节？” Drive a Blender preview through the validated Dreamina 3D pipeline. Use when the user has a Blender scene and wants a Seedance 2.5 render from it. 需要检查 3D 预演能否交给视频生成阶段时使用。
 metadata:
   type: workflow
   plugin: blender-design

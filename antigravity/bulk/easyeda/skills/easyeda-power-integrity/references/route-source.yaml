@@ -1,0 +1,6 @@
+
+name: easyeda-power-integrity
+description: "通过已有 PADEN 或 KiPIDA 扩展评估 PCB 电源分配网络或直流压降，并核对提取模型。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-filters
-description: Search, preview, apply, tune, inspect, remove, and verify JianYing color filters over explicit timeline ranges using released Rust catalogues and reversible edits. 需要检查片段滤镜的覆盖和强度时使用。
+description: 需要检查片段滤镜的覆盖和强度时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“同样的滤镜强度，两个镜头颜色却不一样。” Search, preview, apply, tune, inspect, remove, and verify JianYing color filters over explicit timeline ranges using released Rust catalogues and reversible edits. 需要检查片段滤镜的覆盖和强度时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 同样的滤镜强度，两个镜头颜色却不一样。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

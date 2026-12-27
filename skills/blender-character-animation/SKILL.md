@@ -1,6 +1,6 @@
 ---
 name: blender-character-animation
-description: Animate a registered Blender character rig and a single interactive prop with editable timing, IK controls, constraints, and continuity checks. 需要核对步行动画的脚底接触时使用。
+description: 需要核对步行动画的脚底接触时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“脚在第 8 到 12 帧应该踩稳，鞋底却往后滑。” Animate a registered Blender character rig and a single interactive prop with editable timing, IK controls, constraints, and continuity checks. 需要核对步行动画的脚底接触时使用。
 ---
 > [中文示例 · 脚在第 8 到 12 帧应该踩稳，鞋底却往后滑。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

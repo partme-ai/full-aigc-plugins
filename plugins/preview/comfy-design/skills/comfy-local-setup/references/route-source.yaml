@@ -1,0 +1,4 @@
+
+name: comfy-local-setup
+description: 配置本机 Comfy Design 环境：ComfyUI 目标主机（本机或局域网）、可选 Comfy Cloud API Key 与本地 MCP 运行环境自检。首次使用、连接失败、更换目标主机或需要云端升级凭据时使用。
+license: Apache-2.0

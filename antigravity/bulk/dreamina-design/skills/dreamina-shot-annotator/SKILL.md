@@ -1,6 +1,6 @@
 ---
 name: dreamina-shot-annotator
-description: Use when labelling contact sheets or keyframes with shot semantics before a Dreamina redesign, producing shot_annotation.schema.json content only. 需要核查镜头标注的景别与实际画面时使用。
+description: 需要核查镜头标注的景别与实际画面时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“第一个镜头有推近和摇摄，要拆成两镜吗？” Use when labelling contact sheets or keyframes with shot semantics before a Dreamina redesign, producing shot_annotation.schema.json content only. 需要核查镜头标注的景别与实际画面时使用。
 license: Complete terms in LICENSE
 ---
 > [中文示例 · 第一个镜头有推近和摇摄，要拆成两镜吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

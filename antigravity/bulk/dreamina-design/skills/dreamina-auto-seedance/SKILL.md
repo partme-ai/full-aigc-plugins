@@ -1,6 +1,6 @@
 ---
 name: dreamina-auto-seedance
-description: Automatically turn a validated DCC preview into an approved Seedance video through Dreamina Design MCP, with submit-once recovery and verified download. 需要从分镜安排一轮样片生成时使用。
+description: 需要从分镜安排一轮样片生成时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“已有三维预演，上一轮提交后没拿到下载文件，能自动继续吗？” Automatically turn a validated DCC preview into an approved Seedance video through Dreamina Design MCP, with submit-once recovery and verified download. 需要从分镜安排一轮样片生成时使用。
 ---
 > [中文示例 · 已有三维预演，上一轮提交后没拿到下载文件，能自动继续吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

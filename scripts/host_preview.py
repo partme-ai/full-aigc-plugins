@@ -23,8 +23,8 @@ SECTIONS = {
     ),
     "paper-collage-explainer-generator": (
         "## STEP 2:",
-        "## STEP 4:",
-        "审批制作计划与静帧规格（第 2 至 3 步）",
+        "## STEP 5:",
+        "审批制作计划、静帧规格和静帧成稿（第 2 至 4 步）",
     ),
 }
 

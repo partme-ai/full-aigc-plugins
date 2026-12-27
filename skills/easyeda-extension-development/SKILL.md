@@ -1,6 +1,6 @@
 ---
 name: easyeda-extension-development
-description: "开发或调试嘉立创 EDA .eext 扩展，查询目标 SDK 类型、注册菜单或上层接口并打包。"
+description: 需要创建一个只读列出当前 PCB 元件的 .eext 扩展时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“扩展菜单要批量改位号，怎样避免误操作？” 开发或调试嘉立创 EDA .eext 扩展，查询目标 SDK 类型、注册菜单或上层接口并打包。
 license: Apache-2.0
 metadata:
   source-kind: official-adapted

@@ -1,0 +1,6 @@
+
+name: easyeda-drc-dfm
+description: "检查原理图、PCB DRC 与嘉立创制造约束，区分完整通过、部分检查和执行失败。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

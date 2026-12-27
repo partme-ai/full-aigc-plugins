@@ -1,6 +1,6 @@
 ---
 name: blender-character-rigging
-description: Build and inspect editable Blender armatures, skin weights, IK controls, pole targets, joint limits, and prop constraints for character work. 需要检查手臂弯曲后衣袖穿模时使用。
+description: 需要检查手臂弯曲后衣袖穿模时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“举手时袖口穿进手腕，静止时正常。” Build and inspect editable Blender armatures, skin weights, IK controls, pole targets, joint limits, and prop constraints for character work. 需要检查手臂弯曲后衣袖穿模时使用。
 ---
 > [中文示例 · 举手时袖口穿进手腕，静止时正常。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

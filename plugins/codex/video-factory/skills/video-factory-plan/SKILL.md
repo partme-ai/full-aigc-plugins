@@ -1,6 +1,6 @@
 ---
 name: video-factory-plan
-description: Use when local images, clips, audio, or ReelBench shot evidence must be converted into a validated rough-cut or final-cut EditDecision before rendering. 需要核对采访粗剪是否满足 60 秒要求时使用。
+description: 需要核对采访粗剪是否满足 60 秒要求时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“开场 6 秒，访谈 45 秒，结尾 12 秒，怎样压到一分钟？” Use when local images, clips, audio, or ReelBench shot evidence must be converted into a validated rough-cut or final-cut EditDecision before rendering. 需要核对采访粗剪是否满足 60 秒要求时使用。
 ---
 > [中文示例 · 开场 6 秒，访谈 45 秒，结尾 12 秒，怎样压到一分钟？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: easyeda-drc-dfm
-description: "检查原理图、PCB DRC 与嘉立创制造约束，区分完整通过、部分检查和执行失败。"
+description: 需要只读检查当前 PCB，列出阻碍制造的项目时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“原理图检查过了，可以在评审表写 PCB 也通过吗？” 检查原理图、PCB DRC 与嘉立创制造约束，区分完整通过、部分检查和执行失败。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

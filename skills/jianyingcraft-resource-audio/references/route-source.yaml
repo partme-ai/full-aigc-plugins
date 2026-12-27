@@ -1,0 +1,4 @@
+
+name: jianyingcraft-resource-audio
+description: 剪映音效/音色/声音成曲资源技能。写 action plan 时查真实音频资源编号（8bit、低保真、大叔、萝莉…），区分"可放置的音频文件"与"挂在片段上的音频处理"。当用户说"加音效""变声""换音色""要电音/电话音/8bit"时使用。
+license: Apache-2.0

@@ -1,6 +1,6 @@
 ---
 name: easyeda-use
-description: "使用嘉立创 EDA / EasyEDA 完成设计、检查或导出时选择对应技能；执行入口为客户端内置 MCP。"
+description: 需要只读检查我当前的原理图，先告诉我工程名称时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“专业版开了两个传感器工程，只看第三页。” 使用嘉立创 EDA / EasyEDA 完成设计、检查或导出时选择对应技能；执行入口为客户端内置 MCP。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

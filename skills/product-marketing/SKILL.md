@@ -1,6 +1,6 @@
 ---
 name: product-marketing
-description: When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'marketing context,' 'set up context,' 'positioning,' 'who is my target audience,' 'describe my product,' 'ICP,' 'ideal customer profile,' or wants to avoid repeating foundational information across marketing tasks. Use this at the start of any new project before using other marketing skills — it creates `.agents/product-marketing.md` that all other skills reference for product, audience, and positioning context. 需要整理产品定位和竞品差异时使用。
+description: 需要整理产品定位和竞品差异时使用内容工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“同一款记账工具面向店主和会计，首页讲什么？” When the user wants to create or update their product marketing context document. Also use when the user mentions 'product context,' 'marketing context,' 'set up context,' 'positioning,' 'who is my target audience,' 'describe my product,' 'ICP,' 'ideal customer profile,' or wants to avoid repeating foundational information across marketing tasks. Use this at the start of any new project before using other marketing skills — it creates `.agents/product-marketing.md` that all other skills reference for product, audience, and positioning context. 需要整理产品定位和竞品差异时使用。
 metadata:
   version: 2.1.0
 ---

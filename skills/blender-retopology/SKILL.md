@@ -1,6 +1,6 @@
 ---
 name: blender-retopology
-description: Set up, project, transfer data layers for, and validate editable retopology surfaces against source meshes using registered retopo commands. 需要核对重拓扑后的关节边流时使用。
+description: 需要核对重拓扑后的关节边流时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“膝盖低模弯到直角就塌，怎么验边流？” Set up, project, transfer data layers for, and validate editable retopology surfaces against source meshes using registered retopo commands. 需要核对重拓扑后的关节边流时使用。
 ---
 > [中文示例 · 膝盖低模弯到直角就塌，怎么验边流？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

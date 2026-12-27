@@ -1,6 +1,6 @@
 ---
 name: easyeda-pcb-routing
-description: "使用 EasyEDA 内置 autoRouting 布线，设置网络、启用层与规则并验证失败网络和实际连通性。"
+description: 需要保留电源走线，只给剩余信号自动布线时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“布线后飞线少了一条，可以说全部接通了吗？” 使用 EasyEDA 内置 autoRouting 布线，设置网络、启用层与规则并验证失败网络和实际连通性。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

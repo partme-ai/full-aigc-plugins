@@ -1,6 +1,6 @@
 ---
 name: dreamina-opencli-text2image
-description: Use when the user cannot use the dreamina CLI (standard non-VIP member) and must automate 即梦 text-to-image through opencli Browser Bridge on jimeng.jianying.com. Covers generate, history, new, workspaces, user_credit, user_assets, user_subscription. Does not use the dreamina CLI. Pair with dreamina-prompt-text2image for prompts.
+description: 需要排查页面模型与请求模型不一致时使用即梦设计的此项技能。用户明确选择网页 OpenCLI 路径时使用，不跨入口重复提交。具体核对场景为“网页上一次出了四张图，我只想下载第三张。” Use when the user cannot use the dreamina CLI (standard non-VIP member) and must automate 即梦 text-to-image through opencli Browser Bridge on jimeng.jianying.com. Covers generate, history, new, workspaces, user_credit, user_assets, user_subscription. Does not use the dreamina CLI. Pair with dreamina-prompt-text2image for prompts.
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 网页上一次出了四张图，我只想下载第三张。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

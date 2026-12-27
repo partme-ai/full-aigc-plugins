@@ -1,0 +1,4 @@
+
+name: artcraft-harness
+description: ArtCraft 内置执行 harness——所有 artcraft 领域技能（artcraft-use、artcraft-cli 及各场景技能）的统一执行通道。执行 workflow 编排、公开 CLI 调用、领域命令交接、审阅、修订、打包或首次安装固定运行时时，经由本技能的入口脚本执行；领域技能只提供场景知识、计划与示例，不自带脚本。
+license: Apache-2.0

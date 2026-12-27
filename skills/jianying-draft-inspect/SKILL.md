@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-inspect
-description: Inspect JianYing media and drafts read-only through Rust CLI probes, structural summaries, validation, and explicit evidence-level reporting. 需要只读检查草稿的轨道和素材结构时使用。
+description: 需要只读检查草稿的轨道和素材结构时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“帮我看草稿里到底用了几段视频，不要保存。” Inspect JianYing media and drafts read-only through Rust CLI probes, structural summaries, validation, and explicit evidence-level reporting. 需要只读检查草稿的轨道和素材结构时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 帮我看草稿里到底用了几段视频，不要保存。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,6 +1,6 @@
 ---
 name: blender-preview
-description: Capture fresh camera, front, side, and top Blender previews for milestone review or visual diagnosis. 需要复核预览是否来自当前相机时使用。
+description: 需要复核预览是否来自当前相机时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“看起来还是昨天那张预览，怎么确认新机位生效？” Capture fresh camera, front, side, and top Blender previews for milestone review or visual diagnosis. 需要复核预览是否来自当前相机时使用。
 ---
 > [中文示例 · 看起来还是昨天那张预览，怎么确认新机位生效？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: dreamina-opencli-text2video
-description: Use when the user is a standard member without the dreamina CLI and needs 即梦 text-to-video through opencli jimeng. Covers generate-video (type=video), history, new, workspaces, and account commands. Pair with dreamina-prompt-text2video for motion prompts. Never invoke dreamina or jimeng-cli execution skills.
+description: 需要复核网页视频生成提交回执时使用即梦设计的此项技能。用户明确选择网页 OpenCLI 路径时使用，不跨入口重复提交。具体核对场景为“网页提交了视频，切换工作区后看不到进度。” Use when the user is a standard member without the dreamina CLI and needs 即梦 text-to-video through opencli jimeng. Covers generate-video (type=video), history, new, workspaces, and account commands. Pair with dreamina-prompt-text2video for motion prompts. Never invoke dreamina or jimeng-cli execution skills.
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 网页提交了视频，切换工作区后看不到进度。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

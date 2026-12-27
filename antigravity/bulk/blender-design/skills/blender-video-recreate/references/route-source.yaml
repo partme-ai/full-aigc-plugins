@@ -1,0 +1,3 @@
+
+name: blender-video-recreate
+description: Reconstruct a readable reference video's observable shots, articulated action, contacts, and camera motion as an editable Blender white-model video, then optionally prepare or run an authorized model-video handoff. Use for reference-video recreation, not prose-only original previs or simple video editing. 需要分析参考视频的镜头运动时使用。

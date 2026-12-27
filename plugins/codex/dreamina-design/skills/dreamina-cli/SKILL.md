@@ -1,6 +1,6 @@
 ---
 name: dreamina-cli
-description: 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要核对旧版命令仍可使用的范围时，核对实际 CLI 版本和支持参数，排查“将新版 Canvas 参数传给旧版”。
+description: 需要核对旧版命令仍可使用的范围时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“去年留了一串旧版提交标识，现在还查得到吗？” 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要核对旧版命令仍可使用的范围时，核对实际 CLI 版本和支持参数，排查“将新版 Canvas 参数传给旧版”。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 去年留了一串旧版提交标识，现在还查得到吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

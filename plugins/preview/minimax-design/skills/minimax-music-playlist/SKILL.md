@@ -1,6 +1,6 @@
 ---
 name: minimax-music-playlist
-description: Generate personalized music playlists by analyzing the user's music taste and generation feedback history. Triggers on any request involving playlist generation, music taste profiling, or personalized music recommendations. Supports multilingual triggers — match equivalent phrases in any language. 需要核对已授权音频的播放编排时使用。
+description: 需要核对已授权音频的播放编排时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“有三段已授权的自有音频，怎么安排试听顺序？” Generate personalized music playlists by analyzing the user's music taste and generation feedback history. Triggers on any request involving playlist generation, music taste profiling, or personalized music recommendations. Supports multilingual triggers — match equivalent phrases in any language. 需要核对已授权音频的播放编排时使用。
 license: MIT
 metadata:
   version: '2.0'

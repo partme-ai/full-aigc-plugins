@@ -1,6 +1,6 @@
 ---
 name: image-factory-recover
-description: Use when an image batch was interrupted, when a ledger reports a state the user does not understand, or when the user asks what happened to a batch and whether it is safe to continue. Reads the job ledger, maps the current state to the single legal next step, and reports it without spending anything. Use when the state is `Running`, `Unknown`, or `Partial`, or when a previous attempt stopped unexpectedly. For a batch that has not been started use `image-factory-run`. 需要确认图片任务中断后还缺哪些文件时使用。
+description: 需要确认图片任务中断后还缺哪些文件时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“第一次图组任务中断，已下载三张，重新跑全套吗？” Use when an image batch was interrupted, when a ledger reports a state the user does not understand, or when the user asks what happened to a batch and whether it is safe to continue. Reads the job ledger, maps the current state to the single legal next step, and reports it without spending anything. Use when the state is `Running`, `Unknown`, or `Partial`, or when a previous attempt stopped unexpectedly. For a batch that has not been started use `image-factory-run`. 需要确认图片任务中断后还缺哪些文件时使用。
 ---
 > [中文示例 · 第一次图组任务中断，已下载三张，重新跑全套吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

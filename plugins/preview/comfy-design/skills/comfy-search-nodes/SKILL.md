@@ -1,6 +1,6 @@
 ---
 name: comfy-search-nodes
-description: 'Search for ComfyUI nodes available on Comfy Cloud: $ARGUMENTS 例如需要寻找能接受现有遮罩的节点时，核对节点输入类型和输出端口，排查“名称相符但数据类型不匹配”。'
+description: '需要寻找能接受现有遮罩的节点时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我想找能把遮罩变成图像的节点。” Search for ComfyUI nodes available on Comfy Cloud: $ARGUMENTS 例如需要寻找能接受现有遮罩的节点时，核对节点输入类型和输出端口，排查“名称相符但数据类型不匹配”。'
 license: Apache-2.0
 ---
 > [中文示例 · 我想找能把遮罩变成图像的节点。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

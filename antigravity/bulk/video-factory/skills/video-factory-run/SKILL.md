@@ -1,6 +1,6 @@
 ---
 name: video-factory-run
-description: Use when a validated VideoPlan has an explicit matching rough-cut or final-cut approval and should be rendered, collected, and recorded without automatic retry. 需要复核批准的剪辑方案和输入是否一致时使用。
+description: 需要复核批准的剪辑方案和输入是否一致时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“计划批准后，素材目录里的同名文件换了版本。” Use when a validated VideoPlan has an explicit matching rough-cut or final-cut approval and should be rendered, collected, and recorded without automatic retry. 需要复核批准的剪辑方案和输入是否一致时使用。
 ---
 > [中文示例 · 计划批准后，素材目录里的同名文件换了版本。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-stickers
-description: Search, filter, preview, download, place, transform, duplicate, remove, and verify JianYing stickers with resource receipts and released Rust timeline commands. 需要检查贴纸是否遮住人物和字幕时使用。
+description: 需要检查贴纸是否遮住人物和字幕时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“人物从左走到右，贴纸最后挡住了脸。” Search, filter, preview, download, place, transform, duplicate, remove, and verify JianYing stickers with resource receipts and released Rust timeline commands. 需要检查贴纸是否遮住人物和字幕时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 人物从左走到右，贴纸最后挡住了脸。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

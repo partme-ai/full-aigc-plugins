@@ -1,6 +1,6 @@
 ---
 name: volcengine-tts-narration
-description: "Generate narration audio with Doubao TTS v3: speaker selection, long-text chunking, deterministic download. Use when a video needs 解说配音/旁白 or any text-to-speech."
+description: '需要检查中文旁白的数字读音时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“型号 A10 和数量 10 在旁白里要用不同读法。” Generate narration audio with Doubao TTS v3: speaker selection, long-text chunking, deterministic download. Use when a video needs 解说配音/旁白 or any text-to-speech.'
 license: Apache-2.0
 ---
 > [中文示例 · 型号 A10 和数量 10 在旁白里要用不同读法。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

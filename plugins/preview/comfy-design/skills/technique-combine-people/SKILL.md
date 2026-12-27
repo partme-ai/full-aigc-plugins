@@ -1,6 +1,6 @@
 ---
 name: technique-combine-people
-description: 'Combine a user''s photo with another person (real or fictional) into a single composite image: $ARGUMENTS 需要核对合照中人物的尺度和方向时使用。'
+description: '需要核对合照中人物的尺度和方向时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两个人来自不同照片，合成后像悬在地面上。” Combine a user''s photo with another person (real or fictional) into a single composite image: $ARGUMENTS 需要核对合照中人物的尺度和方向时使用。'
 license: Apache-2.0
 ---
 > [中文示例 · 两个人来自不同照片，合成后像悬在地面上。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

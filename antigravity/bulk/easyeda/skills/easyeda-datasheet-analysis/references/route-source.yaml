@@ -1,0 +1,6 @@
+
+name: easyeda-datasheet-analysis
+description: "从器件数据手册提取引脚、电源、封装尺寸和参考电路，供 EasyEDA 选型、建库或设计验证。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

@@ -1,6 +1,6 @@
 ---
 name: volcengine-asr-transcribe
-description: "Transcribe speech audio with Doubao bigmodel ASR: submit → wait → millisecond word-level timeline. This is the slicing base for 口播/short-form video editing — word timestamps drive cut points. Use for 口播、访谈、任何需要按语音切片的任务。"
+description: '需要复核转录文本中的专有名词时使用火山引擎的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“录音里的“剪映”被写成“简印”，能批量替换吗？” Transcribe speech audio with Doubao bigmodel ASR: submit → wait → millisecond word-level timeline. This is the slicing base for 口播/short-form video editing — word timestamps drive cut points. Use for 口播、访谈、任何需要按语音切片的任务。'
 license: Apache-2.0
 ---
 > [中文示例 · 录音里的“剪映”被写成“简印”，能批量替换吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

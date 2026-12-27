@@ -1,0 +1,6 @@
+
+name: easyeda-format-skill
+description: "读取或生成 EasyEDA 专业版原理图、PCB、符号、封装的底层记录，处理 DOCHEAD、ticket、Schema 和文档类型差异。"
+license: Apache-2.0
+metadata:
+  source-kind: official-adapted

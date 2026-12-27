@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-edit
-description: Create a new JianYing draft or edit an existing draft through an isolated Rust jianying-job/v2 workflow with measured media facts and explicit evidence gates. 需要检查一次粗剪修改是否保留锁定段时使用。
+description: 需要检查一次粗剪修改是否保留锁定段时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“去掉片头两秒，后面的锁定字幕不能挪。” Create a new JianYing draft or edit an existing draft through an isolated Rust jianying-job/v2 workflow with measured media facts and explicit evidence gates. 需要检查一次粗剪修改是否保留锁定段时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 去掉片头两秒，后面的锁定字幕不能挪。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

@@ -1,0 +1,6 @@
+
+name: easyeda-freerouting
+description: "将 EasyEDA PCB 导出 DSN，调用已有 Freerouting 服务并导入 SES；适用于内置布线之外的备选路径。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

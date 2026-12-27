@@ -1,6 +1,6 @@
 ---
 name: minimax-music-gen
-description: Use when user wants to generate music, songs, or audio tracks. Triggers on any request involving music creation, song writing, lyrics generation, audio production, or covers. Also triggers when user provides lyrics and wants them turned into a song, or describes a mood/scene and wants background music. Supports multilingual triggers — match equivalent phrases in any language. Do NOT use for music playback of existing files, music theory questions, or music recommendation without generation. 需要整理原创配乐的使用需求时使用。
+description: 需要整理原创配乐的使用需求时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想为自己的短片准备原创配乐需求，先不要生成音频。” Use when user wants to generate music, songs, or audio tracks. Triggers on any request involving music creation, song writing, lyrics generation, audio production, or covers. Also triggers when user provides lyrics and wants them turned into a song, or describes a mood/scene and wants background music. Supports multilingual triggers — match equivalent phrases in any language. Do NOT use for music playback of existing files, music theory questions, or music recommendation without generation. 需要整理原创配乐的使用需求时使用。
 license: MIT
 metadata:
   version: '1.1'

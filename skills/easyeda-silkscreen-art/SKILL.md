@@ -1,6 +1,6 @@
 ---
 name: easyeda-silkscreen-art
-description: "制作 EasyEDA 文字、二维码、图片轮廓、涂鸦或彩色丝印，保持制造层与实际导电图形分离。"
+description: 需要在底部丝印放置产品二维码和版本号时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“把标志放到底层丝印，预览里方向怎么验？” 制作 EasyEDA 文字、二维码、图片轮廓、涂鸦或彩色丝印，保持制造层与实际导电图形分离。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

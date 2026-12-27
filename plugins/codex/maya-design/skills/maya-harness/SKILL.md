@@ -1,6 +1,6 @@
 ---
 name: maya-harness
-description: 'Maya calling spec: the read-only preflight and diagnostics boundary, MAYA_LOCATION resolution, reversible Playblast discipline, and the honest no-runtime posture. Read this before any Maya task. 需要核查 Maya 场景的预览交付条件时使用。'
+description: '需要核查 Maya 场景的预览交付条件时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“绑定检查通过了，动画预演还缺什么？” Maya calling spec: the read-only preflight and diagnostics boundary, MAYA_LOCATION resolution, reversible Playblast discipline, and the honest no-runtime posture. Read this before any Maya task. 需要核查 Maya 场景的预览交付条件时使用。'
 ---
 > [中文示例 · 绑定检查通过了，动画预演还缺什么？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

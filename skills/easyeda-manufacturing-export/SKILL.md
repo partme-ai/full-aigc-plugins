@@ -1,6 +1,6 @@
 ---
 name: easyeda-manufacturing-export
-description: "从已核对的 EasyEDA PCB 导出 Gerber、钻孔、BOM、贴片坐标或 STEP，并检查制造包完整性。"
+description: 需要导出当前板的 Gerber、钻孔、BOM 和贴片坐标到新目录时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“打包板厂资料时只看见铜层和丝印，够吗？” 从已核对的 EasyEDA PCB 导出 Gerber、钻孔、BOM、贴片坐标或 STEP，并检查制造包完整性。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

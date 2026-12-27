@@ -1,6 +1,6 @@
 ---
 name: blender-quality-validation
-description: Measure Blender geometry, character, prop, collision, motion, and camera acceptance criteria against explicit objects, frames, proxies, and tolerances. 需要检查交付前模型质量时使用。
+description: 需要检查交付前模型质量时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“打印模型看起来封闭，能直接交付吗？” Measure Blender geometry, character, prop, collision, motion, and camera acceptance criteria against explicit objects, frames, proxies, and tolerances. 需要检查交付前模型质量时使用。
 ---
 > [中文示例 · 打印模型看起来封闭，能直接交付吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

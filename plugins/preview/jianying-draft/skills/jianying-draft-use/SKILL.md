@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-use
-description: Route JianYing editing requests through the single Rust jianying CLI, asking only essential questions and stopping on missing capabilities or insufficient evidence. 需要判断用户要可编辑草稿还是成片时使用。
+description: 需要判断用户要可编辑草稿还是成片时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“想做口播粗剪，只给我能检查的草稿。” Route JianYing editing requests through the single Rust jianying CLI, asking only essential questions and stopping on missing capabilities or insufficient evidence. 需要判断用户要可编辑草稿还是成片时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 想做口播粗剪，只给我能检查的草稿。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

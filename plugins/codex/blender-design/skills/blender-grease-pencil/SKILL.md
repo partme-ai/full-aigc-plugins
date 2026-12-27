@@ -1,6 +1,6 @@
 ---
 name: blender-grease-pencil
-description: Create editable Blender Grease Pencil layers, materials, frame drawings, and mixed 2D/3D scenes with structured stroke data. 需要检查笔触动画中漏掉的帧时使用。
+description: 需要检查笔触动画中漏掉的帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“第 6 帧的线条到第 9 帧都没变，是漏画了吗？” Create editable Blender Grease Pencil layers, materials, frame drawings, and mixed 2D/3D scenes with structured stroke data. 需要检查笔触动画中漏掉的帧时使用。
 ---
 > [中文示例 · 第 6 帧的线条到第 9 帧都没变，是漏画了吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

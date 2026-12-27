@@ -1,6 +1,6 @@
 ---
 name: easyeda-extension-use
-description: "通过嘉立创 EDA 内置 MCP 调用 EasyEDA MCP 的 .eext 领域接口，发现能力、只读检查工程，并按授权设计、布线和导出。"
+description: 需要使用已安装的 EasyEDA MCP 扩展，只读检查当前工程和原理图器件时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“装了扩展却找不到导出按钮。” 通过嘉立创 EDA 内置 MCP 调用 EasyEDA MCP 的 .eext 领域接口，发现能力、只读检查工程，并按授权设计、布线和导出。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

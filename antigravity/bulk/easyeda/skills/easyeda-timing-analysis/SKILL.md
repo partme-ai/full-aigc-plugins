@@ -1,6 +1,6 @@
 ---
 name: easyeda-timing-analysis
-description: "分析 PCB 信号路径延迟、Setup/Hold 和时序余量，或在原理图中生成 WaveDrom 时序说明。"
+description: 需要分析主控到外设的时钟与数据 Setup/Hold 余量时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两段等长走线一定同一时刻到达吗？” 分析 PCB 信号路径延迟、Setup/Hold 和时序余量，或在原理图中生成 WaveDrom 时序说明。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

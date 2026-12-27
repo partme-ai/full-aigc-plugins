@@ -1,0 +1,4 @@
+
+name: volcengine-design-use
+description: "Router for Volcengine (火山引擎) creation workflows: Doubao ASR transcription with millisecond word timestamps, TTS narration, Seedream image generation, and Seedance video generation (first/last-frame and reference modes). Use when the user wants transcription, narration, image or video generation through Volcengine, or names 豆包/火山引擎/Seedance/Seedream."
+license: Apache-2.0

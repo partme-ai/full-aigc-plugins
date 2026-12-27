@@ -1,0 +1,4 @@
+
+name: volcengine-tts-narration
+description: "Generate narration audio with Doubao TTS v3: speaker selection, long-text chunking, deterministic download. Use when a video needs 解说配音/旁白 or any text-to-speech."
+license: Apache-2.0

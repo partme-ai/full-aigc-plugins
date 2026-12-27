@@ -1,6 +1,6 @@
 ---
 name: blender-to-dreamina
-description: Use an already enabled official Jimeng Blender uploader to render or select a local video and create a Jimeng Web handoff link. 需要准备一组即梦能辨认机位的参考图时使用。
+description: 需要准备一组即梦能辨认机位的参考图时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“只有一张主视图，要做即梦绕拍，背面怎么办？” Use an already enabled official Jimeng Blender uploader to render or select a local video and create a Jimeng Web handoff link. 需要准备一组即梦能辨认机位的参考图时使用。
 ---
 > [中文示例 · 只有一张主视图，要做即梦绕拍，背面怎么办？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

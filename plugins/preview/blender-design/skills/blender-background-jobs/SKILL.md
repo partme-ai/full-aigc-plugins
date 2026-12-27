@@ -1,6 +1,6 @@
 ---
 name: blender-background-jobs
-description: Run snapshot-isolated Blender exports, durable animation frame sequences, explicit frame recovery, verified video composition, still renders, and simulation baking without blocking the foreground scene. 需要确认后台渲染中断后可复用哪些帧时使用。
+description: 需要确认后台渲染中断后可复用哪些帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“要渲染 1 到 120 帧，只有 37 到 40 帧文件为零字节。” Run snapshot-isolated Blender exports, durable animation frame sequences, explicit frame recovery, verified video composition, still renders, and simulation baking without blocking the foreground scene. 需要确认后台渲染中断后可复用哪些帧时使用。
 ---
 > [中文示例 · 要渲染 1 到 120 帧，只有 37 到 40 帧文件为零字节。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

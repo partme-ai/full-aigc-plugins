@@ -1,6 +1,6 @@
 ---
 name: dreamina-cli-text2image
-description: 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要排查旧版命令不识别的图像参数时，核对实际帮助、参数值和模型可用性，排查“从其他工具照搬参数”。
+description: 需要排查旧版命令不识别的图像参数时使用即梦设计的此项技能。针对已有旧版命令行工作流，不自动切换到网页或画布。具体核对场景为“旧版文生图提示执行成功，但下载目录为空。” 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要排查旧版命令不识别的图像参数时，核对实际帮助、参数值和模型可用性，排查“从其他工具照搬参数”。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 旧版文生图提示执行成功，但下载目录为空。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

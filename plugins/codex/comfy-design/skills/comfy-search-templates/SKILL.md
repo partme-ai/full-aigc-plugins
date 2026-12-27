@@ -1,6 +1,6 @@
 ---
 name: comfy-search-templates
-description: 'Search for ComfyUI workflow templates available on Comfy Cloud: $ARGUMENTS 例如需要筛选适合产品静物的模板时，核对模板输入、依赖模型与节点列表，排查“模板包含本机不可用节点”。'
+description: '需要筛选适合产品静物的模板时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我要找一套只换背景的模板，输入只有一张照片。” Search for ComfyUI workflow templates available on Comfy Cloud: $ARGUMENTS 例如需要筛选适合产品静物的模板时，核对模板输入、依赖模型与节点列表，排查“模板包含本机不可用节点”。'
 license: Apache-2.0
 ---
 > [中文示例 · 我要找一套只换背景的模板，输入只有一张照片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

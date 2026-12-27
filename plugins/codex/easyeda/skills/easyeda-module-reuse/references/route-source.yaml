@@ -1,0 +1,6 @@
+
+name: easyeda-module-reuse
+description: "检索 EasyEDA 个人、团队或本地复用模块，并放置、检查模块之间的接口连接。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

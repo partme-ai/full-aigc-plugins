@@ -1,0 +1,4 @@
+
+name: comfy-remove-background
+description: 'Remove the background from an image using Comfy Cloud: $ARGUMENTS 例如需要检查半透明边缘是否被抠掉时，核对透明通道和明暗底色对照，排查“白色背景伪装成透明区域”。'
+license: Apache-2.0

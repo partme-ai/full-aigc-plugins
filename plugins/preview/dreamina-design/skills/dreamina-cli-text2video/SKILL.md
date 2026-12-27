@@ -1,6 +1,6 @@
 ---
 name: dreamina-cli-text2video
-description: 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要核对旧版文生视频任务的状态时，核对原请求和视频生成记录，排查“响应延迟时重复计费”。
+description: 需要核对旧版文生视频任务的状态时使用即梦设计的此项技能。针对已有旧版命令行工作流，不自动切换到网页或画布。具体核对场景为“历史文生视频任务还在排队，需要迁移吗？” 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要核对旧版文生视频任务的状态时，核对原请求和视频生成记录，排查“响应延迟时重复计费”。
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 历史文生视频任务还在排队，需要迁移吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

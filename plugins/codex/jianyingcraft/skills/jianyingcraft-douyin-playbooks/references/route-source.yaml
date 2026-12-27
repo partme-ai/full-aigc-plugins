@@ -1,0 +1,4 @@
+
+name: jianyingcraft-douyin-playbooks
+description: 抖音/剪映场景化剪辑配方库与批量复制机制。用搜索技能收集平台上的剪辑步骤，沉淀为可执行的 playbook（卡点/口播/美食/旅行/剧情/教程/测评/萌宠/毕业/健身），再用 batch 清单一次生成多条草稿。当用户要"做一批同类型短视频/批量复制爆款结构/整理剪辑案例库"时使用。
+license: Apache-2.0

@@ -1,6 +1,6 @@
 ---
 name: easyeda-bom-assembly
-description: "比较或导出 EasyEDA BOM，使用交互式 BOM 核对装配位号、封装和贴片坐标。"
+description: 需要比较两版 BOM，列出型号和装配数量变化时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“R1、R2 阻值相同，但 R2 标了不贴，采购数量怎么算？” 比较或导出 EasyEDA BOM，使用交互式 BOM 核对装配位号、封装和贴片坐标。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

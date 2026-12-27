@@ -1,0 +1,6 @@
+
+name: easyeda-special-pcb
+description: "生成 NFC/无线充电线圈、电热膜蛇形线路或 FPC 特殊结构，并核对电气目标和工艺限制。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

@@ -1,6 +1,6 @@
 ---
 name: video-factory-harness
-description: 'Video Factory calling spec: the Node CLI surface (probe/analyze/validate-plan/quote/run/review-sync/episode-*), the rough→human-review→final approval gate, hard rules from verification records, and delivery discipline. Read this before producing or cutting any video. 需要核查粗剪批准后哪些镜头需要重渲染时使用。'
+description: '需要核查粗剪批准后哪些镜头需要重渲染时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“粗剪已批准，只替换第三个镜头的图片。” Video Factory calling spec: the Node CLI surface (probe/analyze/validate-plan/quote/run/review-sync/episode-*), the rough→human-review→final approval gate, hard rules from verification records, and delivery discipline. Read this before producing or cutting any video. 需要核查粗剪批准后哪些镜头需要重渲染时使用。'
 ---
 > [中文示例 · 粗剪已批准，只替换第三个镜头的图片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

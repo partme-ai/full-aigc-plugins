@@ -79,3 +79,20 @@ Color guidance:
 
 Do not make cobalt blue the automatic default. Keep the batch visually unified through paper texture, halftone treatment, keylines, shadows, framing, and a controlled palette. Vary the color field only when the story beat benefits from contrast.
 
+## STEP 4: Gate 2 — Generate and Approve Still Frames
+
+Generate one final still frame per approved segment. The still must look like the completed last frame of the future animation.
+
+Still-frame requirements:
+
+- Use the user-specified aspect ratio; otherwise default to 16:9 landscape
+- Flat bold paper background with subtle fiber texture
+- Three to six large separable object groups, unless the approved storyboard requires slightly more
+- Clear central subject, strong visual hierarchy, generous clean negative space, and visible foreground / midground / background layering
+- Black-and-white halftone photographic cut-outs as the main structure, combined with rich but readable scene props that support the story beat
+- Selective colored cardstock accents only where they clarify hierarchy
+- Warm cream keylines, soft physical paper shadows, refined torn edges, and subtle layered paper seams
+- No readable text, fake letters, numerals, subtitles, UI, watermark, or logos unless explicitly requested
+
+Show the generated still frames to the user and stop for approval before video generation. If a still looks too busy, has mismatched color, too many paper layers, too-flat digital edges, or too much aged/brown paper texture, revise the still before video generation.
+

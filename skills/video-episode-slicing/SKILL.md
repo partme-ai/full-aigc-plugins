@@ -1,6 +1,6 @@
 ---
 name: video-episode-slicing
-description: "Talking-head slicing scenario: word-level ASR timeline → deterministic cut points (sentence punctuation + silence gaps) → rough-cut MP4 + aligned SRT + cutlist JSON for manual fine-tune in any editor. Use when the user wants to cut a long 口播/voiceover recording down, or mentions 切片/粗剪/口播精剪."
+description: '需要复核剧集切片是否在对白中间断开时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“访谈想拆成两集，候选切点落在一句话中间。” Talking-head slicing scenario: word-level ASR timeline → deterministic cut points (sentence punctuation + silence gaps) → rough-cut MP4 + aligned SRT + cutlist JSON for manual fine-tune in any editor. Use when the user wants to cut a long 口播/voiceover recording down, or mentions 切片/粗剪/口播精剪.'
 ---
 > [中文示例 · 访谈想拆成两集，候选切点落在一句话中间。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

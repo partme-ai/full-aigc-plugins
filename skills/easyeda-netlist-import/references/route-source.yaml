@@ -1,0 +1,6 @@
+
+name: easyeda-netlist-import
+description: "把已知 EasyEDA 网表重建为原理图，并处理器件查找、引脚映射和部分导入失败。"
+license: Apache-2.0
+metadata:
+  source-kind: extension-derived

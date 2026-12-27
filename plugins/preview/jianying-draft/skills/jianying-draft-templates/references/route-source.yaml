@@ -1,0 +1,4 @@
+
+name: jianying-draft-templates
+description: Inspect, save, list, apply, duplicate, customize, import tracks from, and verify JianYing draft and text-style templates through released Rust template commands. 需要检查模板槽位是否能容纳现有素材时使用。
+license: Apache-2.0

@@ -1,6 +1,6 @@
 ---
 name: comfy-help
-description: Show the user what they can do with the ComfyUI Cloud MCP tools 例如需要查清当前环境支持哪类工作流时，核对实际可见节点与工具清单，排查“把示例名称当成已安装工具”。
+description: 需要查清当前环境支持哪类工作流时使用ComfyUI的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“别人分享的工作流导入后有红色节点，先查模型还是插件？” Show the user what they can do with the ComfyUI Cloud MCP tools 例如需要查清当前环境支持哪类工作流时，核对实际可见节点与工具清单，排查“把示例名称当成已安装工具”。
 license: Apache-2.0
 ---
 > [中文示例 · 别人分享的工作流导入后有红色节点，先查模型还是插件？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。

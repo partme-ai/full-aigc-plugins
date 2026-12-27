@@ -1,6 +1,6 @@
 ---
 name: blender-tracking
-description: Load approved footage, create normalized Blender tracking markers, solve a foreground camera, set up the scene, and validate reprojection error. 需要查找相机解算误差突增的帧时使用。
+description: 需要查找相机解算误差突增的帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“解算从第 42 帧开始突然跳动，先看哪里？” Load approved footage, create normalized Blender tracking markers, solve a foreground camera, set up the scene, and validate reprojection error. 需要查找相机解算误差突增的帧时使用。
 ---
 > [中文示例 · 解算从第 42 帧开始突然跳动，先看哪里？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

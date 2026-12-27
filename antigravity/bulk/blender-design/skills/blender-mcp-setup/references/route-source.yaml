@@ -1,0 +1,3 @@
+
+name: blender-mcp-setup
+description: Set up or diagnose the plugin-owned Blender MCP connection when Blender is missing, the Add-on is disabled, Start MCP Server has not been clicked, or no guarded Harness session is discoverable. 需要检查 Blender MCP 为什么没有工具时使用。

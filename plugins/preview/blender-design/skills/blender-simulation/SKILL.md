@@ -1,6 +1,6 @@
 ---
 name: blender-simulation
-description: Configure and validate Blender rigid-body, collision, cloth, soft-body, smoke, point-cache, and fluid-cache workflows. 需要核对模拟缓存是否来自本轮输入时使用。
+description: 需要核对模拟缓存是否来自本轮输入时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“改了碰撞体，布料播放结果怎么还是旧的？” Configure and validate Blender rigid-body, collision, cloth, soft-body, smoke, point-cache, and fluid-cache workflows. 需要核对模拟缓存是否来自本轮输入时使用。
 ---
 > [中文示例 · 改了碰撞体，布料播放结果怎么还是旧的？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: easyeda-module-reuse
-description: "检索 EasyEDA 个人、团队或本地复用模块，并放置、检查模块之间的接口连接。"
+description: 需要复用已有 USB 供电模块，接到当前 MCU 板时使用嘉立创 EDA的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“把同一接口模块放进两个通道，网络会不会串？” 检索 EasyEDA 个人、团队或本地复用模块，并放置、检查模块之间的接口连接。
 license: Apache-2.0
 metadata:
   source-kind: extension-derived

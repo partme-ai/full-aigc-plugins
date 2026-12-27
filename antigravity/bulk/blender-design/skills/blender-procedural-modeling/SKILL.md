@@ -1,6 +1,6 @@
 ---
 name: blender-procedural-modeling
-description: Build or update reusable Blender Geometry Nodes systems and parameterized environments with version-probed node and socket semantics. 需要排查节点阵列间距异常时使用。
+description: 需要排查节点阵列间距异常时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“排十块砖，首尾中心相距 90 厘米，间距是多少？” Build or update reusable Blender Geometry Nodes systems and parameterized environments with version-probed node and socket semantics. 需要排查节点阵列间距异常时使用。
 ---
 > [中文示例 · 排十块砖，首尾中心相距 90 厘米，间距是多少？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

@@ -1,6 +1,6 @@
 ---
 name: image-factory-harness
-description: Route confirmed image generation by current-session host capability, prefer Codex imagegen before any external provider, allow Baoyu fallback only after explicit Codex image quota exhaustion, preserve governed Image Factory boundaries, and normalize delivery evidence. Use when selecting an image workflow, handling a generation failure, or preparing image outputs for downstream media work. 需要核对一批商品图中未完成的款式时使用。
+description: 需要核对一批商品图中未完成的款式时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“五款鞋各两种角度，只找到九张图，缺哪张？” Route confirmed image generation by current-session host capability, prefer Codex imagegen before any external provider, allow Baoyu fallback only after explicit Codex image quota exhaustion, preserve governed Image Factory boundaries, and normalize delivery evidence. Use when selecting an image workflow, handling a generation failure, or preparing image outputs for downstream media work. 需要核对一批商品图中未完成的款式时使用。
 ---
 > [中文示例 · 五款鞋各两种角度，只找到九张图，缺哪张？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 

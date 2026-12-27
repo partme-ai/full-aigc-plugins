@@ -1,6 +1,6 @@
 ---
 name: jianying-draft-narration
-description: Condense narration video through measured media analysis, governed ASR reuse, protected speech boundaries, isolated timeline edits, and playback-level acceptance. 需要检查旁白停顿是否留足转场时间时使用。
+description: 需要检查旁白停顿是否留足转场时间时使用剪映草稿的此项技能。针对剪映草稿，工作台时间线与草稿文件须分开核对。具体核对场景为“旁白结束到切镜只有 0.2 秒，原计划留半秒。” Condense narration video through measured media analysis, governed ASR reuse, protected speech boundaries, isolated timeline edits, and playback-level acceptance. 需要检查旁白停顿是否留足转场时间时使用。
 license: Apache-2.0
 ---
 > [中文示例 · 旁白结束到切镜只有 0.2 秒，原计划留半秒。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
