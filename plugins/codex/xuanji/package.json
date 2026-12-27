@@ -1,6 +1,6 @@
 {
   "name": "xuanji",
-  "version": "0.2.3-preview.20261227.4",
+  "version": "0.2.3-preview.20261227.6",
   "private": true,
   "type": "module",
   "main": "./dsh/lib/index.js",

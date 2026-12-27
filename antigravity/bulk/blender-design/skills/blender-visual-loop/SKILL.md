@@ -4,6 +4,8 @@ description: 需要核对修改后产品是否仍被底座遮挡时使用Blender
 ---
 > [中文示例 · 底座仍挡着产品底部，换灯能解决吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # Blender visual loop
 
 Use this workflow when the user supplies a target image or asks for repeated visual refinement.

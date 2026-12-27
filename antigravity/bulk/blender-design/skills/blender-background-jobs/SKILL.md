@@ -1,16 +1,26 @@
 ---
 name: blender-background-jobs
-description: 需要确认后台渲染中断后可复用哪些帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“要渲染 1 到 120 帧，只有 37 到 40 帧文件为零字节。” Run snapshot-isolated Blender exports, durable animation frame sequences, explicit frame recovery, verified video composition, still renders, and simulation baking without blocking the foreground scene. 需要确认后台渲染中断后可复用哪些帧时使用。
+description: 需要确认后台渲染中断后可复用哪些帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“要渲染 1 到 120 帧，只有 37 到 40 帧文件为零字节。” 需要在已批准的输出根目录下排队、查询、取消或恢复 `job.*` 任务时使用。
 ---
 > [中文示例 · 要渲染 1 到 120 帧，只有 37 到 40 帧文件为零字节。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender background jobs
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use for `job.*` when an approved output root exists. A submission saves a versioned source snapshot first; the child Blender process may write only inside its job directory. The foreground may continue editing, but the job remains bound to the submitted snapshot.
+# Blender 后台任务
 
-Route by `kind`: EXPORT and RENDER_STILL also use `blender-render-compositing`; BAKE_POINT_CACHES also uses `blender-simulation`. Use RENDER_ANIMATION_FRAMES for a persistent PNG or multilayer EXR sequence. Use COMPOSE_VIDEO only after its source FrameSequenceReceipt has complete frame hashes; it produces a separate H.264 receipt without rerendering Blender.
+需要在已批准的输出根目录下排队、查询、取消或恢复 `job.*` 任务时使用。提交前先保存带版本的源快照。子进程只能写入本次任务目录。前台可以继续编辑，但这些修改不会进入已提交的快照。
 
-Query status until a terminal receipt and keep the job ID, snapshot hash, manifest hash, and artifact receipt together. Cancellation terminates only the child task. `job.recover` may mark a lost task `interrupted` but never restarts it. Resume only after an explicit `job.resume`; verified frames remain untouched while missing or hash-invalid frames are replaced. A background receipt does not approve external upload, publishing, payment, or Video Factory orchestration.
+## 按 kind 分流
+
+- `EXPORT` 和 `RENDER_STILL` 同时参照 `blender-render-compositing`。需要烘焙点缓存的 `BAKE_POINT_CACHES` 结合 `blender-simulation` 处理。
+- 要保留 PNG 或多层 EXR 帧序列，选择 `RENDER_ANIMATION_FRAMES`。
+- 已有源帧回执 `FrameSequenceReceipt` 且每帧哈希齐全时，才能使用 `COMPOSE_VIDEO`。它直接用现有帧合成，另交 H.264 回执，无需让 Blender 重渲染。
+
+## 核实结果并恢复
+
+持续查询至终态回执，关联保存任务 ID、快照哈希、清单哈希和产物回执。取消只终止子任务。`job.recover` 可以把丢失的任务标为 `interrupted`，不会重启。明确调用 `job.resume` 后才恢复，只替换缺失或哈希错误的帧，保留已验证帧。后台回执不授予上传、发布、支付或联动视频工厂的权限。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

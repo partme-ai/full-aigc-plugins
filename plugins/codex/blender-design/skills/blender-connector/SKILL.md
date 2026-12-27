@@ -1,24 +1,20 @@
 ---
 name: blender-connector
-description: 需要确认当前连接的是哪一个 Blender 窗口时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“宿主列出工具了，为什么读不到正在编辑的场景？” Connect Codex to an already-open Blender window through the pinned PartMe Blender MCP Add-on. 例如需要确认当前连接的是哪一个 Blender 窗口时，核对会话信息与活动场景名称，排查“旧连接仍指向另一个工程”。
+description: 需要确认当前连接的是哪一个 Blender 窗口时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“宿主列出工具了，为什么读不到正在编辑的场景？” 需要继续编辑 Blender 已打开的场景时选择连接器模式。
 ---
 > [中文示例 · 宿主列出工具了，为什么读不到正在编辑的场景？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Connector Blender Session
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use when the user wants to continue the scene already open in Blender. Ask them to install the
-generated Add-on zip once, enable **PartMe Blender MCP** in Preferences, open
-`3D View → Sidebar → PartMe MCP`, and click **Start MCP Server**. Use `blender-mcp-setup` when
-Blender or the connection is missing.
+# 连接现有 Blender 会话
 
-The Codex/ZCode/Kimi plugin already bundles the SHA-pinned PartMe runtime and the unmodified upstream Add-on.
-Never ask an ordinary user to pip-install a platform archive. When the Add-on ZIP is needed, run
-the bundled `scripts/package_connector.py` helper and present its output file; do not recreate or
-fork the upstream implementation.
+需要继续编辑 Blender 已打开的场景时选择连接器模式。首次连接请用户安装生成的扩展 ZIP，在偏好设置中启用 **PartMe Blender MCP**，进入 `3D View → Sidebar → PartMe MCP`，点击 **Start MCP Server**。缺 Blender 或连接不可用时交给 `blender-mcp-setup`。
 
-Read the private descriptor only after explicit start. **Revoke Access** invalidates the session.
-If Blender switches to an unapproved file, stop mutations and require fresh authorization.
-Connector and managed modes use the same commands and receipts.
+Codex、ZCode、Kimi 插件已包含按 SHA 锁定的 PartMe 运行时与未修改的上游扩展。需要 ZIP 时运行随包的 `scripts/package_connector.py` 并交付其输出文件，不重写或派生上游实现，也不用让普通用户通过 pip 安装平台归档。
+
+仅在用户明确启动后读取私有描述文件。点击 **Revoke Access** 会让会话失效。Blender 切到未获准的文件时停止修改，重新确认授权。连接器与托管模式使用相同命令和回执。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 快速开始与能力边界说明
 

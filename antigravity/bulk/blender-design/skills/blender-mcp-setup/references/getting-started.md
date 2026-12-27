@@ -27,7 +27,9 @@ The MCP server defaults to official-SDK stdio. Streamable HTTP is the preferred 
 SSE remains a compatibility option. Credentials are read only from the environment:
 
 ```bash
-PARTME_BLENDER_REMOTE_TOKEN='<token>' python3 scripts/mcp_bootstrap.py \
+: "${PARTME_BLENDER_REMOTE_TOKEN:?Inject the token from a local secret store in a fresh shell}"
+export PARTME_BLENDER_REMOTE_TOKEN
+python3 scripts/mcp_bootstrap.py \
   serve-remote streamable-http --host 127.0.0.1 --port 8901
 ```
 

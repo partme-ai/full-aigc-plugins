@@ -5,6 +5,8 @@ license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 网页上一次出了四张图，我只想下载第三张。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # dreamina-opencli-text2image — 即梦文生图（opencli / 普通会员）
 
 面向**未开通 dreamina CLI / 高级会员**、仅能用**即梦网页普通会员**能力的用户。本技能**只允许**调用 `opencli jimeng` 子命令，**禁止**调用 `dreamina` 或 `dreamina-cli-*` 执行类技能。

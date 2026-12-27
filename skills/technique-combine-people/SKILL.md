@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 两个人来自不同照片，合成后像悬在地面上。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作流中的令牌、私人链接与原图元数据。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 Combine a user's photo with another person (real or fictional) into a single composite image: $ARGUMENTS
 
 Follow these steps exactly:

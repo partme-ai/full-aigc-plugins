@@ -1,134 +1,134 @@
 {
   "easyeda-api": {
     "source": "639f04ee0c16a36cf1c3aa992213d01fd5a56de102066fff9e6f238d47268a09",
-    "packaged": "f50c94ae70d499fb6bf1a57c69373162626def48f81bb548cebe7df40ea0794f"
+    "packaged": "79808cc7602b9145d394fad63bb599aea913ac733739905105d38b515b61359e"
   },
   "easyeda-bom-assembly": {
     "source": "dedfe07b6aafc1596cc6791441f4257e04f34e03ecb6fb73a8712fd7307c5ba4",
-    "packaged": "08a7e6ab7531301986a376fbad91c69100129ef7523a63369f9205d0a5518832"
+    "packaged": "4511cfe04d46dd97d3fcfb6932fb6d9ea6e1db377b984136a69989f5508323b1"
   },
   "easyeda-cad-integration": {
     "source": "c9752da6d813d2bc0a1afd331a7b31b2b96b23627e66bcdf27b46848b0c53e41",
-    "packaged": "233db393e477c9ee394f926279d286fa9e79186f7cebde256cbeec91d935c8aa"
+    "packaged": "a9d3cf4c74b4c3f443d0bc870c150ec0def66c83f785721c655424b058a64bed"
   },
   "easyeda-component-library": {
     "source": "06988248d1a99b377caf593b4310424f218e03bcdb84361434ca9ced078d696f",
-    "packaged": "5464a6c5b7f1ad1cca152dbc0878b80d1c51968d006ed67cc02cb6992621ddd8"
+    "packaged": "0da89b87900f283b7143da8b4c5de14b4d7face5547feca1e1594f9d4f6533e8"
   },
   "easyeda-datasheet-analysis": {
     "source": "0c509c5f1983316be5562305ebcc3b549ef03de5bc4c9dc8df65cc32ad22122e",
-    "packaged": "afa95b4f6d172dffef14fa74e8300cab706a260c9f600bb522ce97084aee8f0a"
+    "packaged": "3a3544c9db9eb7eae4b242a6f1cf6187efda29af35eb93ea0e3331eae337d1ac"
   },
   "easyeda-design-rules": {
     "source": "5d2107b157a850d3f860fad3e2533a5fe1d762406b4cc062bb33cf41ce4e7cf5",
-    "packaged": "1d3cd8cf3a93e1d3237337bc3380be50a7cabda250dab8fb87db6738029d8d20"
+    "packaged": "0c6e080b9726d7105dba1d0df77ad471c4991e75ca8bd7c33bdb7fd99c896c69"
   },
   "easyeda-documentation": {
     "source": "8283583c1e89f992e89efc3342124901c4ca16419f7156d74da1bc2e926f32c9",
-    "packaged": "082abafec8bdeb5a5c728c7e91754a712c9faed711900a3dc97f1fee69c30ac7"
+    "packaged": "f574c376e28e882a4bc2621e2438b278a955a0af7ca18e5dae40181347cf4ab5"
   },
   "easyeda-drc-dfm": {
     "source": "58a1d8a8b960d17744cfe83048fcf1828f168dcc8853b7657b1041b3bdb9d7ce",
-    "packaged": "05d1f5463d94fed7eb003b3032c63ab8b641f0cd86026590baaafada6bd8e460"
+    "packaged": "4334359ab74cacf7c5e3cb829eed348f79b4ce6165a16de2cae4c8b2a485758a"
   },
   "easyeda-end-to-end": {
     "source": "75eeba7274c418f9097e7194f58cf5c951ec972d507a839c817dd42049b0d901",
-    "packaged": "ad26ef6de067b55a779bbe8179ef9e5688a7fe533f35c3252b418cb3a9032a47"
+    "packaged": "91936dc6dc12d8b80f39296d4641adaaede357dcb58c54ea9e4b458e6f264b0b"
   },
   "easyeda-eprj3": {
     "source": "c6a1600841d1acfdd633e194a0f8341126fb9069d13853d35e97b96a2377201f",
-    "packaged": "18d507c6a98a0faa6f0239ce34f83a8e6e2a8a27041cb674cca40ec47bd2d2c4"
+    "packaged": "6fc15d459245d8bd4051553b8225b3883b9ace1b2581f7e3d3da9a473fb09dbe"
   },
   "easyeda-extension-development": {
     "source": "02d06b6234460c1c4b78efd237084cfcfaa2560a5d271a5229d77d81566dcfdb",
-    "packaged": "cbaaf9a382e4e5d899ecbe476cfab74f7abd32f77d8e205604a987ebf969e255"
+    "packaged": "e052835255525c8b41f607efbfe048130fec33ec85e0a5ac0e6392e26e44efe7"
   },
   "easyeda-extension-use": {
     "source": "a15ecada049ef1828e3fb2f9fc031184c15e08e46d6e82685e4173a09db6c20a",
-    "packaged": "5bce6d1c45ca0bd7c8591ae2de481ae3f43f62b2da3092eff0a06a8d85a8d9bd"
+    "packaged": "7a0ce82ad5ee7faa849dd15f984d523488202e2ed458ed0be9f107331b9cc2b0"
   },
   "easyeda-format-skill": {
     "source": "77b02abbf7d83d81947cfed8605f7e328b00a929ea30e4084b78aa6bc2a25ece",
-    "packaged": "b2020fdc842b8100dca6990ee8699e49e76bc51145ed40e736af4c3727bb6828"
+    "packaged": "793fe1fa1cfc0d8d046226b158542586d3b310415042bbbd618e774beab0de5e"
   },
   "easyeda-freerouting": {
     "source": "5bc5e1d3bc124b97e96bca5c25fbc58cb462f6369d05259021173f6ebdc8882a",
-    "packaged": "2c0432c902216aa93d77eb32301397bc63154ab214cc162a20b0704f7fbdb392"
+    "packaged": "1246cb33b8cb4050f3a13d4981283688f94ce99f7c2b811f7c63f71fa5cc8a1b"
   },
   "easyeda-kirouting": {
     "source": "3dde30188eac541bb9294dc2ab7fb822b7bd72668724fc2976f356744dd399d0",
-    "packaged": "0c877d7ab7812db199ff9a9f971eb39f29a4258f9095026fae84ced5a73b6ca1"
+    "packaged": "9e42058291e4281343816387ffc1417b9f1c114fc9f749490502651672843450"
   },
   "easyeda-knowledge-base": {
     "source": "421c92b74282cfa4d3edc54c6659bd68bf1c01d5c5f6d88a9681184fb69c62b1",
-    "packaged": "105444edbd4aecbc6f7d95953e65425594df7501708b36d8a28cbff88ff0a538"
+    "packaged": "57fe18c6b549651bb50361e30268d16278ce64604fcbee51f42de1c6fa880ca4"
   },
   "easyeda-manufacturing-export": {
     "source": "66f6a92db46632740a4c154d550d0bc3ed2a81dc3873d02233c6f673b75f9ee6",
-    "packaged": "b7a449d3b2689fe72c0a5c081892ba6b734d1a765807458b0177635bd1101389"
+    "packaged": "9ed0a2f4ab8af87762651a0a29229bf7c1a3c9253c33e4c9fb7ec0ac0a30b169"
   },
   "easyeda-mcp-setup": {
     "source": "9678a45ece4d20fcf1910dce74d55847724787ed885e0eb1fff2202c6e6b229c",
-    "packaged": "ec36316b717d9f6114150f2149fbd3a64cc5ebd85a2ca43932236bfc19b29dcc"
+    "packaged": "7f9dad0e653689a2d7947ad316ae55294d01fe1c7a9f1b442bd5ca6d7f7c9150"
   },
   "easyeda-module-reuse": {
     "source": "e43b2ff079e27a4d31ec8dae4f1b57a5dc183be7d6498e308dc067ad9278d672",
-    "packaged": "7c45f56fc371f7ba95a87aac508b0fce94b3d321b9f937f4ce3925dc8d2e0739"
+    "packaged": "ddd39295d0043411a9860f36d860932341fd3968dfd851b370ae2d65651741bb"
   },
   "easyeda-netlist-import": {
     "source": "cde8fe596840aff50b5020696f96eabae0c6bc64abf788010faa57a9381990b4",
-    "packaged": "1449d3e9bdec0ff092c47b3e587578123f28d3a3ee4c91e111576ae1b85617e8"
+    "packaged": "7dc95d115f447cb9e15a55be95556aa728fb5a7cc0aced15f9b3f411766db383"
   },
   "easyeda-netlist-review": {
     "source": "5d5aef5949ed24aaede2d55859f39b36782c073fb6bb170eab3d66be6d959e09",
-    "packaged": "d3be004ba7d99ebd594c3ffce49ab08265688ecf5bfbb6c676db9d2b8c3d6096"
+    "packaged": "5ab38fcace63a79e533a6fdcc72218fcc2cb257024b380db7db0e10ddacabc12"
   },
   "easyeda-pcb-layout": {
     "source": "3b0fd25fdf9b06202abd1e276b6e58ad81343e591f02bc00050b631ee469376a",
-    "packaged": "9f12c22ca9a7c376e5d81a0f2d0f779f13ed104953f1f4c416611c82a9a524b8"
+    "packaged": "83d9f300c8de8426a732243231bdb8ebc65c1c6c939d72ec92ea3feb36fe84c4"
   },
   "easyeda-pcb-routing": {
     "source": "2e3e780649057e0d18f3aa6da056a66de27869ba72254ab9d6b60cb53a940cd2",
-    "packaged": "ffaab1fe946110890be6d7f62cf6b1b5b5a7563a81a6377f9b0ec39d38955680"
+    "packaged": "e3460fc1b00a576283d739a2ddee9aec631fbdeae93d20749534c0d3fe9089eb"
   },
   "easyeda-power-integrity": {
     "source": "cb1ca4b6edc931d58ac4217197cce328c7e14b9619e0be1a199c269d0dc5e38a",
-    "packaged": "f0f4c8bb27969498a4209b75bfbea93b21d494f8d5da8bb95a812ba60dc39d0e"
+    "packaged": "9dce9c738096aa05199b05ea3c578b3ec8a55b22aa64ff69ec2a3292565a77cc"
   },
   "easyeda-project-backup": {
     "source": "fac64ef7e4d779f7a01608de078982485b002b405cdfb682f61a42edf11f76e8",
-    "packaged": "afd3f7ab9cbfe4d337641e746fbf4dc67e03badbcc74f2160fd0916e71e294cb"
+    "packaged": "4d983cfd65e3d63d4c2977852522da0bfe8bf2bcbaf10ac50b5cc31cd0733b88"
   },
   "easyeda-project-migration": {
     "source": "8cfbef72918e0aadaff518e17941f8f61821f9944c5a46340378fa6026cc3a57",
-    "packaged": "70f5879cd51b7138a2299419b0078af0c64941d1d94f12d99e214b7466b31938"
+    "packaged": "7a92907a4273f68d483c16edae1bbf44a4af3431fa209674ff3213c0b7b86f09"
   },
   "easyeda-schematic-design": {
     "source": "348350b99383b803f25fa29158d15f63bb102d6ff0ec04bc93baddaea53cba37",
-    "packaged": "61593b9a74df51413bd90a059bb1f61811c9e2ea9c90a53eb0ae5667f5ab8533"
+    "packaged": "a3105a44607afb9deefe67a36af0cc06540f6bd04667e8f688df9a636b3a4622"
   },
   "easyeda-schematic-net-fanout": {
     "source": "ca3e0fdaa52993d43c4c7a7ef897642bba93aa7b55d15bbae83eafd5358c8adb",
-    "packaged": "3f0b5b0060f25afe385056a4f5939fb31db42ff59ebf28a03de11c1cbf48013a"
+    "packaged": "cfbea2f98b15e9c18547daf68d32123def85de64bdaf87152588a184bd924964"
   },
   "easyeda-silkscreen-art": {
     "source": "009a9ea1382b7fa00167ba7e4ca3a458bb411e5f6e2c8bff13aa55c42b9fa845",
-    "packaged": "c2deb793a2115bb891d925cf235c2320a4699e8485e1da75fe55408d4108fe09"
+    "packaged": "812353ddeb0385062ae8e727409e2cc7fb6ac40d89dd584d1ce56b7e6568ef6d"
   },
   "easyeda-simulation": {
     "source": "4773f198fba26f6f8dc1d7a7f754998fe0b1764b878c9ef4310710bf22d0efa9",
-    "packaged": "06d6c34475aa7d71dcc46e0203b2467f7f412ae77ab69b5d98f553c4860aa803"
+    "packaged": "6ce029fb43003483c771969608296e30ff75f7a50d16dc6f8e970785fa3b5952"
   },
   "easyeda-special-pcb": {
     "source": "0065a0a0104b8b4227214aed74954eb811db51a784ad0e2793fe1fcb38628fdd",
-    "packaged": "a364536f419531400a9f2a89f7a0cc1f5de0aa93ad852619b222f87fac3eb1ff"
+    "packaged": "13baccaa62a7d8451c42400d4b7128eacf8c8fe1d6fdfaed4618146ec533a299"
   },
   "easyeda-timing-analysis": {
     "source": "a350b96505a3136b72b244d36c5bc5cae9dce3879bc4f8bb3c7857b16a3f6ed4",
-    "packaged": "8d2a4bad35996d99231459a4796566c215eb992ab839b4006e8495c7fab03f6a"
+    "packaged": "847859db9ec21a679fedcf5ca18cae0e72e05a35f512df86e0fa3d40da97f3f2"
   },
   "easyeda-use": {
     "source": "03c53bd25793639418fac91565b89808784a4fcfa8f3f501dd09d0f120dd38b7",
-    "packaged": "e2ae9d704d300f7a0a2097720b6df3e68662fb09372c02051c12ed5c0954ccf3"
+    "packaged": "bc8c3317fbe3924c757d7f88ceaa939206fb95a59fea9b1dbc1499d520e09452"
   }
 }

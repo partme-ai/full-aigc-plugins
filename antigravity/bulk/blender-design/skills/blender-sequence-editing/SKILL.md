@@ -1,18 +1,22 @@
 ---
 name: blender-sequence-editing
-description: 需要检查序列编辑器中空白区间时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“片段 A 占第 1 到 48 帧，B 从第 51 帧开始，中间黑几帧？” Assemble editable Blender VSE timelines from images, image sequences, scenes, movies, text, and sound, including timing, speed, transitions, audio fades, compositor modifiers, and verified local output. 需要检查序列编辑器中空白区间时使用。
+description: 需要检查序列编辑器中空白区间时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“片段 A 占第 1 到 48 帧，B 从第 51 帧开始，中间黑几帧？” 对已有时间线进行剪辑时使用。
 ---
 > [中文示例 · 片段 A 占第 1 到 48 帧，B 从第 51 帧开始，中间黑几帧？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender sequence editing
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use approved local media and explicit frame, channel, resolution and FPS requirements. Choose IMAGE_SEQUENCE for numbered rendered frames, SCENE for an editable Blender scene, and TEXT for local titles or captions. Place strips on deliberate channels, trim with final frame bounds, and overlap clips only for an intended transition.
+# Blender 序列剪辑
 
-Use CROSS, GAMMA_CROSS or WIPE only on overlapping visual strips. SOUND_CROSSFADE is implemented as opposing volume keyframes because Blender 5.2 does not expose it as an Effect Strip. Set speed through a SPEED strip and use a compositor modifier only with an existing CompositorNodeTree group.
+对已有时间线进行剪辑时使用。先核对授权的本地媒体、帧范围、通道、分辨率和 FPS。连续编号帧用 `IMAGE_SEQUENCE`，可编辑场景用 `SCENE`，本地标题或字幕用 `TEXT`。指定片段通道，按最终帧边界裁剪，仅在确有转场时安排重叠。
 
-Before export, inspect strip names, types, channels and frame ranges. For long or restartable output, render a durable frame sequence and submit COMPOSE_VIDEO. Probe the resulting MP4 for dimensions, frame rate, duration and required audio stream, then reopen the `.blend` to verify editability.
+- `CROSS`、`GAMMA_CROSS`、`WIPE` 仅用于相互重叠的画面片段。Blender 5.2 没有独立的 `SOUND_CROSSFADE` 特效片段，用方向相反的音量关键帧实现交叉淡化。
+- 变速使用 `SPEED` 片段。合成修改器只搭配已有 `CompositorNodeTree` 组。
+- 导出前查片段名、类型、通道与帧范围。长片或需续做时先落盘持久帧序列，再提交 `COMPOSE_VIDEO`。探测 MP4 尺寸、帧率、时长和必要音轨，重开 `.blend` 确认可编辑。
 
-This Skill edits a supplied timeline; it does not create story structure, authorize external publishing or replace a dedicated audio-mixing workflow.
+本流程不负责原创叙事，不授权对外发布，也不替代专门的混音流程。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

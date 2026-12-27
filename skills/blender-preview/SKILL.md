@@ -1,16 +1,18 @@
 ---
 name: blender-preview
-description: 需要复核预览是否来自当前相机时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“看起来还是昨天那张预览，怎么确认新机位生效？” Capture fresh camera, front, side, and top Blender previews for milestone review or visual diagnosis. 需要复核预览是否来自当前相机时使用。
+description: 需要复核预览是否来自当前相机时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“看起来还是昨天那张预览，怎么确认新机位生效？” 需要对当前版本与快照留图复核时调用 `preview.capture`。
 ---
 > [中文示例 · 看起来还是昨天那张预览，怎么确认新机位生效？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender Milestone Preview
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Call `preview.capture` for the current revision and snapshot. Require camera/front/side/top PNGs;
-animation also needs first/middle/last frames. Verify file existence and SHA-256 before display.
+# Blender 阶段预览
 
-Never reuse images from an older revision. Describe visible strengths and defects, and bind user
-approval to the exact `sceneRevision + snapshotId`.
+需要对当前版本与快照留图复核时调用 `preview.capture`。取得相机、正面、侧面、顶面四个视角的 PNG。动画另取首帧、中间帧和末帧。展示前验证文件存在并核对 SHA-256。
+
+不复用旧版本图片。描述画面中能看见的优点与缺陷，将用户确认绑定到准确的 `sceneRevision + snapshotId`。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

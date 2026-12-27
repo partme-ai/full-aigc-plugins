@@ -4,6 +4,8 @@ description: 需要核查画布上一组节点为什么没出结果时使用即�
 ---
 > [中文示例 · 两张图做好了，转视频的任务断线，画布该怎么续？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露画布分享链接、登录信息与人物身份。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # 即梦画布宿主编排规范
 
 执行通道是 `dreamina-canvas` CLI。使用已安装插件根目录的绝对路径定位

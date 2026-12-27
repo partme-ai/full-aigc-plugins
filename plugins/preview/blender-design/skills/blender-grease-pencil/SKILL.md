@@ -1,14 +1,18 @@
 ---
 name: blender-grease-pencil
-description: 需要检查笔触动画中漏掉的帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“第 6 帧的线条到第 9 帧都没变，是漏画了吗？” Create editable Blender Grease Pencil layers, materials, frame drawings, and mixed 2D/3D scenes with structured stroke data. 需要检查笔触动画中漏掉的帧时使用。
+description: 需要检查笔触动画中漏掉的帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“第 6 帧的线条到第 9 帧都没变，是漏画了吗？” 需要绘制、分层或复核 Blender Grease Pencil 笔画时使用。
 ---
 > [中文示例 · 第 6 帧的线条到第 9 帧都没变，是漏画了吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Grease Pencil
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Create named layers and Grease Pencil materials before strokes. Add points in object-local 3D coordinates with explicit radius, opacity, frame and cyclic state. Keep line art, guides and fills on separate layers when they have different editing or animation needs.
+# 蜡笔图层与笔画
 
-Inspect frame/stroke/point counts and material indices, then review the drawing from the delivery camera and at edit-friendly views. Save and reopen to prove the strokes remain editable. The current interface creates stroke frames and materials; advanced modifiers and hand-drawn brush dynamics require a later explicit capability or manual takeover.
+需要绘制、分层或复核 Blender Grease Pencil 笔画时使用。先创建命名图层和蜡笔材质，再用对象局部三维坐标添加点，显式设置半径、不透明度、帧号和闭合状态。编辑或动画需求不同的线稿、辅助线及填充分层保存。
+
+核对帧数、笔画数、点数和材质索引。从交付相机和便于编辑的视角分别查看。保存后重开，确认笔画仍可编辑。当前接口能创建笔画帧与材质。高级修改器和手绘笔刷动态需要明确支持的新能力或人工接管。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

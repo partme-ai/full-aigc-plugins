@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 录音里的“剪映”被写成“简印”，能批量替换吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露访问令牌、录音中的个人信息及临时资源地址。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # Doubao ASR — Transcription with Word Timestamps
 
 Client: `scripts/volcengine_asr.py` (bigmodel 2.0, `volc.bigasr.auc.duration`).

@@ -1,24 +1,26 @@
 ---
 name: blender-character-rigging
-description: 需要检查手臂弯曲后衣袖穿模时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“举手时袖口穿进手腕，静止时正常。” Build and inspect editable Blender armatures, skin weights, IK controls, pole targets, joint limits, and prop constraints for character work. 需要检查手臂弯曲后衣袖穿模时使用。
+description: 需要检查手臂弯曲后衣袖穿模时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“举手时袖口穿进手腕，静止时正常。” 需要建立骨架、蒙皮权重、控制器或核实 Rigify 能力时使用。
 ---
 > [中文示例 · 举手时袖口穿进手腕，静止时正常。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Character rigging
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Establish scene scale and character height before creating bones. Build a named hierarchy with positive bone lengths and deform flags, then bind one intended body mesh and assign explicit, topology-bound weights. Inspect bound meshes and bone lengths after binding.
+# 角色骨架与绑定
 
-Use IK targets and pole controls for limbs that need planted or directed endpoints; keep FK available through the underlying pose bones. Add joint limits only where their axes and ranges are understood. Test that moving a hand or foot controller changes the intended chain without moving unrelated controls.
+需要建立骨架、蒙皮权重、控制器或核实 Rigify 能力时使用。先确定场景比例和角色身高，再建命名层级，每根骨骼长度必须为正，明确是否参与变形。只绑定指定的身体网格，按当前拓扑显式分配顶点组权重，绑定后复查网格与骨长。
 
-For props, keep one object and use an explicit constraint whose influence can be animated. Check world-space continuity at every ownership switch. Rebuild or rescale from recipe parameters when height changes; do not fake a rig by keyframing disconnected body-part objects. Current automatic weight painting and production deformation cleanup are not claimed—use explicit groups and inspect the result.
+对需要固定或定向的手脚设置 IK 目标和极向控制器，保留底层姿态骨骼的 FK 操作。确认轴向和取值范围后才加关节限制。移动单个手脚控制器，检查目标骨链随动、其他控制器不受牵连。
 
-`rig.rigify_status` distinguishes a bundled module from an enabled add-on. After explicit approval,
-use gated `rig.rigify_install`: prefer the bundled Blender 5.2 module, optionally persist user
-preferences, and do not use the network. Set `allowDownload: true` only when Rigify is genuinely
-absent and the user authorized an official Extensions download; the command accepts no custom URL or
-package ID. Call `rig.rigify_generate` only when status reports its operator available and the selected
-armature is a compatible metarig. Rigify creates controls and bones; it does not replace mesh skinning
-or weight validation.
+道具始终用同一对象，以可动画的约束影响切换归属。每次交接都检查世界空间连续性。身高改变时按创建参数重建或缩放，不把分别打帧的零散身体部件当骨架。当前需显式指定权重并检查变形，不承诺自动刷权重或生产级修形。
+
+## Rigify 的启用与生成
+
+1. 用 `rig.rigify_status` 分辨模块已随包提供还是扩展已启用。
+2. 明确授权后才调用 `rig.rigify_install`。优先使用 Blender 5.2 内置模块，默认离线，按需另存用户偏好。仅在本地确实缺少 Rigify 且用户同意从官方 Extensions 下载时设置 `allowDownload: true`。不接受自定义 URL 或包 ID。
+3. 状态显示操作符可用，且当前选中的骨架是兼容的 metarig 时才调用 `rig.rigify_generate`。它生成控制器和骨骼，后续仍需蒙皮并核验权重。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

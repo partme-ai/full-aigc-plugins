@@ -1,34 +1,34 @@
 {
   "baoyu-format-markdown": {
     "source": "fb304cf7b331c917e6fb4bbfae69f7da0498badcf916187a6c5bfeadf88791b2",
-    "packaged": "52e75c46ce19485052f21a9c64fb32b5c236a562b1e37539db8159a157d89daa"
+    "packaged": "f80ec4e4eb7162e1c8f4e39e15b9819b23a0d199eca24ef7f5d24f2f6841a5f7"
   },
   "baoyu-markdown-to-html": {
     "source": "ddb5db3013ac21b5c573a180642282ccbf02d7fb3e254e532089ec33d87e0e4f",
-    "packaged": "f673879f5d5ff3905f5df85d74a2350f48a3fd2e151f075162dd3a82d182be25"
+    "packaged": "7f24dd18aba96f3346a9b9be2c35486bd620a85afe746fb4049a5dc560710135"
   },
   "content-harness": {
     "source": "09488ec9f140de8d73b701f2e80370b570e45cbfc4f11ede10bf477b7b10962d",
-    "packaged": "4af081b9bfc3adf42af7a34473e6725d5b0552a92adea0f4b65be8044c8d8cdf"
+    "packaged": "c475b141453125f88c547f84692abbf3f6c1924c62143cc13e09db531f82cac7"
   },
   "content-strategy": {
     "source": "0611532b2a0dce8d0d5b783c99bba10d13a6d5fd7eecd829974012f74ea33258",
-    "packaged": "a0918419c36078e22ff7c0aae4309f59af38f861876c1f85ac8d5b657a0827c3"
+    "packaged": "74b9b10c0f7c48339b329172c5cf3e12c4d9f60333fd6e1c430836e593384915"
   },
   "copy-editing": {
     "source": "9b5a20be3dc5513c8f0b4f4c4960857e4d28ed83698a5b33c8dde9dc75a47bf6",
-    "packaged": "d355d54012915284f9fc3bf5a1eea19bbc219e681c766a926976c178951e3806"
+    "packaged": "b185922c1dc709ab063c52b744492059164f588c9356fe504800acebea377b94"
   },
   "copywriting": {
     "source": "ecdaabca28863d1472f79ba637842fdf4ac2fd9acc92b215ab7f152e757b2a33",
-    "packaged": "8b158475bb56d100a415c57a152f79c47d6146e07de6955f84e142cb4741beae"
+    "packaged": "609103fdd3257a0061742ed9f2909082212bc3779c3b40824f4151c73e44f63c"
   },
   "product-marketing": {
     "source": "6dfd6bd485f62448385844cb9eceefcee0977c843d7a1c9e6077590d4e19d1ec",
-    "packaged": "b76e51d2a3cdf0643e85be9e7a7ca994c4d78f0da54997108acb9ba16a622586"
+    "packaged": "4d11fb1374bc4c320b1b89dad1b589deb324be0221c7c32992ce75693ed5274c"
   },
   "social": {
     "source": "8cc93d9b361622cdb640e87969747b85603bed2d268e923179f8dfb4799ec8c7",
-    "packaged": "e98f379afec7f4ad005dd4ac6dcfd77f54b51a4db85e956882ea9958b33bce1d"
+    "packaged": "7b2073d46a799362f7d00cdcd355050e683067b1fb5fc9dd777a23f81204b874"
   }
 }

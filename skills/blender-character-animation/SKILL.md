@@ -1,20 +1,20 @@
 ---
 name: blender-character-animation
-description: 需要核对步行动画的脚底接触时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“脚在第 8 到 12 帧应该踩稳，鞋底却往后滑。” Animate a registered Blender character rig and a single interactive prop with editable timing, IK controls, constraints, and continuity checks. 需要核对步行动画的脚底接触时使用。
+description: 需要核对步行动画的脚底接触时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“脚在第 8 到 12 帧应该踩稳，鞋底却往后滑。” 为有明确动作节拍与帧区间的角色或道具设计姿势和关键帧。
 ---
 > [中文示例 · 脚在第 8 到 12 帧应该踩稳，鞋底却往后滑。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Character and prop animation
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Work from named action beats and frame intervals. Pose controls or bones, key only intended channels, and retain editable constraints. For grip/release/catch, use one prop object: keep grip influence at one before release, zero through a visible free-flight interval, and restore it only after the prop reaches the catch pose.
+# 角色和道具动画
 
-Inspect the release distance and duration, catch position/rotation discontinuity, planted foot drift, limb-length preservation and floor proxies. A passing numeric check is necessary but not sufficient: also review silhouette, balance, contact readability and camera composition.
+为有明确动作节拍与帧区间的角色或道具设计姿势和关键帧。用控制器或骨骼摆姿，只给目标通道打帧，保留可编辑约束。抓握、抛出和接回全程只用一个道具对象。释放前握持影响为 1，自由飞行的可见区间内为 0，到达接住姿态后才恢复为 1。
 
-Use `blender-quality-validation` for measurements and `blender-cinematography` when
-the task includes camera paths, focus or handheld behavior. Keep those acceptance decisions
-separate from pose authoring.
+用 `blender-quality-validation` 测量离手距离、腾空时长、接住瞬间的位置与旋转跳变、支撑脚滑动、肢体长度和地面代理。数值合格后还要检查轮廓、重心、接触动作能否看清和镜头构图。涉及相机路径、对焦或手持运动时，交给 `blender-cinematography`。姿势制作、动作测量和运镜分别验收。
 
-When timing changes, move the release/apex/catch parameters or keyframes without rebuilding unrelated animation. Do not add skin detail, effects, sound or downstream rendering to a white-model task unless separately requested and supported.
+改节奏时只移动释放、最高点和接住的参数或关键帧，保留无关动画。白模任务不附加皮肤细节、特效、声音或下游渲染，除非用户单独提出且当前工具支持。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

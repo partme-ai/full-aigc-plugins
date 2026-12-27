@@ -7,6 +7,8 @@ metadata:
 ---
 > [中文示例 · 同一张封面要用在公众号头图和竖版海报，怎么留安全区？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公开商品图、文件定位信息与人脸。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # Cover Image Generator
 
 Generate elegant cover images for articles with 5-dimensional customization.

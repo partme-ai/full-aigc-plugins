@@ -1,18 +1,22 @@
 ---
 name: blender-hard-surface
-description: 需要定位硬表面模型上的不正常高光时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“倒角边缘出现断裂高光，要加细分吗？” Create editable hard-surface, product, mechanical, or prop geometry with registered Blender mesh, modifier, collection, and recipe commands. 需要定位硬表面模型上的不正常高光时使用。
+description: 需要定位硬表面模型上的不正常高光时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“倒角边缘出现断裂高光，要加细分吗？” 需要构建尺寸明确、部件可分开编辑的硬表面模型时使用。
 ---
 > [中文示例 · 倒角边缘出现断裂高光，要加细分吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Hard-surface modeling
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Inspect the scene, units, capability details, and supplied dimensions before mutation. Preserve separate functional parts and an editable modifier order. Prefer Mirror/Array for repetition, Boolean for openings, Bevel for manufactured edges, Solidify for sheet thickness, and Subdivision only when the intended silhouette needs it.
+# 硬表面建模
 
-Use `recipe.hard_surface_shell` or `recipe.spear` when its declared output matches the task. Otherwise combine registered object, mesh, modifier, curve, and collection commands. Never use expert Python to claim missing hard-surface coverage.
+需要构建尺寸明确、部件可分开编辑的硬表面模型时使用。改动前检查场景、单位、工具能力细节与给定尺寸。功能件保持独立，修改器顺序保持可编辑。重复结构优先 Mirror 或 Array，开孔用 Boolean，加工边缘用 Bevel，板厚用 Solidify，仅在轮廓确实需要时用 Subdivision。
 
-After topology changes, discard old mesh selections and query a new topology version. Inspect designated solids with `mesh.inspect`; explicitly set `allowOpenSurface` only for intentionally open surfaces. Check dimensions, modifier order, helper visibility, normals, degenerate geometry, and whether requested parts remain independently editable. L2 recipe output is not L3 until a saved, reopened, visually reviewed and reimported deliverable passes.
+任务匹配已声明的产出时用 `recipe.hard_surface_shell` 或 `recipe.spear`。其他情况组合已注册的对象、网格、修改器、曲线和集合命令。不能靠专家 Python 绕开能力缺口。
 
-If a required asset, exact dimension, unsupported modifier parameter, or extension is missing, report it. Only invent a proxy when the task already authorizes original design, and list that proxy in delivery.
+拓扑变化后废弃旧选择，查询新拓扑版本。用 `mesh.inspect` 检查指定实体，仅对设计上刻意开放的曲面显式设置 `allowOpenSurface`。复查尺寸、修改器顺序、辅助物可见性、法线、退化几何和部件独立编辑能力。L2 配方产出必须通过保存、重开、目视复核和重新导入验证才能按 L3 交付。
+
+缺资产、精确尺寸、受支持的修改器参数或扩展时逐项说明。只有任务已授权原创设计时才能自拟替代模型，并在交付清单中标出。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

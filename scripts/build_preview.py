@@ -41,8 +41,7 @@ MARKETS = (
     ".codebuddy-plugin/marketplace.json",
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
-BUILD = "preview.20261227.4"
-CONTENT_BUILD = "preview.20261227.5"
+BUILD = "preview.20261227.6"
 
 
 def read(path):
@@ -184,6 +183,18 @@ def protect_blender_stdio(root):
     launcher.write_text(updated, encoding="utf-8", newline="\n")
 
 
+def protect_minimax_preflight(root):
+    """仅对校验过的原始脚本应用预检修复，拒绝漂移的来源。"""
+    path = root / "scripts/minimax_video.py"
+    if hashlib.sha256(path.read_bytes()).hexdigest() != "b88fbd611bfea9385fbb9e9ebafbfc004077976f99a313d7d91f7567771128d3":
+        raise ValueError("MiniMax 预检来源已变更，请重新核对补丁")
+    patch = Path(__file__).resolve().parent / "templates/minimax-preflight.patch"
+    subprocess.run(["git", "apply", "--no-index", "--unidiff-zero", patch],
+                   cwd=root, check=True)
+    if hashlib.sha256(path.read_bytes()).hexdigest() != "e052e46d68cb97ac801bbd5d08f26bb602e0103ca30808fc00bb505f34aa387c":
+        raise ValueError("MiniMax 预检补丁结果与已测版本不符")
+
+
 def adapt(root):
     skills = sorted(root.glob("skills/*/SKILL.md"))
     if not skills:
@@ -196,6 +207,8 @@ def adapt(root):
         if change:
             changes[file.parent.name] = change
             check_skill(file)
+    if root.name == "minimax-design":
+        protect_minimax_preflight(root)
     if root.name == "blender-design":
         protect_blender_stdio(root)
         skill = root / "skills/blender-ai-replication"
@@ -249,7 +262,7 @@ def adapt(root):
         raise ValueError(f"{root.name} 与清单不一致")
     display = iface.get("displayName") or doc.get("displayName") or root.name
     original = doc["version"].split("+")[0]
-    build = CONTENT_BUILD if root.name == "content-factory" else BUILD
+    build = BUILD
     version = original + ("." if "-" in original else "-") + build
     doc.update(
         {"$schema": schema("plugin"), "displayName": display, "version": version}

@@ -5,160 +5,160 @@
       "name": "artcraft",
       "displayName": "ArtCraft",
       "description": "ArtCraft creative workflows with pinned first-use installation and independent skill snapshots; development release, full domain and host acceptance pending.",
-      "version": "0.1.0-dev.142.preview.20261227.4",
+      "version": "0.1.0-dev.142.preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/artcraft.zip",
-        "sha256": "a7b6f72e8f01164a6e951a65e38032fe72a2774c133d609ec705e86203c34bf2"
+        "sha256": "319d97462be266395a32116cb108d178022fbf6b22f5765f8574ab938d27992e"
       }
     },
     {
       "name": "blender-design",
       "displayName": "Blender（三维建模）",
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
-      "version": "0.16.3-preview.20261227.4",
+      "version": "0.16.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/blender-design.zip",
-        "sha256": "ee06e8ccad739cfdfcae36ffe2e3c54849dc2e9848ae6d8fca364c2828956b21"
+        "sha256": "39e92b89cffeffd94127afebcb298fba085cdb3ce444e0a14370f390148b8c56"
       }
     },
     {
       "name": "comfy-design",
       "displayName": "Comfy（ComfyUI 工作流）",
       "description": "一条链路跑完本地 ComfyUI 图、视频、音频与 3D 工作流；云模型只在你明确选择时启用。",
-      "version": "0.6.3-preview.20261227.4",
+      "version": "0.6.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/comfy-design.zip",
-        "sha256": "1aa588625c8af9d1719e5a1bda6999be1786bcf51d72d6476b4572914cc9b287"
+        "sha256": "0995d04faea771bb0d423ec15f2b8a8c74a470d8dea28b727447d0bce587c5e4"
       }
     },
     {
       "name": "content-factory",
       "displayName": "Content（多平台内容生产）",
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
-      "version": "1.0.0-rc.6.preview.20261227.5",
+      "version": "1.0.0-rc.6.preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/content-factory.zip",
-        "sha256": "bb8d460018f78b3246971c5d3d671310fa629df3a48600f3205fe0ba3914441f"
+        "sha256": "ffd1f5b00f134aecea337744446e2a06c7e164b1aa4c5af498721869e3f4817c"
       }
     },
     {
       "name": "dreamina-canvas",
       "displayName": "Dreamina Canvas（即梦画布编排）",
       "description": "在即梦画布上编排节点与时间线：免费保存和付费运行分开，产物下载带校验。",
-      "version": "0.6.2-preview.20261227.4",
+      "version": "0.6.2-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-canvas.zip",
-        "sha256": "7ddae462f7162111b7d84554facce2daa2da710f1b79755daa3b1bd47a0c62f5"
+        "sha256": "965eab05b0facacea48ca684583b0b291b92fbf42c420103edf11e3281915d78"
       }
     },
     {
       "name": "dreamina-design",
       "displayName": "Dreamina（即梦绘图与视频）",
       "description": "即梦文生图、图生图和文生视频：提示词、分镜标注与镜头评审走同一条链路。",
-      "version": "0.8.3-preview.20261227.4",
+      "version": "0.8.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-design.zip",
-        "sha256": "4ae30d962464ac06c8670c32c5a831104f3cefcd31bc810485c4ad70c7f29463"
+        "sha256": "e7a24c5b9d6ba47ef6d9bbf35acbaa97fd975894ffc772ac8cbf0725fbe9f523"
       }
     },
     {
       "name": "dreamina-novel",
       "displayName": "Dreamina Novel（即梦短剧创作）",
       "description": "承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付。",
-      "version": "0.1.0-dev.20261111.1.preview.20261227.4",
+      "version": "0.1.0-dev.20261111.1.preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-novel.zip",
-        "sha256": "e50f578b58d1c96a0f6ce1dad3d6ba7072f0ed4c5e841e7c62577a65cbd67ee6"
+        "sha256": "ea21e8f8a629a2f0852aef394f7a7b8a7882ab0ad003e4b840efaf9960cf05b1"
       }
     },
     {
       "name": "easyeda",
       "displayName": "EasyEDA",
       "description": "嘉立创 EDA / EasyEDA 专业版技能与原生 MCP 接入；本地开发候选。",
-      "version": "0.1.0-dev.20261019.6.preview.20261227.4",
+      "version": "0.1.0-dev.20261019.6.preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/easyeda.zip",
-        "sha256": "e1e96badabc19df0b521a6b0dc2feda15cd6ea9e68849be3a499b4866b40a646"
+        "sha256": "8ec5945d9597234bae330da2c6cf882e320e64c367379e6f408cc1a1ff3274c8"
       }
     },
     {
       "name": "image-factory",
       "displayName": "Image（批量 AI 出图）",
       "description": "批量出图先计划再执行：提示词、审批、生成、质量评估与中断恢复，每张图都有回执。",
-      "version": "0.9.3-preview.20261227.4",
+      "version": "0.9.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/image-factory.zip",
-        "sha256": "121097c0bf83b0f39d530cf8d2a547d6388676d9b7bc566a3e806fa82cacbe42"
+        "sha256": "6c8b0383e528bcf8cac8df5b35e5e855ad85da22b4a5396d105905f26238dacb"
       }
     },
     {
       "name": "jianyingcraft",
       "displayName": "JianyingCraft Use",
       "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
-      "version": "0.1.0-preview.20261227.4",
+      "version": "0.1.0-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/jianyingcraft.zip",
-        "sha256": "38b213b421bc321022d5770b94699fba9f9b9e3a0b7e12c2e88ddc97e1af53a9"
+        "sha256": "2752b713d50d0733ca44839763cfd844247e0bd8fdaef8d064434351e0cc3fd4"
       }
     },
     {
       "name": "jianying-draft",
       "displayName": "JianYing Draft（剪映草稿编排）",
       "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
-      "version": "0.29.8-preview.20261227.4",
+      "version": "0.29.8-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/jianying-draft.zip",
-        "sha256": "3595bec821fd03f84916d40f12ddb0d8bbbf709bf480eef901dee1b5b93be6f8"
+        "sha256": "7fcf09ec7201d469b12f915f5cf21a4454d5c114e6dc10117ef28573f029f274"
       }
     },
     {
       "name": "maya-design",
       "displayName": "Maya（三维场景）",
       "description": "先体检 Maya 场景再导出：只读检查、可逆 Playblast、错误诊断，交接官方即梦上传。",
-      "version": "0.2.3-preview.20261227.4",
+      "version": "0.2.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/maya-design.zip",
-        "sha256": "5d47be80f2cef7a4ed4db7043329808560218fe920b11e59b3b99190f3033497"
+        "sha256": "1e68e28066327787074a474c928df53ae28818a9a2432ace6f1a6cc095a28eb9"
       }
     },
     {
       "name": "minimax-design",
       "displayName": "MiniMax（AI 视频生成）",
       "description": "H3 文生/图生视频：白模首尾帧锚定、可恢复查询与校验下载，凭据走环境变量。",
-      "version": "0.5.3-preview.20261227.4",
+      "version": "0.5.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/minimax-design.zip",
-        "sha256": "46dfc451557ae3e3697a0efe532cb2af5a89a95221efbda583144c069557e748"
+        "sha256": "310fcab597b5ee92771a0dcefa755bbd26ac1a239f8672fc53a760b7b173d104"
       }
     },
     {
       "name": "video-factory",
       "displayName": "Video（自动剪辑成片）",
       "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "version": "0.5.3-preview.20261227.4",
+      "version": "0.5.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/video-factory.zip",
-        "sha256": "7a61c8908772860de9e9286efa0fd92b4f8006be020197bd8a13802d300b7955"
+        "sha256": "16d8a8298cd264376e0cfb84a613b55172000192df54f3bc66803d9b7ecf6059"
       }
     },
     {
       "name": "volcengine-design",
       "displayName": "Volcengine（豆包语音与视频）",
       "description": "豆包 ASR 词级时间轴、TTS 旁白、Seedream 生图与 Seedance 生视频，两套凭据分离。",
-      "version": "0.2.3-preview.20261227.4",
+      "version": "0.2.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/volcengine-design.zip",
-        "sha256": "fc1f93820fe72c81a7885d6f8f47fb1251daa53adc720ec513025ef213ca0a0a"
+        "sha256": "b8aca180f4524cc73cb12f4e898a838f13dbe741e0b5c94e521d98755b66c726"
       }
     },
     {
       "name": "xuanji",
       "displayName": "Xuanji（命理排盘 · 娱乐）",
       "description": "八字、奇门、紫微、姻缘、风水和塔罗：排盘由脚本校验、引文可追溯，仅供娱乐。",
-      "version": "0.2.3-preview.20261227.4",
+      "version": "0.2.3-preview.20261227.6",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/xuanji.zip",
-        "sha256": "e58865493bd053b0b0a01c77a2e90867003c7a87d85567f904799206f8a199c0"
+        "sha256": "0031b7eb1b25d58505b1c913e99cb627000d13039a134856e5ed30589b4cfc2f"
       }
     }
   ]

@@ -6,6 +6,8 @@ license: Apache-2.0 — see LICENSE
 > 原始触发说明（完整保留）　Reversible Playblast export from an authorized Autodesk Maya scene, producing a Codex artifact receipt with codec, fps, dimensions, SHA-256, duration, file size, and restoration status. Supports three modes - white_model for a clean clay render, material_preview to keep the scene's own materials and textures, and existing_video to register an already-rendered local clip without touching Maya at all. Every temporary Maya state change (selection, current time, playback range, camera, active panel, displayAppearance, displayTextures, renderer, image format, resolution) is snapshotted and restored in a finally block, even on exception, cancellation, or timeout. Use when the user asks to render a preview, make a Playblast, export a white model, generate a review clip, or hand a local video to the Dreamina pipeline. Never auto-retries a failed render, never installs codecs or packages. For a read-only inventory use maya-inspect; for a failure explanation use maya-diagnose. 需要复核预演导出的帧范围时使用。
 > [中文示例 · 预演从 1001 帧到 1050 帧，按 25 帧每秒能有两秒吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # maya-export-preview — 即梦 Maya 可恢复预览导出
 
 从已授权的 Maya 场景导出 Playblast 预览，产出 Codex `artifact_receipt`，并在用户明确

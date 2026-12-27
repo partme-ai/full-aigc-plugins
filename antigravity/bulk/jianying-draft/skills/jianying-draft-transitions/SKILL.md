@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 两个片段中间有一秒空档，为什么转场没生效？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # JianYing Transitions
 
 转场是相邻片段之间的语义连接。先验证边界和资源，再决定是否使用。

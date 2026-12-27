@@ -1,16 +1,20 @@
 ---
 name: blender-quality-validation
-description: 需要检查交付前模型质量时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“打印模型看起来封闭，能直接交付吗？” Measure Blender geometry, character, prop, collision, motion, and camera acceptance criteria against explicit objects, frames, proxies, and tolerances. 需要检查交付前模型质量时使用。
+description: 需要检查交付前模型质量时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“打印模型看起来封闭，能直接交付吗？” 需要验证动作、接触或相机是否通过指定阈值时，只用任务明确给出的对象、骨骼、帧段、接触点、碰撞代理和数值上限。
 ---
 > [中文示例 · 打印模型看起来封闭，能直接交付吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender quality validation
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use only explicit targets and intent supplied by the task: objects, armature bones, frame intervals, contact points, collision proxies and numeric limits. Do not infer every performance intention from scene geometry.
+# Blender 质量测量
 
-Run the relevant `validation.*` checks and return the measured value, affected object or bone, frame range, limit and pass/fail result. Character work commonly combines limb length, planted-foot drift, prop handoff and floor penetration; camera work adds visibility and motion-discontinuity checks.
+需要验证动作、接触或相机是否通过指定阈值时，只用任务明确给出的对象、骨骼、帧段、接触点、碰撞代理和数值上限。不能仅凭几何猜测表演意图。
 
-Technical thresholds are necessary but do not replace visual review. After numeric checks, inspect silhouette, balance, contact readability and composition. If a check lacks a required proxy or frame interval, identify that exact missing input; do not silently broaden the target set.
+执行适用的 `validation.*` 检查。逐项返回测量值、受影响对象或骨骼、帧段、阈值和通过与否。角色常需同时验证肢体长度、支撑脚滑动、道具交接与穿地。相机还需验证可见性与运动跳变。
+
+数值达标后仍须看轮廓、重心、接触是否可辨和构图。缺代理或帧段时指出具体所缺，不自行扩大检查范围。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

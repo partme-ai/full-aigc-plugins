@@ -1,16 +1,18 @@
 ---
 name: blender-inspect
-description: 需要列出当前场景的隐藏依赖时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“模型没有贴图却在我电脑上显示正常，怎么查？” Inspect an active Blender scene read-only before Codex designs, modifies, previews, or exports it. 例如需要列出当前场景的隐藏依赖时，核对集合层级、可见性和外部资源，排查“只统计视口可见对象”。
+description: 需要列出当前场景的隐藏依赖时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“模型没有贴图却在我电脑上显示正常，怎么查？” 需要盘点场景或确认接管后的最新版本时，向活动 Harness 会话发送 `scene.inspect`。
 ---
 > [中文示例 · 模型没有贴图却在我电脑上显示正常，怎么查？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender Scene Inspection
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Send `scene.inspect` to the active Harness session. Report object names and types, collections,
-active camera, frame range, materials, lights, missing assets, warnings, and `sceneRevision`.
+# 只读检查 Blender 场景
 
-Do not use mutating operators during inspection. If Blender changed outside Codex, re-inspect
-instead of guessing and use the new revision for subsequent commands.
+需要盘点场景或确认接管后的最新版本时，向活动 Harness 会话发送 `scene.inspect`。报告对象名和类型、集合、活动相机、帧范围、材质、灯光、缺失资产、警告及 `sceneRevision`。
+
+检查中禁止使用改变场景的操作符。若用户或其他工具在 Codex 外改过 Blender，重新检查，后续命令使用新版本号，不猜测当前场景。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

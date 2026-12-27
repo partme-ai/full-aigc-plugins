@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 草稿写入时提示超时，但修改日期变了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # JianYing Recover
 
 恢复失败任务、事务快照和外部操作状态。先判定已发生的副作用，再选择恢复动作。

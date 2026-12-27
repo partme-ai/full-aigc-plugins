@@ -1,16 +1,20 @@
 ---
 name: blender-tracking
-description: 需要查找相机解算误差突增的帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“解算从第 42 帧开始突然跳动，先看哪里？” Load approved footage, create normalized Blender tracking markers, solve a foreground camera, set up the scene, and validate reprojection error. 需要查找相机解算误差突增的帧时使用。
+description: 需要查找相机解算误差突增的帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“解算从第 42 帧开始突然跳动，先看哪里？” 需要从实拍片段解算相机时，仅从已批准的资产根目录载入素材。
 ---
 > [中文示例 · 解算从第 42 帧开始突然跳动，先看哪里？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender motion tracking
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Load clips only from approved asset roots. Add named tracks with normalized coordinates and explicit frames. Confirm enough common tracks and meaningful parallax before solving.
+# Blender 运动跟踪
 
-Camera solve and scene setup require a foreground CLIP_EDITOR. Accept a solve only after inspecting bundle count and measured reprojection error against the task threshold; operator success alone is insufficient.
+需要从实拍片段解算相机时，仅从已批准的资产根目录载入素材。按归一化坐标和明确帧号添加命名轨迹，解算前确认共有轨迹数量足够且存在有效视差。
 
-Preserve the original footage path and solved `.blend` receipt. Tracking does not imply masking or editing; combine with render-compositing or sequence-editing only when the task requests those outcomes.
+相机解算与场景设置需前台 `CLIP_EDITOR`。核对重建点数量和实测重投影误差是否满足任务阈值，不能只看操作符成功。
+
+保留原素材路径和解算后 `.blend` 的回执。跟踪不包含遮罩或剪辑。仅在明确要求时组合 `blender-render-compositing` 或 `blender-sequence-editing`。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

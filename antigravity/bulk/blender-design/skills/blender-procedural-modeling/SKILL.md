@@ -1,16 +1,20 @@
 ---
 name: blender-procedural-modeling
-description: 需要排查节点阵列间距异常时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“排十块砖，首尾中心相距 90 厘米，间距是多少？” Build or update reusable Blender Geometry Nodes systems and parameterized environments with version-probed node and socket semantics. 需要排查节点阵列间距异常时使用。
+description: 需要排查节点阵列间距异常时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“排十块砖，首尾中心相距 90 厘米，间距是多少？” 使用几何节点搭建或调参前，先查当前 Blender 版本的 `geometry_nodes` 能力。
 ---
 > [中文示例 · 排十块砖，首尾中心相距 90 厘米，间距是多少？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Procedural modeling
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Inspect `geometry_nodes` capability availability for the running Blender version. Create declared group inputs, then address nodes by stable names and sockets by identifier or explicit name—never by UI position. Keep instances until downstream editing or export requires realization.
+# 程序化建模
 
-Use `recipe.procedural_courtyard` for the supported courtyard layout and its update recipe for dimensions, arch count and rubble density. Preserve object and node-group names so cameras and references survive parameter changes.
+使用几何节点搭建或调参前，先查当前 Blender 版本的 `geometry_nodes` 能力。创建已声明的组输入。用稳定名称定位节点，用标识符或显式名称定位插口，禁止按界面顺序猜测。下游编辑或导出必须实体化时才转换实例。
 
-Inspect group interface, nodes and links after construction; evaluate the resulting mesh and review density, scale, clipping and scene complexity visually. A node type unavailable in the running Blender version must return a capability error, not fall back to expert Python or silently install an extension.
+支持的庭院布局用 `recipe.procedural_courtyard`，调整尺寸、拱门数和碎石密度用对应更新配方。保留对象名与节点组名，避免相机和引用失效。
+
+搭好后检查组接口、节点及连接，求值生成的网格，目视核查密度、比例、穿插与场景复杂度。当前版本缺目标节点时，报告具体能力缺口，不回退到专家 Python 或静默安装扩展。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

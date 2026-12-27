@@ -4,6 +4,8 @@ description: 需要准备一组即梦能辨认机位的参考图时使用Blender
 ---
 > [中文示例 · 只有一张主视图，要做即梦绕拍，背面怎么办？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # Official Jimeng Web Handoff
 
 Use this Skill only when the user explicitly asks to upload/open a Blender

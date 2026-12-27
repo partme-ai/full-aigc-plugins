@@ -1,0 +1,61 @@
+--- a/scripts/minimax_video.py
++++ b/scripts/minimax_video.py
+@@ -111 +111 @@
+-        sys.exit("auth 需要 --api-key sk-xxx（或 --clear 清除）")
++        sys.exit("auth 需要 --api-key 参数，临时使用请优先注入 MINIMAX_API_KEY（清除已存密钥用 --clear）")
+@@ -121 +121 @@
+-        print(f"已写入 {target}（尾号 {args.api_key[-4:]}）——优先级低于环境变量与 .env")
++        print(f"已写入 {target}（{_key_status(args.api_key)}）——优先级低于环境变量与 .env")
+@@ -136,3 +136,2 @@
+-            '  PowerShell（当前会话）: $env:MINIMAX_API_KEY="sk-..."',
+-            '  PowerShell（永久）    : [Environment]::SetEnvironmentVariable("MINIMAX_API_KEY","sk-...","User")',
+-            '  CMD（永久）           : setx MINIMAX_API_KEY "sk-..."   # 新开的终端生效',
++            "  PowerShell 7.1+ 新建临时会话：$env:MINIMAX_API_KEY = Read-Host -MaskInput 'MiniMax'",
++            "  结束后关闭临时会话。不要用 setx 保存明文，持久使用请从凭据管理器注入。",
+@@ -140,6 +139 @@
+-    if platform == "macos":
+-        return [
+-            "  zsh（永久）: echo 'export MINIMAX_API_KEY=sk-...' >> ~/.zshrc && source ~/.zshrc",
+-            "  bash（永久）: echo 'export MINIMAX_API_KEY=sk-...' >> ~/.bash_profile",
+-            "  跨平台免改 shell: python3 scripts/minimax_video.py auth --api-key sk-...",
+-        ]
++    profile = "~/.zshrc 或 ~/.bash_profile" if platform == "macos" else "~/.bashrc"
+@@ -147,2 +141,3 @@
+-        "  bash（永久）: echo 'export MINIMAX_API_KEY=sk-...' >> ~/.bashrc && source ~/.bashrc",
+-        "  跨平台免改 shell: python3 scripts/minimax_video.py auth --api-key sk-...",
++        "  用凭据管理器将密钥注入临时会话。已有受保护的会话变量时，"
++        '可用 export MINIMAX_API_KEY="${MINIMAX_SESSION_KEY:?请先注入会话密钥}"',
++        f"  结束后关闭临时会话。不要向 {profile} 写入明文。",
+@@ -149,0 +145,4 @@
++
++
++def _key_status(key: str) -> str:
++    return f"尾号 {key[-4:]}" if len(key) > 8 else "已隐藏"
+@@ -157 +156 @@
+-        lines.append(f"MINIMAX_API_KEY: 已设置，来源={source}（尾号 {key[-4:]}）")
++        lines.append(f"MINIMAX_API_KEY: 已设置，来源={source}（{_key_status(key)}）")
+@@ -175,5 +174,5 @@
+-            auth = subprocess.run(["mmx", "auth", "status"], capture_output=True, text=True, timeout=20)
+-            status = (auth.stdout or "").strip().splitlines()
+-            lines.append("mmx 登录: " + (status[-1] if status else "未知（mmx auth status 无输出）"))
+-        except Exception as exc:
+-            lines.append(f"mmx 登录: 检测失败（{exc}）")
++            auth = subprocess.run(["mmx", "auth", "status"], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=20)
++            status = "状态命令成功，仍需核实账号与区域" if auth.returncode == 0 else "登录未确认，请检查本机授权"
++            lines.append(f"mmx 登录: {status}")
++        except (OSError, subprocess.SubprocessError, UnicodeError):
++            lines.append("mmx 登录: 未确认，请检查本机客户端及连接")
+@@ -182 +181 @@
+-        lines.append("  安装: npm install -g mmx-cli && mmx auth login --api-key sk-xxx")
++        lines.append("  获得安装授权后执行 npm install -g mmx-cli，再按 mmx auth login --help 选择本机支持的安全登录方式")
+@@ -185,4 +183,0 @@
+-    try:
+-        sys.stdin.read()
+-    except Exception:
+-        pass
+@@ -197 +192 @@
+-                 "用户中心 → 接口密钥；或运行: python3 scripts/minimax_video.py auth --api-key sk-xxx")
++                 "用户中心 → 接口密钥；可在本地会话注入 MINIMAX_API_KEY，再运行 check")
+@@ -269 +264 @@
+-    a.add_argument("--api-key", help="写入密钥（建议从剪贴板粘贴，勿进聊天记录）")
++    a.add_argument("--api-key", help="兼容旧版持久化参数。注意进程参数可能可见，优先通过凭据管理器设置环境变量")

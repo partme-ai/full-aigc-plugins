@@ -1,18 +1,26 @@
 ---
 name: blender-render-compositing
-description: 需要核对合成节点是否影响最终输出时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“预览有辉光，导出的序列却没有。” Configure Blender Eevee or Cycles, render passes, color management, material baking, dependency packing, compositor nodes, and verified extended exports. 需要核对合成节点是否影响最终输出时使用。
+description: 需要核对合成节点是否影响最终输出时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“预览有辉光，导出的序列却没有。” 需要配置渲染设备、材质烘焙、合成链或动画帧交付时使用。
 ---
 > [中文示例 · 预览有辉光，导出的序列却没有。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Render and compositing
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Probe devices before selecting Cycles GPU. Honor an explicit CPU fallback; never claim GPU rendering from engine selection alone. Configure resolution, samples, transparency, view transform/look, exposure and required view-layer passes before rendering.
+# Blender 渲染与合成
 
-Use reusable shader node groups and semantic texture connections. Bake only meshes with an active UV layer and approved output root, then pack required image dependencies and make paths relative before standalone delivery. Reopen the packed `.blend` in an independent directory.
+需要配置渲染设备、材质烘焙、合成链或动画帧交付时使用。选 Cycles GPU 前先探测设备。按明确要求回退 CPU，仅选了引擎不能说明 GPU 生效。先设分辨率、采样、透明度、视图变换与外观、曝光和需要的视图层通道。
 
-Build the named compositor chain without deleting unrelated nodes; inspect links after configuration. Use the version-2 extended receipt for EXR, USD and Alembic so the legacy export receipt remains compatible. Verify each artifact exists, is non-empty and reopens or imports within the format's supported scope. Device, pass and format availability are runtime facts, not Add-on metadata assumptions.
+## 材质和合成
 
-For long animation delivery, prefer RENDER_ANIMATION_FRAMES over direct MP4 export. It binds PNG or multilayer EXR frames to the submitted `.blend` snapshot, records every frame hash, and supports explicit missing-frame recovery. Configure a File Output node only inside the approved output root. Reusable VSE looks belong in a compositor node group consumed by a COMPOSITOR strip modifier. Final MP4 composition is a separate COMPOSE_VIDEO job so encoding changes do not rerender 3D frames.
+复用着色节点组，按纹理用途连线。只有网格具有活动 UV 层、输出根目录已批准才烘焙。独立交付前打包必要图片依赖，改用相对路径，在独立目录重开打包的 `.blend`。
+
+建立指定名称的合成节点链，保留无关节点。配置后检查连接。EXR、USD、Alembic 使用第 2 版扩展回执，维持旧导出回执兼容。逐件核实文件存在、非空，并能在格式支持的范围内重开或导入。设备、通道和格式均以实际运行时为准，不能从扩展元数据推断。
+
+## 长动画
+
+优先用 `RENDER_ANIMATION_FRAMES` 保存绑定到提交时 `.blend` 快照的 PNG 或多层 EXR 帧，保留每帧哈希，可明确请求补帧。File Output 节点只写获准输出根目录。可复用的 VSE 风格放到合成节点组，由片段的 `COMPOSITOR` 修改器使用。最终 MP4 单独提交 `COMPOSE_VIDEO`，改编码时可复用三维帧。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

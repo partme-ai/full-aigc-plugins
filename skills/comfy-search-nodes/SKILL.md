@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 我想找能把遮罩变成图像的节点。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作流中的令牌、私人链接与原图元数据。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 Search for ComfyUI nodes available on Comfy Cloud: $ARGUMENTS
 
 Use `search_nodes` to find nodes matching the user's query. If they asked about a category (image processing, sampling, conditioning), filter by category. If they asked about I/O types (IMAGE, LATENT, MODEL), filter by input_type or output_type.

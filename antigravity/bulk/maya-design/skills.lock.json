@@ -14,10 +14,10 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "maya-diagnose": "3c07256e2f6c90aaa438091d4d3885097ec1d9304a518308e15eab7b0fbf91ec",
-        "maya-export-preview": "c60c22c5b5d6c079e2c4a6406b2d9a9ae5dbd7d97fd4dc6dad0abcd1ce2c66f0",
-        "maya-inspect": "1ee4d4a4b60a8e1e8e3e9a4224ea316db2b4cd15d76d8ac90f6044b605017f79",
-        "maya-use": "d4de0361a1c9e630ac66be75031117ff3228739ef13dea0c4563cd50a5120c35"
+        "maya-diagnose": "16d56b8f5eec9d4ab5d7fae70975c7679d1b6a920d4dd9a0da9e6eb6607bd956",
+        "maya-export-preview": "a4edf9c4f585828900fcac08ce8b6d062f2ff585d2090f64d94e2829fe8ff818",
+        "maya-inspect": "3e22ccde15487b2c0286634ad18035d7b904f657ffccb6385c16fb156eaa5e01",
+        "maya-use": "91d5a936dbacdad3856c6754cbbc8d98da2b76db340db15a11bcedd30af4081a"
       }
     }
   ],

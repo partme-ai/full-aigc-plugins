@@ -1,16 +1,20 @@
 ---
 name: blender-simulation
-description: 需要核对模拟缓存是否来自本轮输入时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“改了碰撞体，布料播放结果怎么还是旧的？” Configure and validate Blender rigid-body, collision, cloth, soft-body, smoke, point-cache, and fluid-cache workflows. 需要核对模拟缓存是否来自本轮输入时使用。
+description: 需要核对模拟缓存是否来自本轮输入时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“改了碰撞体，布料播放结果怎么还是旧的？” 需要运行或复核物理模拟和缓存烘焙时，先声明主动与被动角色、碰撞形状、物理参数、帧范围与已批准的缓存位置。
 ---
 > [中文示例 · 改了碰撞体，布料播放结果怎么还是旧的？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender simulation
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Declare active/passive roles, collision shapes, physical parameters, frame range and approved cache location. Verify object scale and collision proxies before simulation.
+# Blender 物理模拟
 
-Use `blender-background-jobs` with `BAKE_POINT_CACHES` for expensive baking. Query the terminal receipt, reopen the baked project, and check physical measurements plus visual behavior. Cache paths must stay inside the job directory.
+需要运行或复核物理模拟和缓存烘焙时，先声明主动与被动角色、碰撞形状、物理参数、帧范围与已批准的缓存位置。运行前检查对象缩放和碰撞代理。
 
-Free or invalidate caches before parameter changes. Never auto-retry an interrupted bake, and do not require cross-device byte identity. Low-resolution fixtures prove the workflow, not film-quality fluid or cloth.
+耗时烘焙交给 `blender-background-jobs` 的 `BAKE_POINT_CACHES`。缓存路径限定在任务目录内。查询终态回执，重开已烘焙工程，同时核对物理测量和视觉表现。
+
+改参数前先释放缓存或标记失效。烘焙中断不能自动重试，不要求跨设备逐字节一致。低分辨率样例只证明流程跑通，无法证明流体或布料达到电影级效果。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

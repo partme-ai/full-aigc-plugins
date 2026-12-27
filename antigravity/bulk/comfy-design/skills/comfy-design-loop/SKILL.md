@@ -4,6 +4,8 @@ description: 需要对照两轮出图找出构图变化的来源时使用ComfyUI
 ---
 > [中文示例 · 连跑三张产品图，如何知道是哪一步把商标改了？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作流中的令牌、私人链接与原图元数据。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # Comfy Design Loop — 生成质量循环
 
 受控的多轮生成循环：**目标图锚定 → 逐轮生成 → 独立评审 → 修复 → 按判据退出**。

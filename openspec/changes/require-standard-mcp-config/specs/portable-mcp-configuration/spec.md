@@ -50,3 +50,15 @@
 #### Scenario: Source or runtime unavailable
 - **WHEN** 输入身份不符、扩展越界、必要执行文件缺失或宿主未发现插件
 - **THEN** 阻止将对应版本标为通过，并报告具体插件和原因
+
+#### Scenario: Local preflight works from an interactive terminal
+- **WHEN** 宿主保持输入管道打开，运行 MiniMax 的 `check`，或上游工具的登录提示包含私人信息
+- **THEN** 预检不得读取终端输入或原样回显上游登录内容。只返回依赖、配置来源及可操作的脱敏提示，保留原有检查与查询接口，不触发生成
+
+#### Scenario: Operators follow credential examples
+- **WHEN** 用户参考 Blender 远程传输或 MiniMax 的凭据指导
+- **THEN** 使用受控环境注入或隐藏输入，说明生效范围、退出方式和缺项处理，不建议直接在命令行或启动文件写入明文。保留原有接入方式、参数含义和全部业务步骤
+
+#### Scenario: Explain which result can be trusted
+- **WHEN** 用户需要排查问题或比较两个版本
+- **THEN** 技能应区分缺少记录、基准不同与可核查的实际差异，解释具体业务误判与交付限制。新增资料可从入口到达，保留原有业务流程。译文与原说明有差异时阻止未经复核的重新构建。

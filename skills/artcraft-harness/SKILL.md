@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 封面审核退回，视频已经在排队，怎么控制后续任务？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公布的货号与素材库路径。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # ArtCraft Harness（内置执行通道）
 
 本技能是 ArtCraft 技能套件的**唯一执行实现**：Node 与编排运行时安装、领域技能源分发、语义计划 workflow、公开 CLI、领域命令交接、审阅与修订、打包验包都收敛在本目录 `scripts/` 内。`artcraft-use`、`artcraft-cli` 及各领域技能是薄文档技能——它们提供场景指引、计划示例与参考契约，实际执行一律经由本技能的入口。**执行任何 ArtCraft 脚本前，先把 `HARNESS_DIR` 设为本 `SKILL.md` 所在目录（宿主实际加载的绝对路径），不要假设当前工作目录就是技能目录。** 用户级安装可能位于 `~/.agents/skills/artcraft-harness`，项目级可能位于 `.agents/skills/artcraft-harness`，插件可能位于其 `skills/artcraft-harness` 或宿主缓存目录；以宿主实际加载路径为准。

@@ -1,16 +1,18 @@
 ---
 name: blender-hair
-description: 需要检查发丝根部是否穿透头皮时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“转头后刘海冒进头皮，正面看不出来。” Create and inspect native Blender Hair Curves from explicit surface-local strand points, radii, and bound source surfaces. 需要检查发丝根部是否穿透头皮时使用。
+description: 需要检查发丝根部是否穿透头皮时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“转头后刘海冒进头皮，正面看不出来。” 需要在指定网格表面制作原生毛发引导线时使用。
 ---
 > [中文示例 · 转头后刘海冒进头皮，正面看不出来。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender Hair Curves
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use only native `CURVES` hair objects; do not describe ordinary Curve splines as hair. Require a named mesh surface and strand point arrays in that surface's local coordinate space.
+# 毛发引导线
 
-Create the strands with explicit radius, then inspect strand count, point count and surface binding. Review root placement and silhouette from the intended camera before delivery.
+需要在指定网格表面制作原生毛发引导线时使用。只用 `CURVES` 毛发对象。普通 Curve 样条不能算作毛发。先取得有名称的网格表面和该表面局部坐标系内的发丝点阵列。
 
-The current interface covers authored guide strands, not grooming brushes, interpolation node assets or production hair shading. Use manual takeover or a separately registered capability when those are required.
+显式指定发丝半径，创建后检查发丝数、点数和表面绑定。从目标相机检查发根位置与轮廓后再交付。当前接口只负责手工指定的引导线。梳理笔刷、插值节点资产和生产级毛发着色需要人工接管或另行注册的对应能力。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

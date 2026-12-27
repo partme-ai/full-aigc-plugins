@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 已获授权的数字人念到最后一句时口型慢了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # JianYing Digital Human
 
 用于剪映“数字人”面板。库存数字人和自定义真人素材使用不同授权路径；任何上传、声音克隆或付费生成都必须精确批准。

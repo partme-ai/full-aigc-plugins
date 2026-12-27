@@ -215,7 +215,9 @@ MCP 服务默认使用官方 SDK 的 stdio。远程接入优先使用 Streamable
 凭证只从环境变量读取：
 
 ```bash
-PARTME_BLENDER_REMOTE_TOKEN='<token>' python3 scripts/mcp_bootstrap.py \
+: "${PARTME_BLENDER_REMOTE_TOKEN:?请在新会话中从本地密钥管理器注入令牌}"
+export PARTME_BLENDER_REMOTE_TOKEN
+python3 scripts/mcp_bootstrap.py \
   serve-remote streamable-http --host 127.0.0.1 --port 8901
 ```
 

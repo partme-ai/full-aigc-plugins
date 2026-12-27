@@ -1,16 +1,20 @@
 ---
 name: blender-cinematography
-description: 需要复核镜头运动是否越过轴线时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两人对谈切到反打后，两人突然都朝右看。” Design and validate Blender cameras, lenses, subject aiming, path motion, focus, framing, and controlled handheld response. 需要复核镜头运动是否越过轴线时使用。
+description: 需要复核镜头运动是否越过轴线时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两人对谈切到反打后，两人突然都朝右看。” 需要创建相机、选镜头、规划构图、沿路径移动、对焦或模拟手持时使用。
 ---
 > [中文示例 · 两人对谈切到反打后，两人突然都朝右看。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender cinematography
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use for camera creation, lens choice, composition, path following, focus and handheld motion. Obtain the subject list, intended shot size, frame range and movement beats before changing the camera.
+# Blender 运镜与构图
 
-Create or select one delivery camera, aim it at an explicit point or object, then add path and handheld behavior only when required. Handheld noise must remain parameterized and visually subordinate to readable subject motion.
+需要创建相机、选镜头、规划构图、沿路径移动、对焦或模拟手持时使用。改相机前先取得主体清单、景别、帧范围与运动节拍。
 
-Run `validation.camera_visibility` over the specified frames and inspect camera plus orthographic previews. Report missed objects and frame ranges rather than claiming that a constraint or keyframe guarantees good composition. Camera work does not authorize rendering, export or downstream generation.
+建立或选定一台交付相机，对准明确的点或对象。按需要添加路径和手持效果。手持扰动必须保留可调参数，幅度不能妨碍观看主体动作。
+
+在指定帧范围执行 `validation.camera_visibility`，同时查看相机预览与正交预览。报告漏拍对象和对应帧段。已添加约束或关键帧无法证明构图合格。运镜授权不涵盖渲染、导出或下游生成。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

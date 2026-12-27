@@ -108,7 +108,7 @@ def auth_setup(args) -> int:
     elif args.clear:
         creds.pop("MINIMAX_API_KEY", None)
     else:
-        sys.exit("auth 需要 --api-key sk-xxx（或 --clear 清除）")
+        sys.exit("auth 需要 --api-key 参数，临时使用请优先注入 MINIMAX_API_KEY（清除已存密钥用 --clear）")
     target = _config_file()
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(creds, ensure_ascii=False, indent=2) + "\n",
@@ -118,7 +118,7 @@ def auth_setup(args) -> int:
     except OSError:
         pass
     if args.api_key:
-        print(f"已写入 {target}（尾号 {args.api_key[-4:]}）——优先级低于环境变量与 .env")
+        print(f"已写入 {target}（{_key_status(args.api_key)}）——优先级低于环境变量与 .env")
     else:
         print(f"已清除 {target} 中的 MINIMAX_API_KEY")
     return 0
@@ -133,20 +133,19 @@ def platform_setup_hint(platform: str | None = None) -> list[str]:
         "windows" if os.name == "nt" else ("macos" if sys.platform == "darwin" else "linux"))
     if platform == "windows":
         return [
-            '  PowerShell（当前会话）: $env:MINIMAX_API_KEY="sk-..."',
-            '  PowerShell（永久）    : [Environment]::SetEnvironmentVariable("MINIMAX_API_KEY","sk-...","User")',
-            '  CMD（永久）           : setx MINIMAX_API_KEY "sk-..."   # 新开的终端生效',
+            "  PowerShell 7.1+ 新建临时会话：$env:MINIMAX_API_KEY = Read-Host -MaskInput 'MiniMax'",
+            "  结束后关闭临时会话。不要用 setx 保存明文，持久使用请从凭据管理器注入。",
         ]
-    if platform == "macos":
-        return [
-            "  zsh（永久）: echo 'export MINIMAX_API_KEY=sk-...' >> ~/.zshrc && source ~/.zshrc",
-            "  bash（永久）: echo 'export MINIMAX_API_KEY=sk-...' >> ~/.bash_profile",
-            "  跨平台免改 shell: python3 scripts/minimax_video.py auth --api-key sk-...",
-        ]
+    profile = "~/.zshrc 或 ~/.bash_profile" if platform == "macos" else "~/.bashrc"
     return [
-        "  bash（永久）: echo 'export MINIMAX_API_KEY=sk-...' >> ~/.bashrc && source ~/.bashrc",
-        "  跨平台免改 shell: python3 scripts/minimax_video.py auth --api-key sk-...",
+        "  用凭据管理器将密钥注入临时会话。已有受保护的会话变量时，"
+        '可用 export MINIMAX_API_KEY="${MINIMAX_SESSION_KEY:?请先注入会话密钥}"',
+        f"  结束后关闭临时会话。不要向 {profile} 写入明文。",
     ]
+
+
+def _key_status(key: str) -> str:
+    return f"尾号 {key[-4:]}" if len(key) > 8 else "已隐藏"
 
 
 def check() -> int:
@@ -154,7 +153,7 @@ def check() -> int:
     lines: list[str] = []
     key, source = get_key()
     if key:
-        lines.append(f"MINIMAX_API_KEY: 已设置，来源={source}（尾号 {key[-4:]}）")
+        lines.append(f"MINIMAX_API_KEY: 已设置，来源={source}（{_key_status(key)}）")
     else:
         lines.append("MINIMAX_API_KEY: 未设置")
         lines.append("  获取: https://platform.minimax.cn （国内）/ https://platform.minimax.io （国际）"
@@ -172,20 +171,16 @@ def check() -> int:
     if mmx:
         lines.append(f"mmx CLI: {mmx}")
         try:
-            auth = subprocess.run(["mmx", "auth", "status"], capture_output=True, text=True, timeout=20)
-            status = (auth.stdout or "").strip().splitlines()
-            lines.append("mmx 登录: " + (status[-1] if status else "未知（mmx auth status 无输出）"))
-        except Exception as exc:
-            lines.append(f"mmx 登录: 检测失败（{exc}）")
+            auth = subprocess.run(["mmx", "auth", "status"], stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL, timeout=20)
+            status = "状态命令成功，仍需核实账号与区域" if auth.returncode == 0 else "登录未确认，请检查本机授权"
+            lines.append(f"mmx 登录: {status}")
+        except (OSError, subprocess.SubprocessError, UnicodeError):
+            lines.append("mmx 登录: 未确认，请检查本机客户端及连接")
     else:
         lines.append("mmx CLI: 未安装——通用生成/语音/视觉/搜索需要它（Token Plan 订阅）")
-        lines.append("  安装: npm install -g mmx-cli && mmx auth login --api-key sk-xxx")
+        lines.append("  获得安装授权后执行 npm install -g mmx-cli，再按 mmx auth login --help 选择本机支持的安全登录方式")
         lines.append("  若已设 MINIMAX_API_KEY，可免登录直接用本客户端的 v2 接口路径")
 
-    try:
-        sys.stdin.read()
-    except Exception:
-        pass
     print("MiniMax 设计插件环境：" + "；".join(lines))
     return 0
 
@@ -194,7 +189,7 @@ def headers() -> dict:
     key, source = get_key()
     if not key:
         sys.exit("缺 MINIMAX_API_KEY（检查来源: " + source + "）——获取: https://platform.minimax.cn → "
-                 "用户中心 → 接口密钥；或运行: python3 scripts/minimax_video.py auth --api-key sk-xxx")
+                 "用户中心 → 接口密钥；可在本地会话注入 MINIMAX_API_KEY，再运行 check")
     return {"Content-Type": "application/json", "Authorization": f"Bearer {key}"}
 
 
@@ -266,7 +261,7 @@ def main() -> None:
     sub.add_parser("check", help="能力预检（鉴权/依赖，exit 0）")
 
     a = sub.add_parser("auth", help="跨平台持久化密钥（写入 ~/.minimax-design/credentials.json，权限 600）")
-    a.add_argument("--api-key", help="写入密钥（建议从剪贴板粘贴，勿进聊天记录）")
+    a.add_argument("--api-key", help="兼容旧版持久化参数。注意进程参数可能可见，优先通过凭据管理器设置环境变量")
     a.add_argument("--clear", action="store_true", help="清除已存密钥")
 
     g = sub.add_parser("generate", help="提交 H3 v2 生成任务并轮询")

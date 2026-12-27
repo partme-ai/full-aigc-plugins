@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 拖动主轨后配音也跟着动，怎样只调整画面？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # JianYing Editing Console
 
 用于剪映时间线和剪辑控制台：轨道、片段、播放头、分割、裁剪、移动、复制、删除、关键帧，以及撤销/重做、磁吸、吸附、联动、录音和缩放。

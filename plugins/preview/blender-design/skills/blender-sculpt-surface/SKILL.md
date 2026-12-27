@@ -1,16 +1,20 @@
 ---
 name: blender-sculpt-surface
-description: 需要比较雕刻细节在低分辨率层的保留情况时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“高层级雕刻有细纹，回到低层级就不见了。” Create and refine Blender surface detail with topology-bound masks, displacement, foreground sculpt strokes, voxel remesh, Multires, and cleanup modifiers. 需要比较雕刻细节在低分辨率层的保留情况时使用。
+description: 需要比较雕刻细节在低分辨率层的保留情况时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“高层级雕刻有细纹，回到低层级就不见了。” 需要按确定选区上遮罩、位移或记录可复现笔触时使用。
 ---
 > [中文示例 · 高层级雕刻有细纹，回到低层级就不见了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Sculpt and surface detail
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use topology-bound selections for masks and deterministic displacement. `sculpt.brush_stroke` requires a foreground VIEW_3D and an active compatible sculpt brush; use it for reproducible strokes, then inspect the actual vertex change.
+# 雕刻与表面细节
 
-Record that voxel remesh invalidates old element selections. Keep Multires levels bounded and editable. Decimate/Shrinkwrap cleanup may prepare a proxy but is not production character retopology.
+需要按确定选区上遮罩、位移或记录可复现笔触时使用。选区绑定当前拓扑。调用 `sculpt.brush_stroke` 要有前台 `VIEW_3D` 和已激活的兼容雕刻笔刷。执行后检查真实顶点变化。
 
-For artistic refinement beyond structured strokes, pause for user takeover, then re-inspect and start a new transaction before continuing. Report topology changes, modifier state and known loss of detail.
+体素重建会使旧元素选择失效，需明确记录。Multires 保留可编辑层级并限制级数。Decimate 与 Shrinkwrap 清理可用于代理模型，不能作为生产级角色重拓扑交付。
+
+艺术精修超出结构化笔触能力时暂停并交给用户。接管结束后重新检查，开启新事务再继续。报告拓扑变化、修改器状态与已知细节损失。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

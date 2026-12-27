@@ -7,6 +7,8 @@ metadata:
 ---
 > [中文示例 · 接插件看上去在板边，插头却可能插不进去。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # easyeda-pcb-layout
 
 把原理图同步到 PCB，设置板框、固定位置和禁布区，并按功能块布局或检查自动布局结果。

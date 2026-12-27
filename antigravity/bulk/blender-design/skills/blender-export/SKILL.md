@@ -1,27 +1,21 @@
 ---
 name: blender-export
-description: 需要核对导出模型的轴向和比例时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“导出后模型横倒了，尺寸还大了一百倍。” Export an approved Blender snapshot to verified model, image, video, EXR, USD, or Alembic artifacts using compatible receipt contracts. 需要核对导出模型的轴向和比例时使用。
+description: 需要核对导出模型的轴向和比例时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“导出后模型横倒了，尺寸还大了一百倍。” 需要把已确认的场景快照导出并验证产物时使用。
 ---
 > [中文示例 · 导出后模型横倒了，尺寸还大了一百倍。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender Export
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Export only from the approved `sceneRevision + snapshotId` and under an approved output root.
-Existing files require action-bound overwrite authorization.
+# Blender 导出
 
-In `auto_with_budget`, `export.file` may write a new file in an allowed format under the
-session's approved root, using the current committed snapshot, without another user prompt.
-`review_only` rejects export even with a claim. Following user takeover, inspect again and create
-a new transaction/snapshot; old approvals must not be reused.
+需要把已确认的场景快照导出并验证产物时使用。只允许从已批准的 `sceneRevision + snapshotId` 写入获准的输出根目录。覆盖已有文件需获得绑定本次操作的授权。
 
-Call `export.file`; verify existence, non-zero size, SHA-256, format, and receipt schema. Model
-formats require isolated re-import validation; images and MP4 require media probing. Distinguish
-local export success from any downstream rendering system.
+- 在 `auto_with_budget` 下，`export.file` 使用当前已提交快照、允许的格式和会话获准根目录创建新文件时，无需再次询问。`review_only` 即使有授权声明也拒绝导出。
+- 用户接管后重新检查并建立新的事务与快照，不复用旧授权。
+- 调用 `export.file` 后检查文件存在、大小非零、SHA-256、格式和回执结构。模型要隔离重导入验证，图片和 MP4 要做媒体探测。分别说明本地导出与下游渲染状态。
+- EXR、USD/USDC 与 Alembic 走 `export.extended`，保留 `receiptVersion 2.0.0`，不改写成旧版回执。耗时的 `EXPORT` 或 `RENDER_STILL` 用 `blender-background-jobs`。`export.file` 自身同步运行，暂停不能保证中断已经开始的同步导出。
 
-Use `export.extended` for EXR, USD/USDC and Alembic and preserve its receiptVersion 2.0.0 instead
-of rewriting it as the legacy receipt. For a long EXPORT or RENDER_STILL, use
-`blender-background-jobs`; `export.file` itself remains synchronous. Do not promise that
-pause interrupts an already-running synchronous export.
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

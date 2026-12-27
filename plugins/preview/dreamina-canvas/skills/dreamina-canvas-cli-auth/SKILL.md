@@ -5,6 +5,8 @@ license: Complete terms in LICENSE
 ---
 > [中文示例 · 登录成功却看不到同事的画布，能把令牌发给你吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露画布分享链接、登录信息与人物身份。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # Dreamina Canvas CLI Auth Task
 
 This Skill owns the **user-facing authorization workflow** of the Dreamina

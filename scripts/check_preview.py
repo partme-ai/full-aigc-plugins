@@ -134,7 +134,7 @@ def verify(root, schemas):
         for skill in skills:
             meta = check_skill(skill)
             validate(skill, cases)
-            verify_route(skill, cases)
+            verify_route(skill, cases, packaged=True)
             require(skill.parent.name not in checked, "技能重复 " + skill.parent.name)
             checked.add(skill.parent.name)
             require(

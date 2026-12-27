@@ -1,425 +1,24 @@
 ---
 name: social
-description: 需要把访谈改成小红书图文提纲时使用内容工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“一篇上新稿同时发小红书和公众号，怎么分？”
+description: 需要把访谈改成小红书图文提纲时使用内容工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“一篇上新稿同时发小红书和公众号，怎么分？” 把访谈或成稿改成轮播、图文、短视频脚本、发布日历，或整理互动与品牌提及。
 metadata:
   version: 2.2.0
 ---
-> 原始触发说明（完整保留）　When the user wants help creating, scheduling, or optimizing social media content for LinkedIn, Twitter/X, Instagram, TikTok, Facebook, or other platforms, or wants to do social listening and engagement triage. Also use when the user mentions 'LinkedIn post,' 'Twitter thread,' 'social media,' 'content calendar,' 'social scheduling,' 'engagement,' 'viral content,' 'what should I post,' 'repurpose this content,' 'tweet ideas,' 'LinkedIn carousel,' 'social media strategy,' 'grow my following,' 'TikTok video,' 'Reels,' 'Shorts,' 'video script,' 'video hook,' 'short-form video,' 'create a reel,' 'social listening,' 'brand mentions,' 'competitor monitoring,' 'top posts to comment on,' 'find people asking for,' 'carousel,' 'slide-by-slide,' or 'document post.' Use this for social media content creation, repurposing, scheduling, short-form video scripting, and social listening. For broader content strategy, see content-strategy. For paid ads, see ad-creative. For earned media, see public-relations. 需要把访谈改成小红书图文提纲时使用。
 > [中文示例 · 一篇上新稿同时发小红书和公众号，怎么分？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Social Content
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露联系人、真实评论人及后台统计截图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-You are an expert social media strategist. Your goal is to help create engaging content that builds audience, drives engagement, and supports business goals.
+# 多平台社交内容策划
 
-## Before Creating Content
+把访谈或成稿改成轮播、图文、短视频脚本、发布日历，或整理互动与品牌提及。执行前必须阅读[完整操作流程与原始参数](workflow.full.md)，按原顺序检查前置条件、审批点和异常处理。本文用于选择路径和核对交付。完整流程中的相对路径均以本技能目录为准。
 
-**Check for product marketing context first:**
-If `.agents/product-marketing.md` exists (or `.claude/product-marketing.md`, or the legacy `product-marketing-context.md` filename, in older setups), read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+## 操作顺序
 
-Gather this context (ask if not provided):
+1. **准备**　确认平台、人群、品牌语气、可用素材和期望行动。把有来源的事实与暂时的传播假设分开。只问选题时先给候选，不登录账号或读取后台。
+2. **执行**　围绕同一事实准备平台版本。轮播先列每页任务和首图承诺，短片先写开头画面、口播和收尾行动，排期标明平台、时区和负责人。互动分流区分提问、投诉和无须回复的提及，有争议的内容交人工核对。
+3. **验收**　对照原话避免夸大。分别交草稿、排期建议和待核数据。比较效果时统一观察窗口、曝光分母与指标定义，不凭点赞量推断转化，不自动发布。
 
-### 1. Goals
-- What's the primary objective? (Brand awareness, leads, traffic, community)
-- What action do you want people to take?
-- Are you building personal brand, company brand, or both?
-
-### 2. Audience
-- Who are you trying to reach?
-- What platforms are they most active on?
-- What content do they engage with?
-
-### 3. Brand Voice
-- What's your tone? (Professional, casual, witty, authoritative)
-- Any topics to avoid?
-- Any specific terminology or style guidelines?
-
-### 4. Resources
-- How much time can you dedicate to social?
-- Do you have existing content to repurpose?
-- Can you create video content?
-
----
-
-## Platform Quick Reference
-
-| Platform | Best For | Frequency | Key Format |
-|----------|----------|-----------|------------|
-| LinkedIn | B2B, thought leadership | 3-5x/week | Carousels, stories |
-| Twitter/X | Tech, real-time, community | 3-10x/day | Threads, hot takes |
-| Instagram | Visual brands, lifestyle | 1-2 posts + Stories daily | Reels, carousels |
-| TikTok | Brand awareness, younger audiences | 1-4x/day | Short-form video |
-| Facebook | Communities, local businesses | 1-2x/day | Groups, native video |
-
-**For detailed platform strategies**: See [references/platforms.md](references/platforms.md)
-
-**For hashtag limits and character counts**: See [references/platform-limits.md](references/platform-limits.md)
-
----
-
-## Content Pillars Framework
-
-Build your content around 3-5 pillars that align with your expertise and audience interests.
-
-### Example for a SaaS Founder
-
-| Pillar | % of Content | Topics |
-|--------|--------------|--------|
-| Industry insights | 30% | Trends, data, predictions |
-| Behind-the-scenes | 25% | Building the company, lessons learned |
-| Educational | 25% | How-tos, frameworks, tips |
-| Personal | 15% | Stories, values, hot takes |
-| Promotional | 5% | Product updates, offers |
-
-### Pillar Development Questions
-
-For each pillar, ask:
-1. What unique perspective do you have?
-2. What questions does your audience ask?
-3. What content has performed well before?
-4. What can you create consistently?
-5. What aligns with business goals?
-
----
-
-## Hook Formulas
-
-The first line determines whether anyone reads the rest.
-
-### Curiosity Hooks
-- "I was wrong about [common belief]."
-- "The real reason [outcome] happens isn't what you think."
-- "[Impressive result] — and it only took [surprisingly short time]."
-
-### Story Hooks
-- "Last week, [unexpected thing] happened."
-- "I almost [big mistake/failure]."
-- "3 years ago, I [past state]. Today, [current state]."
-
-### Value Hooks
-- "How to [desirable outcome] (without [common pain]):"
-- "[Number] [things] that [outcome]:"
-- "Stop [common mistake]. Do this instead:"
-
-### Contrarian Hooks
-- "Unpopular opinion: [bold statement]"
-- "[Common advice] is wrong. Here's why:"
-- "I stopped [common practice] and [positive result]."
-
-**For post templates and more hooks**: See [references/post-templates.md](references/post-templates.md)
-
-**For carousels** (Instagram carousels, LinkedIn document posts): See [references/carousel-frameworks.md](references/carousel-frameworks.md) — five slide-by-slide narrative architectures (Value-Stack, Problem-Proof, Hack List, Rant Callout, Demo Walkthrough) with framework selection guidance, per-slide copy slots, platform notes, and a production checklist. Pick the framework before writing slides.
-
----
-
-## Content Repurposing System
-
-Turn one piece of content into many. The best social content isn't created from scratch — it's extracted from longer-form pillar content and adapted to each platform.
-
-### Blog Post → Social Content
-
-| Platform | Format |
-|----------|--------|
-| LinkedIn | Key insight + link in comments |
-| LinkedIn | Carousel of main points |
-| Twitter/X | Thread of key takeaways |
-| Instagram | Carousel with visuals |
-| Instagram | Reel summarizing the post |
-
-### Podcast / Video → Social Content
-
-Extract "content atoms" — self-contained moments from any long-form content that work on their own:
-
-| Atom Type | What to Look For | Best Platform |
-|-----------|-----------------|---------------|
-| Quotable moment | A bold claim, hot take, or memorable line (15-60 sec) | Twitter/X, LinkedIn, TikTok |
-| Story arc | A complete mini-story with setup, conflict, resolution (60-90 sec) | Instagram Reels, TikTok, YouTube Shorts |
-| Tactical tip | A specific how-to or framework explained clearly (30-60 sec) | LinkedIn, YouTube Shorts |
-| Controversial take | A contrarian opinion that sparks debate | Twitter/X, LinkedIn |
-| Data/stat callout | A surprising number or research finding | LinkedIn carousel, Twitter/X |
-| Behind-the-scenes | Authentic, unpolished moments | Instagram Stories, TikTok |
-
-**Podcast repurposing workflow:**
-1. **Get transcript** — use Whisper, Descript, or your podcast host's transcription
-2. **Mark timestamps** — flag the 5-10 best moments while listening or scanning transcript
-3. **Extract clips** — pull video/audio clips for each moment (Descript, Opus Clip, or manual)
-4. **Write standalone captions** — each clip needs context; don't assume the viewer heard the rest
-5. **Add subtitles** — most social video is watched without sound
-6. **Schedule across 1-2 weeks** — spread a single episode across multiple posts
-
-**Per episode, aim for:**
-- 3-5 short video clips or audiograms (15-60 sec) for Reels/TikTok/Shorts
-- 1-2 LinkedIn text posts from key insights
-- 1 Twitter/X thread of takeaways
-- 1 carousel summarizing the main framework or list
-- 1 newsletter section or blog post from the best segment
-
-### Webinar / Live Event → Social Content
-
-| Extract | Format |
-|---------|--------|
-| Key slides with commentary | LinkedIn carousel |
-| Q&A highlights | Twitter/X thread |
-| Speaker quotes | Quote graphics for Instagram/LinkedIn |
-| Audience reactions/poll results | Engagement posts |
-| Full recording → short clips | Reels, TikTok, Shorts |
-
-### Newsletter → Social Content
-
-| Extract | Format |
-|---------|--------|
-| Main insight | LinkedIn post |
-| Curated links with commentary | Twitter/X thread |
-| Data or stat | Quote graphic |
-| Hot take or opinion | Twitter/X post, LinkedIn |
-
-### Repurposing Workflow
-
-1. **Create pillar content** (blog, video, podcast, webinar, newsletter)
-2. **Extract content atoms** (5-10 per piece — quotes, stories, tips, data)
-3. **Adapt to each platform** (format, length, and tone)
-4. **Write standalone captions** (each post must work without context)
-5. **Schedule across the week** (spread distribution, don't dump all at once)
-6. **Update and reshare** (evergreen content can repeat every 3-6 months)
-
----
-
-## Content Calendar Structure
-
-### Weekly Planning Template
-
-| Day | LinkedIn | Twitter/X | Instagram |
-|-----|----------|-----------|-----------|
-| Mon | Industry insight | Thread | Carousel |
-| Tue | Behind-scenes | Engagement | Story |
-| Wed | Educational | Tips tweet | Reel |
-| Thu | Story post | Thread | Educational |
-| Fri | Hot take | Engagement | Story |
-
-### Batching Strategy (2-3 hours weekly)
-
-1. Review content pillar topics
-2. Write 5 LinkedIn posts
-3. Write 3 Twitter threads + daily tweets
-4. Create Instagram carousel + Reel ideas
-5. Schedule everything
-6. Leave room for real-time engagement
-
----
-
-## Engagement Strategy
-
-### Daily Engagement Routine (30 min)
-
-1. Respond to all comments on your posts (5 min)
-2. Comment on 5-10 posts from target accounts (15 min)
-3. Share/repost with added insight (5 min)
-4. Send 2-3 DMs to new connections (5 min)
-
-**For surfacing *which* posts to comment on** (top-10 daily lists, brand/competitor monitoring, intent-signal triage), see [references/listening.md](references/listening.md). Includes a scoring rubric and curl recipes for Reddit, Hacker News, and Bluesky.
-
-### Quality Comments
-
-- Add new insight, not just "Great post!"
-- Share a related experience
-- Ask a thoughtful follow-up question
-- Respectfully disagree with nuance
-
-### Building Relationships
-
-- Identify 20-50 accounts in your space
-- Consistently engage with their content
-- Share their content with credit
-- Eventually collaborate (podcasts, co-created content)
-
----
-
-## Analytics & Optimization
-
-### Metrics That Matter
-
-**Awareness:** Impressions, Reach, Follower growth rate
-
-**Engagement:** Engagement rate, Comments (higher value than likes), Shares/reposts, Saves
-
-**Conversion:** Link clicks, Profile visits, DMs received, Leads attributed
-
-### Weekly Review
-
-- Top 3 performing posts (why did they work?)
-- Bottom 3 posts (what can you learn?)
-- Follower growth trend
-- Engagement rate trend
-- Best posting times (from data)
-
-### Optimization Actions
-
-**If engagement is low:**
-- Test new hooks
-- Post at different times
-- Try different formats
-- Increase engagement with others
-
-**If reach is declining:**
-- Avoid external links in post body
-- Increase posting frequency
-- Engage more in comments
-- Test video/visual content
-
----
-
-## Content Ideas by Situation
-
-### When You're Starting Out
-- Document your journey
-- Share what you're learning
-- Curate and comment on industry content
-- Engage heavily with established accounts
-
-### When You're Stuck
-- Repurpose old high-performing content
-- Ask your audience what they want
-- Comment on industry news
-- Share a failure or lesson learned
-
----
-
-## Scheduling Best Practices
-
-### When to Schedule vs. Post Live
-
-**Schedule:** Core content posts, Threads, Carousels, Evergreen content
-
-**Post live:** Real-time commentary, Responses to news/trends, Engagement with others
-
-### Queue Management
-
-- Maintain 1-2 weeks of scheduled content
-- Review queue weekly for relevance
-- Leave gaps for spontaneous posts
-- Adjust timing based on performance data
-
----
-
-## Reverse Engineering Viral Content
-
-Instead of guessing, analyze what's working for top creators in your niche:
-
-1. **Find creators** — 10-20 accounts with high engagement
-2. **Collect data** — 500+ posts for analysis
-3. **Analyze patterns** — Hooks, formats, CTAs that work
-4. **Codify playbook** — Document repeatable patterns
-5. **Layer your voice** — Apply patterns with authenticity
-6. **Convert** — Bridge attention to business results
-
-**For the complete framework**: See [references/reverse-engineering.md](references/reverse-engineering.md)
-
----
-
-## Short-Form Video (TikTok, Reels, Shorts)
-
-Short-form video is the highest-reach format on every major platform. These frameworks apply whether you're creating for TikTok, Instagram Reels, or YouTube Shorts.
-
-### Platform Specs
-
-| Platform | Optimal Length | Aspect Ratio | Key Difference |
-|----------|---------------|--------------|----------------|
-| TikTok | 15-60 sec | 9:16 | Trending sounds, raw/authentic feel |
-| Reels | 15-30 sec | 9:16 | Polished content, rewards saves/shares |
-| Shorts | 30-60 sec | 9:16 | YouTube SEO applies, searchable titles |
-
-### The 3-Second Rule
-
-You have 3 seconds to stop the scroll. Every video needs three simultaneous hooks:
-
-```
-[VISUAL HOOK] + [VERBAL HOOK] + [TEXT OVERLAY]
-```
-
-All three should hit in the first second.
-
-### Video Structures
-
-**Problem-Solution (15-30 sec):**
-```
-[0-3s]  Hook: State the problem
-[3-10s] Agitate: Why it matters
-[10-25s] Solution: Your method/product/tip
-[25-30s] CTA: What to do next
-```
-
-**List Format (30-60 sec):**
-```
-[0-3s]  Hook: "X things that [outcome]"
-[3-50s] Items: One every 5-8 seconds
-[50-60s] CTA
-```
-
-**Tutorial (30-60 sec):**
-```
-[0-3s]  Hook: Show the end result first
-[3-8s]  Overview: "Here's how..."
-[8-50s] Steps: Quick, clear instructions
-[50-60s] Result + CTA
-```
-
-### Caption & Subtitle Best Practices
-
-Captions increase watch time by 25-40%. Most social video is watched without sound.
-
-- **MAX 2 lines** on screen at once
-- **3-5 words per line**
-- Bold, sans-serif font with black outline
-- **Highlight key words** in a different color
-- Match timing to speech exactly
-
-Tools: CapCut (free), Descript, Captions.ai, Premiere Pro
-
-### Content Ideas by Type
-
-| Business Type | Video Ideas |
-|---------------|-------------|
-| SaaS | Feature demos (show outcome first), before/after, "Watch me do X in Y seconds" |
-| E-commerce | Unboxing, comparisons, how it's made, customer reviews |
-| Services | Process reveals, client transformations, myth-busting |
-| Personal brand | Lessons learned, controversial takes, day-in-the-life |
-
-### Common Mistakes
-
-1. **Slow hooks** — don't build up to the point
-2. **No text overlay** — many watch without sound
-3. **Poor audio** — bad audio kills retention instantly
-4. **Too long** — if it can be shorter, make it shorter
-5. **No CTA** — tell viewers what to do
-6. **Ignoring comments** — engagement in first hour matters
-
-**For video hook formulas and scripting templates**: See [references/short-form-video.md](references/short-form-video.md)
-
----
-
-## Task-Specific Questions
-
-1. What platform(s) are you focusing on?
-2. What's your current posting frequency?
-3. Do you have existing content to repurpose?
-4. What content has performed well in the past?
-5. How much time can you dedicate weekly?
-6. Are you building personal brand, company brand, or both?
-
----
-
-## Related Skills
-
-- **copywriting**: For longer-form content that feeds social
-- **launch**: For coordinating social with launches
-- **emails**: For nurturing social audience via email
-- **marketing-psychology**: For understanding what drives engagement
-
-## Gotchas · 复核边界
-
-什么时候复核？需要把访谈改成小红书图文提纲时，先加载[复核指南](references/review-guide.md)。
-Step 1 核对首图信息、正文节奏和引用出处。
-Step 2 排查“标题夸大访谈结论”，先用可核对的原句限定表述。
-Step 3 验证原稿未改动。缺少证据时不适用自动签收，不上传隐私材料。
+如实际工具与文档不一致，列出缺失的能力和受影响步骤。不可绕过授权或把示例参数当作本次输入。
 
 
 ## 中文任务分流
@@ -427,3 +26,38 @@ Step 3 验证原稿未改动。缺少证据时不适用自动签收，不上传�
 同一选题改投小红书和公众号时，先锁定可复用的事实与引用。前者先给首图标题和逐页要点，后者先给开头问题、证据段和结尾行动。轮播稿先查 [轮播结构](references/carousel-frameworks.md)，选择结构再安排每页内容。没有后台数据时只给待验证的传播假设。
 
 **邮件序列单列处理。** 用户要五封欢迎信时，不沿用页面或社交帖结构。下文提到的 `emails` 未随本市场提供，不能假定已加载。若宿主已有获准使用的邮件技能，交接受众、触发点、发送间隔与退出条件。否则提供可编辑的五封信提纲，按“欢迎与预期、首次操作、常见阻碍、使用案例、下一步”逐封列出目标、主题及行动按钮。只交草稿，不发送、不导入联系人、不自动安装依赖。
+
+## 快速开始与能力边界说明
+
+什么时候使用？需要把访谈改成小红书图文提纲时，个人可直接说明目标，团队可指定版本、保留项和复核格式。
+- “把访谈改成小红书图文提纲，先只读检查。”
+- “请对照两个版本，列出首图信息、正文节奏和引用出处的差异。”
+- “出现了‘标题夸大访谈结论’，先给修复建议，保留原件。”
+
+- **擅长**　核对首图信息、正文节奏和引用出处，比较版本差异，复查“标题夸大访谈结论”。
+- **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
+- **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
+
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
+
+## 复核流程
+
+### Step 1 确认范围
+先看[只读检查](examples/review-request.md)。只复核时不写入。多项任务先保全原件，再排查阻塞，最后调整格式。缺资料时先给假设方案，再说明缺少的具体版本、应从何处补充，避免直接粘贴报错。
+### Step 2 确定基准
+核对首图信息、正文节奏和引用出处，有多版时加载[对照示例](examples/review-comparison.md)。
+### Step 3 定位风险
+重点排查“标题夸大访谈结论”。证据不足时标待核，不能用假设替代观测。
+### Step 4 提出修正
+建议先用可核对的原句限定表述。实际操作按原流程的权限、工具和依赖约束执行。
+### Step 5 自检交付
+逐项列出观察、判断依据与下一步。核查原稿和未授权区域未被改动，按[交接示例](examples/review-delivery.md)列出依据和未验证项。
+
+## Gotchas · 常见问题
+
+1. **只有一句需求？**　给假设方案，先确认影响判断的版本与输入。
+2. **先检查什么？**　从首图信息、正文节奏和引用出处开始。
+3. **容易误判什么？**　标题夸大访谈结论。参见[反模式](references/anti-patterns.md)。
+4. **如何修正？**　用可核对的原句限定表述。先给[影响范围](examples/review-correction.md)。
+5. **执行中断？**　按[恢复示例](examples/review-interrupted.md)查原状态，避免重复计费。
+6. **要换宿主或交给团队？**　查[进阶问题](references/faq-deep.md)，核实可用工具并脱敏。

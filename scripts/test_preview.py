@@ -382,3 +382,71 @@ class PreviewTest(unittest.TestCase):
             self.assertIn("不发送", hint)
         self.assertIn("missingInputs", content_route("content-harness"))
         self.assertEqual(content_route("blender-use"), "")
+
+    def test_chinese_guide_keeps_source_and_refuses_drift(self):
+        from chinese_guides import render
+
+        old = "---\nname: example-use\ndescription: Old use\n---\n> 首段\n\n# Original\n\nAll operations.\n\n## 什么时候使用\n\n已有中文\n"
+        source = "# Original\n\nAll operations.\n\n"
+        digest = __import__("hashlib").sha256(source.encode()).hexdigest()
+        text, archived = render(old, "# 中文指南\n\n使用全套操作。", digest,
+                                "何时使用", "## 什么时候使用")
+        self.assertIn("已有中文", text)
+        self.assertIn("使用全套操作", text)
+        self.assertIn("guide.original.md", text)
+        self.assertEqual(archived, old)
+        with self.assertRaises(ValueError):
+            render(old.replace("operations", "commands"), "# 中文\n\n操作", digest,
+                   "何时使用", "## 什么时候使用")
+        with self.assertRaises(ValueError):
+            render(old, "# 中文\n\n操作", digest, "何时使用", "## 无此段")
+
+    def test_no_inline_credential_assignments(self):
+        from chinese_guides import credential_examples
+
+        raw = 'PARTME_BLENDER_REMOTE_TOKEN="dummy" python3 scripts/mcp_bootstrap.py ' + chr(92) + '\n  serve-remote streamable-http --host 127.0.0.1 --port 8901'
+        for lang in ("en", "zh"):
+            result = credential_examples(raw, lang)
+            self.assertNotIn("dummy", result)
+            self.assertIn("PARTME_BLENDER_REMOTE_TOKEN:?", result)
+            self.assertIn("serve-remote streamable-http --host 127.0.0.1 --port 8901", result)
+            with self.assertRaises(ValueError):
+                credential_examples("no matching example", lang)
+
+
+    def test_decision_paths_stop_on_conflict_and_keep_source_intact(self):
+        from field_cases import load_cases
+        from decision_paths import attach, verify
+
+        skill = self.out / "blender-design/skills/blender-inspect/SKILL.md"
+        skill.parent.mkdir(parents=True)
+        original = "---\nname: blender-inspect\n---\n> [中文示例 · 示例](examples/decision.md)\n\n# 场景\n\n保留正文。\n"
+        skill.write_text(original, encoding="utf-8")
+        cases = load_cases()
+        attach(skill, cases)
+        self.assertEqual(verify(skill, cases), original)
+        self.assertIn("不记录", skill.read_text(encoding="utf-8"))
+        path = skill.parent / "references/diagnosis/decision.md"
+        self.assertIn("外部纹理", path.read_text(encoding="utf-8"))
+        self.assertIn("渲染和视口", path.read_text(encoding="utf-8"))
+        outcome = skill.parent / "references/acceptance/compare.md"
+        self.assertIn("相机", outcome.read_text(encoding="utf-8"))
+        with self.assertRaises(ValueError):
+            attach(skill, cases)
+        outcome.write_text("不明结果", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            verify(skill, cases)
+
+    def test_workflow_remains_complete_and_required(self):
+        from workflow_routes import route_entry
+
+        raw = "---\nname: social\ndescription: 中文触发。具体核对场景为“改“提纲”后核对”\n---\n> [中文示例 · 改“提纲”后核对](examples/decision.md)\n\n# Social\n\nLong instructions.\n"
+        review = "## 快速开始\n\n[反例](anti-patterns.md)\n"
+        new = route_entry(raw, review, "social")
+        self.assertIn("workflow.full.md", new)
+        self.assertIn("必须", new)
+        self.assertIn("references/anti-patterns.md", new)
+        self.assertIn("轮播", new)
+        self.assertIn("中文触发。具体核对场景为“改“提纲”后核对”", new)
+        with self.assertRaises(ValueError):
+            route_entry(new, review, "social")

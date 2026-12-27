@@ -1,16 +1,20 @@
 ---
 name: blender-scene-assembly
-description: 需要核查多文件场景的重复实例时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两个外链文件都带同一张会议桌，怎么去重？” Organize Blender scenes, collections, object identity, transforms, visibility, and authorized reusable assets without losing editability or provenance. 需要核查多文件场景的重复实例时使用。
+description: 需要核查多文件场景的重复实例时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两个外链文件都带同一张会议桌，怎么去重？” 需要整理集合、建立父子关系、导入或链接资产时使用。
 ---
 > [中文示例 · 两个外链文件都带同一张会议桌，怎么去重？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Scene and asset assembly
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Inspect the current scene and units first. Use stable object IDs for continued work while retaining names for human readability. Put functional groups and helper geometry in named collections; distinguish independent duplicates from linked-data instances. When parenting an already placed object, use world-preserving parenting unless local-space relocation is intentional.
+# 场景与资产装配
 
-Import or link only from approved asset roots. Choose append when the project must own editable data, and link when provenance and shared updates matter. Record source paths, imported object receipts and any missing dependency. Do not download assets, install import extensions, or infer third-party license rights.
+需要整理集合、建立父子关系、导入或链接资产时使用。先检查现有场景和单位。后续操作沿用稳定 ID，同时保留便于辨认的名称。功能组与辅助几何放进命名集合，区分独立副本和共享数据的实例。对已摆好的物体设置父级时保持世界变换，除非有意按局部空间重新定位。
 
-Before delivery, verify collection membership, local/world transforms, visibility in viewport and render, stable IDs after rename, linked versus copied data, and successful save/reopen. A successful simple fixture import does not guarantee compatibility with every external FBX, OBJ or glTF producer; disclose untested format features.
+只从获准的资产根目录导入或链接。项目要独立编辑数据用 Append，需保留来源和共享更新用 Link。在授权环境记录来源路径、导入对象回执和缺少的依赖。不得下载资产、安装导入扩展或推定第三方许可。
+
+交付前核对集合归属、局部和世界变换、视口及渲染可见性、改名后 ID、链接与复制关系、保存重开结果。简单样本导入成功不能保证兼容每种 FBX、OBJ 或 glTF 生成器，列明未测特性。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

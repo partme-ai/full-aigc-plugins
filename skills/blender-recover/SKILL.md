@@ -1,17 +1,18 @@
 ---
 name: blender-recover
-description: 需要定位最近可恢复的场景版本时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“崩溃后发现两个自动保存版本，怎么选？” Rollback a failed Blender milestone or resume from the latest confirmed checkpoint without replaying uncommitted commands. 需要定位最近可恢复的场景版本时使用。
+description: 需要定位最近可恢复的场景版本时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“崩溃后发现两个自动保存版本，怎么选？” 发生崩溃、事务异常或写入超时时，先查事务状态与检查点。
 ---
 > [中文示例 · 崩溃后发现两个自动保存版本，怎么选？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Blender Recovery
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Inspect transaction and checkpoint state first. Roll back the active transaction and require
-`restoration=confirmed` before continuing. After a crash, reopen the latest committed checkpoint
-and replay committed idempotent requests only.
+# Blender 事务恢复
 
-Never retry a timed-out mutation whose status is unknown. Query status first. If restoration
-fails, stop mutations and preserve the recovery evidence.
+发生崩溃、事务异常或写入超时时，先查事务状态与检查点。对获准回滚的活动事务执行回滚，收到 `restoration=confirmed` 后才能继续。崩溃后重开最近一次已提交的检查点，仅重放已提交且幂等的请求。
+
+超时的修改若结果未知，必须先查询，不能直接重试。恢复失败后停止修改，保留用于排查的恢复记录。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 快速开始与能力边界说明
 

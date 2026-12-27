@@ -5,6 +5,8 @@ description: 需要复核样片转批量生成的费用范围时使用即梦小�
 ---
 > [中文示例 · 样片满意了，报价只覆盖两个镜头，能整集继续吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露作者联系方式与未公开章节。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # 短剧批量生成与返修
 
 先用 `model list`/`model describe` 确认当前账号可用模型与样片参数。Seedance、Seedream、AnyCook 是模型目录中的可能选项，具体 key、比例、时长和参考数量以实时返回为准。一个试拍镜头可先验证角色一致性和运镜；用户明确要整集时按整集报价。

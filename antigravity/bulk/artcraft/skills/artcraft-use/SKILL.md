@@ -5,6 +5,8 @@ license: Apache-2.0
 ---
 > [中文示例 · 一张活动主视觉，要出竖版海报和六秒开屏，怎么拆？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公布的货号与素材库路径。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # ArtCraft 混合创作
 
 本技能负责拆解、选择工具、依赖交接与交付核验。四个领域的独立技能负责各自原生工程。当前平台为 macOS arm64，需要 Python 3.11+；不依赖全局 Node，不使用插件私有路径。

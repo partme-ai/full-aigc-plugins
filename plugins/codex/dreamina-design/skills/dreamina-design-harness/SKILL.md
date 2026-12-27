@@ -4,6 +4,8 @@ description: 需要判断现有参考图该走哪个即梦入口时使用即梦�
 ---
 > [中文示例 · 工作台里既有提示词入口又有生成工具，哪个能接这张图？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # 即梦设计调用规范（智能体通用）
 
 执行通道：本插件随附的生成 CLI（`scripts/trusted_cli.py` 为受信入口；`dreamina-cli` 技能含完整用法）。

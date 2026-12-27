@@ -1,58 +1,58 @@
 {
   "3d-animation-short-generator": {
     "source": "01b8fd08a77a19fbb23e05f2af788e036ae56a47e8d6a491454cc59fbbab3cc9",
-    "packaged": "5c11a9e9ec7cbbc1f2b2b121575355b8fb21a40f2aa21e396eddf24732236370"
+    "packaged": "99044b35f48a447c625616c40e55d06c85dce084103f437f2618b9f2b258dd14"
   },
   "brand-promo-video-generator": {
     "source": "335072460580f9b9c6bf0cd6c5088d034cb984deb9999fa7f525ed572ff431b7",
-    "packaged": "c5d501c2039e06c4eea37e1770db9447232fa8d3544828acb9adc53ba2d12a93"
+    "packaged": "32289c0776be5431da4d08ef92e11ced7a50752dad16b34d16715048b8664c64"
   },
   "co-op-game-intro-generator": {
     "source": "451302fc5449cca38ca5016a7d20d24fdb662d2cacb7f62c9ecd234067945561",
-    "packaged": "6e59e3e210fe54048e95c91d45e9b04111af8db218d7a4a2e7aa6c9d31ddac28"
+    "packaged": "1900638ed844031875435b5cd0e78ba555f9c7270edbc7c4e1de94fab3738234"
   },
   "h3-prompt-writing": {
     "source": "075030d1a314d1e4373c17f360d6c3b0d6081507f3c9c2637b366eed12d9cd12",
-    "packaged": "d4a9ed8d7f2d7a3955799345c424ba8784a65fec76c2fe37edd1039f6697fcbd"
+    "packaged": "7d060f1342e6bf05085d9c5121cac367e8faa05955468852999c71dfbb3d1435"
   },
   "handdrawn-live-video-generator": {
     "source": "7c80b4e52db8bf0671c68f6dc2713337b881ae88e3dd313b75f0c2174949e309",
-    "packaged": "e1d16a07080266e0ce6d2e9c701e07f2e17d30727ad62b08d23b0514d091afff"
+    "packaged": "08706222812c7d27ffd1ce070a60f2a2cf455550cdcad3dff8d92407a283eb23"
   },
   "minimalist-product-ad-generator": {
     "source": "d0397ee2aa5ba03800423774876a603e87c89ea0faeb70d61c426192ffe5fa00",
-    "packaged": "d5f894b8340bed9a6b5d6d8402469e454b1a7a1eef0d5f3b82ad5bc30e9b7c31"
+    "packaged": "7266a4fd90dc874b1e960d67213c9d48eaad7c5b65521f0a10f45daed28b82a5"
   },
   "minimax-design-use": {
     "source": "b37acc3e77b9c4e3516821e7db3045bb729dd65bc28e106066a60bc7698b3531",
-    "packaged": "8e19498020bd8e8765cfd16d286192fb493f826519b6902413bae3d6b9ceb6bd"
+    "packaged": "b666d42056314e28ee3f49b54676f666ede0ef696ede485a4fe6b50f180304d0"
   },
   "minimax-multimodal-toolkit": {
     "source": "e5764abce608451b5a039a573561dd0a8417a54d2cabdd08db5a8400079d8b08",
-    "packaged": "5b19f0e558b66c2ec3183355c23a85c742ca59af7b92fbf5421b5728b0e91ddd"
+    "packaged": "6074d64a869b90b25b7b53dae16d3367ad1e748bd88118fd6982092fc27e8163"
   },
   "minimax-music-gen": {
     "source": "c2b3216f4491aa6f8a9018735a627130132cf9ca07194567c8ac918085b554c3",
-    "packaged": "088ee58930c6f3e4449edc65e8669e5ac95553bc3f82521ae423a35b271dc23c"
+    "packaged": "5c845b91f158879c2d0ec8496b6967dbda677826cbda9a8757303a6649b25ae4"
   },
   "minimax-music-playlist": {
     "source": "bfe856aa210b1d8266f585f8084bb942d55c069d3d1254251ae89f9514e42bd9",
-    "packaged": "98932e13500e2b80803376a24befc9e13902a4edc8912387ea28d3c8fb40c2d2"
+    "packaged": "dbd79b384fa9f553cc28699ba27f632e576b3905e034e71a05083cbe962ad237"
   },
   "minimax-video-generation": {
     "source": "b89cb3952da585cdea2a6847a410e4e6c6776396d27d8dcce54075c85a580212",
-    "packaged": "e71258309dec265efc47a2573e3d06965cc223ee037c2539f4072683aad7a11e"
+    "packaged": "5eed7e84524f5fc49302afe9bbcdf41991205c1da805263c16b971b04c0b60ba"
   },
   "music-video-subtitle-generator": {
     "source": "d5ead1fdf8aadca5e4dcd8df251f592c95ad7096555caa4833d00a69ed756e9d",
-    "packaged": "3d1c0db23662230e95732f597e513676a9e5e8d2897f266481729e52c407eb2e"
+    "packaged": "27e84da7f1ed9986702b48aaa4196bd4bdc28b450a95718599d690702b925178"
   },
   "paper-collage-explainer-generator": {
     "source": "6aa3de04d1dcd7699ba0bafbef4c92f4df94e65d763423633c1c182053686cf7",
-    "packaged": "31fa2055b12a450c8b62b944e7891f0d8e3a22c2bbc394f5550292f90dc38077"
+    "packaged": "87f0da25d8bebc3461f727f00fc2189ea798f1b4010634ec6ac8d9df14b822c3"
   },
   "papercraft-stop-motion-explainer": {
     "source": "8472af050491dbc6d4c610489145dfbde2bf7a78bcbc50ef01d67e974371d001",
-    "packaged": "67339fa922750fc711978ef3274ee0a140f2f8d57f1ab3e81087c2ec73f4228c"
+    "packaged": "321e2ccf0ee3c94b7eda48875b889f84555c4745b3d60a1ccb08708b45a33b17"
   }
 }

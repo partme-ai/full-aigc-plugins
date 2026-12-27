@@ -1,18 +1,22 @@
 ---
 name: blender-uv-material
-description: 需要检查模型接缝处的贴图错位时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“接缝两侧木纹方向不一致，怎么定位？” Prepare UVs and physically based Blender materials for editable product or character assets, including texture color-space and normal-map semantics. 需要检查模型接缝处的贴图错位时使用。
+description: 需要检查模型接缝处的贴图错位时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“接缝两侧木纹方向不一致，怎么定位？” 需要展开 UV、制作 PBR 材质、连接贴图或烘焙时使用。
 ---
 > [中文示例 · 接缝两侧木纹方向不一致，怎么定位？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# UV and material workflow
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Apply intended object scale before unwrapping. Obtain a fresh topology-bound selection, mark deliberate seams, unwrap selected faces and pack islands with explicit margins. Re-query selections after topology edits. Use `uv.inspect` to check missing, out-of-bounds and degenerate UVs; the current checker does not prove islands are non-overlapping, so visually inspect important assets.
+# UV 展开与材质
 
-Create PBR materials with finite normalized values. Connect base-color images as sRGB and roughness, metallic and normal data as Non-Color. Normal usage must pass through a Normal Map node. Import textures only from approved asset roots and preserve their source paths in delivery evidence.
+需要展开 UV、制作 PBR 材质、连接贴图或烘焙时使用。展开前应用目标缩放，取得绑定最新拓扑的选区，标出接缝，展开选面并指定间距打包 UV 岛。拓扑变化后重新查询选区。用 `uv.inspect` 检查缺失、越界和退化的 UV。它不能证明岛之间无重叠，重要资产要目视检查。
 
-Use `material.create_node_group` for the supported reusable shader controls and `material.bake` only with an active UV layer and approved output root. Save a working `.blend` before making paths relative, pack required images, then reopen the packed project from an independent directory.
+PBR 参数用有限且归一化的值。基础色贴图选 sRGB，粗糙度、金属度和法线数据选 Non-Color。法线经 Normal Map 节点处理。只从已批准的资产根目录导入纹理，在内部交付记录保留来源路径。
 
-Check node links, image paths, color spaces, UV coverage and material assignment before export. UV island overlap detection and arbitrary shader-node authoring remain outside the current verified interface; state that limitation rather than treating a successful bake as complete look development.
+复用着色控制项用 `material.create_node_group`。仅在活动 UV 层和已批准输出根目录齐备时使用 `material.bake`。先保存工作版 `.blend` 再转相对路径，打包必要图片，移到独立目录重开验证。
+
+导出前核对节点连线、图片路径、色彩空间、UV 覆盖和材质分配。当前接口尚未验证 UV 岛重叠检测或任意着色节点创作。烘焙成功不能代表外观开发完成。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

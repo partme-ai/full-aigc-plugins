@@ -1,98 +1,98 @@
 {
   "jianying-draft-adjustments": {
     "source": "8aee6dd52c8e21a5b223b4dc2cf667ee1ad207aba73068aea28ebb7e3b7bde60",
-    "packaged": "1cc0a625b6babfc0aaaf7c9c1a0daab5c72f59476fd19b6a5997881e84bd7b03"
+    "packaged": "fedae5a91a45df9ffad9e5e581ed0c3279a5e1bace3715a8aceddf19d6d5a249"
   },
   "jianying-draft-audio": {
     "source": "be8f8e855a8b33d7f9cbcaa2d455e87b28198180ca8ebb2c6e2ea211cddbcb01",
-    "packaged": "c98a5f0e73590087502d16e344746763988566ba2da6dc4cbc9069b4c8a5f156"
+    "packaged": "49f316b38f99b837f95f4d7ca9ba61444a477aad9a3fc45098563edac45e5036"
   },
   "jianying-draft-digital-human": {
     "source": "744e5ff37d002977677dfdcb8a548a5f00ba47bee8036a7904f1c09f208e1571",
-    "packaged": "ae75dbc3023aca7bf1a54c483f9699d6f33ff4bbefe3c5d32fff9f5dd88e0ab0"
+    "packaged": "4f551de610da256b1f2120dd48e4c1826999b6483c3e5be97537be83bb9757ab"
   },
   "jianying-draft-edit": {
     "source": "43d73dc6b3f99825839db5e93aadd56e1753abadd4b4bcd2a70b4e2721d1d1c9",
-    "packaged": "28ba83df4516ec71a0f21c37b8725fa342afbc02ca8b21fb77875a6b3bf96a41"
+    "packaged": "b3ece03a9750f762fa4c42e775abb34541b7cf0b421a4f4385c08ac3be3e7f91"
   },
   "jianying-draft-editing-console": {
     "source": "09ef56f8a51ddd0bfa280bdc3e173816a34af541983f19a0fed4d5186690d1fa",
-    "packaged": "df68ad24ae8a901f8f3064b1267779699de5670e589f8bb805524be9c62a53cd"
+    "packaged": "10e96b8a084ce75236ea1bc70a83663e4e904133f1ec5c4dde58afa01dff3aa0"
   },
   "jianying-draft-effects": {
     "source": "4e1e518b9fd84815cadeed88777380e672e8552f1193241d1393dd13be7b027b",
-    "packaged": "f24f1b9a37c3b3761627023f577c0dbf86eca87dbf924e46f55154b33b33dd26"
+    "packaged": "f5b35c04f586979fad7fa3f3b29608d25c5896a57864782feb46518fcede667c"
   },
   "jianying-draft-export-prep": {
     "source": "b58d6969fb390448b62246653778a371946bffa05eea3ddbef5345e7db909fa4",
-    "packaged": "090233e26d74db5f127400a44fcc6749a4c56ce0c93f6340a31a00c9bb95f356"
+    "packaged": "b58098f1df0ecbc5a1623859877a8fed87a64475d8d5f99992b8cd0ff5245b98"
   },
   "jianying-draft-filters": {
     "source": "559d3faccbffbbd7a7f80c7e7ca48d920e211cb3f9be2b02c9ff3f827951b4b8",
-    "packaged": "cefd121e921043bea59ab48a5690063502388c0ef26d6bc5d4044862d2cc614c"
+    "packaged": "dd92651f92595f2c8127bd99616d800c92b279392e41ee22f9e83902ba79f0b8"
   },
   "jianying-draft-harness": {
     "source": "ef5eadce8fd006fd71d16a0c599263a385adff8e3978dcc96dc01fdb9729e087",
-    "packaged": "bcfdef587c8d4baa8aa4d43f1befc030b370ec1a9ec66723aa9451140b1e480f"
+    "packaged": "c1778c14c2caf752f152b210ec555f7569638f6ba51cef9aa9999a142758ff56"
   },
   "jianying-draft-inspect": {
     "source": "cc4d9ed162320bbd29b1234684751962835cc0514f8cf0f6481643b8035a273c",
-    "packaged": "0046dce809b42a5b61ec0b4ba3b654b388e65e5667a76824e4600dd7bc13783b"
+    "packaged": "74b503b855ba8641d5f95ed7f58ea3215ec071e54c72681f9a9d3de0e85e528e"
   },
   "jianying-draft-media": {
     "source": "eb55f3e32bde917e5c933499919e19afa7d4f80838dd81d8540e4f85a1c2f4e9",
-    "packaged": "dc5f553aaba0293f7228e2b3e5d294222f4efc3ccd9a8ddd18502ef1cd3d90d9"
+    "packaged": "8f0b0142efd78f85117f8cd2941ba3217f5dc0d9060d8db81a6d3b524c5000d7"
   },
   "jianying-draft-motion": {
     "source": "dfae90ab2169f884e1d051ec86db2cbcbe29acc83744b0feac2d3259c113d48b",
-    "packaged": "3f811780e75328be0829161ba963c837cd9c0c56541c223157e9951c216f1425"
+    "packaged": "0f6a4b7b23977c51d5467c0b7311d2fa6209375b21d3474d75192e336c554361"
   },
   "jianying-draft-narration": {
     "source": "a025e91e9550a11ac1174abb4280fbcf0dc38729f74c386dfd9802fc477eee34",
-    "packaged": "5c0f3ecca51ab36dffad23206558f6daeb9b1f336f8704dab70a8540f446337e"
+    "packaged": "f079dbf8a43ed964b1fcf952fe096b704d36a8ab7e6fa95a4f66854ad5999dfe"
   },
   "jianying-draft-recover": {
     "source": "b55ebc518a28fa63fe3fa2ec7fe0d2167618258743819f88b1693cbccb82dfe8",
-    "packaged": "66d1c4d2bb057a453f85098ca99f656f063d04cf485ea140d3187b73f817ead6"
+    "packaged": "1357383dc1bd01453f1533be0b592fc418be21bbc96a7a1656cc82520d0afa03"
   },
   "jianying-draft-schema": {
     "source": "28acee0eaec27f60ecb29517292aa2ae393820b6b920bbc3aae85a38b7b42981",
-    "packaged": "8286a5ab5a252c1c9b8953c6d30918e6055de56a403dedba2082c13b7015b60e"
+    "packaged": "9e02f937b05d44bdb2b34ad39dabcb53352f2ad82b2432bf7f7918dee9f80772"
   },
   "jianying-draft-setup": {
     "source": "b7b59b3b17bb2f72f862772afe7583f37a02f829837a91a90f11bdb5e44cbaf3",
-    "packaged": "bd03fee92c8e0eab2e64e3b6815ca164d7e44a6414756525f68be34b3e13e587"
+    "packaged": "1c7cafa2f31649ab1e29605842a200a62d407034df7dd2686ff51b21fc71e4d2"
   },
   "jianying-draft-smart-package": {
     "source": "1410f784f72354a12c0584e3e18695ef4999a78b7b54ec0d350702829a58d9c9",
-    "packaged": "ce61581e284a21e7a0ed4efb42dd79c1e8d5114a30333bd788ee2a172ea42cb9"
+    "packaged": "28de5be0f7be1a393c04e1015664a646169203ee3df897a7c0d9a242eef07c8e"
   },
   "jianying-draft-stickers": {
     "source": "ae2734fa0cc0186b223ef67f1a9118aded179a81620a8df7c782c245a86ea1bc",
-    "packaged": "a2a5bdd0391c2419aa607b25d5b16e7dab3e8eb01e8a3608a9cbcee4f0dd244f"
+    "packaged": "337424a6fdb0b1d0d8c5ca19713440c489494c0dd996a4cbeb7e0c3d2aec24f2"
   },
   "jianying-draft-subtitles": {
     "source": "87ee98bdaea76ef52f0788ab2ac26777ff7865568aed104f272486ef55820c58",
-    "packaged": "0a5d13cc198b5199de98f2563cc0c7c15438321c2f6ba5f79a6f3091bbf4b251"
+    "packaged": "2a3d29ebd0e01bc43f0079c87c757ac379fcf8753af5041574242c5dbd9c5d32"
   },
   "jianying-draft-templates": {
     "source": "72ba79dacfa796201025fc972caf887316b26a1ca495a8947b60414169c9c2d8",
-    "packaged": "a53bc47265ae8120a81dbe1d533b2dd8983cf688ca87824d98f2bfd6b00b2c49"
+    "packaged": "29e18d7ee1140bf5add4dccadec950850637fed96b11bbc5622c0cd0c3bcdb8d"
   },
   "jianying-draft-text": {
     "source": "360b9a7d7e44778c7e718fd1ea29beb2e10ac75891b205e6899c9b03452c3fc9",
-    "packaged": "e21489929fec4bb23fe6bfcc1744f9a9947aaa11bdc857861cbcb0113a7edcbb"
+    "packaged": "205ca23918b6d206675c5051a4a3a0325e628208ff5b03693bb7b4f65f3d8037"
   },
   "jianying-draft-transitions": {
     "source": "ce7bde974410a068acc82c603a4a4cf3699fc7f0076fe13e151f641a3a57d5c9",
-    "packaged": "a5dac13e92fb2c0a6ff6cd58f40840cd6d818f69241e21687eb377718fc837ad"
+    "packaged": "0a2e73da2fe1895e91459feb1df811293edcc6abacc91716ec591402cbd7b8cb"
   },
   "jianying-draft-use": {
     "source": "05f5bef2e2782913bd00ce4402d0b6b25b46d9b23ad847e34dc0315dcde5c425",
-    "packaged": "400eac60489094021d995d7e0a2c22684754f8dc1c4465a1d2bac9d0e7d866bf"
+    "packaged": "e6382d8099343cc9b8518c0fbf34d089332925a5feb170bab602703342ed47fe"
   },
   "jianying-draft-video-planning": {
     "source": "d3e7e294b92104e4c4c11b80b404e9d6468c19d41e3dca480eebf7b014254bc3",
-    "packaged": "91a683e4283901fb9dbcc5404d78be1c35c84b58e00914a92169d22eaf2e77f8"
+    "packaged": "a722c470340481d5c711f434155e46902a68aad0cc50146181f15027188aa480"
   }
 }

@@ -4,6 +4,8 @@ description: 需要复核娱乐排盘输入是否一致时使用玄机的此项�
 ---
 > [中文示例 · 只知道出生日期，不清楚时辰，还能看吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露真实生辰、地理位置与家庭关系。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # 玄机 · 四柱八字（娱乐向）
 
 三铁律与免责口径以 **`xuanji-harness`** 技能为准。Install: `npx skills add full-aigc-plugins/xuanji-plugin --skill xuanji-harness`。

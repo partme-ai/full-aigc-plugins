@@ -5,6 +5,8 @@ description: 需要检查短剧 CLI 是否具备所需能力时使用即梦小�
 ---
 > [中文示例 · 短剧工具能看项目但没有创建分镜的选项。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露作者联系方式与未公开章节。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # 即梦短剧 CLI 安装与自检
 
 先执行 `command -v jimeng-novel`、`jimeng-novel version`、`jimeng-novel --help`。已安装且满足当前任务时不重复安装。安装或升级会修改本机 CLI 与 Skill，按用户授权执行官方命令；不要直接运行未经核实的下载脚本。

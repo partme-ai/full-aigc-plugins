@@ -1,29 +1,22 @@
 ---
 name: blender-managed
-description: 需要核查受管 Blender 实例能否复用时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我正在手工改模型，能另开一个会话做预览吗？” Start a non-invasive Blender design session from Codex without installing a Blender Add-on. Use for new projects or when the user wants Codex to launch Blender. 需要核查受管 Blender 实例能否复用时使用。
+description: 需要核查受管 Blender 实例能否复用时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“我正在手工改模型，能另开一个会话做预览吗？” 需要新建受控的前台会话或打开已授权工程时使用。
 ---
 > [中文示例 · 我正在手工改模型，能另开一个会话做预览吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Managed Blender Session
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use `python3 scripts/launch_harness.py --session-id <unique-id> --output-root <approved-root>`.
-For an authorized automatic task add `--execution-mode auto_with_budget` and repeated
-`--export-format blend --export-format mp4` for its requested formats; add
-`--allow-designed-proxies` only when the user permitted original substitute assets.
-Use `--execution-mode review_only` for a read-only session. Omission remains interactive.
-The launcher starts `scripts/managed_bootstrap.py` in foreground mode with
-`--disable-autoexec`. Do not change Blender preferences. A project path must be an authorized
-regular `.blend`; omit it for a new design.
+# 托管 Blender 会话
 
-Wait for the private `0600` session descriptor, then communicate through `harness_cli.py`.
-Keep Blender alive until the user closes it or authorizes `session.close`. Never fall back to
-unreviewed arbitrary Python when the Harness fails to start.
+需要新建受控的前台会话或打开已授权工程时使用。从插件根目录执行 `python3 scripts/launch_harness.py --session-id <unique-id> --output-root <approved-root>`，占位符分别换成唯一会话标识和已批准根目录。工程路径必须指向已授权的普通 `.blend` 文件，新设计可省略。
 
-Verify `session.status` reports the requested mode. The temporary Codex Live Session panel and
-viewport header expose progress and takeover controls. Use `view.set`, `view.focus`,
-`playback.set_frame` and `playback.set` rather than an expert script for UI review.
-If no foreground viewport exists, report that specific condition; do not claim the user can
-see operations. Read [command reference](references/foreground-policy.md).
+- 自动任务得到授权后添加 `--execution-mode auto_with_budget`，根据实际格式重复提供 `--export-format blend --export-format mp4`。只有用户允许原创替代资产时才加 `--allow-designed-proxies`。
+- 只读会话添加 `--execution-mode review_only`。省略模式时保留交互方式。启动器以前台模式执行 `scripts/managed_bootstrap.py`，启用 `--disable-autoexec`。不要改 Blender 偏好。
+- 等待权限为 `0600` 的私有会话描述文件就绪，再用 `harness_cli.py` 通信。保留 Blender 进程直至用户关闭或批准 `session.close`。启动失败不得回退到未经复核的任意 Python。
+
+检查 `session.status` 返回的模式。临时 Codex Live Session 面板和视口标题栏可查看进度并接管。界面复查用 `view.set`、`view.focus`、`playback.set_frame` 和 `playback.set`，不用专家脚本。缺前台视口时明确告知用户当前不可见。详细条件见[前台命令说明](references/foreground-policy.md)。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 快速开始与能力边界说明
 

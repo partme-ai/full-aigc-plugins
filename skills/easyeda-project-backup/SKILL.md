@@ -7,6 +7,8 @@ metadata:
 ---
 > [中文示例 · 备份完成后怎样证明能恢复？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # easyeda-project-backup
 
 备份、批量归档或导出 EasyEDA 工程与库，明确目录范围并验证可重新打开。

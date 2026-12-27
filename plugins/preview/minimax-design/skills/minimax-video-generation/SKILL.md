@@ -4,6 +4,8 @@ description: '需要核查视频任务是否真正生成完毕时使用MiniMax�
 ---
 > [中文示例 · 视频请求已经返回任务号，是否能把路径发给同事？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
 # MiniMax Video Generation (H3 v2)
 
 Deterministic client: `scripts/minimax_video.py`. Every paid call needs the

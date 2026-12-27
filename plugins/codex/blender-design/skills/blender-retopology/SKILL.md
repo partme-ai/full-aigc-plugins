@@ -1,20 +1,22 @@
 ---
 name: blender-retopology
-description: 需要核对重拓扑后的关节边流时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“膝盖低模弯到直角就塌，怎么验边流？” Set up, project, transfer data layers for, and validate editable retopology surfaces against source meshes using registered retopo commands. 需要核对重拓扑后的关节边流时使用。
+description: 需要核对重拓扑后的关节边流时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“膝盖低模弯到直角就塌，怎么验边流？” 需要从源对象创建可编辑表面并检查偏差时使用。
 ---
 > [中文示例 · 膝盖低模弯到直角就塌，怎么验边流？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Editable retopology
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Use `retopo.setup_surface` to create a real, editable mesh surface from a source object. The result is ordinary mesh data with no modifier stack dependency — vertex and face data can be edited directly in Blender's standard mesh tools.
+# 可编辑重拓扑
 
-Use `retopo.project` to snap retopo vertices onto the source mesh surface via nearest-point projection. The projection writes directly to vertex coordinates; no Shrinkwrap modifier is applied. Use `retopo.transfer_layers` to copy vertex groups and color attributes from source to target by nearest-vertex mapping.
+需要从源对象创建可编辑表面并检查偏差时使用。`retopo.setup_surface` 生成普通网格，不依赖修改器栈，可在 Blender 标准网格工具中直接编辑顶点和面。
 
-Use `retopo.validate` to check topology quality against `maxDeviation` and `maxPoleValence` thresholds. When thresholds are exceeded, the result enters a 'handover' state with an explicit `handover: true` flag and descriptive issues — this means human editing is required, not that the automatic result is acceptable.
+1. 用 `retopo.project` 以最近点方式将顶点贴到源表面，结果直接写入顶点坐标，不添加 Shrinkwrap 修改器。用 `retopo.transfer_layers` 按最近顶点关系把源顶点组和颜色属性复制到目标。
+2. 用 `retopo.validate` 对照 `maxDeviation` 和 `maxPoleValence`。超限时返回 `handover: true` 及问题描述，转人工修整，不能据此认定结果合格。
+3. 保存后重开，复查标准网格数据的顶点坐标、顶点组和颜色属性都还在，再做一次验证。
 
-**Honesty about automatic results.** Voxel remesh and Quadriflow produce automatic topology. These are not professional hand-retopology and must not be described or presented as such. Any result from `retopo.setup_surface` + `retopo.project` is a starting point that requires human review and editing for production use.
+体素重建和 Quadriflow 产生自动拓扑，不能宣传为专业手工重拓扑。`retopo.setup_surface` 与 `retopo.project` 的结果只作为起点，投入生产前还需人工审看和编辑。
 
-**Save/reopen preservation.** Mesh data created by retopo commands is standard Blender mesh data. It survives save/reopen cycles including vertex groups, color attributes, and vertex positions. Validate after reopening to confirm data integrity.
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

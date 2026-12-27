@@ -1,6 +1,6 @@
 ---
 name: paper-collage-explainer-generator
-description: 需要复核拼贴讲解中的信息层级时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“拼贴科普视频里元素太多，看不出先后关系。” For creators, educators, and social-video editors who need a tactile paper-collage language for narration, knowledge points, opinions, or abstract topics. Users provide source copy, story beats, or a core concept and may specify aspect ratio, duration, palette, and audio needs. The Skill extracts meaning, proposes visual metaphors, prepares a production plan and storyboard, generates approved halftone collage stills, then creates stop-motion clips with paper movement and tactile sound effects, with optional final assembly. By default it keeps collage SFX and does not add BGM, voiceover, or subtitles unless requested. Best for explainers, viewpoints, story visuals, and social B-roll; not for presenter ads, editable layers, complex typography, or prompt-only tasks. 需要复核拼贴讲解中的信息层级时使用。
+description: 需要复核拼贴讲解中的信息层级时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“拼贴科普视频里元素太多，看不出先后关系。” 把知识材料拆成纸拼贴静帧、定格动作和转场，分阶段审批后制作讲解片。
 compatibility: Portable — runs on any agent harness with shell access. Generation goes through the mmx CLI (Token Plan) and ffmpeg for assembly; no MiniMax Hub canvas required.
 metadata:
   exported-by: MiniMax-hub
@@ -8,253 +8,51 @@ metadata:
 ---
 > [中文示例 · 拼贴科普视频里元素太多，看不出先后关系。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-## Tool mapping (mmx-cli edition)
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-This skill is the mmx-cli adaptation of the MiniMax-H3 Hub skill of the same
-name: the creative methodology is unchanged, while Hub canvas tools are replaced
-by the following portable equivalents.
+# 纸拼贴讲解片
 
-| Hub tool | mmx-cli / portable equivalent |
-|---|---|
-| `hub_generate_image` | `mmx image generate --prompt "..." --out <path>` |
-| `hub_generate_video` | `mmx video generate --prompt "..." --out <path>` (Hailuo; see `mmx video generate --help` for duration/model flags) |
-| `hub_generate_audio` / `hub_synthesize_speech` | `mmx speech synthesize --text "..." --out <path.mp3>` |
-| `hub_generate_music` | the `minimax-music-gen` skill (MiniMax music API; mmx has no music command) |
-| `hub_video_edit` | ffmpeg assembly (concat / xfade / audio mix) — deterministic, offline |
-| `hub_analyse_media` | `ffprobe` + `mmx vision describe <file>` |
-| `hub_image_search` | user-provided assets first; `mmx search query "..."` for public references |
-| `hub_canvas_get_node` / `hub_canvas_group_recent_outputs` | the episode working directory: `assets-manifest.md`, `outputs/`, `decisions.md` ledger files |
-| choice cards | numbered options presented in chat, choice recorded in `decisions.md` |
+把知识材料拆成纸拼贴静帧、定格动作和转场，分阶段审批后制作讲解片。执行前必须阅读[完整操作流程与原始参数](workflow.full.md)，按原顺序检查前置条件、审批点和异常处理。本文用于选择路径和核对交付。完整流程中的相对路径均以本技能目录为准。
 
-Prerequisites: `npm install -g mmx-cli` and `mmx auth login --api-key sk-xxx`
-(region auto-detected; `mmx quota` shows the Token Plan balance). ffmpeg/ffprobe
-must be on PATH for assembly and inspection.
+## 操作顺序
 
-# Paper Collage Explainer Generator
+1. **准备**　先读完整流程开头的 Tool mapping 表。区分原文事实、画面隐喻和需要查证的数据。确认制作计划前停止在第一个审批点，不生成静帧。
+2. **执行**　按完整八步建立静帧规格，明确剪纸边缘、图层、阴影和文字安全区。第二次确认静帧后再设计定格装配、拼贴音效和补充镜头。先审质量，再按授权决定是否合成、加旁白或配乐。
+3. **验收**　逐镜核对知识点、拼贴方向、层次、文字与解释是否一致。退回时标出最后获批的阶段和可复用资产，禁止未获批准重做整片。
 
-Turn a short narration line, story topic, viewpoint sentence, or abstract idea into a cohesive editorial paper-collage animation sequence. The visual language is premium halftone paper collage: flat bold color fields, black-and-white photographic cut-outs, selective colored cardstock accents, warm cream keylines, soft paper shadows, tactile stop-motion assembly, and crisp collage sound effects.
+如实际工具与文档不一致，列出缺失的能力和受影响步骤。不可绕过授权或把示例参数当作本次输入。
 
-This Hub-adapted Skill uses Hub-native image, video, audio, and optional postprocess capabilities. It prioritizes style continuity, color harmony, controlled paper texture, stop-motion collage rhythm, and an audio policy that keeps tactile collage SFX by default while explicitly not adding BGM, voiceover, or subtitles unless the user requests them.
+## 快速开始与能力边界说明
 
-## When to Use
+什么时候使用？需要复核拼贴讲解中的信息层级时，个人可直接说明目标，团队可指定版本、保留项和复核格式。
+- “复核拼贴讲解中的信息层级，先只读检查。”
+- “请对照两个版本，列出纸片位置、注释和阅读顺序的差异。”
+- “出现了‘装饰纹理遮挡关键数字’，先给修复建议，保留原件。”
 
-Use this Skill when the user wants:
+- **擅长**　核对纸片位置、注释和阅读顺序，比较版本差异，复查“装饰纹理遮挡关键数字”。
+- **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
+- **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-- A short script line turned into a visual-metaphor collage animation
-- A simple story or literary topic explained through collage B-roll
-- Editorial paper-collage animation for narration or social video
-- Halftone collage animation with objects assembling from an empty color field
-- A batch of short abstract sentences or story beats converted into separate visual-metaphor animation clips
-- A tactile knowledge explainer that may include paper clicks, pops, slides, presses, and rustles but not automatic music or voiceover
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
-Do not use this Skill when the user needs:
+## 复核流程
 
-- A realistic product ad or presenter-led video
-- Precise editable layers, timeline keyframes, or transparent cut-out assets
-- Exact logo placement or readable typography
-- Only a written video prompt without generation
+### Step 1 确认范围
+先看[只读检查](examples/review-request.md)。只复核时不写入。多项任务先保全原件，再排查阻塞，最后调整格式。缺资料时先给假设方案，再说明缺少的具体版本、应从何处补充，避免直接粘贴报错。
+### Step 2 确定基准
+核对纸片位置、注释和阅读顺序，有多版时加载[对照示例](examples/review-comparison.md)。
+### Step 3 定位风险
+重点排查“装饰纹理遮挡关键数字”。证据不足时标待核，不能用假设替代观测。
+### Step 4 提出修正
+建议先检查最终画幅下的可读性。实际操作按原流程的权限、工具和依赖约束执行。
+### Step 5 自检交付
+逐项列出观察、判断依据与下一步。核查原稿和未授权区域未被改动，按[交接示例](examples/review-delivery.md)列出依据和未验证项。
 
-## Default Creative Targets
+## Gotchas · 常见问题
 
-Unless the user specifies otherwise:
-
-- Output ratio: 16:9 landscape
-- Clip length: about 4 seconds per segment
-- Audio default: keep or generate tactile paper-collage sound effects only, such as paper slide, pop, press, light rustle, and soft tap sounds
-- Default: do not add BGM. You may ask whether the user wants BGM when it may help, but add music only after explicit user confirmation
-- Default: do not add voiceover, spoken narration, or presenter narration. You may ask whether the user wants narration/口播 when the project may benefit, but write, synthesize, or add spoken audio only after explicit user confirmation
-- Default: do not add subtitles. You may ask whether the user wants subtitles, but create or burn in subtitles only after explicit user confirmation
-- Visual style: premium editorial halftone paper collage
-- Motion style: tactile stop-motion assembly, not slow zoom, generic drifting, or smooth digital layer movement
-- Default video generation model: `MiniMax-H3`, unless the user explicitly specifies another model, the model is unavailable, or a hard capability requirement excludes it
-- Text in image/video: avoid readable letters, numerals, UI, subtitles, watermark, and logos
-- Image quality and depth: prioritize visually attractive, layered 16:9 compositions with clear foreground, midground, and background depth, strong subject hierarchy, rich but readable scene design, and controlled negative space
-
-## Audio Policy
-
-This Skill's default delivery is **with collage SFX, and without BGM, voiceover, or subtitles**.
-
-1. During the first production-plan confirmation, state the default media approach explicitly: tactile paper-collage sound effects are kept or generated; BGM, voiceover/口播, and subtitles are not added by default.
-2. It is acceptable to ask the user whether they want **voiceover narration/口播**, **BGM**, or **subtitles**, especially for explainers, but present all three as optional add-ons, not defaults.
-3. Do not infer that an explainer automatically needs spoken narration. If the user does not choose narration, create visual story beats rather than a voiceover script.
-4. Do not infer that a social video automatically needs BGM or subtitles. If the user does not choose them, keep the clip SFX only.
-5. When generating video clips, request synchronized tactile collage SFX if the selected video model supports audio: paper pieces sliding, popping, pressing flat, soft taps, and light paper rustles.
-6. During final assembly, preserve the original clip audio tracks when they contain collage SFX. Do not drop audio by default.
-7. Remove or replace audio only when the user asked for silence, when the generated audio contains unwanted speech/music, or when the user requests a separate music/narration mix. Create subtitles only when the user explicitly asks for them.
-
-## Global Style Rules
-
-Apply these rules to every still and video in the project:
-
-1. **Unify the overall visual style.** Every segment should feel like part of the same editorial paper-collage series: halftone cut-outs, flat color fields, warm cream keylines, soft physical shadows, clean composition, tactile paper material, and coordinated collage SFX.
-2. **Control the paper texture intensity.** Paper must not look perfectly flat, but it also must not become over-aged, dirty, wrinkled, or brown unless the user explicitly asks. Prefer clean, refined hand-made texture: subtle fiber, slightly irregular torn edges, light deckled fibers, layered seams, and soft shadows.
-3. **Unify the color tone.** Do not introduce kraft-paper, brown, yellowed, or distressed base papers when they clash with the approved still or the batch palette. Start each clip from a paper field that matches the approved final still's main color direction.
-4. **Make motion read as stop-motion collage.** Use clear paper-piece actions: appear piece by piece, slide or pop into position, lightly bounce, press flat, pause, then lock into the final composition. Avoid fast spinning, excessive flipping, chaotic object flight, global fades, smooth digital panning, zooming, or generic drifting.
-5. **Keep segments coordinated.** Once one or two clips establish the approved batch style and SFX cadence, later clips and revisions should reference that cadence and tone so the whole sequence feels coherent.
-6. **Default to polished 16:9 layered scenes.** Unless the user explicitly requests another platform frame, plan and generate in 16:9 landscape. Use the wider canvas to build attractive foreground / midground / background separation, richer environment props, clear subject hierarchy, and cinematic lateral composition without turning the frame into clutter.
-7. **Emphasize paper-collage craft.** Every still and clip should make the paper-collage method visible: separable paper groups, halftone photographic cut-outs, colored cardstock accents, tactile shadows, torn edges, layered seams, and stop-motion actions such as pop-in, slide-in, light bounce, press-flat, pause, and lock.
-
-## STEP 1: Parse the Input
-
-For each line, concept, story, or topic, extract:
-
-- Core meaning: what the viewer should understand
-- Emotion: calm, urgent, ironic, surprising, absurd, clarifying, reflective, mysterious, or playful
-- Action verb: open, connect, leak, archive, compress, split, illuminate, bind, assemble, reveal, fall, chase, transform, collide
-- Visual metaphor: a concrete image that expresses the idea without writing the script on screen
-- Key objects: three to six large readable paper groups
-- Audio implication: whether the beat benefits from paper slide, pop, press, tap, rustle, or snap SFX
-
-For a story topic, split the story into three to six concise beats unless the user specifies a count. Similar beats may share the same design language, but each should have a distinct metaphor, object set, color field, and SFX rhythm.
-
-继续之前必须阅读[审批制作计划、静帧规格和静帧成稿（第 2 至 4 步）](references/extended-workflow.md)，按原顺序执行。文中相对路径以本技能根目录为准。
-
-## STEP 5: Plan the Stop-Motion Assembly
-
-For each approved still frame, prepare a motion plan that treats the approved still as the completed final frame.
-
-Default motion order:
-
-1. Start from a clean paper color field matching the approved still's main background, not a mismatched kraft-paper or brown base.
-2. Base structure appears as paper pieces that slide, pop, or press into place.
-3. Character, card, object, or main metaphor element enters.
-4. Secondary objects assemble one by one with small bounce, press-flat, and pause beats.
-5. Final relationship locks into the approved composition.
-6. Hold the completed still-like frame briefly at the end.
-
-Motion prompt guidance:
-
-```text
-Paper-collage stop-motion assembly. Start on a clean paper field matching the approved still's background color and tone. Assemble the scene piece by piece with tactile stop-motion timing: foreground, midground, and background paper groups appear in a readable order; each paper object appears, slides or pops in, lightly bounces, presses flat, pauses, and locks into place. Preserve the halftone dots, cream keylines, subtle fibrous torn edges, layered paper seams, soft shadows, paper grain, color field, and approved aspect ratio. End by holding the completed composition matching the approved still frame. Sound design: tactile collage SFX only, synchronized to paper-piece motion: soft paper slide, pop-in, press-flat tap, light rustle, and tiny paper snap where appropriate. Default: do not add BGM, voiceover, dialogue, or subtitles unless the user explicitly requested them. No mismatched kraft-paper opening, no brown/yellowed base unless approved, no fast spinning, no chaotic object flight, no smooth digital layer movement, no scene cuts, no camera move, no zoom, no morphing, no new objects, no text, no logos, no watermark, no UI.
-```
-
-## STEP 6: Generate Collage-SFX B-roll Clips
-
-After Gate 2 approval, generate one video clip per approved still frame.
-
-Generation requirements:
-
-- Use the approved still as the visual reference / final-frame anchor whenever the selected Hub video model supports it
-- Use the same ratio as the still frame
-- Target about four seconds unless the user requested a different length
-- Generate or preserve tactile collage SFX by default when supported: paper slide, pop, press-flat tap, light rustle, tiny snap
-- Default: do not generate or add BGM unless the user explicitly requested music
-- Default: do not generate or add voiceover, spoken narration, or presenter audio unless the user explicitly requested narration/口播
-- If a generated clip contains useful collage SFX, preserve it during post-production and final assembly
-- If a generated clip contains unwanted speech, music, fake UI sound, or noisy ambience, remove or regenerate the audio according to the user goal
-- Keep the shot visually stable; do not add camera movement unless the user asks
-- Preserve the collage material language, final composition, and established batch style
-- When revising later clips, use the best approved previous clips as style/cadence references if helpful
-
-Use `MiniMax-H3` as the default video generation model for this Skill. Do not ask the user to choose a model unless `MiniMax-H3` fails, is unavailable, or cannot satisfy a hard capability requirement. If the user explicitly specified another model, keep that model as primary and adapt parameters only when needed.
-
-## STEP 7: Quality Review
-
-Review stills and clips against these standards:
-
-- The metaphor or story beat is understandable without writing it on screen
-- The still has a strong clean color field, attractive 16:9 composition by default, clear object hierarchy, and visible foreground / midground / background depth
-- The number of object groups stays readable, not a screen full of fragments
-- The clip begins from a color field matching the approved still or batch palette
-- The assembly is visible piece by piece, not a global fade-in
-- Motion reads as stop-motion collage: separate paper groups pop in or slide in, lightly bounce, press flat, pause, and lock
-- Defaults: tactile collage SFX are desirable; BGM, voiceover/口播, and subtitles are absent unless explicitly requested
-- Paper texture is controlled: not too flat, not over-aged, not brown/kraft unless approved
-- Color tone is consistent across the batch
-- The final frame remains close to the approved still
-- There are no unwanted readable letters, fake UI, subtitles, watermark, or logos
-
-Minor drift in tiny details is acceptable if the metaphor remains clear and the final composition still resembles the approved still. Major drift, added text, fake UI, mismatched opening color, unwanted kraft-paper base, over-wrinkled/dirty paper texture, lost stop-motion assembly, unwanted BGM, or unwanted voiceover should be regenerated or post-processed depending on where the issue appears.
-
-## STEP 8: Optional Assembly, Music, Narration, and Delivery
-
-If the user asks for a multi-clip story video, assemble the approved clips in the confirmed storyboard order and preserve each clip's original collage SFX by default.
-
-Add BGM, narration/口播, or subtitles only when explicitly requested. When the user requests BGM or narration after clips already exist, mix it with the collage SFX instead of replacing SFX, unless the user asks to mute the original SFX.
-
-For each completed item, deliver:
-
-- Final B-roll video path or final assembled video path
-- Approved still frame path when relevant
-- A one-sentence explanation of how the script or visual beat became a visual metaphor
-- Media note: collage SFX by default, and list any explicitly requested BGM, narration/口播, or subtitle additions
-- Any QA caveat if a clip passed with minor acceptable drift
-
-For batch work, group the outputs by item number and keep the user's original line or story beat attached to its result.
-
-## Failure Handling
-
-- If the production plan defaults to silent video, correct it to collage SFX only unless the user explicitly asked for silence.
-- If the production plan includes BGM, voiceover/口播, or subtitles without explicit user request, remove them and present BGM, voiceover/口播, and subtitles as optional choices.
-- If the production plan feels too literal, return to Gate 1 and make the visual proposition more object-driven.
-- If the still contains fake text or UI, regenerate the still before video generation; do not try to fix it only in the video prompt.
-- If the still or clip is too visually busy, reduce paper layers, simplify the object count, and restore negative space.
-- If the video lacks assembly motion, reduce the number of objects and make the step-by-step arrival order more explicit.
-- If motion feels like smooth digital layers, rewrite the prompt around stop-motion beats: appear → light bounce → press flat → pause → lock.
-- If the paper looks too flat, add subtle torn edges, fiber texture, layered seams, and soft shadows.
-- If the paper looks over-aged or dirty, remove kraft-paper, brown/yellowed base, heavy wrinkles, stains, and distressed treatment.
-- If the opening color clashes with the approved still, start from the same main background color as the still.
-- If the final frame drifts too far from the still, strengthen the instruction that the approved still is the completed final composition.
-- If generated audio lacks collage SFX but the visual is otherwise strong, ask the user whether to keep it, regenerate with stronger SFX direction, or add/post-sync SFX.
-- If generated audio contains unwanted BGM or voiceover, remove or regenerate it before final delivery.
-- If precise layer control is required, recommend a layered animation or editing workflow instead of continuing this Skill.
-
-<!-- QUALITY_BASELINE_V1 -->
-## When to use（什么时候使用）
-
-当用户需要 **为当前请求选择并执行可验证、可恢复的专业工作流** 时加载本技能。先从请求中提取目标、输入、约束、交付格式和验收标准；描述摘要为：For creators, educators, and social-video editors who need a tactile paper-collage language for narration, knowledge points, opinions, or abstract topics. Users provide source copy, story beats, or a core concept and may specify aspect ratio, duration, palette, and audio needs. The Skill extracts meaning, proposes visual metaphors, prepares a production plan and storyboard, generates approved halftone collage stills, then creates stop-motion clips with paper movement and tactile sound effects, with optional final assembly. By default it keeps collage SFX and does not add BGM, voiceover, or subtitles unless requested. Best for explainers, viewpoints, story visuals, and social B-roll; not for presenter ads, editable layers, complex typography, or prompt-only tasks.。
-
-## Rules
-
-- 先读后写：先确认当前状态与真实能力，再执行会改变外部状态的动作。
-- 权限最小化：只使用完成当前步骤所需的文件、工具、账户与网络范围。
-- 证据优先：运行结果、资源 ID、版本、哈希或测试输出缺失时，明确标记为 `NOT_VERIFIED`。
-- 幂等优先：保留请求标识与阶段状态；结果不明确时先查询，不进行盲目重试。
-- 隐私安全：日志、示例、回执和错误信息不得包含 token、cookie、密钥或个人敏感数据。
-
-## Workflow
-
-### Step 1：澄清意图
-
-确认本技能是否匹配目标；若只是相邻需求，交给更精确的技能。
-### Step 2：执行预检
-
-确认目标、输入、约束、可用工具、成功标准和失败边界；任一关键条件未知时停止在只读阶段。
-### Step 3：形成计划
-
-列出将调用的工具、会改变的对象、成功标准以及失败后的安全退出方式。
-### Step 4：执行动作
-
-按最小充分步骤执行，并在关键状态变化处记录证据；每个外部调用均保留可关联的状态或回执。
-### Step 5：验证交付
-
-输出结果、验证证据、未完成项、风险和明确的下一步，并把事实、推断和未验证项分开陈述。
-
-## Validation checklist
-
-- [ ] 技能触发条件与用户意图一致，没有把相邻任务误路由到本技能。
-- [ ] 输入、目标对象、版本和输出位置均已明确，且没有使用猜测值替代必填值。
-- [ ] 所有写入、付费、发布或不可逆动作都在用户授权范围内。
-- [ ] 结果已用独立检查验证；仅有“命令成功”或“文件存在”不算完整验收。
-- [ ] 输出包含实际证据、失败/跳过项、剩余风险和可执行的下一步。
-
-## Gotchas
-
-1. **把计划当结果**：文档或提示词不等于真实执行；必须标明实际运行层级。
-2. **错误重试**：超时或响应丢失可能已经产生远端状态，先查询再决定是否重试。
-3. **隐式扩大范围**：批量、全量、发布、覆盖和付费不是普通读写的自然延伸。
-4. **版本漂移**：引用外部资源时记录版本、tag 或提交；不要把可变分支当发布证据。
-5. **证据过期**：缓存、旧截图和历史测试不能证明当前环境；在交付前刷新关键证据。
-
-## 不适用与边界
-
-不超出用户给定范围；写入、付费、发布和不可逆动作需要明确授权。 如果请求需要别的技能，不复制其正文；按技能名称进行交接，并保留当前任务上下文。
-
-## Progressive disclosure
-
-- 需要确定输入/输出、状态和授权点时，读取 `references/workflow-contract.md`。
-- 需要交付前自检时，读取 `references/validation-checklist.md`。
-- 遇到超时、部分成功或恢复场景时，读取 `references/error-recovery.md`。
-- 首次运行、拒绝越权和失败恢复分别参考 `examples/happy-path.md`、`examples/boundary-refusal.md`、`examples/failure-recovery.md`。
-
-复核纸片位置、注释和阅读顺序时加载[复核指南](references/review-guide.md)。
+1. **只有一句需求？**　给假设方案，先确认影响判断的版本与输入。
+2. **先检查什么？**　从纸片位置、注释和阅读顺序开始。
+3. **容易误判什么？**　装饰纹理遮挡关键数字。参见[反模式](references/anti-patterns.md)。
+4. **如何修正？**　检查最终画幅下的可读性。先给[影响范围](examples/review-correction.md)。
+5. **执行中断？**　按[恢复示例](examples/review-interrupted.md)查原状态，避免重复计费。
+6. **要换宿主或交给团队？**　查[进阶问题](references/faq-deep.md)，核实可用工具并脱敏。

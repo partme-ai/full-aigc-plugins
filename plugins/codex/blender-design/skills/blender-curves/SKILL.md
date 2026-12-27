@@ -1,14 +1,18 @@
 ---
 name: blender-curves
-description: 需要查找挤出曲线的扭转位置时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“线缆过弯时突然翻面，截面没有变。” Build editable Blender paths, profiles, cables, rails, or curve-driven props using registered curve commands. 需要查找挤出曲线的扭转位置时使用。
+description: 需要查找挤出曲线的扭转位置时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“线缆过弯时突然翻面，截面没有变。” 需要创建或检查可编辑路径及其截面时使用。
 ---
 > [中文示例 · 线缆过弯时突然翻面，截面没有变。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
-# Curve modeling
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-Choose POLY for deliberate straight segments and BEZIER for smooth paths. Supply control points in scene units, choose handle behavior explicitly, then set bevel depth, bevel resolution, and path resolution according to the intended silhouette and preview distance.
+# 曲线建模
 
-Keep curves editable until downstream mesh-only work requires `curve.to_mesh`. After conversion, treat the result as a new mesh topology and run mesh inspection. Verify control-point order, cyclic state, profile thickness, sampling smoothness and endpoint placement. The current interface supports one spline per created curve and a round bevel profile; use a disclosed fallback when custom profiles or multiple splines are required.
+需要创建或检查可编辑路径及其截面时使用。直线分段用 `POLY`，平滑路径用 `BEZIER`。按场景单位给定控制点，明确手柄行为，结合目标轮廓与预览距离设置倒角深度、倒角分辨率和路径分辨率。
+
+复查控制点顺序、是否闭合、截面厚度、采样平滑度和端点位置。保留可编辑曲线，只有下游必须用网格时才调用 `curve.to_mesh`。转换后按新拓扑重新检查网格。当前每条新曲线仅支持一条样条和圆形倒角截面。需要多样条或自定义截面时，先说明差异，再给出分对象制作或手工处理方案。
+
+[对照原说明](guide.original.md)（凭据示例已安全化，授权与操作步骤以本页为准）。
 
 ## 什么时候使用（When to Use）
 

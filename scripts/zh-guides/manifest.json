@@ -1,0 +1,184 @@
+{
+  "blender-background-jobs": {
+    "description": "需要在已批准的输出根目录下排队、查询、取消或恢复 `job.*` 任务时使用。",
+    "source": "70ce40a09d55d07475946ead18d05ca90bd3eb0fb7450194ebf3058f7bf62354",
+    "archive": "70ce40a09d55d07475946ead18d05ca90bd3eb0fb7450194ebf3058f7bf62354",
+    "section": "b65de1d7c4999c13821de4ddcd4c2594615182f0d8300a242bd622961417ee59",
+    "end": "## 什么时候使用"
+  },
+  "blender-character-animation": {
+    "description": "为有明确动作节拍与帧区间的角色或道具设计姿势和关键帧。",
+    "source": "c41fd0f3d0df4df0cd0a7986925c4cabc0f4b78bce149637b4a8431f2ecd4f49",
+    "archive": "c41fd0f3d0df4df0cd0a7986925c4cabc0f4b78bce149637b4a8431f2ecd4f49",
+    "section": "28f84a5d6f04c950b6f7293f139587182d39b85b39fc8dc960b36b51f76f9a5c",
+    "end": "## 什么时候使用"
+  },
+  "blender-character-rigging": {
+    "description": "需要建立骨架、蒙皮权重、控制器或核实 Rigify 能力时使用。",
+    "source": "6281340379ea1fd51407c9865e3c49c3bb83f355ddde14848014a611ee293113",
+    "archive": "6281340379ea1fd51407c9865e3c49c3bb83f355ddde14848014a611ee293113",
+    "section": "86ee27ae73992e148a7329f04e9404aa1e6aba1b1643c7738010854119cffe13",
+    "end": "## 什么时候使用"
+  },
+  "blender-cinematography": {
+    "description": "需要创建相机、选镜头、规划构图、沿路径移动、对焦或模拟手持时使用。",
+    "source": "8020688c18a033fb4bf2c0bef05abce121a425c9ce16aec7143f8d4b17ca110e",
+    "archive": "8020688c18a033fb4bf2c0bef05abce121a425c9ce16aec7143f8d4b17ca110e",
+    "section": "525d2c1d8b3ce1c5a8f5ebea3590e2558db710453f24accaf30098778a768fc7",
+    "end": "## 什么时候使用"
+  },
+  "blender-connector": {
+    "description": "需要继续编辑 Blender 已打开的场景时选择连接器模式。",
+    "source": "5f9d19ba025989d47041b97bb0d5bab7d07e54c0a2adb05c54eee1504ffce785",
+    "archive": "5f9d19ba025989d47041b97bb0d5bab7d07e54c0a2adb05c54eee1504ffce785",
+    "section": "8e8475799b8618578332f1d785301a8da3f463d9b33f5aa31a9a2d2514a3fdc5",
+    "end": "## 快速开始与能力边界说明"
+  },
+  "blender-curves": {
+    "description": "需要创建或检查可编辑路径及其截面时使用。",
+    "source": "fad7bb5ab16b3260ddeb65550df8052d981c4ac3464a48511fa1fa9ece300d90",
+    "archive": "fad7bb5ab16b3260ddeb65550df8052d981c4ac3464a48511fa1fa9ece300d90",
+    "section": "69f354a7da6e5f916c833672098cd7fc78aa65555e9629cd7b69174b42c13f95",
+    "end": "## 什么时候使用"
+  },
+  "blender-export": {
+    "description": "需要把已确认的场景快照导出并验证产物时使用。",
+    "source": "6e90f5e35bd7c189d46a91916f7e237e9ac02d2c5e09a8425d556c5bbdd5a10a",
+    "archive": "6e90f5e35bd7c189d46a91916f7e237e9ac02d2c5e09a8425d556c5bbdd5a10a",
+    "section": "9a88de585723620b72edc20901e9877e5900add6a40538eafb63bcd1d2cd48be",
+    "end": "## 什么时候使用"
+  },
+  "blender-grease-pencil": {
+    "description": "需要绘制、分层或复核 Blender Grease Pencil 笔画时使用。",
+    "source": "95f54e4bbff2e3fe3232c148ea9dcfbb4a209961ba8d4d16f31400af81b464a7",
+    "archive": "95f54e4bbff2e3fe3232c148ea9dcfbb4a209961ba8d4d16f31400af81b464a7",
+    "section": "8d1a07dce8f23a24964cb72e34e0ece71d539fb20fdbea4892c80d03a011de87",
+    "end": "## 什么时候使用"
+  },
+  "blender-hair": {
+    "description": "需要在指定网格表面制作原生毛发引导线时使用。",
+    "source": "a8f841fc624fb6ac7ba4d66c552f2e5977ef0c6655e1be17c02f9f97f35d4f7a",
+    "archive": "a8f841fc624fb6ac7ba4d66c552f2e5977ef0c6655e1be17c02f9f97f35d4f7a",
+    "section": "4a3428d097acfdf454c97b04faa27e3945f0f51a150e5371e0bcf33c28fee77c",
+    "end": "## 什么时候使用"
+  },
+  "blender-hard-surface": {
+    "description": "需要构建尺寸明确、部件可分开编辑的硬表面模型时使用。",
+    "source": "137ccbcc19ce60a4780694e407f21c7c1ddc18fcadebc503e041be058d766912",
+    "archive": "137ccbcc19ce60a4780694e407f21c7c1ddc18fcadebc503e041be058d766912",
+    "section": "2aa91b6c89e381d8173b2c7c6bf7c5d52901af9b9742a3d6492d3276b6e1dad5",
+    "end": "## 什么时候使用"
+  },
+  "blender-inspect": {
+    "description": "需要盘点场景或确认接管后的最新版本时，向活动 Harness 会话发送 `scene.inspect`。",
+    "source": "b3169e5fb48c858eb6eadacd924a8d2782b0a10faacd9c98bcb96266ccc4aa8d",
+    "archive": "b3169e5fb48c858eb6eadacd924a8d2782b0a10faacd9c98bcb96266ccc4aa8d",
+    "section": "9cb6bb9621a8c3d83f39ee4496a07026a616aa2419ddfe0e94843c90e73e6777",
+    "end": "## 什么时候使用"
+  },
+  "blender-managed": {
+    "description": "需要新建受控的前台会话或打开已授权工程时使用。",
+    "source": "b7b9d616aff8e5fae7b1f02810c0c9fe07aaf32096241d0f878331f773b7f84c",
+    "archive": "b7b9d616aff8e5fae7b1f02810c0c9fe07aaf32096241d0f878331f773b7f84c",
+    "section": "902bdfde6927cad1914afe47f31372854db1f6eb609d114107219c1cd6424589",
+    "end": "## 快速开始与能力边界说明"
+  },
+  "blender-mcp-setup": {
+    "description": "首次安装或诊断 PartMe Blender MCP 扩展、启动服务、查找可用的 Harness 会话。",
+    "source": "f13aa8b05eb47b4b0a62f879f1b44f5dced5cf2a9d6591cdcfc8a69611db7ead",
+    "archive": "f13aa8b05eb47b4b0a62f879f1b44f5dced5cf2a9d6591cdcfc8a69611db7ead",
+    "section": "480369c53ff73a300d36d46c0560826a76b5f3fc1f0b6ba43755956549783a2c",
+    "end": "## 快速开始与能力边界说明"
+  },
+  "blender-preview": {
+    "description": "需要对当前版本与快照留图复核时调用 `preview.capture`。",
+    "source": "45ea59e95946450ed1519f4f75babbc6b7391389f276c7ca3518b35cf856e945",
+    "archive": "45ea59e95946450ed1519f4f75babbc6b7391389f276c7ca3518b35cf856e945",
+    "section": "bc6e4722df23d8962078c486b48cf6afcdbb7b88f975cfda336599a354889edb",
+    "end": "## 什么时候使用"
+  },
+  "blender-procedural-modeling": {
+    "description": "使用几何节点搭建或调参前，先查当前 Blender 版本的 `geometry_nodes` 能力。",
+    "source": "df05ffd4adce2c205d624e0fbeed035d5303e9c3faa55decb117e4de0f4624b7",
+    "archive": "df05ffd4adce2c205d624e0fbeed035d5303e9c3faa55decb117e4de0f4624b7",
+    "section": "6bb3b4a2673587fd4e38de92b93d3b5af4c1286cec5064552a0f5ebb15485bcc",
+    "end": "## 什么时候使用"
+  },
+  "blender-quality-validation": {
+    "description": "需要验证动作、接触或相机是否通过指定阈值时，只用任务明确给出的对象、骨骼、帧段、接触点、碰撞代理和数值上限。",
+    "source": "ec2af77620e4d5d56df2dc2f9a93f4ed58d6d91a6c40520e632d08a4cca9d293",
+    "archive": "ec2af77620e4d5d56df2dc2f9a93f4ed58d6d91a6c40520e632d08a4cca9d293",
+    "section": "c2c017e9d468c2d901e31078ae96a609fb6ebfcebf0259eb7b424ddad5225e5c",
+    "end": "## 什么时候使用"
+  },
+  "blender-recover": {
+    "description": "发生崩溃、事务异常或写入超时时，先查事务状态与检查点。",
+    "source": "402fd19cfd0563f869455231dbfb1b93fd0a9d551eab3132f1c48d58014a2cbe",
+    "archive": "402fd19cfd0563f869455231dbfb1b93fd0a9d551eab3132f1c48d58014a2cbe",
+    "section": "08044ab99c36bf59b65becf6108088184ae1cf2042975cf6d79be94ac557ac00",
+    "end": "## 快速开始与能力边界说明"
+  },
+  "blender-render-compositing": {
+    "description": "需要配置渲染设备、材质烘焙、合成链或动画帧交付时使用。",
+    "source": "24d06045e1f3e74834b9c8d2e22b7c84d1108e821e65cb348c7cf17427d29bd3",
+    "archive": "24d06045e1f3e74834b9c8d2e22b7c84d1108e821e65cb348c7cf17427d29bd3",
+    "section": "3e4517305dfd3d1fb6c624cd0df5eb70097f7477228a1306b92b6bf04aa49fed",
+    "end": "## 什么时候使用"
+  },
+  "blender-retopology": {
+    "description": "需要从源对象创建可编辑表面并检查偏差时使用。",
+    "source": "89d795de94ea2646cc78fdbdd9d215ee5f0db53252ce0b8c5750bfafba1318d6",
+    "archive": "89d795de94ea2646cc78fdbdd9d215ee5f0db53252ce0b8c5750bfafba1318d6",
+    "section": "260c12239056fba38998bc16d83fb0dce62070e234109889d42da152fb6415c9",
+    "end": "## 什么时候使用"
+  },
+  "blender-scene-assembly": {
+    "description": "需要整理集合、建立父子关系、导入或链接资产时使用。",
+    "source": "129bceba8e0e493615eb8c27cef3e9e942b63336ae94fd645d352ab65348d755",
+    "archive": "129bceba8e0e493615eb8c27cef3e9e942b63336ae94fd645d352ab65348d755",
+    "section": "6609b922b2c71e99fe5a7233d8c2965b46b6f128ad0cf3bd0c47dbd7d53fde93",
+    "end": "## 什么时候使用"
+  },
+  "blender-sculpt-surface": {
+    "description": "需要按确定选区上遮罩、位移或记录可复现笔触时使用。",
+    "source": "e28e027ac6f3688f82d19e43f3f1af382c7d91474eb93d3cae43d9b54c1ade53",
+    "archive": "e28e027ac6f3688f82d19e43f3f1af382c7d91474eb93d3cae43d9b54c1ade53",
+    "section": "416d803ce490876095a52af3f7cc4b24770d8888bd06dfa7eaf0170965499aca",
+    "end": "## 什么时候使用"
+  },
+  "blender-sequence-editing": {
+    "description": "对已有时间线进行剪辑时使用。",
+    "source": "7bfedd518c5f1f65c03505a1aa23789acf0fbc78a2054361c13b60b11a7013eb",
+    "archive": "7bfedd518c5f1f65c03505a1aa23789acf0fbc78a2054361c13b60b11a7013eb",
+    "section": "91e8a22d462ef3dbc771f94768418c3a663f5acb13872a5b0fcba1367f7755b8",
+    "end": "## 什么时候使用"
+  },
+  "blender-simulation": {
+    "description": "需要运行或复核物理模拟和缓存烘焙时，先声明主动与被动角色、碰撞形状、物理参数、帧范围与已批准的缓存位置。",
+    "source": "7b57e0853b299166e1978276e37aaac088957f5b46e9b454b60fc94d9c9589a3",
+    "archive": "7b57e0853b299166e1978276e37aaac088957f5b46e9b454b60fc94d9c9589a3",
+    "section": "32becbc444448c50e103c60fd6363a6cbb1bb9ec3242ed33abc4c48cac637323",
+    "end": "## 什么时候使用"
+  },
+  "blender-tracking": {
+    "description": "需要从实拍片段解算相机时，仅从已批准的资产根目录载入素材。",
+    "source": "f784e6b65b167033c6ca44994a5bfb0a825a99d194d33a345474a4fb6c4a78f7",
+    "archive": "f784e6b65b167033c6ca44994a5bfb0a825a99d194d33a345474a4fb6c4a78f7",
+    "section": "30f813e8b92eb6eddf9be27c8e26f1f3d6b1c55db3b6cd4af8ee8c061ba1d07c",
+    "end": "## 什么时候使用"
+  },
+  "blender-uv-material": {
+    "description": "需要展开 UV、制作 PBR 材质、连接贴图或烘焙时使用。",
+    "source": "7aa674f23cf521f457635b81fc07dc7a0e4e916b1e776154001390c5887f9a20",
+    "archive": "7aa674f23cf521f457635b81fc07dc7a0e4e916b1e776154001390c5887f9a20",
+    "section": "4249ec4e2b24f43f0f68ae05721bf0d2d6f679f01c6bb4cda7e13e8ecf163917",
+    "end": "## 什么时候使用"
+  },
+  "minimax-design-use": {
+    "description": "预检 mmx 和 MINIMAX_API_KEY，按区域和输入类型分流到 H3 视频、提示词、图像、语音、搜索或音乐接口。",
+    "source": "8e19498020bd8e8765cfd16d286192fb493f826519b6902413bae3d6b9ceb6bd",
+    "archive": "663a6df5a6fe24036aa89a5bbcf016a2801beea7c464cba56a5ac4ffe0da8697",
+    "section": "1323f0ad25c588a922f707a8745e030645d236e396b73ff3b4a6915465da471d",
+    "end": "## 快速开始与能力边界说明"
+  }
+}

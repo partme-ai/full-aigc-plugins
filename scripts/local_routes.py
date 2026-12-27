@@ -143,10 +143,17 @@ def enrich_route(skill, cases):
     skill.write_text(text, encoding="utf-8", newline="\n")
 
 
-def verify_route(skill, cases):
+def verify_route(skill, cases, *, packaged=False):
+    from decision_paths import verify
+    from workflow_routes import original_workflow
+    from chinese_guides import verify_guide
+
     prefix, faq, files = materials(skill, cases)
     folder = skill.parent
-    _, header, body = skill.read_text(encoding="utf-8").split("---", 2)
+    text = skill.read_text(encoding="utf-8")
+    if packaged:
+        text = verify_guide(skill, prefix, original_workflow(skill, verify(skill, cases)))
+    _, header, body = text.split("---", 2)
     original = yaml.safe_load(
         (folder / "references/route-source.yaml").read_text(encoding="utf-8")
     )
