@@ -8,12 +8,16 @@
       "args": [
         "${extensionPath}/plugins/preview/blender-design/scripts/mcp_bootstrap.mjs"
       ],
-      "cwd": "${extensionPath}/plugins/preview/blender-design"
+      "cwd": "${extensionPath}/plugins/preview/blender-design",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
     },
     "comfy-mcp": {
       "command": "python3",
       "args": [
-        "${extensionPath}/plugins/preview/comfy-design/scripts/comfy_mcp_bootstrap.py"
+        "-B",
+        "${extensionPath}/scripts/gemini_comfy.py"
       ],
       "cwd": "${extensionPath}/plugins/preview/comfy-design"
     },
@@ -26,7 +30,10 @@
         "-m",
         "scripts.dreamina_mcp_server"
       ],
-      "cwd": "${extensionPath}/plugins/preview/dreamina-design"
+      "cwd": "${extensionPath}/plugins/preview/dreamina-design",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
     },
     "easyeda-native": {
       "httpUrl": "http://127.0.0.1:31637/mcp"

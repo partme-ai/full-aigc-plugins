@@ -44,6 +44,15 @@ def servers_for(name, servers):
             del env["PYTHONPATH"]
             if not env:
                 del config["env"]
+        if (name, key) in {
+            ("dreamina-design", "dreamina_design"),
+            ("blender-design", "partme_blender"),
+        }:
+            config.setdefault("env", {})["PYTHONDONTWRITEBYTECODE"] = "1"
+        if (name, key) == ("comfy-design", "comfy-mcp"):
+            if config.get("args") != [f"{location}/scripts/comfy_mcp_bootstrap.py"]:
+                raise ValueError("Comfy 上游启动入口已变化")
+            config["args"] = ["-B", f"{TOKEN}/scripts/gemini_comfy.py"]
         result[key] = config
     return result
 

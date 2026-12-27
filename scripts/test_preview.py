@@ -291,9 +291,44 @@ class PreviewTest(unittest.TestCase):
             "env": {"PYTHONPATH": "${extensionPath}", "LANG": "zh_CN.UTF-8"},
         }
         actual = servers_for("dreamina-design", {"dreamina_design": module})
-        self.assertEqual(actual["dreamina_design"]["env"], {"LANG": "zh_CN.UTF-8"})
+        self.assertEqual(actual["dreamina_design"]["env"]["LANG"], "zh_CN.UTF-8")
         self.assertEqual(
             actual["dreamina_design"]["cwd"],
             "${extensionPath}/plugins/preview/dreamina-design",
         )
         self.assertIn("PYTHONPATH", module["env"])
+
+    def test_gemini_mcp_does_not_create_files_in_verified_extension(self):
+        from gemini_market import servers_for
+
+        for name, key in (("blender-design", "partme_blender"),
+                          ("dreamina-design", "dreamina_design")):
+            server = servers_for(name, {key: {"command": "python3"}})[key]
+            self.assertEqual(server["env"]["PYTHONDONTWRITEBYTECODE"], "1")
+        config = servers_for("comfy-design", {"comfy-mcp": {
+            "command": "python3",
+            "args": ["${extensionPath}/scripts/comfy_mcp_bootstrap.py"],
+        }})["comfy-mcp"]
+        self.assertEqual(config["args"], ["-B", "${extensionPath}/scripts/gemini_comfy.py"])
+
+    def test_comfy_discovery_is_read_only_before_explicit_setup(self):
+        import gemini_comfy as adapter
+
+        source, runtime = self.out / "source", self.out / "runtime"
+        vendor = source / "vendor/comfyui-mcp-server"
+        vendor.mkdir(parents=True)
+        (vendor / ".env.example").write_text("example")
+        (vendor / ".env").write_text("private")
+        (source / "scripts").mkdir()
+        for name in ("setup_comfy_mcp.py", "comfy_mcp_bootstrap.py"):
+            (source / "scripts" / name).write_text(
+                "from pathlib import Path\nPath('local-state').touch()\n"
+            )
+        self.assertNotEqual(adapter.run(source, runtime, False), 0)
+        self.assertFalse(runtime.exists())
+        self.assertEqual(adapter.run(source, runtime, True), 0)
+        self.assertFalse((runtime / "vendor/comfyui-mcp-server/.env").exists())
+        self.assertEqual(adapter.run(source, runtime, False), 0)
+        self.assertTrue((runtime / "local-state").exists())
+        self.assertFalse((source / "local-state").exists())
+        self.assertEqual((vendor / ".env").read_text(), "private")
