@@ -134,7 +134,7 @@ def _report(venv_ok: bool, target: str, comfy_ok: bool) -> None:
     # type: (bool, str, bool) -> None
     lines = ["Comfy 本地 MCP（MetaBrain 融合版）预检："]
     if venv_ok:
-        lines.append("  ✓ user venv 已就绪")
+        lines.append("  ✓ 用户虚拟环境已就绪")
     else:
         lines.append("  ✗ venv 未配置或依赖不匹配 → python3 scripts/setup_comfy_mcp.py")
     lines.append(f"  ? ComfyUI 目标 → {target}" + ("（✓ 可达）" if comfy_ok else "（✗ 不可达）"))

@@ -106,3 +106,5 @@ Maya 继续使用第 12 版运行代码。`python3 -B -m unittest discover -s sc
 自 Comfy Design 验证包第 14 版起，首次运行 `python3 -B scripts/setup_comfy_mcp.py` 将依赖安装到用户数据目录。Linux 与 macOS 使用 XDG_DATA_HOME 或 ~/.local/share，Windows 使用 LOCALAPPDATA。环境位于 full-aigc-plugins/comfy-design 下，由锁文件与 Python 平台、ABI 共同标识。重装或兼容升级后，服务从当前插件加载源码，不依赖旧缓存中的可编辑安装。第 13 版及更早版本的缓存内环境需要首次重新配置一次。
 
 运行 `python3 -B scripts/comfy_local_setup.py check` 检查状态。锁文件或解释器不兼容、依赖损坏时，应显式重新执行 setup。安装前后均检查固定依赖，失败时保留原环境。启动与检查不会自动安装。ComfyUI 后端仍需单独运行。
+
+第 15 版的 check 输出区分 ready（校验通过）、missing（当前依赖组合尚未配置）和 invalid（环境已损坏或不完整）。全量复验统一递增预览版本，保证按版本判断更新的宿主会拉取全部 16 个验证包。除 Comfy Design 外，其余插件仅更新验证版清单和分发索引。

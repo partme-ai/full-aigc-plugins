@@ -73,6 +73,15 @@ def ready(lock):
         return None
 
 
+def status(lock):
+    if ready(lock):
+        return "ready"
+    try:
+        return "invalid" if (location(lock) / "active").exists() else "missing"
+    except OSError:
+        return "invalid"
+
+
 def prepare(lock, install):
     """新建目录后不移动 venv，防止破坏解释器绝对路径。失败时不切换现有环境。"""
     import shutil

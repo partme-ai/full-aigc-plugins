@@ -71,7 +71,10 @@ def main():
         print(f"✗ 缺少 {REQS}", file=sys.stderr)
         return 1
 
-    return comfy_runtime.prepare(REQS, lambda folder: _install(python, str(folder)))
+    rc = comfy_runtime.prepare(REQS, lambda folder: _install(python, str(folder)))
+    if rc == 0:
+        print("用户数据目录中的依赖已就绪，服务将从当前插件启动。")
+    return rc
 
 
 def _install(python, venv_dir):

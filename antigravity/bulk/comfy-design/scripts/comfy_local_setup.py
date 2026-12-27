@@ -164,7 +164,8 @@ def cmd_check() -> int:
     cfg = load_config()
     target = cfg.get("comfyui_target") or _env_target() or DEFAULT_TARGET
     print(f"target: {target} ({'reachable' if probe_target(target)['ok'] else 'UNREACHABLE'})")
-    print(f"venv: {'ready' if venv_ready() else 'missing -> python3 scripts/setup_comfy_mcp.py'}")
+    state = comfy_runtime.status(SERVER_DIR / "requirements-pinned.txt")
+    print("venv: " + state + ("" if state == "ready" else " -> python3 scripts/setup_comfy_mcp.py"))
     print(f"cloud key: {'configured' if cfg.get('comfy_cloud_api_key') else 'not set (optional)'}")
     return 0
 

@@ -567,3 +567,40 @@ class ComfyRuntimeTest(unittest.TestCase):
             (folder / "__main__.py").write_text(f"print({name!r})")
             result = subprocess.check_output(self.rt.command(sys.executable), cwd=folder.parent, text=True)
             self.assertEqual(result.strip(), name)
+
+    def test_failed_setup_preserves_pointer_and_does_not_relocate(self):
+        from unittest.mock import patch
+        data = self.rt.location(self.lock)
+        data.mkdir(parents=True)
+        active = data / "active"
+        active.write_text("env-original")
+        with patch.object(self.rt, "verified", return_value=None):
+            self.assertNotEqual(self.rt.prepare(self.lock, lambda _: 1), 0)
+            self.assertNotEqual(self.rt.prepare(self.lock, lambda _: 0), 0)
+        self.assertEqual(active.read_text(), "env-original")
+        self.assertEqual(list(data.iterdir()), [active])
+        created = []
+
+        def install(folder):
+            created.append(folder)
+            return 0
+
+        with patch.object(self.rt, "verified", side_effect=lambda p, _: "python" if p in created else None):
+            self.assertEqual(self.rt.prepare(self.lock, install), 0)
+            self.assertEqual(self.rt.prepare(self.lock, install), 0)
+        self.assertEqual(created, [data / active.read_text()])
+
+    def test_reject_wrong_python_or_broken_dependency(self):
+        import sys
+        import subprocess
+        py = self.rt.command(sys.executable)[0]
+        check = subprocess.run([py, "-I", "-B", "-c", self.rt._VERIFY, self.lock, self.base / "wrong"],
+                               capture_output=True)
+        self.assertEqual(check.returncode, 1)
+
+    def test_diagnostics_distinguish_missing_and_broken(self):
+        self.assertEqual(self.rt.status(self.lock), "missing")
+        data = self.rt.location(self.lock)
+        data.mkdir(parents=True)
+        (data / "active").write_text("env-damaged")
+        self.assertEqual(self.rt.status(self.lock), "invalid")
