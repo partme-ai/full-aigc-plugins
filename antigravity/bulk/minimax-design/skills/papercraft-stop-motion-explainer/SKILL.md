@@ -5,6 +5,10 @@ compatibility: Portable — runs on any agent harness with shell access. Generat
 ---
 > [中文示例 · 纸模定格动画里，角色每帧的纸张纹理都在换。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 定格纸船每帧都在变大，怎样区分航行和造型漂移？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　准备一条用于视频号的产品演示时，先核对目标媒介与时长范围。在飞书表格中只填脱敏后的复核结论。
+> **问**　纸蜗牛要在一秒里前进 12 厘米，每秒拍 12 帧。　**示例答复**　起点单独留作参照，再每次前移 1 厘米拍一张，共 12 张播放帧。若首尾都入这 12 张，步长改为 12 除以 11 厘米。
+> [查看检查过程](references/examples.md#完整示范)　若只需二维示意，改用纸片分层动画。
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 # 纸艺定格讲解片
 

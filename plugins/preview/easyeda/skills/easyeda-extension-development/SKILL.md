@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 扩展菜单要批量改位号，怎样避免误操作？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 扩展回调触发两次，同一位号被改了两遍？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　关闭面板后还能收到选择变化事件，怎样复现？　**示例答复**　期望打开后选择触发一次，关闭后新增零次。若关闭后仍增长，核对销毁阶段是否释放原订阅。
+> [查看检查过程](references/examples.md#完整示范)　若扩展根本没有加载，先检查安装记录。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-extension-development
+# easyeda-extension-development · 创建一个只读列出当前 PCB 元件的 .eext 扩展
 
 开发或调试嘉立创 EDA .eext 扩展，查询目标 SDK 类型、注册菜单或上层接口并打包。
 

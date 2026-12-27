@@ -5,6 +5,9 @@ compatibility: Portable to any agent that can read local files — no external A
 ---
 > [中文示例 · H3 首尾帧都是同一只杯子，怎么描述中间动作？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 已有开头和结尾两帧，只需要写中间动作，怎么描述？](references/examples.md)
+> **团队示例**　准备一条用于视频号的产品演示时，先核对目标媒介与时长范围。在飞书表格中只填脱敏后的复核结论。
+> **问**　写一句固定镜头的提示，纸飞机落到窗台。　**示例答复**　“固定侧视，白纸飞机从左上方缓缓滑入，机头略抬，机腹触到木窗台后向前滑一小段停住。窗框始终静止。”
+> [查看检查过程](references/examples.md#完整示范)　若已有首帧，按图中实际方向改写起点。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -5,12 +5,16 @@ license: Complete terms in LICENSE
 ---
 > [中文示例 · 同一个素材被画布上两个节点引用，替换左边的会影响右边吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 画布里选了三张图，怎样确认命令会处理哪张？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　在即梦画布准备抖音竖屏样片时，先核对画布对象代号与操作类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　画布工具帮助里只有查询和导出，能直接做配音吗？　**示例答复**　这份帮助不足以确认能合成声音。可先列出要配音的画板和台词，再查语音入口是否可用。
+> [查看检查过程](references/examples.md#完整示范)　只查画板内容时不需要语音权限。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露画布分享链接、登录信息与人物身份。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
 # 即梦画布 CLI 公共操作
 
-## When to use
+## When to use · 适用情况
 跨模式的公共命令和排障使用本技能。安装由 `dreamina-canvas-cli-setup` 负责，账户由 `dreamina-canvas-cli-auth` 负责。六个生成技能各自负责自己的模式和参数，不再建立辅助技能。
 
 ## 操作契约
@@ -22,7 +26,7 @@ license: Complete terms in LICENSE
 | 输出交接 | JSON data / error、projectId、nodeId、resourceId、submitId |
 | 恢复规则 | 未知写入先核对身份，不能用新 ID 绕过结果不明 |
 
-## Workflow
+## Workflow · 操作流程
 ### Step 1：运行 `dreamina-canvas --help`、`dreamina-canvas version`、`dreamina-canvas schema`，读取当前操作对应的契约。
 ### Step 2：按需读取下表一个操作文档；核对输入、输出和副作用，再构造 argv。
 ### Step 3：保存草稿和上传不代表批准生成；付费前读取 execution，已有任务读取 recovery。
@@ -55,17 +59,17 @@ license: Complete terms in LICENSE
 - [时间轴](examples/timeline-happy-path.md)
 - [删除节点](examples/node-deletion-happy-path.md)
 
-## Rules
+## Rules · 执行规则
 - 一个命令的规范只维护在对应 references；示例用于组合，不定义第二套参数契约。
 - 安装缺失的同包技能：`npx skills add full-aigc-skills/dreamina-skills --skill <skill-name>`。按名称交接，不读取相邻安装目录。
 - 不存储凭据，不代替用户批准积分，不把不确定提交当作失败重新提交。
 
-## Validation checklist
+## Validation checklist · 验收清单
 - [ ] 参数与当前 schema 一致；projectId/nodeId/submitId 各自正确。
 - [ ] 草稿、已提交、成功完成和已下载分别有证据。
 - [ ] 异常恢复复用身份，文件字节数与 SHA-256 验证。
 
-## Gotchas
+## Gotchas · 操作误区
 - 等待超时不取消服务端任务。
 - 编辑生成参数可能清除未传的引用；时间轴替换会重建轨道，先检查现有内容。
 - `--yes` 不能替代具体请求的积分批准。

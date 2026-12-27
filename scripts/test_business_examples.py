@@ -95,3 +95,63 @@ class BusinessExamplesTest(unittest.TestCase):
             self.assertIn(".agents/product-marketing.md", opening)
             self.assertIn("项目不可读", opening)
             self.assertIn("未找到", opening)
+
+    def test_worked_examples(self):
+        seen = set()
+        for entry in BASE.glob("*/skills/*/SKILL.md"):
+            text = (entry.parent / "references/examples.md").read_text(encoding="utf-8")
+            self.assertIn("## 完整示范", text, entry)
+            section = text.split("## 完整示范", 1)[1].split("\n## ", 1)[0]
+            for label in ("用户请求", "检查过程", "交付答复", "需求变化"):
+                line = re.search(r"^\*\*" + label + r"\*\*　(.+)$", section, re.M)
+                self.assertIsNotNone(line, entry)
+                self.assertNotIn(line[1], seen)
+                self.assertNotRegex(line[1], r"待填|\{\{|TODO|示例占位")
+                seen.add(line[1])
+        self.assertEqual(len(seen), 4 * 242)
+
+    def test_heading_scope(self):
+        for entry in BASE.glob("*/skills/*/SKILL.md"):
+            text = entry.read_text(encoding="utf-8").split("---", 2)[2]
+            text = re.sub(r"^```.*?^```[^\n]*", "", text, flags=re.S | re.M)
+            headings = re.findall(r"^## (.+)$", text, re.M)
+            self.assertEqual(len(set(headings)), len(headings), entry)
+            for title in headings:
+                self.assertRegex(title, "[一-龥]", entry)
+
+    def test_computed_examples(self):
+        for name, fragments in {
+            "blender-background-jobs": [f"144 到 160 补 {160 - 143} 帧"],
+            "blender-sequence-editing": [f"{80 + 80 - 12} 帧", "69–80"],
+            "blender-preview": [f"{1920 // 4}×{1080 // 4}"],
+            "blender-procedural-modeling": ["、".join(map(str, range(0, 11, 2)))],
+            "dreamina-video-sync": [f"{75 / 25} 秒", f"提前 {int(.4 * 25)} 帧"],
+            "easyeda-bom-assembly": [f"{4 * 2 + 2} 颗", "不装"],
+            "maya-export-preview": [f"{150 - 101 + 1} 帧", "2 秒"],
+            "volcengine-audio-spec": [f"{16000 * 10 * 2} 字节"],
+            "jianying-draft-effects": ["90 至 95 帧", "第 96 帧恢复"],
+            "video-factory-recover": ["只从合成步骤", "完整解码"],
+        }.items():
+            doc, = BASE.glob(f"*/skills/{name}/references/examples.md")
+            answer = doc.read_text(encoding="utf-8").split("**交付答复**　")[1].splitlines()[0]
+            for value in fragments:
+                self.assertIn(value, answer, name)
+
+    def test_script_scope(self):
+        from business_examples import SCOPES
+        actual = {p.parent.name: p for p in BASE.glob("*/skills/*/scripts") if p.is_dir()}
+        self.assertEqual(set(actual), set(SCOPES))
+        for key, path in actual.items():
+            row = SCOPES[key]
+            self.assertTrue((path / row["file"]).is_file())
+            opening = (path.parent / "SKILL.md").read_text(encoding="utf-8")[:2000]
+            self.assertIn(row["scope"], opening)
+        self.assertIn("外部渲染", SCOPES["baoyu-markdown-to-html"]["scope"])
+        self.assertIn("写回", SCOPES["baoyu-format-markdown"]["scope"])
+
+    def test_market_context(self):
+        from local_routes import PROFILES
+        for entry in BASE.glob("*/skills/*/SKILL.md"):
+            body = entry.read_text(encoding="utf-8").split("---", 2)[2]
+            self.assertIn(PROFILES[entry.parents[2].name]["context"], body[:1500], entry)
+            self.assertNotIn("hand off to the ", body)

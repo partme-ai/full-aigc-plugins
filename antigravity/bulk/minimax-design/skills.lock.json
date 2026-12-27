@@ -22,18 +22,18 @@
         "h3-prompt-writing"
       ],
       "sha256": {
-        "minimax-multimodal-toolkit": "1fb1721021c7010fd19a314570c04e265ae18f1681daab77fe22e8b85abb8045",
-        "minimax-music-gen": "06c3d7f4043eb2d6fe110949b8385603d31257941ed4c683d4ba3d00784e564f",
-        "minimax-music-playlist": "7e41ced28134ec41da2732b8ddb3e3f0d95f9a2b28a109ff0fd63332e01ce02f",
-        "3d-animation-short-generator": "8ecae2eb556c72a543b544f4e3e0fa43ac0208d0898d20b0465d16018ed3b081",
-        "brand-promo-video-generator": "fb4010e12bfd337cfb5aae256813fbcc616d1695ef1d6dbaf3ee632175aca6a4",
-        "co-op-game-intro-generator": "2bb890f4167e722144d3aed264ef9d7dbf82241757104b699fdabb8f59fb5f56",
-        "handdrawn-live-video-generator": "412df9215aebb3971158785fc81550348f1be72b3a89468b3bebad0e45310357",
-        "minimalist-product-ad-generator": "cf47065c18bea9ca3a6a3f05033bc109271d197d6636e606de372f8bd2814ab1",
-        "music-video-subtitle-generator": "b9b6a7fe535b05b4dfbd990a65db2f0fbecef73bd4a0de389337bbf2fb92d483",
-        "paper-collage-explainer-generator": "6216081c86d8f3fcea559de99d98c6c20d572e06496122e63348a734572ebf31",
-        "papercraft-stop-motion-explainer": "17e23a1b1c5254922853b187f3d5c5e3bf0501c81ac10994f0f7b90ac139eb0e",
-        "h3-prompt-writing": "d3091bae1d88da61b6d3e113dcb8a5f8ff5d4feb72ad55b88bc6815d02bb6e93"
+        "minimax-multimodal-toolkit": "60ed64a8ca132836da5565569841c0cd4164833141a108d1626f423a98eb5155",
+        "minimax-music-gen": "e97dbb938e30635e9a92c4017253bca15a188e427c9b3c68f9e8d0624cf5a6e6",
+        "minimax-music-playlist": "ec8bb822977dfbf2444d2d0df22f4da2896d98759763135e9fdd61f208b1a203",
+        "3d-animation-short-generator": "b7a1b5e1d54eba3eb6e455d089e379247d57aa6b0abc4b87dfec441bae8996b6",
+        "brand-promo-video-generator": "4aae809db9b99be021d8c520a33ca0a9e9dfee2a6cd56e298e590b6452765b04",
+        "co-op-game-intro-generator": "1033fcda057394e8a7664ea0499d518c18d1b96c284de7cfb015b5364670386e",
+        "handdrawn-live-video-generator": "873ac3af5e409ae6bf83a6aeba40897bec6211da1f7b7974e4fdfac2a3acece9",
+        "minimalist-product-ad-generator": "a746a373e9ad4750e8e700d31950066793d1f252c07829b5bf8a97a0b93f4dd8",
+        "music-video-subtitle-generator": "7d2fce2ef93bfc5ffa520e98bcd513f7ecb4974916a038621845b2731c459e7a",
+        "paper-collage-explainer-generator": "8d38f3678a925fdccab0ed8558b98bc21b2dabc571bc5669fa9763834f962059",
+        "papercraft-stop-motion-explainer": "3bf3f4d69fc2c527df77461a714147e1d77b2aea4740288ef24f764f160a0053",
+        "h3-prompt-writing": "33afd1cbf0b6ed9338c1f820036db7b9efdecf2a12ab59fe9c3eec74a67c69a0"
       }
     }
   ],

@@ -23,10 +23,12 @@ EXAMPLES = table("business-examples.tsv", "skill")
 LIMITS = table("nearby-tasks.tsv", "plugin")
 NOTES = table("operating-notes.tsv", "skill")
 TRIGGERS = table("chinese-triggers.tsv", "skill")
-ARCHIVED = NOTES.keys() | TRIGGERS.keys()
+WORKED = table("worked-examples.tsv", "skill")
+SCOPES = table("script-boundaries.tsv", "skill")
 ARCHIVE = "operation.original.md"
 DOC = "references/examples.md"
-if (not ARCHIVED <= EXAMPLES.keys() or NOTES.keys() & TRIGGERS.keys()
+if (not (NOTES.keys() | TRIGGERS.keys() | SCOPES.keys()) <= EXAMPLES.keys()
+        or WORKED.keys() != EXAMPLES.keys() or NOTES.keys() & TRIGGERS.keys()
         or PROFILES.keys() != LIMITS.keys()):
     raise ValueError("业务场景范围与市场不一致")
 
@@ -45,16 +47,36 @@ def example(skill, raw, cases):
     case, guide, other = cases[name], EXAMPLES[name], LIMITS[plugin]
     task, evidence = topic(skill, raw)
     profile = PROFILES[plugin]
+    w = WORKED[name]
+    books = ""
+    if name == "dreamina-prompt-text2image":
+        books = """
+## 选择即梦图片 3.0 资料
+
+先读[提示词手册](jimeng-3.0-prompt-guide.md)组织主体、场景和构图。已经有初稿时，用[响应词典](jimeng-3.0-vocabulary.md)逐词比较画面影响。需要字体、风格和完整模板时，再看[专属词库](jimeng-3.0-word-library.md)。后两份部分词汇重合，比较时每次只替换一个词，保留原句和模型版本。
+"""
     return f"""# {guide['question']}
 
 下方是教学示例。用户只询问判断方法时，直接说明依据和局限，无须访问账号或运行任务。
 
+**判断依据**　实际处理前先核对{guide['needs']}。下面按题中给定条件回答。
+
 **示例答复**　{guide['reply']}
 
+## 完整示范
+
+**用户请求**　{w['brief']}
+
+**检查过程**　{w['check']}
+
+**交付答复**　{w['answer']}
+
+**需求变化**　{w['switch']}
+{books}
 ## 可以直接判断
 
 1. **问做法**　“{guide['question']}”按上例给结论和理由。涉及假设时，先说假设再给建议。
-2. **问另一个具体问题**　“{case['prompt']}”可这样回答：“{case['answer']}”
+2. **问另一个具体问题**　“{case['prompt']}”先排除“{case['avoid']}”的做法。可这样回答：“{case['answer']}”
 3. **问如何验收**　“{task}，如何让同事也能核对？”交付时把“{evidence}”与对应的来源、判断和待核项放在同一行。
 
 ## 需要补充的材料
@@ -137,7 +159,9 @@ def local_entry(name, raw, nav):
     return f"---\n{data}---\n{first}\n{nav}{link}{after}"
 
 
-def navigation(name):
+def navigation(skill):
+    name = skill.parent.name
+    profile = PROFILES[skill.parents[2].name]
     context = ""
     if name in CONTEXT:
         context = (
@@ -146,14 +170,61 @@ def navigation(name):
             "查过却未找到时，按已给事实起草并标明缺项。项目不可读时明确说明未查证，不虚构产品能力或声称已写入。"
             + CONTEXT[name] + "\n"
         )
-    return f"> [更多场景与判断依据 · {EXAMPLES[name]['question']}]({DOC})\n" + context
+    w = WORKED[name]
+    scope = ""
+    if name in SCOPES:
+        row = SCOPES[name]
+        scope = f"> **运行前核对**　{row['file']}　{row['scope']}\n"
+    if name not in NOTES and name not in TRIGGERS:
+        scope += f"> [查阅原始操作说明与示例]({ARCHIVE})\n"
+    return (
+        f"> [更多场景与判断依据 · {EXAMPLES[name]['question']}]({DOC})\n"
+        + context + scope
+        + f"> **团队示例**　{profile['context']}时，先核对{profile['input']}。在飞书表格中只填脱敏后的复核结论。\n"
+        + f"> **问**　{w['brief']}　**示例答复**　{w['answer']}\n"
+        + f"> [查看检查过程]({DOC}#完整示范)　{w['switch']}\n"
+    )
+
+
+LABELS = {
+    "Gotchas": "操作误区", "Rules": "执行规则", "Workflow": "操作流程",
+    "Validation checklist": "验收清单", "When to use": "适用情况",
+    "Progressive disclosure": "按需查阅", "When to Use / Boundary": "适用条件和限制",
+    "Security": "安全要求", "References": "参考资料", "Validation": "结果核验",
+    "When to use and boundary": "适用范围", "Factory branch": "工厂流程分支",
+    "Delivery": "交付内容", "Never do": "禁止操作", "Credentials (speech family)": "语音服务凭据",
+    "Audio formats": "音频格式", "Debug": "排查故障", "video-sync": "视频与分镜同步",
+    "video-shots": "视频分镜拆解",
+}
+REVIEW = {"Gotchas": "复核误区", "Rules": "复核规则", "Workflow": "复核步骤"}
 
 
 def assemble(skill, raw):
+    header, meta, body = _entry(skill, raw).split("---", 2)
+    seen = set()
+
+    def translate(match):
+        if match[1] is None:
+            return match[0]  # 保留代码围栏
+        prefix, title = match[1], match[2]
+        label = (REVIEW if title in seen else LABELS).get(title)
+        if len(prefix) == 1 and title.startswith(("easyeda-", "JianYing ", "JianyingCraft ")):
+            label = topic(skill, raw)[0]
+        seen.add(title)
+        return f"{prefix} {title} · {label}" if label else match[0]
+
+    body = re.sub(r"^```.*?^```[^\n]*|^(#{1,4}) ([^\n]+)$", translate, body, flags=re.M | re.S)
+    if skill.parent.name.startswith("xuanji-"):
+        body = body.replace("hand off to the **", "转交 **").replace("** skill.", "** 技能。")
+        body = body.replace("Install: ", "原技能安装命令（市场用户按名称调用即可）　")
+    return "---".join((header, meta, body))
+
+
+def _entry(skill, raw):
     name = skill.parent.name
     if hashlib.sha256(raw.encode()).hexdigest() != EXAMPLES[name]["sha256"]:
         raise ValueError(f"原始操作说明有变，需重新审校 {name}")
-    nav = navigation(name)
+    nav = navigation(skill)
     start = raw.index("> [中文示例 · ")
     end = raw.index("\n", start) + 1
     if name in TRIGGERS:
@@ -210,14 +281,13 @@ def assemble(skill, raw):
 def attach_business(skill, cases):
     raw = skill.read_text(encoding="utf-8")
     name = skill.parent.name
-    if set(cases) != set(EXAMPLES) or navigation(name) in raw:
+    if set(cases) != set(EXAMPLES) or navigation(skill) in raw:
         raise ValueError(f"分流范围不符或重复构建 {name}")
     body = assemble(skill, raw)
     if len(body.splitlines()) >= 500 or len(body.split("---", 2)[2].encode()) >= 24000:
         raise ValueError(f"安装入口超出宿主范围 {name}")
-    if name in ARCHIVED:
-        with (skill.parent / ARCHIVE).open("xb") as f:
-            f.write(raw.encode())
+    with (skill.parent / ARCHIVE).open("xb") as f:
+        f.write(raw.encode())
     with (skill.parent / DOC).open("xb") as f:
         f.write(example(skill, raw, cases).encode())
     skill.write_bytes(body.encode())
@@ -225,12 +295,8 @@ def attach_business(skill, cases):
 
 def original_entry(skill, cases):
     text = skill.read_text(encoding="utf-8")
-    name = skill.parent.name
-    if name in ARCHIVED:
-        raw = (skill.parent / ARCHIVE).read_text(encoding="utf-8")
-    else:
-        raw = text.replace(navigation(name), "", 1)
+    raw = (skill.parent / ARCHIVE).read_text(encoding="utf-8")
     if (text != assemble(skill, raw)
             or (skill.parent / DOC).read_text(encoding="utf-8") != example(skill, raw, cases)):
-        raise ValueError(f"分流入口与原稿不一致 {name}")
+        raise ValueError(f"分流入口与原稿不一致 {skill.parent.name}")
     return raw

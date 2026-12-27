@@ -5,6 +5,9 @@ license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 普通账号走网页改图，两个窗口都有上一版门店照片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 网页改图的预览是对的，保存后却是上次的文件？](references/examples.md)
+> **团队示例**　为天猫详情页准备图像与短镜头方案时，先核对输入媒介与预期交付类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　网页当前有两张参考图，哪张控制主体？　**示例答复**　明确第一张给包型、第二张只给布料纹理。页面若无法区分参考用途，先只保留包型图，纹理改用文字描述。
+> [查看检查过程](references/examples.md#完整示范)　若要求使用原生客户端，先核对账号能力。
 > [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
@@ -59,7 +62,7 @@ opencli jimeng history --limit 10 --format table
 - `status=success` 时从 `media_urls` 取图；`timeout` 时加大 `--wait` 或查 `history`。
 - 若用户坚持「全自动」：使用 `generate-image2image`，**仍不得**改用 dreamina。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. 多参考图用逗号分隔；单张过大（>15MB）会报错。
 2. 2k/4k、4.0+ 模型可在网页侧再调，或 `--model`（页面会尝试切换）。
@@ -70,7 +73,7 @@ opencli jimeng history --limit 10 --format table
 
 当用户需要 **在明确输入、预算和交付约束后执行生成或写入操作** 时加载本技能。先从请求中提取目标、输入、约束、交付格式和验收标准；描述摘要为：Use when the user is a standard (non-VIP) Jimeng member without the dreamina CLI and needs image-to-image on jimeng.jianying.com. opencli jimeng has no image2image subcommand; only generate, history, new, and workspaces are allowed. Pair with dreamina-prompt-image2image for edit prompts, manual reference upload on the Jimeng web UI in the same browser session, and opencli history for verification. Never invoke dreamina or jimeng-cli execution skills.。
 
-## Rules
+## Rules · 执行规则
 
 - 先读后写：先确认当前状态与真实能力，再执行会改变外部状态的动作。
 - 权限最小化：只使用完成当前步骤所需的文件、工具、账户与网络范围。
@@ -78,7 +81,7 @@ opencli jimeng history --limit 10 --format table
 - 幂等优先：保留请求标识与阶段状态；结果不明确时先查询，不进行盲目重试。
 - 隐私安全：日志、示例、回执和错误信息不得包含 token、cookie、密钥或个人敏感数据。
 
-## Workflow
+## Workflow · 操作流程
 
 ### Step 1：澄清意图
 
@@ -96,7 +99,7 @@ opencli jimeng history --limit 10 --format table
 
 验证产物存在性、格式、哈希/标识、成本状态和质量门禁，并把事实、推断和未验证项分开陈述。
 
-## Validation checklist
+## Validation checklist · 验收清单
 
 - [ ] 技能触发条件与用户意图一致，没有把相邻任务误路由到本技能。
 - [ ] 输入、目标对象、版本和输出位置均已明确，且没有使用猜测值替代必填值。
@@ -104,7 +107,7 @@ opencli jimeng history --limit 10 --format table
 - [ ] 结果已用独立检查验证；仅有“命令成功”或“文件存在”不算完整验收。
 - [ ] 输出包含实际证据、失败/跳过项、剩余风险和可执行的下一步。
 
-## Gotchas
+## Gotchas · 复核误区
 
 1. **把计划当结果**：文档或提示词不等于真实执行；必须标明实际运行层级。
 2. **错误重试**：超时或响应丢失可能已经产生远端状态，先查询再决定是否重试。
@@ -116,7 +119,7 @@ opencli jimeng history --limit 10 --format table
 
 付费、发布、覆盖、上传或外部写入必须使用当前任务的显式授权；不自动扩大次数和预算。 如果请求需要别的技能，不复制其正文；按技能名称进行交接，并保留当前任务上下文。
 
-## Progressive disclosure
+## Progressive disclosure · 按需查阅
 
 - 需要确定输入/输出、状态和授权点时，读取 `references/workflow-contract.md`。
 - 需要交付前自检时，读取 `references/validation-checklist.md`。

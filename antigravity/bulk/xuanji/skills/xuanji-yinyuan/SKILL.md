@@ -4,6 +4,11 @@ description: 需要复核娱乐向关系解读的边界时使用玄机的此项�
 ---
 > [中文示例 · 能根据两个人的盘判断对方一定会来联系吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 只给自己的资料，能判断对方是否愿意复合吗？](references/examples.md)
+> **运行前核对**　qiu_qian.py　演示抽签只用匿名问题代号，避免提供对方身份、住址与聊天记录。输出仅作民俗展示，不据此联系他人。
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　为微信群准备民俗娱乐卡片时，先核对用户选定的娱乐主题和展示范围。在飞书表格中只填脱敏后的复核结论。
+> **问**　想借传统姻缘故事写一条不打扰对方的邀约。　**示例答复**　可以写“最近读到一个有趣的故事，想到你也喜欢这类题材。如果你愿意，周末一起喝杯茶？不方便也没关系。”
+> [查看检查过程](references/examples.md#完整示范)　若对方已表示不希望联系，改写成私人日记。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露真实生辰、地理位置与家庭关系。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
@@ -16,8 +21,8 @@ description: 需要复核娱乐向关系解读的边界时使用玄机的此项�
 ## 各模式口径
 
 Step 1 — 模式 1/3（八字合婚/紫微夫妻宫）：排盘/校验遵守对应技能，拿到盘后回本技能做配对解读。
-  - hand off to the **`xuanji-bazi`** skill. Install: `npx skills add full-aigc-plugins/xuanji-plugin --skill xuanji-bazi`
-  - hand off to the **`xuanji-ziwei`** skill. Install: `npx skills add full-aigc-plugins/xuanji-plugin --skill xuanji-ziwei`
+  - 转交 **`xuanji-bazi`** 技能。 原技能安装命令（市场用户按名称调用即可）　`npx skills add full-aigc-plugins/xuanji-plugin --skill xuanji-bazi`
+  - 转交 **`xuanji-ziwei`** 技能。 原技能安装命令（市场用户按名称调用即可）　`npx skills add full-aigc-plugins/xuanji-plugin --skill xuanji-ziwei`
 Step 2 — 模式 4（求签）：必须走脚本，禁止口算抽签：
   ```bash
   python3 scripts/qiu_qian.py --question "这段感情值得继续吗"
@@ -31,19 +36,19 @@ Step 3 — 模式 2/5/6：按 matching-rules 的规则表计分与描述，只�
 - 不承诺"本月必脱单"类结果。
 - 输出末尾附免责声明：本结果为传统术数的娱乐化演绎，仅供娱乐，不构成任何医疗、法律、投资或其他专业建议；如有现实需求，请咨询相关专业人士。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. **别替用户分手**：规则计分只描述倾向，<0 也只说"需要多沟通"，禁止劝分结论。
 2. **求签必须走脚本**：qiu_qian.py 才能出签，口算抽签是翻车点；同 seed 同签可复现。
 3. **年支速配是粗筛**：无时辰时只比年支并注明粗筛，别当成八字合婚的精度说话。
 4. **敏感话题中立**：第三者、婚姻危机等只引导理性沟通，不做道德审判。
 
-## When to Use / Boundary
+## When to Use / Boundary · 适用条件和限制
 
 - 什么时候用：用户带着感情话题来求测，或提到姻缘/合婚/求签/桃花/配对。
 - 不适用：替用户做"分不分手"的决定（只给沟通建议不给关系判决）；医疗、法律、投资决策咨询（越界拒答）。
 
-## Security
+## Security · 安全要求
 
 本技能不收集、不上传、不发送任何用户数据；无密钥、无凭据、无外部网络请求；抽取与校验全部由本地脚本完成。
 

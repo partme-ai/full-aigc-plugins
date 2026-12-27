@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 旧工程升级后提示部分封装找不到。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 迁移后网络总数没变，是否可以删除旧工程？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　升级后两张图页改了顺序，元件数相同，先比什么？　**示例答复**　先交旧页一到新页二、旧页二到新页一的映射。检查跨页端点后再把纯排序变化单列。
+> [查看检查过程](references/examples.md#完整示范)　如果只想归档现有版本，无需做转换。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-project-migration
+# easyeda-project-migration · 将这份 KiCad 工程转换为新的嘉立创工程并报告损失
 
 将 KiCad 或旧版 EasyEDA 工程转换到目标专业版格式，核对器件、网络、层与几何的迁移损失。
 

@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 两段等长走线一定同一时刻到达吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 一条线绕到内层，表面长度相同能直接算等延时吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　数据到达 4.2 纳秒，给定最迟允许时间 4.7 纳秒，还剩多少？　**示例答复**　本条路径余量为正 0.5 纳秒。仅对给出的工况成立，还要单列保持时间检查。
+> [查看检查过程](references/examples.md#完整示范)　若缺走线传播参数，先整理层叠和路径长度。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-timing-analysis
+# easyeda-timing-analysis · 分析主控到外设的时钟与数据 Setup/Hold 余量
 
 分析 PCB 信号路径延迟、Setup/Hold 和时序余量，或在原理图中生成 WaveDrom 时序说明。
 

@@ -1,0 +1,21 @@
+skill	file	scope
+artcraft-harness	public_call.py	运行器可启动子进程，安装与下载还会改动本机文件。先检查运行目录和来源，授权前不下载依赖，不重放状态未知的任务。分享回执时删除路径和账号信息。
+baoyu-format-markdown	main.ts	格式化会写回指定文件。先在授权副本查看差异，未确认前不得覆盖原稿。核对执行环境已具备依赖，禁止自动联网补包。
+baoyu-image-gen	main.ts	按选中的服务检查实际目的地址、提示文字和参考图。外发及计费要先获准，密钥只从受保护配置读取。未授权时只整理本地提示。
+baoyu-markdown-to-html	main.ts	PlantUML 插件可能将图源码编码后发送到外部渲染服务，编码仍可还原。私密稿先排除远程图和外链，无法确认离线时停止转换，仅交本地排版说明。
+blender-ai-replication	dream_loop.py	循环会写临时请求和追加日志，并调用本机控制程序。只传必要场景信息，检查当前场景版本和授权轮数。不要在请求或日志中记录密钥，遇到版本冲突立即停止。
+dreamina-video-shots	video-shots.mjs	分镜报告可能带原片截图、台词和本机路径。在指定输出目录处理授权副本，先审阅报告内容，再决定哪些截图可对外展示。
+dreamina-video-sync	panel.html	审阅画面包含原片和分镜文字，先检查字幕、文件名和截图可见区域。只在获准目录合成副本，未经允许不发布视频。
+easyeda-eprj3	normalize_component_defaults.py	规范化会改变工程内容。审阅时只做格式核对，另存副本后才可按许可修正默认字段。复核位号、网络和原文件是否完整。
+easyeda-format-skill	validate_format.py	安装依赖选项会写运行目录且可能联网。只查格式时先用现有依赖，未获安装授权则报告缺项，不把工程内容发送到外部校验站。
+easyeda-mcp-setup	native_mcp.py	默认访问本机回环地址的 31637 端口。先验证本地端点和只读能力，另获许可才能启动编辑器或修改工程。不要公开会话标识。
+imagegen	image_gen.py	远程生成会发送提示和所选图片，先确认授权、目标服务及费用。仅需本地抠色时检查本地工具是否足够，保留原图和未脱敏素材在本机。
+video-shots	video-shots.mjs	只读取指定视频和镜头表，导出报告前检查缩略图、对白与文件路径。未获分享授权时把带截图报告留在本机。
+video-sync	panel.html	同步预览会把分镜信息叠到审阅画面上。先清理不应出镜的台词备注和本地标识，输出新文件，分享前单独核对授权。
+xuanji-bazi	pai_pan.py	只输入获准使用的历法和时间信息。姓名、联系方式与证件号码无需传给排盘脚本，展示时隐去可识别的出生信息。
+xuanji-fengshui	fei_xing.py	计算只用必要方位与时间参数，去掉门牌、住户姓名和精确定位。若需要平面图，只用脱敏副本。
+xuanji-loop	loop_ledger.py	迭代记录可写入本地文件。只记录作品代号和差异摘要，避免写入当事人的完整生辰及咨询原文。导出前检查历史记录。
+xuanji-qimen	verify_pan.py	核对时只传需要验证的盘面字段，去掉提问人身份和具体事件细节。结果只说明字段一致性。
+xuanji-tarot	draw.py	抽取示例不需要真实姓名或私密经历。使用匿名主题，保留牌序供本人核对，不把随机结果当作他人意愿。
+xuanji-yinyuan	qiu_qian.py	演示抽签只用匿名问题代号，避免提供对方身份、住址与聊天记录。输出仅作民俗展示，不据此联系他人。
+xuanji-ziwei	verify_chart.py	核验只用必要盘面和规则字段。先裁去姓名、精确生日等无关抬头，核对差异时不对外转发原图。

@@ -4,13 +4,16 @@ description: 需要核对一批商品图中未完成的款式时使用图像工�
 ---
 > [中文示例 · 五款鞋各两种角度，只找到九张图，缺哪张？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 三款商品各需主图、侧面和细节，已有九张一定齐了吗？](references/examples.md)
+> **团队示例**　复核小红书图文首图与公众号封面时，先核对发布位置及保留区域。在飞书表格中只填脱敏后的复核结论。
+> **问**　两款杯子各要白底和使用图，先做一款试样。　**示例答复**　先做甲款白底、甲款使用图两格。乙款两格保留待批准，试样通过前不启动整批。
+> [查看检查过程](references/examples.md#完整示范)　若已有四张成图，直接做交付核对。
 > [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公开商品图、文件定位信息与人脸。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
 # 图片能力 Harness
 
-## When to use
+## When to use · 适用情况
 
 用本技能决定“由谁执行”，而不是在这里生成图片。用户确认要生图后，先识别当前会话
 宿主与实际工具能力，再选择入口：
@@ -52,7 +55,7 @@ flowchart TD
 这些入口由宿主或插件提供。只按技能名称交接，不复制其正文，也不在 Harness 中重写
 Provider、风格矩阵、确认步骤或执行规则。
 
-## Workflow
+## Workflow · 操作流程
 
 1. 从当前请求识别两组信号：
    - **直接创作**：生图、封面、卡片、参考图、风格、比例或指定后端。
@@ -70,7 +73,7 @@ Provider、风格矩阵、确认步骤或执行规则。
    才把 Baoyu 作为外部 Provider 路径。这不是 Codex 的额度降级语义。
 6. 所选技能完成后，按能力地图中的统一交付契约报告真实证据。
 
-## Factory branch
+## Factory branch · 工厂流程分支
 
 只有选择 **`image-factory-use`** 后才应用以下约束：
 
@@ -88,7 +91,7 @@ Provider、风格矩阵、确认步骤或执行规则。
 - 台账仅在 `error_category=quota_exceeded` 且 `usage_limit.limit_id=image_gen` 时证明图片
   配额耗尽；只有这类证据允许提出 Baoyu 降级。
 
-## Delivery
+## Delivery · 交付内容
 
 所有路径都输出统一摘要，但只填写实际获得的证据：宿主判定、所选技能、执行后端、
 输出路径、prompt 记录、参考输入、治理证据和未验证项。直接 Baoyu 路径的 Factory approval、
@@ -96,7 +99,7 @@ receipt 和 evaluation 应标记为 `not_applicable`，不得事后伪造。
 
 若下一步是视频制作，只交付摘要与图片资产；本 Harness 不执行视频。
 
-## Never do
+## Never do · 禁止操作
 
 - 不直接修改、裁剪或复制三个外部 Baoyu 技能的正文、脚本和引用资料。
 - 不根据 `imagegen` 技能是否已安装、插件目录或文件路径推断当前宿主。

@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 把同一接口模块放进两个通道，网络会不会串？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 两个通道都叫 EN，复制模块后会被连在一起吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　复制两路放大模块后两个电阻都叫 R8，怎么办？　**示例答复**　保留通道一 R8。若 R18 空闲，建议通道二改 R18，列出旧新对应，再复核两路网络。
+> [查看检查过程](references/examples.md#完整示范)　如果同名的是共享电源网，改查网络作用域。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-module-reuse
+# easyeda-module-reuse · 复用已有 USB 供电模块，接到当前 MCU 板
 
 检索 EasyEDA 个人、团队或本地复用模块，并放置、检查模块之间的接口连接。
 

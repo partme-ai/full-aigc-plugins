@@ -5,6 +5,9 @@ license: Apache-2.0 — see LICENSE
 ---
 > [中文示例 · 同名车轮节点有四个，怎么只查左前轮？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 相机列表里有默认相机和镜头机，怎么知道该检查哪个？](references/examples.md)
+> **团队示例**　给国内动画团队复核样片镜头时，先核对镜头号和场景版本。在飞书表格中只填脱敏后的复核结论。
+> **问**　要盘点两台镜头机及各自焦距，不启动渲染。　**示例答复**　交付表按相机一行，列节点路径、采样帧、焦距与动画状态。变焦镜头补首尾数值。
+> [查看检查过程](references/examples.md#完整示范)　如果要看镜头构图，再生成获准的预演。
 > [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
@@ -27,7 +30,7 @@ license: Apache-2.0 — see LICENSE
 - 需要排查报错、模块缺失、ABI 不匹配 → 用 `maya-diagnose`
 - 需要修改场景 → 本技能明确不支持；不要用本技能伪装成修改操作
 
-## Rules
+## Rules · 执行规则
 
 1. 只读。任何写操作（`select`、`currentTime(edit=True)`、`loadPlugin`、`setAttr`）在本技能路径上都会被拒绝。
 2. 授权范围内操作。`scene_path` 必须是相对授权工程根目录的路径；绝对路径会在诊断信息中被脱敏为 `<redacted-path>`。
@@ -35,7 +38,7 @@ license: Apache-2.0 — see LICENSE
 4. 不推断。场景里没有的信息不编造；缺失即标记 `inspection_status: degraded`。
 5. 一次一个场景。不要在单次调用里检查多个场景然后合并回执。
 
-## Workflow
+## Workflow · 操作流程
 
 真正的入口只有一条命令。**不要**自己拼 `mayapy` 命令行、不要调 `maya_bridge` 的函数——它只在 Maya 内部有效。
 
@@ -69,7 +72,7 @@ python3 scripts/maya_runner.py inspect --scene <path>     ← 你调用的
 `scripts/maya_runner.py` 是宿主侧 driver，`scripts/maya_request.py` 是 Maya 内部 runner。
 `scripts/maya_bridge.py` 是纯库，直接运行它会以退出码 2 拒绝并提示正确的入口。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. `discover_maya` 在找不到 Maya 时抛 `MAYA_NOT_FOUND`，不要把它当成空场景处理。
 2. Python ABI 不匹配（例如 Maya 2024 的 Python 3.7 vs 宿主 3.11）抛 `ABI_MISMATCH`，此时不要尝试安装 Python。
@@ -79,7 +82,7 @@ python3 scripts/maya_runner.py inspect --scene <path>     ← 你调用的
 6. 中文路径（例如 `/Users/中文/scene.ma`）是支持的，桥接层按 UTF-8 处理；遇到编码报错请改用 `maya-diagnose`。
 7. 不要为了「让检查通过」去修改场景。检查失败就是失败，如实报告。
 
-## Validation
+## Validation · 结果核验
 
 导出前自检清单（checklist）：
 
@@ -96,7 +99,7 @@ python3 scripts/maya_runner.py inspect --scene <path>     ← 你调用的
 本技能**不访问网络**、**不收集任何用户数据**、**不上传场景内容**、**不记录绝对路径**、**不安装任何软件包**。
 它只读取用户显式授权的场景文件并在本机产生 JSON。诊断信息中的绝对路径一律脱敏为 `<redacted-path>`。
 
-## References
+## References · 参考资料
 
 需要更细的执行细节时按需加载：
 
@@ -125,7 +128,7 @@ python3 scripts/maya_runner.py inspect --scene <path>     ← 你调用的
 2. 用户只要概念解释且没有执行或交付需求。
 3. 需要绕过鉴权、证书校验、人工确认或其他安全控制的请求。
 
-## Workflow
+## Workflow · 复核步骤
 
 Step 1：确认目标、环境、授权范围和不可变约束；信息不足时先产出带假设的只读版本。
 
@@ -141,7 +144,7 @@ Step 6：失败时停止扩大影响，输出已完成步骤、失败证据、�
 
 Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变更必须说明回滚是否已验证。
 
-## Rules
+## Rules · 复核规则
 
 - 默认只读；写操作、高危操作和付费调用必须获得与该动作匹配的明确授权。
 - 本技能不收集、不存储、不上传用户凭据；日志和报告不得包含完整 token、密码或密钥。
@@ -149,7 +152,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - 只把真实执行结果写成“已完成”；计划、示例和推断必须显式标注。
 - 优先幂等操作；无法幂等时先提供预演、备份和回滚点。
 
-## Validation checklist
+## Validation checklist · 验收清单
 
 - [ ] 目标、环境与授权范围均已写明。
 - [ ] `scene_id、相机、帧范围、分辨率、引用、命名空间和警告均有可复查来源` 已由可复现证据验证。
@@ -158,7 +161,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - [ ] 变更类任务具有备份或回滚说明。
 - [ ] 最终结论区分事实、推断和未验证项。
 
-## Gotchas
+## Gotchas · 复核误区
 
 1. **授权不等于可达**：有权限但网络、证书或白名单不满足时，仍应停止并报告连接证据。
 2. **成功码不等于业务成功**：必须检查 `scene_id、相机、帧范围、分辨率、引用、命名空间和警告均有可复查来源`，不能只看命令退出码或 HTTP 200。

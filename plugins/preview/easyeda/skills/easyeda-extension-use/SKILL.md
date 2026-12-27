@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 装了扩展却找不到导出按钮。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 扩展按钮在原理图可用，切到 PCB 就灰了？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　插件菜单出现了，但当前文档选项是空的。　**示例答复**　先切到一张已保存的受支持图页，重开面板核对页名。仍为空就保留版本与脱敏日志，暂停写入。
+> [查看检查过程](references/examples.md#完整示范)　若要新增一种文档支持，转扩展开发。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-extension-use
+# easyeda-extension-use · 使用已安装的 EasyEDA MCP 扩展，只读检查当前工程和原理图器件
 
 通过嘉立创 EDA 内置 MCP 调用 EasyEDA MCP 的 .eext 领域接口，发现能力、只读检查工程，并按授权设计、布线和导出。
 

@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 交接说明里写了四层，当前工程好像是两层。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 交付文档把测试点写成 TP4，板上却是 TP7，改哪边？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　装配说明里还有旧版跳线 J3，新版已换成 J5。　**示例答复**　修改清单写“修订 B，启动选择跳线 J3 改为 J5”，同步替换图注与操作步骤中的位号。
+> [查看检查过程](references/examples.md#完整示范)　若短接位置也变了，需由设计人员复核操作说明。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-documentation
+# easyeda-documentation · 为当前板卡生成含 BOM、接口和供电说明的设计文档
 
 根据实际 EasyEDA 工程生成设计说明、统计报告、Markdown/LaTeX 注释或 PLM 对接资料。
 

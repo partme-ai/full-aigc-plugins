@@ -4,6 +4,10 @@ description: 需要核查娱乐内容中计算和解释的出处时使用玄机�
 ---
 > [中文示例 · 我想知道结论是哪一步算出来的。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 同一句娱乐解释在两版里不同，怎样知道差异来自哪里？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　为微信群准备民俗娱乐卡片时，先核对用户选定的娱乐主题和展示范围。在飞书表格中只填脱敏后的复核结论。
+> **问**　同一份娱乐解读要出简版和长版，两版如何保持一致？　**示例答复**　简版保留主题与局限，长版补充文化出处。两版都把未知时刻标为未知，避免增加确定性推断。
+> [查看检查过程](references/examples.md#完整示范)　若要比较不同排盘输入，先分开记录两组条件。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露真实生辰、地理位置与家庭关系。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
@@ -41,8 +45,8 @@ description: 需要核查娱乐内容中计算和解释的出处时使用玄机�
 引用生态内其他技能时，一律使用**技能名 + 安装命令**，禁止相对路径：
 
 ```markdown
-hand off to the **dreamina-canvas-generate-image** skill.
-Install: `npx skills add full-aigc-plugins/dreamina-canvas-plugin --skill dreamina-canvas-generate-image`.
+转交 **dreamina-canvas-generate-image** 技能。
+原技能安装命令（市场用户按名称调用即可）　`npx skills add full-aigc-plugins/dreamina-canvas-plugin --skill dreamina-canvas-generate-image`.
 ```
 
 ## 分发面约定
@@ -50,19 +54,19 @@ Install: `npx skills add full-aigc-plugins/dreamina-canvas-plugin --skill dreami
 - 三宿主 manifest（`.zcode-plugin/plugin.json` / `.codex-plugin/plugin.json` / `kimi.plugin.json`）的 name、version、技能集合必须一致，由 `scripts/check_distribution.py` 断言。
 - 全部 SKILL.md 的 frontmatter description 与 README 首屏必须带娱乐定位表述。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. **脚本失败不许补盘**：宁可终止并如实告知，也不许口头编盘——铁律一的红线。
 2. **引文先审计再出口**：表外直引必须改写为转述，audit_citations.py 拦下的条目不许硬闯。
 3. **付费请求不经手**：生图报价/确认/重试全在宿主插件，玄机侧出现任何付费引导都是事故。
 4. **观象环 ≤3 轮**：stall 即停、问人；自动重摇烧 quota 是明令禁止的事故。
 
-## When to Use / Boundary
+## When to Use / Boundary · 适用条件和限制
 
 - 什么时候用：任意 xuanji-* 技能执行中需要确认三铁律分工、付费门禁边界或免责话术口径时。
 - 不适用：直接面向用户单独调用（本技能是内部契约层，不是用户入口）。
 
-## Security
+## Security · 安全要求
 
 本技能不收集、不上传、不发送任何用户数据；无密钥、无凭据、无外部网络请求；抽取与校验全部由本地脚本完成。
 

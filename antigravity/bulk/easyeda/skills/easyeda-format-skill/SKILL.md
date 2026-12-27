@@ -7,10 +7,15 @@ metadata:
 ---
 > [中文示例 · 两个项目都写着 EasyEDA，能共用一个解析器吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 同一个坐标在两版文件里差十倍，可以统一除以十吗？](references/examples.md)
+> **运行前核对**　validate_format.py　安装依赖选项会写运行目录且可能联网。只查格式时先用现有依赖，未获安装授权则报告缺项，不把工程内容发送到外部校验站。
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　导出记录多了两个不认识的字段，可以去掉吗？　**示例答复**　两个字段按原顺序保留并标为未知。先在副本做往返读取，比较图元数量、坐标与属性。
+> [查看检查过程](references/examples.md#完整示范)　若整个工程包都无法打开，先识别容器类型。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-format-skill
+# easyeda-format-skill · 解释这条 PCB_LINE 记录并按当前格式检查字段
 
 读取或生成 EasyEDA 专业版原理图、PCB、符号、封装的底层记录，处理 DOCHEAD、ticket、Schema 和文档类型差异。
 

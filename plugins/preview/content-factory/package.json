@@ -1,6 +1,6 @@
 {
   "name": "@full-aigc-plugins/content-factory-plugin",
-  "version": "1.0.0-rc.6.preview.20261227.11",
+  "version": "1.0.0-rc.6.preview.20261227.12",
   "private": true,
   "type": "module",
   "engines": {

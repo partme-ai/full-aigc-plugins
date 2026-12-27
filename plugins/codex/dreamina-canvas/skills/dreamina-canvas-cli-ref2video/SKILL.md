@@ -5,12 +5,16 @@ license: Complete terms in LICENSE
 ---
 > [中文示例 · 第一张是结尾，第二张才是开场，顺序怎么填？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 两张参考图一张管人物一张管背景，怎么交代？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　在即梦画布准备抖音竖屏样片时，先核对画布对象代号与操作类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　图一给角色外观，图二给街道，帮我列 4 秒镜头。　**示例答复**　以图一的衣着和轮廓为准，图二只提供街道布局。前两秒从左入画，后两秒在路牌前停住，相机不动。
+> [查看检查过程](references/examples.md#完整示范)　只有首帧需要严格锁定时，改核对首帧生成能力。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露画布分享链接、登录信息与人物身份。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
 # 即梦画布参考素材视频
 
-## When to use
+## When to use · 适用情况
 仅处理 参考素材视频。输入：图像/视频/音频参考；单图与多模态用 m2v，首尾两张图按序用 first_last_frame；无 i2v 或 multi_modal 模式。
 提示词尚未确定时交给 `dreamina-prompt-image2video`；不能未经用户要求改写最终提示词。
 
@@ -25,7 +29,7 @@ license: Complete terms in LICENSE
 | 输出交接 | 返回的 nodeId 与 projectId；生成后另附 submitId 和校验后的资源 |
 | 恢复规则 | 恢复使用原 submitId；只有明确 absent + resubmittable 才按原身份恢复提交 |
 
-## Workflow
+## Workflow · 操作流程
 ### Step 1：复用 `dreamina-canvas-cli` 的公共调用契约和已确认 projectId；缺少安装或登录时按名称交给 setup/auth 技能。
 ### Step 2：从当前模型/音色查询结果校验模式参数，读取 [参数规范](references/parameter-reference.md)。不套用旧 CLI 的 model_version、resolution_type 或 poll。
 ### Step 3：保存草稿，记录返回的 nodeId；修改已有节点时先读取当前状态，完整替换生成参数和引用，元数据才是稀疏更新。
@@ -38,7 +42,7 @@ dreamina-canvas --format json node create video --project-id <projectId> \
 ### Step 4：需要生成时交给 `dreamina-canvas-cli` 的 execution 操作：node quote → node confirm → node run。提交前记录稳定 submitId；任务技能不自行批准预算。
 ### Step 5：交给同一公共技能查询恢复与下载校验，核对本模式的实际产物。超时不换 submitId 重提。
 
-## Rules
+## Rules · 执行规则
 - 占位参数必须替换为当前 CLI 返回或用户确认的值；草稿命令不加 --run。
 - 不混用其他模式的必填项，批量上限从模型能力查询。
 - Never persist tokens, cookies or signed URLs；恢复只保留非敏感身份。
@@ -54,12 +58,12 @@ dreamina-canvas --format json node create video --project-id <projectId> \
 - 交付前自检时，读取 [验收清单](references/validation-checklist.md)。
 - 首次运行看 [成功场景](examples/happy-path.md)；批量/异步/多项目/拒绝越权/失败恢复样例见 `examples/` 目录。
 
-## Validation checklist
+## Validation checklist · 验收清单
 - [ ] 输入与 m2v / first_last_frame 模式一致，参数经过实时发现。
 - [ ] 返回的 projectId、nodeId 与 submitId 正确交接，不能将受理视为完成。
 - [ ] 输出终态成功，下载后校验媒体类型、字节数和 SHA-256。
 
-## Gotchas
+## Gotchas · 操作误区
 - 节点生成编辑是 full replace，不能丢失原有引用。
 - 登录状态、计费权限与生成成功是不同检查。
 - 只生成用户要求的数量，不自动追加尝试。

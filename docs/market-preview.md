@@ -92,3 +92,5 @@ EasyEDA 的 `upstream/format` 是带摘要的官方原始快照。应从 `refere
 每个技能都从入口链接到包内的 `references/examples.md`。示例区分能直接答复、需要补充材料和应交给其他能力处理的请求，附具体答复与交付依据。内容来自 `scripts/business-examples.tsv` 和 `scripts/nearby-tasks.tsv`。
 
 58 个技能提供中文操作顺序，另有 45 个技能使用 `scripts/chinese-triggers.tsv` 解释中文触发条件。执行前要读同目录 `operation.original.md` 中的完整原入口，保留原参数、约束和示例。中文说明在 `scripts/operating-notes.tsv`。构建时用 `scripts/business-examples.tsv` 中的 SHA-256 核验全部 242 个原入口。上游变动后应先重新审校操作说明。检查阶段先还原改写前的入口，再逐项核对原有校验记录。内容工厂会区分已有定位、查过但未找到以及无法读取项目三种情况。可运行 `python -B -m unittest discover -s scripts -p test_business_examples.py` 检验示例与篡改检测。
+
+第 12 版为全部 242 个入口保留逐字原稿，并在入口展示一个可以直接回答的具体问题。完整的用户问题、检查过程、示例答复和相邻需求处理方案维护在 `scripts/worked-examples.tsv`。示例用于说明操作与预期输出，不能充当外部服务的执行记录。涉及本地脚本的 20 项另从 `scripts/script-boundaries.tsv` 加载数据流与运行限制，脚本增加、改名或改变外发范围时需一并复核。

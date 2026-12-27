@@ -5,6 +5,10 @@ license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 旧版图生视频只剩下首帧和提交号，能恢复吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 旧版静帧生成的视频第一帧不是选中的图，怎么办？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　为天猫详情页准备图像与短镜头方案时，先核对输入媒介与预期交付类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　现有插画是一盏灯，要让光慢慢变暖。　**示例答复**　以插画为首帧，前半段保持冷白光，后半段平滑转为暖黄。固定轮廓和相机，末帧检查灯罩未变形。
+> [查看检查过程](references/examples.md#完整示范)　若只要静态暖色版本，转图片编辑。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
@@ -14,7 +18,7 @@ license: Complete terms in LICENSE.txt
 
 先按输入意图选命令，再运行对应的 `dreamina <command> -h`：
 
-## When to use and boundary
+## When to use and boundary · 适用范围
 
 用于至少有一张参考图或一个参考视频的 CLI 视频任务。不该用于纯文本视频、图片生成或纯提示词润色；这些场景改用对应的 `dreamina-cli-*` 或 `dreamina-prompt-*` 技能。
 
@@ -83,7 +87,7 @@ dreamina multiframe2video \
 对 `querying` 持续调用 `query_result`，直到 `success` 或 `fail`。失败时报告
 `fail_reason`。遇到 `AigcComplianceConfirmationRequired` 时提示用户先在 Web 端完成授权。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. **模式误路由**：单图、首尾帧、故事板、全能参考的参数名不同。
 2. **分辨率遗漏**：四个命令都必须传 `video_resolution`；`seedance2.5` 支持 480p/720p/1080p。
@@ -93,7 +97,7 @@ dreamina multiframe2video \
 6. **音频单独提交**：`multimodal2video` 的 `seedance2.5` 允许纯音频输入（参考音视频总时长 2–30 秒）。
 7. **时长越界**：`seedance2.5` 4–30 秒；Seedance 2.0 家族 4–15 秒；超出会被拒。
 
-## References
+## References · 参考资料
 
 - [`dreamina-cli` skill 的 v1.4.18 参数契约](https://github.com/full-aigc-skills/dreamina-skills/blob/main/skills/dreamina-cli/references/dreamina-cli-v1.4.18-contract.md)（如未安装：`npx skills add full-aigc-skills/dreamina-skills --skill dreamina-cli`）
 - [模式选择](references/mode-guide.md)
@@ -107,7 +111,7 @@ dreamina multiframe2video \
 
 当用户需要 **在明确输入、预算和交付约束后执行生成或写入操作** 时加载本技能。先从请求中提取目标、输入、约束、交付格式和验收标准；描述摘要为：Use when the user provides image, video, or audio references and wants Dreamina 即梦 video generation through `image2video`, `frames2video`, `multiframe2video`, or `multimodal2video`. Covers CLI v1.4.18 runtime ratio discovery, required video resolution, Seedance model constraints, input limits, and async terminal statuses.。
 
-## Rules
+## Rules · 执行规则
 
 - 先读后写：先确认当前状态与真实能力，再执行会改变外部状态的动作。
 - 权限最小化：只使用完成当前步骤所需的文件、工具、账户与网络范围。
@@ -115,7 +119,7 @@ dreamina multiframe2video \
 - 幂等优先：保留请求标识与阶段状态；结果不明确时先查询，不进行盲目重试。
 - 隐私安全：日志、示例、回执和错误信息不得包含 token、cookie、密钥或个人敏感数据。
 
-## Workflow
+## Workflow · 操作流程
 
 ### Step 1：澄清意图
 
@@ -133,7 +137,7 @@ dreamina multiframe2video \
 
 验证产物存在性、格式、哈希/标识、成本状态和质量门禁，并把事实、推断和未验证项分开陈述。
 
-## Validation checklist
+## Validation checklist · 验收清单
 
 - [ ] 技能触发条件与用户意图一致，没有把相邻任务误路由到本技能。
 - [ ] 输入、目标对象、版本和输出位置均已明确，且没有使用猜测值替代必填值。
@@ -141,7 +145,7 @@ dreamina multiframe2video \
 - [ ] 结果已用独立检查验证；仅有“命令成功”或“文件存在”不算完整验收。
 - [ ] 输出包含实际证据、失败/跳过项、剩余风险和可执行的下一步。
 
-## Gotchas
+## Gotchas · 复核误区
 
 1. **把计划当结果**：文档或提示词不等于真实执行；必须标明实际运行层级。
 2. **错误重试**：超时或响应丢失可能已经产生远端状态，先查询再决定是否重试。
@@ -153,7 +157,7 @@ dreamina multiframe2video \
 
 付费、发布、覆盖、上传或外部写入必须使用当前任务的显式授权；不自动扩大次数和预算。 如果请求需要别的技能，不复制其正文；按技能名称进行交接，并保留当前任务上下文。
 
-## Progressive disclosure
+## Progressive disclosure · 按需查阅
 
 - 需要确定输入/输出、状态和授权点时，读取 `references/workflow-contract.md`。
 - 需要交付前自检时，读取 `references/validation-checklist.md`。

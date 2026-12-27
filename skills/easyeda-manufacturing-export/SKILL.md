@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 打包板厂资料时只看见铜层和丝印，够吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 铜层齐全但钻孔文件只有一个，能发厂吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　压缩包里板框有两个闭合轮廓，是两块板吗？　**示例答复**　若小轮廓位于大轮廓内且对应开窗，清单写一块板、一个内开窗。缺加工说明时先向设计方核实。
+> [查看检查过程](references/examples.md#完整示范)　若两个外框并排，另外确认拼板要求。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-manufacturing-export
+# easyeda-manufacturing-export · 导出当前板的 Gerber、钻孔、BOM 和贴片坐标到新目录
 
 从已核对的 EasyEDA PCB 导出 Gerber、钻孔、BOM、贴片坐标或 STEP，并检查制造包完整性。
 

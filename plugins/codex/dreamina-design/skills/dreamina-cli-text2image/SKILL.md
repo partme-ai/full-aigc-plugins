@@ -5,6 +5,10 @@ license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 旧版文生图提示执行成功，但下载目录为空。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 旧版文生图一次返回四个链接，第一个失效了要重画吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　为天猫详情页准备图像与短镜头方案时，先核对输入媒介与预期交付类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　想做 3 张同风格但不同季节的店铺橱窗图。　**示例答复**　三张都用正面平视、木框玻璃和同一张桌子。春季放新芽，夏季加竹帘，秋季换成金色落叶。先审一张再决定是否继续。
+> [查看检查过程](references/examples.md#完整示范)　要求店招逐字一致时单独叠加已确认文字层。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
@@ -14,7 +18,7 @@ license: Complete terms in LICENSE.txt
 
 执行前先运行 `dreamina text2image -h`。本技能记录 v1.4.18 稳定工作流；实际 help 始终是参数事实源。
 
-## When to use and boundary
+## When to use and boundary · 适用范围
 
 用于已经进入 CLI 执行、轮询或故障诊断阶段的文生图任务。不该用于图生图、视频生成或单纯的提示词创作；这些场景分别加载对应的 `dreamina-cli-*` 或 `dreamina-prompt-*` 技能。
 
@@ -73,7 +77,7 @@ dreamina text2image \
 `querying` 仅表示已受理；继续 `query_result`，直到 `success` 或 `fail`。失败时报告
 `fail_reason`；需要文件时增加 `--download_dir=<absolute-path>`。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. **分辨率遗漏**：v1.4.18 会拒绝未传 `resolution_type` 的请求。
 2. **宽高冲突**：自定义 width/height 不能与 ratio 同时出现。
@@ -81,7 +85,7 @@ dreamina text2image \
 4. **受理误作成功**：`querying` 不是成功终态。
 5. **积分消耗**：真实提交前必须让用户知道会消费积分。
 
-## References
+## References · 参考资料
 
 - [`dreamina-cli` skill 的 v1.4.18 参数契约](https://github.com/full-aigc-skills/dreamina-skills/blob/main/skills/dreamina-cli/references/dreamina-cli-v1.4.18-contract.md)（如未安装：`npx skills add full-aigc-skills/dreamina-skills --skill dreamina-cli`）
 - [参数参考](references/parameter-reference.md)
@@ -94,7 +98,7 @@ dreamina text2image \
 
 当用户需要 **在明确输入、预算和交付约束后执行生成或写入操作** 时加载本技能。先从请求中提取目标、输入、约束、交付格式和验收标准；描述摘要为：Use when the user wants to submit, poll, or troubleshoot Dreamina 即梦 text-to-image tasks through `dreamina text2image`. Covers CLI v1.4.18 required resolution, custom width/height, Seedream model tokens, batch count, sessions, and async terminal status handling.。
 
-## Rules
+## Rules · 执行规则
 
 - 先读后写：先确认当前状态与真实能力，再执行会改变外部状态的动作。
 - 权限最小化：只使用完成当前步骤所需的文件、工具、账户与网络范围。
@@ -102,7 +106,7 @@ dreamina text2image \
 - 幂等优先：保留请求标识与阶段状态；结果不明确时先查询，不进行盲目重试。
 - 隐私安全：日志、示例、回执和错误信息不得包含 token、cookie、密钥或个人敏感数据。
 
-## Workflow
+## Workflow · 操作流程
 
 ### Step 1：澄清意图
 
@@ -120,7 +124,7 @@ dreamina text2image \
 
 验证产物存在性、格式、哈希/标识、成本状态和质量门禁，并把事实、推断和未验证项分开陈述。
 
-## Validation checklist
+## Validation checklist · 验收清单
 
 - [ ] 技能触发条件与用户意图一致，没有把相邻任务误路由到本技能。
 - [ ] 输入、目标对象、版本和输出位置均已明确，且没有使用猜测值替代必填值。
@@ -128,7 +132,7 @@ dreamina text2image \
 - [ ] 结果已用独立检查验证；仅有“命令成功”或“文件存在”不算完整验收。
 - [ ] 输出包含实际证据、失败/跳过项、剩余风险和可执行的下一步。
 
-## Gotchas
+## Gotchas · 复核误区
 
 1. **把计划当结果**：文档或提示词不等于真实执行；必须标明实际运行层级。
 2. **错误重试**：超时或响应丢失可能已经产生远端状态，先查询再决定是否重试。
@@ -140,7 +144,7 @@ dreamina text2image \
 
 付费、发布、覆盖、上传或外部写入必须使用当前任务的显式授权；不自动扩大次数和预算。 如果请求需要别的技能，不复制其正文；按技能名称进行交接，并保留当前任务上下文。
 
-## Progressive disclosure
+## Progressive disclosure · 按需查阅
 
 - 需要确定输入/输出、状态和授权点时，读取 `references/workflow-contract.md`。
 - 需要交付前自检时，读取 `references/validation-checklist.md`。

@@ -84,3 +84,9 @@
 - **WHEN** a packaged entry includes an English routing paragraph
 - **THEN** explain that decision in Chinese before invocation, retain the complete previous entry and verify its original digest
 - **AND** require content tasks to distinguish a readable positioning file, an absent file and an unavailable project without inventing product facts
+
+#### Scenario: Deliver an answer from a concrete brief
+
+- **WHEN** a reader needs the result of a common task or needs to distinguish neighboring tasks
+- **THEN** each skill links to a worked example with a specific request, reproducible checks, the exact reply and an alternate route if the intent changes
+- **AND** preserve prior examples and original commands, distinguish illustrative outputs from executions, and keep operation and verification headings distinct in Chinese

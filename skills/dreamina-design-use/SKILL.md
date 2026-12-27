@@ -5,15 +5,19 @@ license: Complete terms in LICENSE
 ---
 > [中文示例 · 只写三条产品短片提示词，暂时不用生成。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 能把店铺图改成夜景再做推镜吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　为天猫详情页准备图像与短镜头方案时，先核对输入媒介与预期交付类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　要把已有海报里的气球改成星星，再做一段动画。　**示例答复**　先做局部图像编辑，锁住海报文字和版式。星星样式通过后再用新图做首帧，只给星星加轻微闪烁。
+> [查看检查过程](references/examples.md#完整示范)　只要两段提示词时不调用生成服务。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
 # 即梦任务路由
 
-## When to use
+## When to use · 适用情况
 识别用户需要的产物和已有输入，选择最短操作链。使用 Canvas 作为新任务默认路径；明确要求旧版 dreamina CLI 时才交给冻结的 dreamina-cli 技能。
 
-## Workflow
+## Workflow · 操作流程
 | 意图 | 唯一执行入口 |
 |---|---|
 | 安装、升级、PATH | dreamina-canvas-cli-setup |
@@ -35,17 +39,17 @@ license: Complete terms in LICENSE
 ### Step 3：将操作交给上表入口，按技能名称加载其规范。纯提示词需求交给对应 dreamina-prompt-*。
 ### Step 4：分别报告草稿、报价、已批准、已提交、终态和已验证文件；评估需要时交给 dreamina-video-evaluator。
 
-## Rules
+## Rules · 执行规则
 - 跨技能只按名称交接。安装缺失入口：`npx skills add full-aigc-skills/dreamina-skills --skill <skill-name>`。
 - 不执行私有插件 Python API，不承担第二套参数和计费规则。
 - 不将普通会员或本地登录状态等同于生成权限。
 
-## Validation checklist
+## Validation checklist · 验收清单
 - [ ] 选择与输入和模式对应的唯一任务入口。
 - [ ] 已有 submitId 走恢复，不重新生成。
 - [ ] 最终结果包含产物验收和未完成阶段。
 
-## Gotchas
+## Gotchas · 操作误区
 - 单图参考属于 ref2video，不能臆造 i2v 模式。
 - 视频制作依赖专门的项目工具，工具不可用时报告缺口。
 - 编排不代替用户批准预算。

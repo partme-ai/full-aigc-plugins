@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 外部布线完成后有一份 SES，怎么知道对应哪块板？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 导回布线结果后连接数相同，是不是网络就都没变？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　送出 12 条待连线，导回后仍显示 3 条，能说完成九条吗？　**示例答复**　若剩下三对是原集合的子集，已减少九对，完成比例 75%。仍须检查回导后的规则与连通。
+> [查看检查过程](references/examples.md#完整示范)　若会话文件不匹配，回查对应的导出批次。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-freerouting
+# easyeda-freerouting · 用现有 Freerouting 为 PCB 副本布线，保留原稿
 
 将 EasyEDA PCB 导出 DSN，调用已有 Freerouting 服务并导入 SES；适用于内置布线之外的备选路径。
 

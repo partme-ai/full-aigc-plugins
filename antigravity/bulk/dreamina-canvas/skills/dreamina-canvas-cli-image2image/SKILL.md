@@ -5,12 +5,16 @@ license: Complete terms in LICENSE
 ---
 > [中文示例 · 只把餐盘从白色改成蓝色，盘沿的字要保留。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 想把画布上花瓶改成红色，桌布必须保留？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　在即梦画布准备抖音竖屏样片时，先核对画布对象代号与操作类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　把瓶身背景从厨房换成纯灰，标签不动。　**示例答复**　编辑说明为“只替换瓶身外的厨房背景，保留瓶盖、标签全文和瓶底接触影”。验收时叠图检查标签边缘。
+> [查看检查过程](references/examples.md#完整示范)　若标签也要重排，先取得可编辑的文字稿。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露画布分享链接、登录信息与人物身份。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
 # 即梦画布图生图与图片放大
 
-## When to use
+## When to use · 适用情况
 仅处理 图生图与图片放大。输入：至少一个图片引用；本地文件先 resource upload，使用 node: 或 res: 引用。
 提示词尚未确定时交给 `dreamina-prompt-image2image`；不能未经用户要求改写最终提示词。
 
@@ -25,7 +29,7 @@ license: Complete terms in LICENSE
 | 输出交接 | 返回的 nodeId 与 projectId；生成后另附 submitId 和校验后的资源 |
 | 恢复规则 | 恢复使用原 submitId；只有明确 absent + resubmittable 才按原身份恢复提交 |
 
-## Workflow
+## Workflow · 操作流程
 ### Step 1：复用 `dreamina-canvas-cli` 的公共调用契约和已确认 projectId；缺少安装或登录时按名称交给 setup/auth 技能。
 ### Step 2：从当前模型/音色查询结果校验模式参数，读取 [参数规范](references/parameter-reference.md)。不套用旧 CLI 的 model_version、resolution_type 或 poll。
 ### Step 3：保存草稿，记录返回的 nodeId；修改已有节点时先读取当前状态，完整替换生成参数和引用，元数据才是稀疏更新。
@@ -38,7 +42,7 @@ dreamina-canvas --format json node create image --project-id <projectId> \
 ### Step 4：需要生成时交给 `dreamina-canvas-cli` 的 execution 操作：node quote → node confirm → node run。提交前记录稳定 submitId；任务技能不自行批准预算。
 ### Step 5：交给同一公共技能查询恢复与下载校验，核对本模式的实际产物。超时不换 submitId 重提。
 
-## Rules
+## Rules · 执行规则
 - 占位参数必须替换为当前 CLI 返回或用户确认的值；草稿命令不加 --run。
 - 不混用其他模式的必填项，批量上限从模型能力查询。
 - Never persist tokens, cookies or signed URLs；恢复只保留非敏感身份。
@@ -54,12 +58,12 @@ dreamina-canvas --format json node create image --project-id <projectId> \
 - 首次运行看 [成功场景](examples/happy-path.md)；批量/异步/多项目/拒绝越权/失败恢复样例见 `examples/` 目录。
 - 需要高清放大（独立定价、独立批准）时，读取 [图片放大](references/upscale.md)。需要图片抠图时，先按名称加载 `dreamina-canvas-cli`（缺失时安装：`npx skills add full-aigc-skills/dreamina-skills --skill dreamina-canvas-cli`）的新版能力参考，并以当前 schema 核实 `node cutout image`。
 
-## Validation checklist
+## Validation checklist · 验收清单
 - [ ] 输入与 i2i 模式一致，参数经过实时发现。
 - [ ] 返回的 projectId、nodeId 与 submitId 正确交接，不能将受理视为完成。
 - [ ] 输出终态成功，下载后校验媒体类型、字节数和 SHA-256。
 
-## Gotchas
+## Gotchas · 操作误区
 - 节点生成编辑是 full replace，不能丢失原有引用。
 - 登录状态、计费权限与生成成功是不同检查。
 - 只生成用户要求的数量，不自动追加尝试。

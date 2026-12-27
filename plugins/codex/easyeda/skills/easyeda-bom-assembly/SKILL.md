@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · R1、R2 阻值相同，但 R2 标了不贴，采购数量怎么算？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 十块板每块三个相同料号，其中一个位号不装，要采购几个？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　四套样机各装 R1、R2，另有 R3 仅两套装，三者同料号。　**示例答复**　基础用量为 4 × 2 加 2，共 10 颗。两套简配版 R3 标不装，采购备料另计。
+> [查看检查过程](references/examples.md#完整示范)　若三个位号封装不同，先复核物料能否合并。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-bom-assembly
+# easyeda-bom-assembly · 比较两版 BOM，列出型号和装配数量变化
 
 比较或导出 EasyEDA BOM，使用交互式 BOM 核对装配位号、封装和贴片坐标。
 

@@ -6,6 +6,10 @@ license: Apache-2.0 — see LICENSE
 > 原始触发说明（完整保留）　Reversible Playblast export from an authorized Autodesk Maya scene, producing a Codex artifact receipt with codec, fps, dimensions, SHA-256, duration, file size, and restoration status. Supports three modes - white_model for a clean clay render, material_preview to keep the scene's own materials and textures, and existing_video to register an already-rendered local clip without touching Maya at all. Every temporary Maya state change (selection, current time, playback range, camera, active panel, displayAppearance, displayTextures, renderer, image format, resolution) is snapshotted and restored in a finally block, even on exception, cancellation, or timeout. Use when the user asks to render a preview, make a Playblast, export a white model, generate a review clip, or hand a local video to the Dreamina pipeline. Never auto-retries a failed render, never installs codecs or packages. For a read-only inventory use maya-inspect; for a failure explanation use maya-diagnose. 需要复核预演导出的帧范围时使用。
 > [中文示例 · 预演从 1001 帧到 1050 帧，按 25 帧每秒能有两秒吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 视频速率为 30000/1001，三百帧有十秒整吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内动画团队复核样片镜头时，先核对镜头号和场景版本。在飞书表格中只填脱敏后的复核结论。
+> **问**　按 25 帧每秒输出第 101 到 150 帧，成片多长？　**示例答复**　预期 50 帧，时长 2 秒。若只有 49 帧，先查是否遗漏末帧，暂不提交下游。
+> [查看检查过程](references/examples.md#完整示范)　若需调整镜头动作，先回到原场景修改。
 
 ## 只核对本地视频
 
@@ -37,7 +41,7 @@ license: Apache-2.0 — see LICENSE
 - 想自动登录即梦或执行付费生成 → 本技能只生成链接，账号登录和生成确认由用户完成
 - 想修改场景本身 → 本技能只在导出期间临时改动并还原，不做永久修改
 
-## Rules
+## Rules · 执行规则
 
 1. **可恢复优先。** 任何写操作都必须在 `restored_maya_state` 上下文内发生；退出时逐字段比对，漂移即抛 `RESTORE_UNCONFIRMED`。
 2. **一次性。** 渲染失败**绝不自动重试**。失败就是失败，把错误如实报给用户，由用户决定是否重新发起。
@@ -47,7 +51,7 @@ license: Apache-2.0 — see LICENSE
 6. **相对路径。** `media_path` 是相对授权输出根的路径；绝对路径只在被脱敏的诊断里出现。
 7. **帧数下限。** 即梦协议要求最少 44 帧（约 1.8 秒），少于该值在配置阶段就会被拒绝。
 
-## Workflow
+## Workflow · 操作流程
 
 真正的入口只有一条命令。**不要**自己拼 `mayapy` 命令行、不要从宿主直接调 `maya_bridge` 的函数——它只在 Maya 内部有效。
 
@@ -99,7 +103,7 @@ python3 scripts/maya_runner.py jimeng-flow --request <req.json>   ← 你调用�
 `scripts/maya_runner.py` 是宿主侧 driver，`scripts/maya_request.py` 是 Maya 内部 runner。
 `scripts/maya_bridge.py` 是纯库，直接运行它会以退出码 2 拒绝并提示正确的入口。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. `RESTORE_UNCONFIRMED` 意味着场景没回到导出前状态。**立刻报告，不要重试**，也不要假装成功。
 2. `PLAYBLAST_FAILED` 可能发生在捕获、转换、校验、发布任一阶段，错误信息里带阶段名；如实转发阶段名。
@@ -111,7 +115,7 @@ python3 scripts/maya_runner.py jimeng-flow --request <req.json>   ← 你调用�
 8. 中文路径与含空格路径都支持；`argv` 数组调用，不做 shell 拼接。
 9. `-1` 之类的奇数分辨率会被向下取偶；这是 H.264 的要求，不是 bug。
 
-## Validation
+## Validation · 结果核验
 
 导出完成后自检清单（checklist）：
 
@@ -131,7 +135,7 @@ python3 scripts/maya_runner.py jimeng-flow --request <req.json>   ← 你调用�
 它只在用户授权的工程范围内读写本地文件，所有临时场景改动都会还原。
 本地网桥的访问 token 仅存在于当前进程内存中，不落盘、不进入回执。
 
-## References
+## References · 参考资料
 
 需要更细的执行细节时按需加载：
 
@@ -160,7 +164,7 @@ python3 scripts/maya_runner.py jimeng-flow --request <req.json>   ← 你调用�
 2. 用户只要概念解释且没有执行或交付需求。
 3. 需要绕过鉴权、证书校验、人工确认或其他安全控制的请求。
 
-## Workflow
+## Workflow · 复核步骤
 
 Step 1：确认目标、环境、授权范围和不可变约束；信息不足时先产出带假设的只读版本。
 
@@ -176,7 +180,7 @@ Step 6：失败时停止扩大影响，输出已完成步骤、失败证据、�
 
 Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变更必须说明回滚是否已验证。
 
-## Rules
+## Rules · 复核规则
 
 - 默认只读；写操作、高危操作和付费调用必须获得与该动作匹配的明确授权。
 - 本技能不收集、不存储、不上传用户凭据；日志和报告不得包含完整 token、密码或密钥。
@@ -184,7 +188,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - 只把真实执行结果写成“已完成”；计划、示例和推断必须显式标注。
 - 优先幂等操作；无法幂等时先提供预演、备份和回滚点。
 
-## Validation checklist
+## Validation checklist · 验收清单
 
 - [ ] 目标、环境与授权范围均已写明。
 - [ ] `视频文件、SHA-256、帧范围、分辨率、模式和场景状态还原证据完整` 已由可复现证据验证。
@@ -193,7 +197,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - [ ] 变更类任务具有备份或回滚说明。
 - [ ] 最终结论区分事实、推断和未验证项。
 
-## Gotchas
+## Gotchas · 复核误区
 
 1. **授权不等于可达**：有权限但网络、证书或白名单不满足时，仍应停止并报告连接证据。
 2. **成功码不等于业务成功**：必须检查 `视频文件、SHA-256、帧范围、分辨率、模式和场景状态还原证据完整`，不能只看命令退出码或 HTTP 200。

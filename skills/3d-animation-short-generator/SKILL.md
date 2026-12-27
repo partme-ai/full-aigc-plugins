@@ -5,6 +5,10 @@ compatibility: Portable — runs on any agent harness with shell access. Generat
 ---
 > [中文示例 · 原创机器人短片中，下一镜的眼睛颜色突然变了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 原创机器人转身后胸前徽记换到背后，下一步怎么做？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　准备一条用于视频号的产品演示时，先核对目标媒介与时长范围。在飞书表格中只填脱敏后的复核结论。
+> **问**　原创小木偶把一颗橡果推上坡，想先看三镜设计。　**示例答复**　全景交代斜坡，中景拍木偶前倾推果，近景拍橡果越过坡顶后松手。三镜都向右上方推进。
+> [查看检查过程](references/examples.md#完整示范)　若只需木偶外观，先做角色设定图。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -5,6 +5,9 @@ license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 网页提交了视频，切换工作区后看不到进度。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 网页视频进度到 100%，为什么还不能下载？](references/examples.md)
+> **团队示例**　为天猫详情页准备图像与短镜头方案时，先核对输入媒介与预期交付类型。在飞书表格中只填脱敏后的复核结论。
+> **问**　网页提示生成中，历史里暂时没有成片，要再点一次吗？　**示例答复**　不要再点。保留当前任务标识，等待状态稳定后在同一空间查视频历史。只有确认未受理才讨论重提。
+> [查看检查过程](references/examples.md#完整示范)　若实际任务是图生视频，回查网页首帧模式。
 > [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
@@ -61,7 +64,7 @@ opencli jimeng user_credit
 - 时长与动作复杂度匹配（见 prompt 技能）；网页侧由用户选择秒数。
 - 积分不足、合规拦截在网页提示，opencli 无法 `user_credit` 查询。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. `history` 列主要为图生历史接口字段，视频条目以网页实际展示为准；无记录时以用户浏览器状态为准。
 2. 普通会员以网页套餐与排队为准，与 dreamina VIP 队列无关。
@@ -72,7 +75,7 @@ opencli jimeng user_credit
 
 当用户需要 **在明确输入、预算和交付约束后执行生成或写入操作** 时加载本技能。先从请求中提取目标、输入、约束、交付格式和验收标准；描述摘要为：Use when the user is a standard member without the dreamina CLI and needs 即梦 text-to-video through opencli jimeng. Covers generate-video (type=video), history, new, workspaces, and account commands. Pair with dreamina-prompt-text2video for motion prompts. Never invoke dreamina or jimeng-cli execution skills.。
 
-## Rules
+## Rules · 执行规则
 
 - 先读后写：先确认当前状态与真实能力，再执行会改变外部状态的动作。
 - 权限最小化：只使用完成当前步骤所需的文件、工具、账户与网络范围。
@@ -80,7 +83,7 @@ opencli jimeng user_credit
 - 幂等优先：保留请求标识与阶段状态；结果不明确时先查询，不进行盲目重试。
 - 隐私安全：日志、示例、回执和错误信息不得包含 token、cookie、密钥或个人敏感数据。
 
-## Workflow
+## Workflow · 操作流程
 
 ### Step 1：澄清意图
 
@@ -98,7 +101,7 @@ opencli jimeng user_credit
 
 验证产物存在性、格式、哈希/标识、成本状态和质量门禁，并把事实、推断和未验证项分开陈述。
 
-## Validation checklist
+## Validation checklist · 验收清单
 
 - [ ] 技能触发条件与用户意图一致，没有把相邻任务误路由到本技能。
 - [ ] 输入、目标对象、版本和输出位置均已明确，且没有使用猜测值替代必填值。
@@ -106,7 +109,7 @@ opencli jimeng user_credit
 - [ ] 结果已用独立检查验证；仅有“命令成功”或“文件存在”不算完整验收。
 - [ ] 输出包含实际证据、失败/跳过项、剩余风险和可执行的下一步。
 
-## Gotchas
+## Gotchas · 复核误区
 
 1. **把计划当结果**：文档或提示词不等于真实执行；必须标明实际运行层级。
 2. **错误重试**：超时或响应丢失可能已经产生远端状态，先查询再决定是否重试。
@@ -118,7 +121,7 @@ opencli jimeng user_credit
 
 付费、发布、覆盖、上传或外部写入必须使用当前任务的显式授权；不自动扩大次数和预算。 如果请求需要别的技能，不复制其正文；按技能名称进行交接，并保留当前任务上下文。
 
-## Progressive disclosure
+## Progressive disclosure · 按需查阅
 
 - 需要确定输入/输出、状态和授权点时，读取 `references/workflow-contract.md`。
 - 需要交付前自检时，读取 `references/validation-checklist.md`。

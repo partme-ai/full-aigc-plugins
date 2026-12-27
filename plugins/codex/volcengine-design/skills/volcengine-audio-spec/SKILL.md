@@ -5,13 +5,16 @@ license: Apache-2.0
 ---
 > [中文示例 · 扩展名是 WAV，接口为什么还拒收？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 双声道录音需要单声道输入，直接改后缀行吗？](references/examples.md)
+> **团队示例**　制作抖音课程片的字幕及旁白时，先核对源媒介与目标格式。在飞书表格中只填脱敏后的复核结论。
+> **问**　十秒单声道 16 位、16 千赫无压缩数据有多大？　**示例答复**　裸数据为 16000 × 10 × 1 × 2，共 320000 字节。封装成 WAV 后还应计入头部等信息。
+> [查看检查过程](references/examples.md#完整示范)　若输入为压缩音频，直接检查实际编码与大小。
 > [对照原始触发条件、命令与完整工作流](operation.original.md)。下方保留操作步骤，参数有疑问时查阅原文。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露访问令牌、录音中的个人信息及临时资源地址。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
 # 豆包语音 — Spec & Debug
 
-## Credentials (speech family)
+## Credentials (speech family) · 语音服务凭据
 
 - `VOLCENGINE_APP_ID` — 语音技术应用 AppID（console.volcengine.com/speech/app）
 - `VOLCENGINE_ACCESS_TOKEN` — 同页 Access Token
@@ -19,12 +22,12 @@ license: Apache-2.0
 - TTS resource: `volc.service_type.10029`（大模型语音合成）
 - Bearer 头格式是火山特有的 `Bearer; {token}`（分号+空格），脚本已内置。
 
-## Audio formats
+## Audio formats · 音频格式
 
 - ASR 输入：wav/mp3/m4a…（时长档模型适配长音频；本地文件 base64 上传或公网 URL）
 - TTS 输出：mp3/wav/pcm/ogg_opus，sample_rate 默认 24000
 
-## Debug
+## Debug · 排查故障
 
 - 401/鉴权错误：先跑 `volcengine-check`——两大凭据族独立，别混用（ARK key 不能访问 openspeech）。
 - 空音频：检查音色名是否来自官方音色列表；文本是否为空/超长（长文本分段）。
@@ -50,7 +53,7 @@ license: Apache-2.0
 2. 用户只要概念解释且没有执行或交付需求。
 3. 需要绕过鉴权、证书校验、人工确认或其他安全控制的请求。
 
-## Workflow
+## Workflow · 操作流程
 
 Step 1：确认目标、环境、授权范围和不可变约束；信息不足时先产出带假设的只读版本。
 
@@ -66,7 +69,7 @@ Step 6：失败时停止扩大影响，输出已完成步骤、失败证据、�
 
 Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变更必须说明回滚是否已验证。
 
-## Rules
+## Rules · 执行规则
 
 - 默认只读；写操作、高危操作和付费调用必须获得与该动作匹配的明确授权。
 - 本技能不收集、不存储、不上传用户凭据；日志和报告不得包含完整 token、密码或密钥。
@@ -74,7 +77,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - 只把真实执行结果写成“已完成”；计划、示例和推断必须显式标注。
 - 优先幂等操作；无法幂等时先提供预演、备份和回滚点。
 
-## Validation checklist
+## Validation checklist · 验收清单
 
 - [ ] 目标、环境与授权范围均已写明。
 - [ ] `输入输出格式、时长、声道、采样率和验收方法完整` 已由可复现证据验证。
@@ -83,7 +86,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - [ ] 变更类任务具有备份或回滚说明。
 - [ ] 最终结论区分事实、推断和未验证项。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. **授权不等于可达**：有权限但网络、证书或白名单不满足时，仍应停止并报告连接证据。
 2. **成功码不等于业务成功**：必须检查 `输入输出格式、时长、声道、采样率和验收方法完整`，不能只看命令退出码或 HTTP 200。

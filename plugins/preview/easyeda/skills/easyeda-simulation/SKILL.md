@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 仿真曲线是平的，能说明输出稳定吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 仿真每隔一毫秒采样，能看清很短的尖峰吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　方波周期 2 毫秒，想看五个完整周期，窗口设多长？　**示例答复**　稳态观察窗取 10 毫秒。若启动过程占 3 毫秒，总仿真时长至少 13 毫秒。
+> [查看检查过程](references/examples.md#完整示范)　若只需核算周期与频率，无须运行仿真。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-simulation
+# easyeda-simulation · 验证 RC 滤波器截止频率并输出实际曲线
 
 对 EasyEDA 原理图使用已有 NGspice、LTspice、SimulIDE 或 CircuitJS 集成做明确目标的电路仿真。
 

@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 机械同事说两个安装孔偏了，导出的板框看着没问题。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 机械图整体向右偏了 5 毫米，能直接平移板框吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　外壳孔距标 1 英寸，板图量得 25.4 毫米，有偏差吗？　**示例答复**　两孔中心距相同，差值为 0 毫米。仍需核对孔径和两孔相对板边的位置。
+> [查看检查过程](references/examples.md#完整示范)　若孔距一致但装配干涉，转查器件高度和禁布区。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-cad-integration
+# easyeda-cad-integration · 把当前 PCB 导入 FreeCAD，核对安装孔与外壳
 
 将 EasyEDA PCB 与 FreeCAD、SolidWorks、Fusion 360 对接，导入 DWG 或使用 Blender 渲染板卡。
 

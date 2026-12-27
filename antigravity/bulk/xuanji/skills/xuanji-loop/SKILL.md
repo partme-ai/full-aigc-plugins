@@ -4,6 +4,11 @@ description: 需要比较两版娱乐图示的可读性时使用玄机的此项�
 ---
 > [中文示例 · 两版民俗图示一版字大，一版信息多，手机看哪张好？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 新稿更漂亮却漏了盘面标签，评分还能提高吗？](references/examples.md)
+> **运行前核对**　loop_ledger.py　迭代记录可写入本地文件。只记录作品代号和差异摘要，避免写入当事人的完整生辰及咨询原文。导出前检查历史记录。
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　为微信群准备民俗娱乐卡片时，先核对用户选定的娱乐主题和展示范围。在飞书表格中只填脱敏后的复核结论。
+> **问**　两轮排版后标题清楚了，图例却被裁掉，该保留哪版？　**示例答复**　先保留第一版完整图例，沿用第二版标题大小，再缩小装饰边距复验。图例恢复前不定稿。
+> [查看检查过程](references/examples.md#完整示范)　若缺的是原始数据，停止排版迭代并补源稿。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露真实生辰、地理位置与家庭关系。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
@@ -13,7 +18,7 @@ description: 需要比较两版娱乐图示的可读性时使用玄机的此项�
 
 ## 循环（每轮五步）
 
-Step 1 — 成象：hand off to the **`xuanji-chart`** skill. Install: `npx skills add full-aigc-plugins/xuanji-plugin --skill xuanji-chart`（或 `xuanji-fu`）。产出图存 `.xuanji/round-<n>.png`。
+Step 1 — 成象：转交 **`xuanji-chart`** 技能。 原技能安装命令（市场用户按名称调用即可）　`npx skills add full-aigc-plugins/xuanji-plugin --skill xuanji-chart`（或 `xuanji-fu`）。产出图存 `.xuanji/round-<n>.png`。
 Step 2 — 自检：自己先看一遍图是否符合成象提示词的要素清单。
 Step 3 — 独立解象（关键步）：派一个 **fresh-context 解象子代理**——它只收到：本轮成象图 + 下述 rubric + 前轮总分数字。**不**给它自己此前的解读文本、修改建议或提示词草稿（防止顺着旧思路打分）。
 Step 4 — 记账（必须走脚本）：
@@ -45,19 +50,19 @@ Step 5 — 决策（以脚本 decide 输出为准）：
 - 娱乐档：任何情况下不自动发起第 4 轮；不自动重提交付费生图请求（付费门禁见 harness）。
 - 输出末尾附免责声明：本结果为传统术数的娱乐化演绎，仅供娱乐，不构成任何医疗、法律、投资或其他专业建议。
 
-## Gotchas
+## Gotchas · 操作误区
 
 1. **台账只能追加**：loop_ledger.py 是 append-only，手改 `.xuanji/loop-ledger.json` 会被校验出违约。
 2. **轮次号必须连续**：append 会拒绝跳号（1 之后必须是 2），乱序即参数错误。
 3. **解象人必须清空上下文**：给子代理喂了自己的旧解读，评分就失去独立性——这是观象环的命门。
 4. **反棘轮**：本轮比上轮差，总分必须更低；为叙事好看抬分 = 数据造假。
 
-## When to Use / Boundary
+## When to Use / Boundary · 适用条件和限制
 
 - 什么时候用：成象结果需要质量迭代，或用户对命盘图/符箓/牌面不满意要求改进。
 - 不适用：需要第 4 轮的"再改一版"（娱乐档硬上限 3 轮，交用户裁决）；没有成象产物的纯文本解读。
 
-## Security
+## Security · 安全要求
 
 本技能不收集、不上传、不发送任何用户数据；无密钥、无凭据、无外部网络请求；抽取与校验全部由本地脚本完成。
 

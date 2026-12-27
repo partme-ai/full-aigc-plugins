@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 同型号有两个封装，只看引脚数能选吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 焊盘数量相同但一个封装多了中心散热盘，能互换吗？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　符号引脚标 A、K，封装焊盘只有 1 和 2，怎么建映射？　**示例答复**　假设手册明确 1 为阴极，映射表就是 K 对 1、A 对 2。没有该依据时暂缓保存。
+> [查看检查过程](references/examples.md#完整示范)　若库映射正确而板上标记相反，复查丝印。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-component-library
+# easyeda-component-library · 按数据手册检查这个器件的符号和封装引脚映射
 
 查询、匹配或维护 EasyEDA 器件、符号、封装与扩展属性，包括 AI 建库结果的复核。
 

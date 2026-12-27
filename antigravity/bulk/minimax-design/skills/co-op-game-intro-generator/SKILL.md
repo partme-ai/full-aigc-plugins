@@ -5,6 +5,9 @@ compatibility: Portable — runs on any agent harness with shell access. Generat
 ---
 > [中文示例 · 双人合作游戏开场只有六秒，怎样看懂谁做了什么？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 原创双人游戏片头里一个人开桥一个人过桥，怎么表现合作？](references/examples.md)
+> **团队示例**　准备一条用于视频号的产品演示时，先核对目标媒介与时长范围。在飞书表格中只填脱敏后的复核结论。
+> **问**　原创双人解谜游戏里，一人举镜子，一人接光，片头怎么交代？　**示例答复**　先同框展示两人，左边角色转镜，光点移动到右边角色的接收盘，最后门上的刻度亮起。
+> [查看检查过程](references/examples.md#完整示范)　若要求演示按键操作，应转为新手教学。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

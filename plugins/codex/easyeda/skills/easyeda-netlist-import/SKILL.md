@@ -7,10 +7,14 @@ metadata:
 ---
 > [中文示例 · 导入网表后提示找不到 U7，先加一个器件吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 > [更多场景与判断依据 · 导入提示将删除五个器件，是不是可以直接继续？](references/examples.md)
+> [查阅原始操作说明与示例](operation.original.md)
+> **团队示例**　给国内板厂准备打样前的工程审阅意见时，先核对工程修订与活动图页。在飞书表格中只填脱敏后的复核结论。
+> **问**　预览新增 U5，同时删除 IC5，看起来像改名。　**示例答复**　先把这两条标成疑似重命名。无法证明对应关系时暂停导入，避免丢失 IC5 的布局。
+> [查看检查过程](references/examples.md#完整示范)　只想看引脚差异时交给网表审查。
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# easyeda-netlist-import
+# easyeda-netlist-import · 把这份 .enet 导入新图页，列出无法匹配的器件
 
 把已知 EasyEDA 网表重建为原理图，并处理器件查找、引脚映射和部分导入失败。
 
