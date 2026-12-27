@@ -35,3 +35,5 @@ Antigravity CLI 可直接批量读取分支中的市场目录。不要省略目�
 agy plugin install https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/antigravity/bulk
 agy plugin list --json
 ```
+
+ZCode 对 GitHub 源码归档有 200 MiB 上限，归档不含重复的 Antigravity 专用 ZIP 和批量目录。该宿主通过 Git 克隆上面的分支路径，或按清单读取同仓 ZIP。重新生成、检查所有宿主包时请使用完整 Git 克隆。
