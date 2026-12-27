@@ -50,6 +50,7 @@ jobs:
           node --test scripts/portable-mcp-config.test.mjs
           python -B -m unittest discover -s scripts -p test_preview.py
           python -B scripts/check_preview.py . --schemas .
+          python -B scripts/check_preview_channels.py
           node scripts/sync-codex-local-manifests.mjs
       - name: Verify production indexes, DSH, Codex, distribution and release tests
         env:

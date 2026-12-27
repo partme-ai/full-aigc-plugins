@@ -36,4 +36,10 @@ agy plugin install https://github.com/partme-ai/full-aigc-plugins/tree/verify-ai
 agy plugin list --json
 ```
 
-ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个条目。源码归档仅分发标准预览包及原始正式包。Codex 请用上面的 Git 市场命令直接同步兼容副本。Antigravity通过 Git 克隆上面的分支路径，或按清单读取同仓 ZIP。重新生成、检查所有宿主包时请使用完整 Git 克隆。
+ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个条目。源码归档仅分发标准预览包及原始正式包。Codex 请用上面的 Git 市场命令直接同步兼容副本。Antigravity 通过 Git 克隆上面的分支路径，或按清单读取同仓 ZIP。重新生成、检查所有宿主包时请使用完整 Git 克隆。
+
+## DeepSeek Harness 发现页
+
+在临时配置中打开自定义插件索引后，添加 [同仓验证索引](https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/dsh/preview.json)。索引固定到已同步的 Git 提交，使用实际的组合包名。正式索引仍位于 `dsh/index.json`。
+
+更新验证包后，先提交并同步插件内容，再从本市场 Git 克隆运行 `python3 -B scripts/check_preview_channels.py --pin HEAD`。检查索引变更后提交。省略 `--pin` 只检查索引和归档，不写文件。归档大小为本地 Git 估算，最终由 ZCode 下载结果确认。
