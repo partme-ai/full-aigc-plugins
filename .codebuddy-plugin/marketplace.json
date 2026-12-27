@@ -7,97 +7,97 @@
   "plugins": [
     {
       "name": "artcraft",
-      "version": "0.1.0-dev.142.preview.20261227.15",
+      "version": "0.1.0-dev.142.preview.20261227.19",
       "description": "ArtCraft creative workflows with pinned first-use installation and independent skill snapshots; development release, full domain and host acceptance pending.",
       "source": "./plugins/preview/artcraft"
     },
     {
       "name": "blender-design",
-      "version": "0.16.3-preview.20261227.15",
+      "version": "0.16.3-preview.20261227.19",
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
       "source": "./plugins/preview/blender-design"
     },
     {
       "name": "comfy-design",
-      "version": "0.6.3-preview.20261227.15",
+      "version": "0.6.3-preview.20261227.19",
       "description": "一条链路跑完本地 ComfyUI 图、视频、音频与 3D 工作流；云模型只在你明确选择时启用。",
       "source": "./plugins/preview/comfy-design"
     },
     {
       "name": "content-factory",
-      "version": "1.0.0-rc.6.preview.20261227.15",
+      "version": "1.0.0-rc.6.preview.20261227.19",
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
       "source": "./plugins/preview/content-factory"
     },
     {
       "name": "dreamina-canvas",
-      "version": "0.6.2-preview.20261227.15",
+      "version": "0.6.2-preview.20261227.19",
       "description": "在即梦画布上编排节点与时间线：免费保存和付费运行分开，产物下载带校验。",
       "source": "./plugins/preview/dreamina-canvas"
     },
     {
       "name": "dreamina-design",
-      "version": "0.8.3-preview.20261227.15",
+      "version": "0.8.3-preview.20261227.19",
       "description": "即梦文生图、图生图和文生视频：提示词、分镜标注与镜头评审走同一条链路。",
       "source": "./plugins/preview/dreamina-design"
     },
     {
       "name": "dreamina-novel",
-      "version": "0.1.0-dev.20261111.1.preview.20261227.15",
+      "version": "0.1.0-dev.20261111.1.preview.20261227.19",
       "description": "承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付。",
       "source": "./plugins/preview/dreamina-novel"
     },
     {
       "name": "easyeda",
-      "version": "0.1.0-dev.20261019.6.preview.20261227.15",
+      "version": "0.1.0-dev.20261019.6.preview.20261227.19",
       "description": "嘉立创 EDA / EasyEDA 专业版技能与原生 MCP 接入；本地开发候选。",
       "source": "./plugins/preview/easyeda"
     },
     {
       "name": "image-factory",
-      "version": "0.9.3-preview.20261227.15",
+      "version": "0.9.3-preview.20261227.19",
       "description": "批量出图先计划再执行：提示词、审批、生成、质量评估与中断恢复，每张图都有回执。",
       "source": "./plugins/preview/image-factory"
     },
     {
       "name": "jianyingcraft",
-      "version": "0.1.0-preview.20261227.15",
+      "version": "0.1.0-preview.20261227.19",
       "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
       "source": "./plugins/preview/jianyingcraft"
     },
     {
       "name": "jianying-draft",
-      "version": "0.29.8-preview.20261227.15",
+      "version": "0.29.8-preview.20261227.19",
       "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
       "source": "./plugins/preview/jianying-draft"
     },
     {
       "name": "maya-design",
-      "version": "0.2.3-preview.20261227.15",
+      "version": "0.2.3-preview.20261227.19",
       "description": "先体检 Maya 场景再导出：只读检查、可逆 Playblast、错误诊断，交接官方即梦上传。",
       "source": "./plugins/preview/maya-design"
     },
     {
       "name": "minimax-design",
-      "version": "0.5.3-preview.20261227.15",
+      "version": "0.5.3-preview.20261227.19",
       "description": "H3 文生/图生视频：白模首尾帧锚定、可恢复查询与校验下载，凭据走环境变量。",
       "source": "./plugins/preview/minimax-design"
     },
     {
       "name": "video-factory",
-      "version": "0.5.3-preview.20261227.15",
+      "version": "0.5.3-preview.20261227.19",
       "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
       "source": "./plugins/preview/video-factory"
     },
     {
       "name": "volcengine-design",
-      "version": "0.2.3-preview.20261227.15",
+      "version": "0.2.3-preview.20261227.19",
       "description": "豆包 ASR 词级时间轴、TTS 旁白、Seedream 生图与 Seedance 生视频，两套凭据分离。",
       "source": "./plugins/preview/volcengine-design"
     },
     {
       "name": "xuanji",
-      "version": "0.2.3-preview.20261227.15",
+      "version": "0.2.3-preview.20261227.19",
       "description": "八字、奇门、紫微、姻缘、风水和塔罗：排盘由脚本校验、引文可追溯，仅供娱乐。",
       "source": "./plugins/preview/xuanji"
     }

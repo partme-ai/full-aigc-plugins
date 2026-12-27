@@ -36,6 +36,9 @@ def codex_copy(package, dest):
         dest,
         ignore=lambda path, names: ["hooks.json"] if Path(path) == package else [],
     )
+    if package.name == "comfy-design":
+        hook = Path(__file__).resolve().parent / "templates/comfy_codex_intent.py"
+        shutil.copyfile(hook, dest / "hooks/check_comfy_intent.py")
     for component in ("plugin", "mcp"):
         file = dest / (component + ".json")
         if not file.exists():

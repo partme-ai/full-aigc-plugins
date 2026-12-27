@@ -59,9 +59,33 @@ def verified(directory, lock):
     return str(python) if result.returncode == 0 else None
 
 
+def shared(lock):
+    # 只跨启动器复用同一份依赖锁，使用 venv 自带的解释器，不混用 site-packages。
+    digest = hashlib.sha256(Path(lock).read_bytes()).hexdigest()
+    return location(lock).parent / ("runtime-" + digest)
+
+
+def publish(base, lock):
+    dest = shared(lock)
+    with tempfile.NamedTemporaryFile(dir=dest.parent, delete=False) as f:
+        tmp = Path(f.name)
+        f.write(base.name.encode("ascii"))
+    try:
+        tmp.replace(dest)
+    finally:
+        tmp.unlink(missing_ok=True)
+
+
 def ready(lock):
     try:
         base = location(lock)
+        if not (base / "active").exists():
+            key = shared(lock).read_text(encoding="ascii")
+            if not re.fullmatch(r"[a-f0-9]{24}", key):
+                return None
+            base = base.parent / key
+        if base.is_symlink() or (base / "active").is_symlink():
+            return None
         name = (base / "active").read_text(encoding="ascii")
         if not re.fullmatch(r"env-[a-z0-9_]{8,}", name):
             return None
@@ -85,10 +109,12 @@ def status(lock):
 def prepare(lock, install):
     """新建目录后不移动 venv，防止破坏解释器绝对路径。失败时不切换现有环境。"""
     import shutil
+    base = location(lock)
     if ready(lock):
+        if (base / "active").is_file():
+            publish(base, lock)
         print("已复用通过校验的用户环境。")
         return 0
-    base = location(lock)
     base.mkdir(mode=0o700, parents=True, exist_ok=True)
     folder = Path(tempfile.mkdtemp(prefix="env-", dir=base))
     pointer = base / (folder.name + ".tmp")
@@ -100,6 +126,7 @@ def prepare(lock, install):
         pointer.write_text(folder.name, encoding="ascii")
         pointer.replace(base / "active")
         published = True
+        publish(base, lock)
         return 0
     finally:
         if not published:
