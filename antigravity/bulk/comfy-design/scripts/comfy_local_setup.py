@@ -29,6 +29,8 @@ import webbrowser
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
+import comfy_runtime
+
 PLUGIN_ROOT = Path(__file__).resolve().parents[1]
 SERVER_DIR = PLUGIN_ROOT / "vendor" / "comfyui-mcp-server"
 ASSETS_DIR = PLUGIN_ROOT / "assets" / "setup"
@@ -153,8 +155,7 @@ def probe_target(target: str, timeout: float = 4.0) -> dict:
 
 
 def venv_ready() -> bool:
-    exe = SERVER_DIR / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
-    return exe.is_file()
+    return comfy_runtime.ready(SERVER_DIR / "requirements-pinned.txt") is not None
 
 
 # ----------------------------- check command -----------------------------

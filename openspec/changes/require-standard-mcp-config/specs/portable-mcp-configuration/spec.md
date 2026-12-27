@@ -101,3 +101,10 @@
 - **WHEN** running the upstream probe and playblast regressions against the packaged scripts
 - **THEN** use a video handler and a valid sample timing table, distinguish 24 frames per second from 24000 ticks per second and verify the fresh receipt
 - **AND** keep rejecting missing video handlers and timing tables even with a matching file digest
+
+#### Scenario: Keep local Comfy dependencies across host reinstalls
+
+- **WHEN** the host replaces its plugin cache or upgrades Comfy Design with the same dependency lock and Python ABI
+- **THEN** reuse the verified per-user environment without network access and execute the server from the current plugin directory
+- **AND** check, UI and bootstrap agree on readiness, never installing dependencies automatically
+- **AND** isolate incompatible locks or ABIs, reject incomplete or damaged environments and publish a replacement only after an explicit successful setup

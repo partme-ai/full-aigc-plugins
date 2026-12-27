@@ -41,7 +41,7 @@ MARKETS = (
     ".codebuddy-plugin/marketplace.json",
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
-BUILD = "preview.20261227.13"
+BUILD = "preview.20261227.14"
 
 
 def read(path):
@@ -204,6 +204,14 @@ def protect_comfy_platform(root):
     path.write_bytes(data.replace(b"pywin32==312", b'pywin32==312; sys_platform == "win32"'))
 
 
+def persist_comfy_runtime(root):
+    """仅适配验证包，保留锁定依赖、上游快照和配置入口。"""
+    templates = Path(__file__).resolve().parent / "templates"
+    subprocess.run(["git", "apply", "--no-index", "--unidiff-zero",
+                    templates / "comfy-runtime.patch"], cwd=root, check=True)
+    shutil.copyfile(templates / "comfy_runtime.py", root / "scripts/comfy_runtime.py")
+
+
 def protect_maya_media(root):
     """在市场包内校正 Maya 的视频回执，来源或结果变化时停止。"""
     def hashes():
@@ -246,6 +254,7 @@ def adapt(root):
             check_skill(file)
     if root.name == "comfy-design":
         protect_comfy_platform(root)
+        persist_comfy_runtime(root)
     if root.name == "maya-design":
         protect_maya_media(root)
     if root.name == "minimax-design":

@@ -23,6 +23,9 @@ def run(source, runtime, setup):
             scripts.mkdir()
             for name in ("setup_comfy_mcp.py", "comfy_mcp_bootstrap.py"):
                 shutil.copyfile(source / "scripts" / name, scripts / name)
+            helper = source / "scripts/comfy_runtime.py"
+            if helper.exists():
+                shutil.copyfile(helper, scripts / helper.name)
         script = scripts / "setup_comfy_mcp.py"
     elif ready.is_file():
         script = scripts / "comfy_mcp_bootstrap.py"

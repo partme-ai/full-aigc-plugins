@@ -18,7 +18,7 @@ registry template/node search, ...). Routing policy lives in the
 ``comfy-harness`` skill.
 
 Prechecks (fail fast, actionable):
-  1. vendored venv exists            -> else "run scripts/setup_comfy_mcp.py"
+  1. user venv exists            -> else "run scripts/setup_comfy_mcp.py"
   2. ComfyUI reachable at the target -> the server connects at startup and
      cannot launch ComfyUI itself; start ComfyUI first (or fix COMFY_UI_* in
      vendor/comfyui-mcp-server/.env)
@@ -34,6 +34,8 @@ import shutil
 import subprocess
 import sys
 import urllib.request
+
+import comfy_runtime
 
 PLUGIN_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SERVER_DIR = os.path.join(PLUGIN_ROOT, "vendor", "comfyui-mcp-server")
@@ -61,11 +63,7 @@ _ENV_DEFAULTS = {
 
 def _venv_python() -> str | None:
     # type: () -> str | None
-    if os.name == "nt":
-        candidate = os.path.join(SERVER_DIR, ".venv", "Scripts", "python.exe")
-    else:
-        candidate = os.path.join(SERVER_DIR, ".venv", "bin", "python")
-    return candidate if os.path.isfile(candidate) else None
+    return comfy_runtime.ready(os.path.join(SERVER_DIR, "requirements-pinned.txt"))
 
 
 def _ensure_env_file() -> None:
@@ -136,9 +134,9 @@ def _report(venv_ok: bool, target: str, comfy_ok: bool) -> None:
     # type: (bool, str, bool) -> None
     lines = ["Comfy 本地 MCP（MetaBrain 融合版）预检："]
     if venv_ok:
-        lines.append("  ✓ vendored venv 已就绪")
+        lines.append("  ✓ user venv 已就绪")
     else:
-        lines.append("  ✗ venv 缺失 → python3 scripts/setup_comfy_mcp.py")
+        lines.append("  ✗ venv 未配置或依赖不匹配 → python3 scripts/setup_comfy_mcp.py")
     lines.append(f"  ? ComfyUI 目标 → {target}" + ("（✓ 可达）" if comfy_ok else "（✗ 不可达）"))
     if not comfy_ok:
         lines.append("    本服务无法自行拉起 ComfyUI：请先启动 ComfyUI，")
@@ -181,7 +179,7 @@ def main():
     for name, value in resolved.items():
         env[name] = value
 
-    return subprocess.call([python, "-m", "src"], cwd=SERVER_DIR, env=env)
+    return subprocess.call(comfy_runtime.command(python), cwd=SERVER_DIR, env=env)
 
 
 if __name__ == "__main__":

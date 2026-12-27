@@ -24,7 +24,7 @@
       "commit": "19769904f7273d091ff969fa1b8d5399bed1dd21",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/comfy-design",
-      "version": "0.6.3-preview.20261227.13",
+      "version": "0.6.3-preview.20261227.14",
       "skills": 14
     },
     "content-factory": {

@@ -513,3 +513,57 @@ class PreviewTest(unittest.TestCase):
         self.assertEqual(page.read_text(encoding="utf-8").count("](https://"), 3)
         with self.assertRaises(ValueError):
             adapt_links(cms)
+
+
+class ComfyRuntimeTest(unittest.TestCase):
+    def setUp(self):
+        import importlib.util
+        import os
+        from unittest.mock import patch
+        temp = tempfile.TemporaryDirectory()
+        self.addCleanup(temp.cleanup)
+        self.base = Path(temp.name)
+        env = patch.dict(os.environ, XDG_DATA_HOME=temp.name, LOCALAPPDATA=temp.name)
+        env.start()
+        self.addCleanup(env.stop)
+        module = Path(__file__).parent / "templates/comfy_runtime.py"
+        spec = importlib.util.spec_from_file_location("comfy_runtime", module)
+        self.rt = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(self.rt)
+        self.lock = self.base / "v1/requirements-pinned.txt"
+        self.lock.parent.mkdir()
+        self.lock.write_bytes(b"mcp==1.9.4\n")
+
+    def test_reinstall_upgrade_and_abi(self):
+        from unittest.mock import patch
+        current = self.rt.location(self.lock)
+        self.assertFalse(current.exists())
+        self.assertFalse(current.is_relative_to(self.lock.parent))
+        other = self.base / "v2/requirements-pinned.txt"
+        other.parent.mkdir()
+        other.write_bytes(self.lock.read_bytes())
+        self.assertEqual(current, self.rt.location(other))
+        with patch.object(self.rt.sysconfig, "get_platform", return_value="other"):
+            self.assertNotEqual(current, self.rt.location(other))
+        other.write_bytes(b"mcp==2.0.0\n")
+        self.assertNotEqual(current, self.rt.location(other))
+
+    def test_reject_partial_or_outside(self):
+        data = self.rt.location(self.lock)
+        self.assertIsNone(self.rt.ready(self.lock))
+        self.assertFalse(data.exists())
+        data.mkdir(parents=True)
+        for value in ["../outside", "/tmp/x", "env-missing", ""]:
+            (data / "active").write_text(value)
+            self.assertIsNone(self.rt.ready(self.lock))
+
+    def test_only_current_server_can_launch(self):
+        import subprocess
+        import sys
+        for name in ("previous", "current"):
+            folder = self.base / name / "src"
+            folder.mkdir(parents=True)
+            (folder / "__init__.py").touch()
+            (folder / "__main__.py").write_text(f"print({name!r})")
+            result = subprocess.check_output(self.rt.command(sys.executable), cwd=folder.parent, text=True)
+            self.assertEqual(result.strip(), name)
