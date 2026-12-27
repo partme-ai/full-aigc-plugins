@@ -4,7 +4,7 @@
 |---|---|
 | 完整 API 索引 | [references/_index.md](../upstream/references/_index.md) |
 | 全部参考文档 | `upstream/references/`（422 文件） |
-| 文档源格式 | [format/index.md](../upstream/format/index.md) |
+| 文档源格式 | [format/index.md](format/index.md) |
 | 开发指南 | `upstream/guide/`、`upstream/user-guide/` |
 | 原版代码 | `upstream/scripts/bridge-server.mjs`，仅归档参考，不启动 |
 

@@ -98,6 +98,7 @@ def package_cases(root, cases):
     from chinese_guides import localize
     from decision_paths import attach
     from workflow_routes import attach_workflow
+    from portable_guides import adapt_links
 
     verify_lock(root)
     path = root / "ai.partme/review-changes.json"
@@ -105,6 +106,7 @@ def package_cases(root, cases):
     for file in sorted(root.glob("skills/*/SKILL.md")):
         before = hashlib.sha256(file.read_bytes()).hexdigest()
         item = changes.setdefault(file.parent.name, {"source": before})
+        adapt_links(file.parent)
         extend(file, cases)
         enrich_route(file, cases)
         localize(file, materials(file, cases)[0])

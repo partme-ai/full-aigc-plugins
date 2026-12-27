@@ -189,6 +189,6 @@ Pull CMS content into email templates for consistent messaging across web and em
 
 ## Relevant Integration Guides
 
-- [Sanity](../../../tools/integrations/sanity.md) — GROQ queries, mutations, CLI
-- [Contentful](../../../tools/integrations/contentful.md) — Delivery/Management APIs, publishing
-- [Strapi](../../../tools/integrations/strapi.md) — REST CRUD, filters, document API
+- [Sanity](https://www.sanity.io/docs/content-lake/how-queries-work) — GROQ queries, mutations, CLI
+- [Contentful](https://www.contentful.com/developers/docs/references/api-basics/) — Delivery/Management APIs, publishing
+- [Strapi](https://docs.strapi.io/cms/api/rest) — REST CRUD, filters, document API

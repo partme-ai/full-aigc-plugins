@@ -42,6 +42,7 @@ MARKETS = (
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
 BUILD = "preview.20261227.6"
+GUIDE_BUILD = "preview.20261227.7"
 
 
 def read(path):
@@ -262,7 +263,7 @@ def adapt(root):
         raise ValueError(f"{root.name} 与清单不一致")
     display = iface.get("displayName") or doc.get("displayName") or root.name
     original = doc["version"].split("+")[0]
-    build = BUILD
+    build = GUIDE_BUILD if root.name in ("easyeda", "content-factory") else BUILD
     version = original + ("." if "-" in original else "-") + build
     doc.update(
         {"$schema": schema("plugin"), "displayName": display, "version": version}

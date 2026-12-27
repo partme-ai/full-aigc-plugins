@@ -35,10 +35,10 @@
       "name": "content-factory",
       "displayName": "Content（多平台内容生产）",
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
-      "version": "1.0.0-rc.6.preview.20261227.6",
+      "version": "1.0.0-rc.6.preview.20261227.7",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/content-factory.zip",
-        "sha256": "ffd1f5b00f134aecea337744446e2a06c7e164b1aa4c5af498721869e3f4817c"
+        "sha256": "187f6ca38c25c511d098031e9449ce363db6be3a9ad4ab6cdffd11c1d79c889b"
       }
     },
     {
@@ -75,10 +75,10 @@
       "name": "easyeda",
       "displayName": "EasyEDA",
       "description": "嘉立创 EDA / EasyEDA 专业版技能与原生 MCP 接入；本地开发候选。",
-      "version": "0.1.0-dev.20261019.6.preview.20261227.6",
+      "version": "0.1.0-dev.20261019.6.preview.20261227.7",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/easyeda.zip",
-        "sha256": "8ec5945d9597234bae330da2c6cf882e320e64c367379e6f408cc1a1ff3274c8"
+        "sha256": "3f2f510a5a27dec807ef2b7f3cc4a716998aca6e4d168b127841507a5486aa7e"
       }
     },
     {

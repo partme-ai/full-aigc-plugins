@@ -32,7 +32,7 @@
       "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/content-factory",
-      "version": "1.0.0-rc.6.preview.20261227.6",
+      "version": "1.0.0-rc.6.preview.20261227.7",
       "skills": 8
     },
     "dreamina-canvas": {
@@ -64,7 +64,7 @@
       "commit": "70fcc7f790a41de2cb2c1abd4c808ebb64f2b851",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/easyeda",
-      "version": "0.1.0-dev.20261019.6.preview.20261227.6",
+      "version": "0.1.0-dev.20261019.6.preview.20261227.7",
       "skills": 33
     },
     "image-factory": {

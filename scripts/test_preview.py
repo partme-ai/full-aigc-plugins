@@ -450,3 +450,47 @@ class PreviewTest(unittest.TestCase):
         self.assertIn("中文触发。具体核对场景为“改“提纲”后核对”", new)
         with self.assertRaises(ValueError):
             route_entry(new, review, "social")
+
+    def test_packaged_guides_resolve_in_single_skill(self):
+        from portable_guides import adapt_links, verify_links
+
+        home = self.out / "easyeda-api"
+        doc = home / "upstream/format/index.md"
+        doc.parent.mkdir(parents=True)
+        nav = home / "references/bundled-official.md"
+        nav.parent.mkdir()
+        nav.write_text("[导航](../upstream/format/index.md)", encoding="utf-8")
+        keys = ("project", "schematic", "pcb")
+        raw = "\n".join(f"[{k}](/en/format/{k}/index/)" for k in keys)
+        doc.write_text(raw, encoding="utf-8")
+        with self.assertRaises(ValueError):
+            verify_links(home)
+        with self.assertRaises(ValueError):
+            adapt_links(home)
+        self.assertEqual(doc.read_text(encoding="utf-8"), raw)
+        for key in keys:
+            target = doc.parent / key / "index.md"
+            target.parent.mkdir()
+            target.write_text(f"[图](/en/format/{key}/chart.md)", encoding="utf-8")
+            target.with_name("chart.md").write_text("![图](/storage/images/chart.png)", encoding="utf-8")
+        adapt_links(home)
+        verify_links(home)
+        self.assertEqual(doc.read_text(encoding="utf-8"), raw)
+        copy = home / "references/format/index.md"
+        for key in keys:
+            self.assertIn(f"]({key}/index.md)", copy.read_text(encoding="utf-8"))
+            chart = copy.parent / key / "chart.md"
+            self.assertIn("未随包提供", chart.read_text(encoding="utf-8"))
+        chart.write_text("错误", encoding="utf-8")
+        with self.assertRaises(ValueError):
+            verify_links(home)
+        cms = self.out / "content-strategy"
+        page = cms / "references/headless-cms.md"
+        page.parent.mkdir(parents=True)
+        page.write_text("\n".join(f"[{k}](../../../tools/integrations/{k}.md)" for k in
+                                 ("sanity", "contentful", "strapi")), encoding="utf-8")
+        adapt_links(cms)
+        verify_links(cms)
+        self.assertEqual(page.read_text(encoding="utf-8").count("](https://"), 3)
+        with self.assertRaises(ValueError):
+            adapt_links(cms)
