@@ -12,11 +12,11 @@
       "versions": [
         {
           "version": "0.1.0-dev.142.preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/artcraft"
           }
         }
@@ -31,12 +31,12 @@
       },
       "versions": [
         {
-          "version": "0.16.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.16.3-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/blender-design"
           }
         }
@@ -52,11 +52,11 @@
       "versions": [
         {
           "version": "0.6.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/comfy-design"
           }
         }
@@ -71,12 +71,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0-rc.6.preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "1.0.0-rc.6.preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/content-factory"
           }
         }
@@ -92,11 +92,11 @@
       "versions": [
         {
           "version": "0.6.2-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/dreamina-canvas"
           }
         }
@@ -111,12 +111,12 @@
       },
       "versions": [
         {
-          "version": "0.8.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.8.3-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/dreamina-design"
           }
         }
@@ -132,11 +132,11 @@
       "versions": [
         {
           "version": "0.1.0-dev.20261111.1.preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/dreamina-novel"
           }
         }
@@ -152,11 +152,11 @@
       "versions": [
         {
           "version": "0.1.0-dev.20261019.6.preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/easyeda"
           }
         }
@@ -171,12 +171,12 @@
       },
       "versions": [
         {
-          "version": "0.9.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.9.3-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/image-factory"
           }
         }
@@ -192,11 +192,11 @@
       "versions": [
         {
           "version": "0.1.0-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/jianyingcraft"
           }
         }
@@ -211,12 +211,12 @@
       },
       "versions": [
         {
-          "version": "0.29.8-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.29.8-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/jianying-draft"
           }
         }
@@ -231,12 +231,12 @@
       },
       "versions": [
         {
-          "version": "0.2.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.2.3-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/maya-design"
           }
         }
@@ -251,12 +251,12 @@
       },
       "versions": [
         {
-          "version": "0.5.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.5.3-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/minimax-design"
           }
         }
@@ -271,12 +271,12 @@
       },
       "versions": [
         {
-          "version": "0.5.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.5.3-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/video-factory"
           }
         }
@@ -291,12 +291,12 @@
       },
       "versions": [
         {
-          "version": "0.2.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "version": "0.2.3-preview.20261227.11",
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/volcengine-design"
           }
         }
@@ -312,11 +312,11 @@
       "versions": [
         {
           "version": "0.2.3-preview.20261227.10",
-          "publishTimestamp": 1798352467,
+          "publishTimestamp": 1798353515,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "8108f1cbc3905124bf41b4e9fc6b810281c63022",
+            "commit": "9906e5751d2618769d54d067417eda4dfae738fe",
             "path": "plugins/preview/xuanji"
           }
         }
