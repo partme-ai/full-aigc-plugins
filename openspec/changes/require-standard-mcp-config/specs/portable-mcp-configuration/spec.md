@@ -37,7 +37,7 @@
 - **THEN** 检查宿主所需服务在标准配置中均有对应项，拒绝包外引用及无效服务集合
 
 ### Requirement: Multiclient marketplace preview
-市场 MUST 从固定来源构建单独的多宿主验证版本。构建时保留完整技能正文、引用、执行脚本和原有宿主扩展，生成匹配的 1.1.0 标准文件与各宿主入口。候选不得改变已发布版本或覆盖用户配置。安装验收 MUST 从 https://github.com/partme-ai/full-aigc-plugins.git 同步对应版本，禁止将独立仓、临时目录或单独下载作为安装源。
+市场 MUST 从固定来源构建单独的多宿主验证版本。构建时保留完整技能正文、引用、执行脚本和原有宿主扩展，生成匹配的 1.1.0 标准文件与各宿主入口。仅支持 1.0.0 的 Codex 兼容副本 MUST 与标准包的技能逐文件一致。若宿主限制主文长度，分段后 MUST 可逐字还原原文，入口必须明确引用移出的段落。候选不得改变已发布版本或覆盖用户配置。安装验收 MUST 从 https://github.com/partme-ai/full-aigc-plugins.git 同步对应版本，禁止将独立仓、临时目录或单独下载作为安装源。
 
 #### Scenario: A client opens the marketplace
 - **WHEN** 用户通过 Codex、ZCode、Kimi、Antigravity、Claude 或其他受支持的本机宿主使用市场

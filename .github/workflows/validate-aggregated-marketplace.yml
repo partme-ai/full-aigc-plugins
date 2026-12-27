@@ -28,8 +28,30 @@ jobs:
           git clone --quiet . $checkout
           if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
           if ((git -C $checkout rev-parse HEAD) -ne (git rev-parse HEAD)) { throw 'Clone revision differs' }
-      - run: node scripts/sync-marketplaces.mjs --catalog-only
-      - run: node scripts/validate-dsh-index.mjs
-      - run: node scripts/sync-codex-local-manifests.mjs
-      - run: node scripts/build-local-marketplace.mjs
-      - run: node --test scripts/codex-marketplace-localization.test.mjs scripts/craft-marketplace-installation.test.mjs scripts/marketplace-readme.test.mjs
+      - name: Verify the multi-client preview from the checked-out marketplace
+        if: hashFiles('preview-sources.json') != ''
+        env:
+          PYTHONUTF8: '1'
+        shell: bash
+        run: |
+          python -m pip install 'PyYAML==6.0.3' 'jsonschema==4.25.1'
+          python - <<'PYTHON'
+          import hashlib, pathlib, urllib.request
+          for name, expected in {
+              "plugin": "58edf739f599ba05c7faa4d62eca1895131d12bbf95b22ada92d76a0d70968e3",
+              "mcp": "e6df2f35a1869744fd86d48ade283d876071350ea9db940ea2c62433b7581784",
+              "hooks": "604acda43b2d4e5c8e0ee66842b8413649bc69711741516599bc1a70e7a13371"
+          }.items():
+              data = urllib.request.urlopen(f"https://agent-plugins.org/schemas/1.1.0/{name}.schema.json",timeout=30).read()
+              if hashlib.sha256(data).hexdigest() != expected:
+                  raise ValueError(name + " schema changed")
+              pathlib.Path(name+".schema.json").write_bytes(data)
+          PYTHON
+          node --test scripts/portable-mcp-config.test.mjs
+          python -B -m unittest discover -s scripts -p test_preview.py
+          python -B scripts/check_preview.py . --schemas .
+          node scripts/sync-codex-local-manifests.mjs
+      - name: Verify production indexes, DSH, Codex, distribution and release tests
+        env:
+          PYTHONUTF8: '1'
+        run: python -B scripts/check_release_channel.py

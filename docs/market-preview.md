@@ -1,6 +1,6 @@
 # 多宿主验证分支
 
-验证入口为 `https://github.com/partme-ai/full-aigc-plugins.git` 的 `verify-aigc-20261227` 分支。它覆盖 16 个 AIGC 插件。不要将这组索引作为正式发布配置合并。原有正式快照仍在 `plugins/<名称>`，验证版仅从 `plugins/preview/<名称>` 取包。原正式目录、发行标签、办公市场归属和供应商权限保持不变。
+验证入口为 `https://github.com/partme-ai/full-aigc-plugins.git` 的 `verify-aigc-20261227` 分支。它覆盖 16 个 AIGC 插件。不要将这组索引作为正式发布配置合并。原有正式快照仍在 `plugins/<名称>`，通用验证包位于 `plugins/preview/<名称>`。Codex 0.180.0 通过同仓的 `plugins/codex/<名称>` 加载 1.0.0 兼容副本，两者技能逐文件一致。原正式目录、发行标签、办公市场归属和供应商权限保持不变。
 
 ## 验证方法
 
@@ -22,3 +22,9 @@ codex plugin list --json
 `scripts/preview-inputs.json` 固定来源。开发工作区的 `build_preview.py` 结合已同步的即梦、EasyEDA 快照以及剪辑编辑器构建清单，生成本地对照包。`stage_preview.py` 从对照包生成独立目录，排除 13 个已归属办公市场的插件。只在验证分支使用生成的索引。源锁与安装包不同的技能在 `ai.partme/` 记录原锁及变更摘要。EasyEDA 的 V2 示例工程展开目录另以 ZIP 完整保存，避免 Windows 检出路径超限。
 
 按 [Agent Plugins 1.1.0](https://agent-plugins.org/specification) 和 [Agent Skills](https://agentskills.io/specification) 校验。在已含 Python、PyYAML、jsonschema 和 Node.js 的环境，把 [官方 Schema](https://agent-plugins.org/schemas) 的 plugin、mcp 和 hooks 三个 1.1.0 文件置于同一目录，运行 `python3 -B scripts/check_preview.py . --schemas <目录>`。检查不会安装插件或提交生成任务。宿主发现、授权、服务握手和成品验收分别核实。
+
+## 渠道差异
+
+Antigravity 仍使用 1.1.0。为避免 64 字符工具名限制，Blender、即梦设计、剪映时间轴在该宿主上的 MCP 服务名分别为 `b`、`d`、`j`，工具本名不变。超过 24,000 字节的技能按连续章节分段，正文链接的章节仍为必读内容。
+
+验证分支的正式入口副本位于 `channels/production/`，执行 `python3 -B scripts/check_release_channel.py` 可在独立目录重跑正式发布校验。不要在验证分支根目录使用正式市场的 `--write` 生成命令。
