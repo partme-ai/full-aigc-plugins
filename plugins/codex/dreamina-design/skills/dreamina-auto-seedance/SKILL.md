@@ -1,66 +1,21 @@
 ---
 name: dreamina-auto-seedance
-description: 需要从分镜安排一轮样片生成时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“已有三维预演，上一轮提交后没拿到下载文件，能自动继续吗？” Automatically turn a validated DCC preview into an approved Seedance video through Dreamina Design MCP, with submit-once recovery and verified download. 需要从分镜安排一轮样片生成时使用。
+description: 需要从分镜安排一轮样片生成时使用即梦设计的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“已有三维预演，上一轮提交后没拿到下载文件，能自动继续吗？”适用于将已核实的预演交给即梦生成。核对本地预演回执、当前文件摘要、实际时长与授权范围，查询当前账号和目标能力。
 ---
 > [中文示例 · 已有三维预演，上一轮提交后没拿到下载文件，能自动继续吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 预演视频通过了，但导演刚换相机，还能提交旧预演吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Automatic Seedance Entry
+# 将已核实的预演交给即梦生成
 
-Use when the user explicitly wants the validated Blender preview turned
-into a final Seedance video automatically rather than opened in Jimeng Web.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-## 能力边界说明
+## 操作顺序
 
-### ✅ 能做
-
-- Validate the local preview receipt and current SHA-256.
-- Discover live Dreamina capabilities/account readiness.
-- Obtain action-time approval, submit once, query, download and verify.
-
-### ⚠ 需要用户确认
-
-- A paid request must have an exact model, resolution, duration and either an
-  authoritative maximum-charge envelope or explicit `auto_exact_request`
-  permission when Dreamina exposes no quote API.
-- Dreamina authentication or Web compliance prerequisites may require user
-  action.
-
-### ❌ 超出范围
-
-- Never send the `.blend` scene; send only the validated preview.
-- Never resubmit after timeout or an unknown state.
-- Never treat CLI exit zero or `querying` as Completed.
-
-## Workflow
-
-1. Require `PreviewValidated`; independently re-hash the local artifact.
-2. Instantiate `McpDesignClient` over the host's MCP tool invoker. It may call
-   only `dreamina_cli_status`, `dreamina_account`, `dreamina_submit_video`, and
-   `dreamina_query_task`.
-3. Build the exact `multimodal2video` request from live capability data.
-4. Never invent a quote. If none is available, stop unless the exact request
-   has `auto_exact_request` authorization; native paid-action approval still
-   occurs inside `dreamina_submit_video`.
-5. Call `dreamina_submit_video` once and persist its submit ID before reporting
-   `Submitted`.
-6. Call `dreamina_query_task` for the same ID until success, failure, or
-   `Unknown`; unknown permits query-only recovery.
-7. Download into the approved root, verify media metadata, bytes and SHA-256,
-   then and only then transition to `Completed`.
-
-The durable handoff must retain the real submit identifier:
-
-```json
-{"state":"Submitted","design_submit_id":"<provider-submit-id>","retry_allowed":false}
-```
-
-## Privacy
-
-Keep account identity, credentials, approval material and local absolute paths
-out of the cross-plugin ledger. Persist non-secret hashes, submit IDs, states,
-timestamps and error categories only.
+1. **准备**　核对本地预演回执、当前文件摘要、实际时长与授权范围，查询当前账号和目标能力。
+2. **处理**　分清仅评审与允许生成。按实际请求核对报价和授权，只提交一次。已有任务或状态不明时先查询。
+3. **交付**　取回结果后解码抽查，分别报告预演校验、远端状态、下载路径与未核实项。禁止把排队当成成片。
 
 ## 快速开始与能力边界说明
 

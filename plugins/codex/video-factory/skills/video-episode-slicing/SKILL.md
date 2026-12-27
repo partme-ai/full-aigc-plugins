@@ -1,42 +1,21 @@
 ---
 name: video-episode-slicing
-description: '需要复核剧集切片是否在对白中间断开时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“访谈想拆成两集，候选切点落在一句话中间。” Talking-head slicing scenario: word-level ASR timeline → deterministic cut points (sentence punctuation + silence gaps) → rough-cut MP4 + aligned SRT + cutlist JSON for manual fine-tune in any editor. Use when the user wants to cut a long 口播/voiceover recording down, or mentions 切片/粗剪/口播精剪.'
+description: 需要复核剧集切片是否在对白中间断开时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“访谈想拆成两集，候选切点落在一句话中间。”适用于按语义与时长拆分口播视频。确认分集数、每集时长范围、必须保留的段落及源时间轴。转写未确认时先标出争议词。
 ---
 > [中文示例 · 访谈想拆成两集，候选切点落在一句话中间。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 采访嘉宾先说结论再补一个例外，例外能放下一集吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露受访人联系方式、录制地点与未播画面。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Episode Slicing — 口播切片精剪
+# 按语义与时长拆分口播视频
 
-The scenario chains two plugins: **volcengine-design** (perception: word-level
-timeline) and **video-factory** (assembly: deterministic slicing + rough cut).
-The deliverable is a rough cut a human fine-tunes — not a finished video.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-## Chain
+## 操作顺序
 
-1. **Timeline** (volcengine-design): `scripts/volcengine_asr.py submit → wait`
-   on the source audio/video; export words as JSONL
-   (`{"start","end","word","utterance_end"}` in milliseconds, one per line).
-2. **Slice** (video-factory): `node src/cli.mjs episode-slice <words.jsonl>
-   --out-dir <out>` — cut points = sentence-final punctuation + silence gaps
-   (>400ms, tunable); short segments merge forward. Outputs `cutlist.json`
-   (microsecond keep ranges + text) and `subtitles.srt` aligned to the rough cut.
-3. **Rough cut**: `node src/cli.mjs episode-roughcut <out/cutlist.json>
-   --output rough-cut.mp4` (ffmpeg concat; copy first, re-encode fallback).
-4. **Hand off**: rough-cut.mp4 + subtitles.srt + cutlist.json. In 剪映: import
-   the MP4, add the SRT (or use 识别字幕), consult cutlist for what was removed.
-
-## Cost & credentials
-
-- ASR runs on the user's Volcengine credentials (≈0.8 元/小时档) via the
-  volcengine-design plugin; without credentials step 1 fails fast with setup
-  guidance. Steps 2-3 are local and free.
-
-## Honest boundary
-
-剪映 6.0+ encrypts draft files — this scenario does NOT write native drafts.
-The rough-cut MP4 + SRT + cutlist combo imports into any editor. Do not
-reverse-engineer the encrypted draft format.
+1. **准备**　确认分集数、每集时长范围、必须保留的段落及源时间轴。转写未确认时先标出争议词。
+2. **处理**　按逐词时间码与停顿选择切点，避免切断限定条件。对照分集范围生成剪切清单并重算每集字幕入出点。
+3. **交付**　检查切点前后语义、重复或遗漏内容与字幕同步。分别列出 cutlist.json、字幕和实际完成的视频。
 
 ## 快速开始与能力边界说明
 

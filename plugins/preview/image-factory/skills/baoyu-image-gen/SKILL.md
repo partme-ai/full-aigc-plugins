@@ -6,6 +6,7 @@ metadata:
   version: 2.2.0
 ---
 > [中文示例 · 指定参考图只借色调，构图不要跟着走。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 想用同样的描述比较两种图像服务，怎样才公平？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公开商品图、文件定位信息与人脸。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

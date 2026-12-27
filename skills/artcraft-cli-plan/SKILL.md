@@ -4,6 +4,7 @@ description: 需要安排先做封面再剪预告的顺序时使用ArtCraft的�
 license: Apache-2.0
 ---
 > [中文示例 · 海报想用视频尾帧，视频又要从海报开始，先做哪一个？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 只有横版包装稿，怎么安排竖版和方图？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公布的货号与素材库路径。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -5,7 +5,7 @@ import re
 import shutil
 from pathlib import Path
 
-from build_preview import REVIEW_BUILD, read, write
+from build_preview import BUILD, read, write
 
 MANIFEST = "gemini-extension.json"
 TOKEN = "${extensionPath}"
@@ -77,7 +77,7 @@ def layout(root):
             skills[entry.parent.name] = entry.parent
     return {
         "name": "full-aigc-plugins",
-        "version": f"0.1.0-{REVIEW_BUILD}",
+        "version": f"0.1.0-{BUILD}",
         "description": "通过 Full AIGC 市场提供图像、短片、三维、内容制作和工程设计能力。",
         "mcpServers": servers,
     }, skills

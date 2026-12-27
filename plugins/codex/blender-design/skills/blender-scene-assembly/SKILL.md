@@ -3,6 +3,7 @@ name: blender-scene-assembly
 description: 需要核查多文件场景的重复实例时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“两个外链文件都带同一张会议桌，怎么去重？” 需要整理集合、建立父子关系、导入或链接资产时使用。
 ---
 > [中文示例 · 两个外链文件都带同一张会议桌，怎么去重？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 把椅子链接到新场景后重复出现两把，删一把吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

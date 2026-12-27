@@ -4,6 +4,7 @@ description: 需要确认转场外的特效没有跨段时使用剪映草稿的�
 license: Apache-2.0
 ---
 > [中文示例 · 只让第 2 到 3 秒有闪白，后面还有残留。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 只有片头要闪光，第二镜也出现亮帧怎么办？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

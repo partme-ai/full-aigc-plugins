@@ -4,6 +4,7 @@ description: 需要检查当前电脑能否运行混合创作任务时使用ArtC
 license: Apache-2.0
 ---
 > [中文示例 · 有两个 artcraft，终端能用但宿主找不到，先查什么？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 本地能开工程，为什么队列却找不到字体？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公布的货号与素材库路径。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

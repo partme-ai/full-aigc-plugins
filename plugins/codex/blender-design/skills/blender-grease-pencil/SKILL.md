@@ -3,6 +3,7 @@ name: blender-grease-pencil
 description: 需要检查笔触动画中漏掉的帧时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“第 6 帧的线条到第 9 帧都没变，是漏画了吗？” 需要绘制、分层或复核 Blender Grease Pencil 笔画时使用。
 ---
 > [中文示例 · 第 6 帧的线条到第 9 帧都没变，是漏画了吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 画笔线条只在第 1 帧出现，能直接复制到每帧吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

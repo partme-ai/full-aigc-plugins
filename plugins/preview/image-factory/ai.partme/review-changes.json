@@ -1,42 +1,42 @@
 {
   "baoyu-cover-image": {
     "source": "36804fce98bcb9ebe4a51c26f6f276a807805aab980ca4a0718daa40a5cc7fda",
-    "packaged": "21ed26cfbd5088fa9ed2e8601fbd2b2a0633395085411c478348d33395f6e1b5"
+    "packaged": "17191abcbe16ee73f1a7050c16690e98dc9e58305a1cd2ab56aaa3e861dc39c9"
   },
   "baoyu-image-gen": {
     "source": "212ce2f9c4b49b165b09e8f8b47416f3cc716796ed1b79c4c3a08dc9db539ab9",
-    "packaged": "3d2a69a38c734c09b65430b217fb3153aba8d2ec8cb61e1e256887afe317a705"
+    "packaged": "a0067e64c6ac7bef0b61dffe89a26a91407d6bb09aeb80732f709b7474bfcb3c"
   },
   "baoyu-xhs-images": {
     "source": "17bf5498641cc60cb98f0cc15fbea27fd42777d119a39fb54fd6418840442bba",
-    "packaged": "9de40233b35fd79ba50d469d79bbe22386da8c2b7b09e260ce77b4e6e36b8f8d"
+    "packaged": "370e44a3cd06c4664d10d60d14d059b89a13b43ccbfbf30e99b21b0a033aba6c"
   },
   "image-factory-harness": {
     "source": "7f7100e91d40da475472632e064b29a481801af68c3eaebc009dc2a4efa415a9",
-    "packaged": "632ebcb726e7273cef59e442b5a8a04a00c3329982ca12c8edf452e909af477a"
+    "packaged": "86714e68c7aa87be14e5d2e3d0d542a6240c5c46d0f7f60fcbc2d6ca82511a04"
   },
   "image-factory-judge": {
     "source": "002ce8ae8393dcf0da452b87203bb1be63907acfaaa4ba5613cf54e126d5c6a6",
-    "packaged": "66ef4999dadfac74d95c8d41c61fc24f8ead9308a6e9dd9ae9d7bb38364cc662"
+    "packaged": "df25df2c2591a83b9db727dcf84ab0e067240fe0df5fbc1165a675980250a090"
   },
   "image-factory-recover": {
     "source": "6b0d436f2894400145fc610a8b38f4897353c38b00a878e277601adde9365d72",
-    "packaged": "ccd78d9e7a71cdd2b22d3c91caff85c6129dbf1120168e6e572f94094e9d2fa0"
+    "packaged": "58918b830c782349cb71b27d701ca4da5b9e250a8b3c480288d42d72b8a46eb8"
   },
   "image-factory-review": {
     "source": "017c1f781ebdaa27152db49377f480a4c5a309041dd701cdfe3a77eab3fb9879",
-    "packaged": "c8944af239fe963adc6748c13fca40d5d8c8aa3b726d3ae7a547f1065f6bd905"
+    "packaged": "1604fd48932a1883a1c8e36dc314ef558f27d6d834854d0b0e1249904931997d"
   },
   "image-factory-run": {
     "source": "a9ad379dc081ed99788f6a79b1dd9c7377d4a8c5469be414e2be9e1457ba9981",
-    "packaged": "013b997a1206d0b48ad7cf4d7cedbf9d1ead7890f211bf5e4fc0723e2ef08cb4"
+    "packaged": "ac5c2515c9fbd7b0b4cbab9d223680a4bb9899426c8972ac1b1fecff6e29dc07"
   },
   "image-factory-use": {
     "source": "6d349b0d8f082bc565103c80b05d903ae4ba4315784caa5ae26c8da998adc176",
-    "packaged": "440a5eeda474d316e8cf24951fb67fd9ae545d879f43a6f813490b7eafba8adf"
+    "packaged": "535284d7b98714db35b7374e73d8f07e6e3e0fac759ce46d98d62bd506fcd6b3"
   },
   "imagegen": {
     "source": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
-    "packaged": "42d266d78ba9321be406f1562f18b523cedab34253ffc930d01b02e683b32d3b"
+    "packaged": "da4670cac3a3f78e4c7831f338a3dbe3105cc9383fd758ce255578a714959474"
   }
 }

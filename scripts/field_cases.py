@@ -96,6 +96,7 @@ def validate(skill, cases):
 def package_cases(root, cases):
     from local_routes import enrich_route, verify_route, materials
     from chinese_guides import localize
+    from business_examples import attach_business
     from decision_paths import attach
     from workflow_routes import attach_workflow
     from portable_guides import adapt_links
@@ -112,6 +113,7 @@ def package_cases(root, cases):
         localize(file, materials(file, cases)[0])
         attach_workflow(file)
         attach(file, cases)
+        attach_business(file, cases)
         verify_route(file, cases, packaged=True)
         item["packaged"] = hashlib.sha256(file.read_bytes()).hexdigest()
     write(path, changes)

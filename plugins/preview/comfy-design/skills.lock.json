@@ -21,17 +21,17 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "comfy-generate-3d": "5db98ac6d8d530f36b1ab1c9a23fae739441600cf1c23eec007deaad9da7352e",
-        "comfy-generate-audio": "ea2dc68853e0d2a8bc6424f250b9222a5b9335f01ac40134379cc5f7b15f892f",
-        "comfy-generate-image": "26587544a16e8568b76198996537a674108243566ce666d4ef78b7a4e4a93a4f",
-        "comfy-generate-video": "a4c4ce8ca9eddce6a7cbe30775a7a28410572c2c0a4fea8f1e7a335f3efabcf2",
-        "comfy-help": "9c102bff87ff95fb7a44c9ef99a388c45efb29f757afce4054aa551c9d2b5bc9",
-        "comfy-remove-background": "8b79759108dc9c420b81235fce35fbe8cfe064844226e9fd46bd81f2c2f6efd4",
-        "comfy-search-models": "9a6eb0b69f97fd96485ac122b56789b29f6da1af661587830dd8741e236d4a80",
-        "comfy-search-nodes": "63df06122b639b79cb983367afaca3b4956731a8d870d5711e7df674f9f8a676",
-        "comfy-search-templates": "ffe4f99dbf8933f57c1093b5cfa8280c36374ecbad21251c90a64209590dd7e5",
-        "comfy-upscale-image": "aab54e4ddc032a56c9a7b264bed56c54a68c9bff0a091471d02b9604d8c818d5",
-        "technique-combine-people": "3177e508c85668c1f33b6127ce3e5511cb79ffaf61e329feaab3ef2894610b8a"
+        "comfy-generate-3d": "edbf8483f2e93d4824cf420c9fcb40a8ce2eae34e05faa0c0f446e2188d9b64a",
+        "comfy-generate-audio": "89197810b7c8a7373a1193e45b0d84def68f75da1445e523ef8c2efb8d75dd4d",
+        "comfy-generate-image": "ab4e1c25bba18ad09d0c8242bb09b5c8fd063d16e6f42aeeb407ea9abc1bdb74",
+        "comfy-generate-video": "8d7667e085c7d78a759056ab26bcfe7f2013432ef2111668948afc6111dfadcb",
+        "comfy-help": "2ec6b6742173c9a23d40a017c7230421dda75cb63770d548cbdf2a534b8187ca",
+        "comfy-remove-background": "8a8a748a29b72464583c4d2a47bf2c49b906f2feb9ce794c93af74f0be938f6f",
+        "comfy-search-models": "d240bf42fbf98a1ee46b8b42c79318e3eae7981011016f4a2cc4996ebd6cf9fd",
+        "comfy-search-nodes": "2549c757e0fa19c8227675da14d432f9d71c519f6e9ba5714ced8a359e337b0a",
+        "comfy-search-templates": "92956873d74bed47e7a0eaac9854563e7f7cd445e272e13cb00fe4468a081007",
+        "comfy-upscale-image": "da9fd124708629da164634e720461e0622c4abb61c22044c800ef963f0df8c05",
+        "technique-combine-people": "96b6e111b7c81e3c7c89c86bf93ba24132570aabe4e1ba795764d2f7d3d5b7cb"
       }
     }
   ],

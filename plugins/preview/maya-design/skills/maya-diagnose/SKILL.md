@@ -4,6 +4,7 @@ description: 需要排查场景打开后材质丢失时使用Maya的此项技能
 license: Apache-2.0 — see LICENSE
 ---
 > [中文示例 · 换电脑后模型通体灰，原来的文件还在。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 导出时提示找不到相机，场景中却有同名节点？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

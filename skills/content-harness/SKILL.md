@@ -1,59 +1,21 @@
 ---
 name: content-harness
-description: 需要将同一篇采访改写成两个渠道版本时使用内容工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“选题已确认，引用数据还没找到来源，可以开始排版吗？” Content Factory's single plugin-local orchestration skill. Use for content production, editing, formatting, detection, delivery, or local Zhuque API Key setup. Resolve the requested task mode first, preserve supplied context, route only the stages needed for that mode, and leave canonical state/approval/delivery authority to the Runtime Kernel. 需要将同一篇采访改写成两个渠道版本时使用。
+description: 需要将同一篇采访改写成两个渠道版本时使用内容工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“选题已确认，引用数据还没找到来源，可以开始排版吗？”适用于组织内容工厂的写作与交付步骤。先判断是从零写作、校改、排版、检测、平台改写还是交接。用已知资料建立简报，缺项和假设分栏。
 ---
 > [中文示例 · 选题已确认，引用数据还没找到来源，可以开始排版吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 采访稿改成海报前，哪些内容先锁定？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露联系人、真实评论人及后台统计截图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Content Harness
+# 组织内容工厂的写作与交付步骤
 
-Content Harness is the only plugin-local Skill. Vendor synchronization MUST NOT overwrite this directory.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-## Responsibilities
+## 操作顺序
 
-1. Identify the requested run mode: `full`, `edit`, `format`, `detect`, `repurpose`, or `deliver`.
-2. Preserve topic, sources, channel, locale, audience, goal, content revision and account references already supplied.
-3. Resolve HostContext, SourceContext and ChannelIntent independently, then select a versioned ChannelProfile and ContentRecipe before channel-specific authoring. See [platform routing](references/platform-routing.md).
-4. Produce a `ContentBrief` plus a bounded stage DAG using the runtime dispatcher.
-5. Report genuinely missing inputs. Never invent facts, accounts, sources, preferences, approval, detection results or delivery state.
-6. Hand candidate outputs to Runtime Kernel validation. A Skill cannot promote its own output to canonical state.
-
-## Mode routes
-
-| Mode | Required stages |
-|---|---|
-| full | brief → research → outline → write → fact-check → edit → visual-plan → format → review |
-| edit | edit → fact-check → review |
-| format | format → review |
-| detect | detect → review |
-| repurpose | repurpose → fact-check → format → review |
-| deliver | delivery-preflight → approval → deliver → delivery-verify |
-
-A simple request MUST NOT be inflated into the full pipeline. In particular, `format` does not authorize research, rewriting, paid detection or remote delivery.
-
-## Missing-input policy
-
-- `full`: require at least a topic or source reference.
-- `edit`, `format`, `detect`, `repurpose`: require a content revision/reference.
-- `deliver`: require content, channel and destination account.
-- Missing inputs are returned in `missingInputs`; `assumptions` remains empty unless the user explicitly approved an assumption.
-
-## Zhuque credential setup
-
-When the user asks to configure the Zhuque API Key, open the bundled local setup page through `content_factory_zhuque_setup` if the MCP tool is available. In a source checkout, `npm run zhuque:setup` is the CLI fallback. Ask the user to enter the key in that page; never request, repeat, or place the key in chat, article files, or command arguments. `content_factory_zhuque_status` or `npm run zhuque:status` reports configuration presence only. A saved key does not prove API authentication or content detection; keep the normal consent, exact-revision, and real-response gates for `detect` mode.
-
-## Authority boundary
-
-The harness may choose methods and request stages, but the Runtime Kernel owns:
-- immutable revisions and conflicts;
-- claims and fact guards;
-- budgets and credentials;
-- AI content detection platform validity;
-- trusted approval;
-- delivery intent, recovery and readback verification.
-
-Generated visual production is delegated to Image Factory. Channel/profile-aware strategy selection is added by CF-043–CF-050 without creating additional plugin-local Skills.
+1. **准备**　先判断是从零写作、校改、排版、检测、平台改写还是交接。用已知资料建立简报，缺项和假设分栏。
+2. **处理**　把原稿、修改要求和目标读者送入对应步骤。需要外部检测时先核实授权与本地配置，禁止在正文或日志里透露凭据。
+3. **交付**　交付前核对事实、出处、渠道格式和修改范围。未执行检测时说明原因，未获授权不发送或发布。
 
 ## 快速开始与能力边界说明
 

@@ -16,12 +16,12 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "volcengine-asr-transcribe": "69e42dfadeb784347ec99e866ef32f7e2860fffcad04c8758e428ff8e8560a28",
-        "volcengine-audio-spec": "6d29bfcddaa3b5579e5d416b78ae00e467612b78e4770ac7521c27a4c457ada2",
-        "volcengine-design-use": "abe212785226c45eb551cca29235d2b8f0ce81d401c8f0fe3cf8670ae9828a4d",
-        "volcengine-image-generation": "e6fbd44ed87772d0938c484feb4eefacc44e49e103978526d1aeac178ea88d59",
-        "volcengine-tts-narration": "f41f8e8175d2a6aaca2e889ec6bc4432564a1e8e648206ce7dfe132fe16fcbdf",
-        "volcengine-video-generation": "a1dd0346c9502abb7e3000d7edbe6c21c4b67321f9f338a4c82b7c18bbc66bd0"
+        "volcengine-asr-transcribe": "7a61c29de717684222e736a77a01c133b39b1cc7141311a1293a5eaecc0dcf3e",
+        "volcengine-audio-spec": "8630376dfc2cb8c95670f9bfa4714a2317831c251067170e78377e4143d537fc",
+        "volcengine-design-use": "74c2a26d423a92547e7800578c6d93a520078ca3813e3966866ce24bc4937551",
+        "volcengine-image-generation": "24a3c8cb54ebf15269719046d9d9a9eb61689a6ede994c7bd8cae076709344c1",
+        "volcengine-tts-narration": "a987172ab6ef4a02cfd5c076a6f54f0377eeb2eefc2148c3131ed999734bcffa",
+        "volcengine-video-generation": "9d75f4ae158e43a23e276569b367dcc338fbfa2dde2464bb61d523f1da846475"
       }
     }
   ],

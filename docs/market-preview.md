@@ -86,3 +86,9 @@ EasyEDA 的 `upstream/format` 是带摘要的官方原始快照。应从 `refere
 为防止上游忽略规则干扰 pnpm 打包，EasyEDA 三份 .gitignore 原文按同目录 gitignore.upstream.txt 分发。核对原始快照时在临时副本中改回原名，勿直接修改安装目录。
 
 第 9 版还补足 MiniMax 文字简报的快速开始及六题问答、内容工厂五类常用交付要求。Maya 在仅用已有本地视频时允许通过 export 直接生成已复核回执，无须 Maya 运行时。损坏或缺采样表的文件会被拒绝。需要场景或授权链接时仍走原有流程。
+
+### 中文操作说明与业务案例
+
+每个技能都从入口链接到包内的 `references/examples.md`。示例区分能直接答复、需要补充材料和应交给其他能力处理的请求，附具体答复与交付依据。内容来自 `scripts/business-examples.tsv` 和 `scripts/nearby-tasks.tsv`。
+
+58 个技能还提供了中文操作顺序。执行前要读同目录 `operation.original.md` 中的完整原入口，保留原参数、约束和示例。中文说明在 `scripts/operating-notes.tsv`。构建时用 `scripts/business-examples.tsv` 中的 SHA-256 核验全部 242 个原入口。上游变动后应先重新审校操作说明。检查阶段先还原改写前的入口，再逐项核对原有校验记录。可运行 `python -B -m unittest discover -s scripts -p test_business_examples.py` 检验示例与篡改检测。

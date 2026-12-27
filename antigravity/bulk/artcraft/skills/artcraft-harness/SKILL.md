@@ -4,6 +4,7 @@ description: 需要梳理多工具返工后要重做的步骤时使用ArtCraft�
 license: Apache-2.0
 ---
 > [中文示例 · 封面审核退回，视频已经在排队，怎么控制后续任务？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 横版通过，竖版裁掉二维码，整批都重跑吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公布的货号与素材库路径。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -3,6 +3,7 @@ name: image-factory-harness
 description: 需要核对一批商品图中未完成的款式时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“五款鞋各两种角度，只找到九张图，缺哪张？” Route confirmed image generation by current-session host capability, prefer Codex imagegen before any external provider, allow Baoyu fallback only after explicit Codex image quota exhaustion, preserve governed Image Factory boundaries, and normalize delivery evidence. Use when selecting an image workflow, handling a generation failure, or preparing image outputs for downstream media work. 需要核对一批商品图中未完成的款式时使用。
 ---
 > [中文示例 · 五款鞋各两种角度，只找到九张图，缺哪张？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 三款商品各需主图、侧面和细节，已有九张一定齐了吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公开商品图、文件定位信息与人脸。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

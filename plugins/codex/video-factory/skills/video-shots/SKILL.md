@@ -36,6 +36,7 @@ metadata:
   version: 1.0.0
 ---
 > [中文示例 · 镜头从 00:04.200 到 00:06.700，怎样写拉片表？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 从第 25 帧到第 49 帧都在镜头内，25 帧每秒，时长多少？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露受访人联系方式、录制地点与未播画面。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

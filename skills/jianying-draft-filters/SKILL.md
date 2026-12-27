@@ -4,6 +4,7 @@ description: 需要检查片段滤镜的覆盖和强度时使用剪映草稿的�
 license: Apache-2.0
 ---
 > [中文示例 · 同样的滤镜强度，两个镜头颜色却不一样。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 同一滤镜数值相同，两台相机的片段颜色仍不一致？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

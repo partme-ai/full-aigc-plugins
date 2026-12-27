@@ -4,6 +4,7 @@ description: 需要确认任务应走场景检查还是预览输出时使用Maya
 license: Apache-2.0 — see LICENSE
 ---
 > [中文示例 · 我要查模型尺寸，没有要求改单位。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 只想看场景里少了哪些引用，要先输出预演吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

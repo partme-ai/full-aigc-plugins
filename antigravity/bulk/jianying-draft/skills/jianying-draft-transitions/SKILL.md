@@ -4,6 +4,7 @@ description: 需要核对镜头间的转场是否有效时使用剪映草稿的�
 license: Apache-2.0
 ---
 > [中文示例 · 两个片段中间有一秒空档，为什么转场没生效？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 转场时两个镜头同时出现黑边，怎么定位？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

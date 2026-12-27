@@ -1,21 +1,28 @@
 ---
 name: minimax-music-gen
-description: 需要整理原创配乐的使用需求时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想为自己的短片准备原创配乐需求，先不要生成音频。” Use when user wants to generate music, songs, or audio tracks. Triggers on any request involving music creation, song writing, lyrics generation, audio production, or covers. Also triggers when user provides lyrics and wants them turned into a song, or describes a mood/scene and wants background music. Supports multilingual triggers — match equivalent phrases in any language. Do NOT use for music playback of existing files, music theory questions, or music recommendation without generation. 需要整理原创配乐的使用需求时使用。
+description: 需要整理原创配乐的使用需求时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想为自己的短片准备原创配乐需求，先不要生成音频。”适用于整理原创配乐和声音制作要求。先确认是文字简报、纯器乐还是包含人声的原创需求。记录时长、旁白区间、素材权利和费用范围，不将受保护曲调作为重建目标。
 license: MIT
 metadata:
   version: '1.1'
   category: creative
 ---
 > [中文示例 · 想为自己的短片准备原创配乐需求，先不要生成音频。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 旁白贯穿全片，只想整理原创配乐需求，怎样说明空间？](references/examples.md)
+
+> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
+
+# 整理原创配乐和声音制作要求
+
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
 ## 快速开始
 
-只整理需求时先交付文字简报，列出用途、时长、配器方向、权利情况和待确认项。只有用户明确要求使用相应服务且确认操作范围后才进入下方生成流程。
+只整理需求时先交付文字简报，列出用途、时长、配器方向、权利情况和待确认项。只有用户明确要求使用相应服务且确认操作范围后才按完整操作说明进入生成流程。
 - “把已有需求整理成配乐简报，只写文字。”
 - “这个短片有旁白，帮我核对哪些地方还没说明。”
 - “我有两个版本，列出授权范围的不同。”
 
-## 常见问题
+## Gotchas · 常见问题
 
 1. **只有一句用途？**　先按文字简报处理，标明假设，集中询问成片时长与旁白区间。
 2. **有旁白怎么办？**　把对白起止时间和需留白的位置写入简报，不能假定整段都需要铺满。
@@ -24,454 +31,38 @@ metadata:
 5. **没有登录怎么办？**　先交付可复核的文字内容。需要服务时由用户在本机完成登录，不索取凭据。
 6. **能直接商用吗？**　核对素材权利、平台条款及使用地区。证据不足时列出待核项，参阅[深入问答](references/faq-deep.md)。
 
-> [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# MiniMax Music Generation Skill
+**提交失败或等待超时怎么办？** 先查原任务记录和用量回执。有任务编号时复用原任务查询结果，状态不明时不要重复提交。若缺少编号，记录时间、所选模式和脱敏后的提示，再由账号持有人核实。
+## 操作顺序
 
-Generate songs (vocal or instrumental) using the MiniMax Music API. Supports two creation
-modes: **Basic** (one-sentence-in, song-out) and **Advanced Control** (edit lyrics, refine
-prompt, plan before generating).
+1. **准备**　先确认是文字简报、纯器乐还是包含人声的原创需求。记录时长、旁白区间、素材权利和费用范围，不将受保护曲调作为重建目标。
+2. **处理**　区分简单描述和需要逐项确认的详细制作要求。只要文字时停在可编辑简报，涉及服务时核对可用能力、用户选择和授权。
+3. **交付**　交付时标明实际进度与使用限制。需要试听时检查用户提供或已获准产物的时长、起止和对白留白，不代替权利人判断。
 
-## Prerequisites
+## 快速开始与能力边界说明
 
-- **mmx CLI** (required): Music generation uses the `mmx` command-line tool.
+什么时候使用？需要整理原创配乐的使用需求时，个人可直接说明目标，团队可指定版本、保留项和复核格式。
+- “整理原创配乐的使用需求，先只读检查。”
+- “请对照两个版本，列出用途、节奏描述和授权范围的差异。”
+- “出现了‘把受保护的旋律当成生成素材’，先给修复建议，保留原件。”
 
-  **Check if installed:**
-  ```bash
-  command -v mmx && mmx --version || echo "mmx not found"
-  ```
+- **擅长**　核对用途、节奏描述和授权范围，比较版本差异，复查“把受保护的旋律当成生成素材”。
+- **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
+- **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-  **Install (requires Node.js):**
-  ```bash
-  npm install -g mmx-cli
-  ```
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
-  **Authenticate (first time only):**
-  ```bash
-  mmx auth login --api-key <your-minimax-api-key>
-  ```
-  The API key can be obtained from [MiniMax Platform](https://platform.minimaxi.com/).
-  Credentials are saved to `~/.mmx/credentials.json` and persist across sessions.
+## 复核流程
 
-  **Verify:**
-  ```bash
-  mmx quota show
-  ```
+### Step 1 确认范围
+先看[只读检查](examples/review-request.md)。只复核时不写入。多项任务先保全原件，再排查阻塞，最后调整格式。缺资料时先给假设方案，再说明缺少的具体版本、应从何处补充，避免直接粘贴报错。
+### Step 2 确定基准
+核对用途、节奏描述和授权范围，有多版时加载[对照示例](examples/review-comparison.md)。
+### Step 3 定位风险
+重点排查“把受保护的旋律当成生成素材”。证据不足时标待核，不能用假设替代观测。
+### Step 4 提出修正
+建议先只保留原创方向的情绪和配器要求。实际操作按原流程的权限、工具和依赖约束执行。
+### Step 5 自检交付
+逐项列出观察、判断依据与下一步。核查原稿和未授权区域未被改动，按[交接示例](examples/review-delivery.md)列出依据和未验证项。
 
-- **Audio player** (recommended): `mpv`, `ffplay`, or `afplay` (macOS built-in) for local
-  playback. `mpv` is preferred for its interactive controls.
-
-## CLI Tool
-
-This skill uses the `mmx` CLI for all music generation:
-
-- **Music Generation**: `mmx music generate` — model: `music-2.6-free`
-  - Supports `--lyrics-optimizer` to auto-generate lyrics from prompt
-  - Supports `--instrumental` for instrumental tracks
-  - Supports `--lyrics` for user-provided lyrics
-  - Structured params: `--genre`, `--mood`, `--vocals`, `--instruments`, `--bpm`, `--key`, `--tempo`, `--structure`, `--references`
-  
-- **Cover**: `mmx music cover` — model: `music-cover-free`
-  - Takes reference audio via `--audio-file <path>` or `--audio <url>`
-  - `--prompt` describes the target cover style
-
-**Agent flags**: Always add `--quiet --non-interactive` when calling mmx from agents.
-
-**Pipeline**:
-- Vocal: `User description -> mmx music generate --lyrics-optimizer -> MP3`
-- Instrumental: `User description -> mmx music generate --instrumental -> MP3`
-- Cover: `Source audio + style -> mmx music cover -> MP3`
-
-## Storage
-
-All generated music is saved to `~/Music/minimax-gen/`. Create the directory if it doesn't
-exist. Files are named with a timestamp and a short slug derived from the prompt:
-`YYYYMMDD_HHMMSS_<slug>.mp3`
-
----
-
-## Language & Interaction
-
-Detect the user's language from their first message and respond in that language for the
-entire session. This applies to all interaction text, questions, confirmations, and feedback
-prompts.
-
-**User-facing text localization rule**:
-- ALL text shown to the user — including preview labels, field names, confirmations, status
-  messages, playback info, feedback prompts, **and the prompt/description preview** — MUST
-  be fully translated into the user's language.
-- The **API prompt** sent to the model should always be written in English for best
-  generation quality. However, when previewing the prompt to the user, show a localized
-  description in the user's language instead of the raw English prompt. The English prompt
-  is an internal implementation detail — the user does not need to see it.
-- The templates below are written in English as reference. At runtime, translate every label
-  and message into the user's detected language.
-
-**Lyrics language rule**:
-- Default lyrics language = the user's language. A Chinese-speaking user gets Chinese lyrics;
-  an English-speaking user gets English lyrics.
-- Only generate lyrics in a different language if the user **explicitly** requests it.
-- When a different lyrics language is needed, embed it naturally into the vocal or genre
-  description in the prompt. For example, instead of appending "with Korean lyrics", use
-  "featuring a Korean female vocalist" or specify a genre that implies the language (e.g.,
-  "K-pop", "J-rock", "Mandopop", "Latin pop").
-
----
-
-## Workflow
-
-### Step 0: Detect Intent
-
-Parse the user's message to determine:
-
-1. **Song category**: vocal (with lyrics), instrumental (no vocals), or cover
-2. **Creation mode preference**: did they provide detailed requirements (Advanced) or a
-   casual one-liner (Basic)?
-
-If ambiguous, ask using this decision tree:
-
-```
-Q1: What type of music?
-  - Vocal (with lyrics)
-  - Instrumental (no vocals)
-  - Cover
-
-Q2: Creation mode?
-  - Basic — one-line description, auto-generate
-  - Advanced — edit lyrics, refine prompt, plan
-```
-
-If the user gives a clear one-liner like "make me a sad piano piece", skip the questions —
-infer instrumental + basic mode and proceed.
-
----
-
-### Step 1: Basic Mode
-
-**Goal**: User provides a short description, the skill auto-generates everything, then calls
-the API.
-
-1. **Expand the description into a prompt**: Take the user's one-liner and expand it into a
-   rich music prompt. Refer to the **Prompt Writing Guide** appendix at the end of this
-   document for style vocabulary, genre/instrument references, and prompt structure.
-   **The API prompt should always be written in English** for best generation quality,
-   regardless of the user's language.
-   
-   Follow this pattern:
-   ```
-   A [mood] [BPM optional] [genre] song, featuring [vocal description],
-   about [narrative/theme], [atmosphere], [key instruments and production].
-   ```
-
-2. **Show the user a preview** before generating. Translate all labels AND the prompt
-   description into the user's language. The English prompt is only used internally when
-   calling the API — the user should never see it. Example template (English reference —
-   localize everything at runtime):
-
-   ```
-   About to generate:
-   Type: Vocal / Instrumental
-   Description: indie folk, melancholy, acoustic guitar, gentle female voice
-   Lyrics: Auto-generated (--lyrics-optimizer)
-   
-   Confirm? (press enter to confirm, or tell me what to change)
-   ```
-
-3. **Call mmx**: Generate the music directly.
-
----
-
-### Step 2: Advanced Control Mode
-
-**Goal**: User has full control over every parameter before generation.
-
-1. **Lyrics phase**:
-   - If user provided lyrics: display them formatted with section markers, ask for edits.
-     The final lyrics will be passed via `--lyrics` to mmx.
-   - If user has a theme but no lyrics: will use `--lyrics-optimizer` to auto-generate.
-   - Support iterative editing: "change the second chorus" -> only rewrite that section.
-   - User can also write lyrics themselves and pass via `--lyrics`.
-
-2. **Prompt phase**:
-   - Generate a recommended prompt based on the lyrics' mood and content.
-   - Present it as editable tags the user can add/remove/modify.
-   - Refer to the **Prompt Writing Guide** appendix for the full vocabulary.
-
-3. **Advanced planning** (optional, offer but don't force):
-   - Song structure: verse-chorus-verse-chorus-bridge-chorus or custom
-   - BPM suggestion (encode in prompt as tempo descriptor)
-   - Reference style: "something like X style" -> map to prompt tags
-   - Vocal character description
-
-4. **Final confirmation**: Show complete parameter summary, then generate.
-
----
-
-### Step 3: Call mmx
-
-Generate music using the mmx CLI:
-
-**Vocal with auto-generated lyrics:**
-```bash
-mmx music generate \
-  --prompt "<prompt>" \
-  --lyrics-optimizer \
-  --genre "<genre>" --mood "<mood>" --vocals "<vocal style>" \
-  --instruments "<instruments>" --bpm <bpm> \
-  --out ~/Music/minimax-gen/<filename>.mp3 \
-  --quiet --non-interactive
-```
-
-**Vocal with user-provided lyrics:**
-```bash
-mmx music generate \
-  --prompt "<prompt>" \
-  --lyrics "<lyrics with section markers>" \
-  --genre "<genre>" --mood "<mood>" --vocals "<vocal style>" \
-  --out ~/Music/minimax-gen/<filename>.mp3 \
-  --quiet --non-interactive
-```
-
-**Instrumental (no vocal):**
-```bash
-mmx music generate \
-  --prompt "<prompt>" \
-  --instrumental \
-  --genre "<genre>" --mood "<mood>" --instruments "<instruments>" \
-  --out ~/Music/minimax-gen/<filename>.mp3 \
-  --quiet --non-interactive
-```
-
-Use structured flags (`--genre`, `--mood`, `--vocals`, `--instruments`, `--bpm`, `--key`,
-`--tempo`, `--structure`, `--references`, `--avoid`, `--use-case`) to give the API
-fine-grained control instead of cramming everything into `--prompt`.
-
-Display a progress indicator while waiting. Typical generation takes 30-120 seconds.
-
----
-
-### Step 4: Playback
-
-After generation, detect an available audio player and play the file.
-
-**Detect player:**
-```bash
-command -v mpv || command -v ffplay || command -v afplay
-```
-
-**Play based on detected player (in priority order):**
-
-| Player | Command | Controls |
-|--------|---------|----------|
-| `mpv` (preferred) | `mpv --no-video ~/Music/minimax-gen/<filename>.mp3` | space = pause/resume, q = quit, left/right = seek |
-| `ffplay` | `ffplay -nodisp -autoexit ~/Music/minimax-gen/<filename>.mp3` | q = quit |
-| `afplay` (macOS) | `afplay ~/Music/minimax-gen/<filename>.mp3` | Ctrl+C = stop |
-| None found | Do not attempt playback | Show file path only |
-
-After starting playback, tell the user (localize all text):
-
-```
-Now playing: <filename>.mp3
-Saved to: ~/Music/minimax-gen/<filename>.mp3
-```
-
-Do NOT show playback controls (e.g. keyboard shortcuts) — they don't work in this
-environment since the player runs in the background.
-
-If no player is found (localize all text):
-
-```
-No audio player detected.
-File saved to: ~/Music/minimax-gen/<filename>.mp3
-Tip: Install mpv for the best playback experience (brew install mpv).
-```
-
----
-
-### Step 5: Feedback & Iteration
-
-After playback, ask for feedback:
-
-```
-How was this song?
-  1. Love it, keep it!
-  2. Not quite, adjust and regenerate
-  3. Fine-tune lyrics/style then regenerate
-  4. Don't want it, start over
-```
-
-Based on feedback:
-- **Satisfied**: Done. Mention the file path again.
-- **Adjust & regenerate**: Ask what to change (prompt? lyrics? style?), apply edits,
-  re-run generation. Keep the old file with a `_v1` suffix for comparison.
-- **Fine-tune**: Enter Advanced Control Mode with the current parameters pre-filled.
-- **Delete & restart**: Remove the file, go back to Step 0.
-
----
-
-## Cover Mode
-
-Generate a cover version of a song based on reference audio. Model: `music-cover-free`.
-
-**Reference audio requirements**: mp3, wav, flac — duration 6s to 6min, max 50MB.
-If no lyrics are provided, the original lyrics are extracted via ASR automatically.
-
-### Workflow
-
-When the user selects Cover mode:
-1. Ask for the source audio — a local file path or URL
-2. Ask for the target cover style (e.g., "acoustic cover, stripped-down, intimate vocal")
-3. Optionally ask for custom lyrics or lyrics file
-
-### Commands
-
-**Cover from local file:**
-```bash
-mmx music cover \
-  --prompt "<cover style description>" \
-  --audio-file <source.mp3> \
-  --out ~/Music/minimax-gen/<filename>.mp3 \
-  --quiet --non-interactive
-```
-
-**Cover from URL:**
-```bash
-mmx music cover \
-  --prompt "<cover style description>" \
-  --audio <source_url> \
-  --out ~/Music/minimax-gen/<filename>.mp3 \
-  --quiet --non-interactive
-```
-
-**With custom lyrics (text):**
-```bash
-mmx music cover \
-  --prompt "<style>" \
-  --audio-file <source.mp3> \
-  --lyrics "<custom lyrics>" \
-  --out ~/Music/minimax-gen/<filename>.mp3 \
-  --quiet --non-interactive
-```
-
-**With custom lyrics (file):**
-```bash
-mmx music cover \
-  --prompt "<style>" \
-  --audio-file <source.mp3> \
-  --lyrics-file <lyrics.txt> \
-  --out ~/Music/minimax-gen/<filename>.mp3 \
-  --quiet --non-interactive
-```
-
-### Optional flags
-
-| Flag | Description |
-|------|-------------|
-| `--seed <number>` | Random seed 0-1000000 for reproducible results |
-| `--channel <n>` | `1` (mono) or `2` (stereo, default) |
-| `--format <fmt>` | `mp3` (default), `wav`, `pcm` |
-| `--sample-rate <hz>` | Sample rate (default: 44100) |
-| `--bitrate <bps>` | Bitrate (default: 256000) |
-
-### After generation
-Proceed with normal playback and feedback flow (Step 4 & 5).
-
----
-
-## Error Handling
-
-| Error | Action |
-|-------|--------|
-| mmx not found | `npm install -g mmx-cli` |
-| mmx auth error (exit code 3) | `mmx auth login` |
-| Quota exceeded (exit code 4) | Report quota limit, suggest waiting or upgrading |
-| API timeout (exit code 5) | Retry once, then report failure |
-| Content filter (exit code 10) | Adjust prompt to avoid filtered content |
-| Invalid lyrics format | Auto-fix section markers, warn user |
-| No audio player found | Save file and tell user the path, suggest installing mpv |
-| Network error | Show error detail, suggest checking connection |
-
----
-
-## Important Notes
-
-- **Never reproduce copyrighted lyrics.** When doing covers, always write original lyrics
-  inspired by the song's theme. Explain this to the user.
-- **Prompt language**: The API prompt works best with English tags. Chinese tags are also
-  acceptable. Mixing is OK.
-- **Section markers in lyrics**: The API recognizes `[verse]`, `[chorus]`, `[bridge]`,
-  `[outro]`, `[intro]`. Always include them when providing `--lyrics`.
-- **File management**: If `~/Music/minimax-gen/` has more than 50 files, suggest cleanup
-  when starting a new session.
-- **Structured params**: Prefer using `--genre`, `--mood`, `--vocals`, `--instruments`,
-  `--bpm` etc. over embedding everything in `--prompt`. This gives the API better control.
-- **Lyrics language via style**: When the user wants lyrics in a specific language, express
-  it through the vocal description or genre (e.g., "Japanese female vocalist", "Mandopop
-  ballad") rather than appending a language directive to the prompt.
-
----
-
-## Appendix: Prompt Writing Guide
-
-See [references/prompt_guide.md](references/prompt_guide.md) for the complete prompt writing guide,
-including genre/vocal/instrument references and BPM tables.
-
-<!-- QUALITY_BASELINE_V1 -->
-## When to use（什么时候使用）
-
-当用户需要 **在明确输入、预算和交付约束后执行生成或写入操作** 时加载本技能。先从请求中提取目标、输入、约束、交付格式和验收标准；描述摘要为：Use when user wants to generate music, songs, or audio tracks. Triggers on any request involving music creation, song writing, lyrics generation, audio production, or covers. Also triggers when user provides lyrics and wants them turned into a song, or describes a mood/scene and wants background music. Supports multilingual triggers — match equivalent phrases in any language. Do NOT use for music playback of existing files, music theory questions, or music recommendation without generation.。
-
-## Rules
-
-- 先读后写：先确认当前状态与真实能力，再执行会改变外部状态的动作。
-- 权限最小化：只使用完成当前步骤所需的文件、工具、账户与网络范围。
-- 证据优先：运行结果、资源 ID、版本、哈希或测试输出缺失时，明确标记为 `NOT_VERIFIED`。
-- 幂等优先：保留请求标识与阶段状态；结果不明确时先查询，不进行盲目重试。
-- 隐私安全：日志、示例、回执和错误信息不得包含 token、cookie、密钥或个人敏感数据。
-
-## Workflow
-
-### Step 1：澄清意图
-
-确认本技能是否匹配目标；若只是相邻需求，交给更精确的技能。
-### Step 2：执行预检
-
-校验输入、模型/工具能力、输出路径、预算上限和审批状态；任一关键条件未知时停止在只读阶段。
-### Step 3：形成计划
-
-列出将调用的工具、会改变的对象、成功标准以及失败后的安全退出方式。
-### Step 4：执行动作
-
-按一次批准执行并记录请求标识；模糊结果先查询而不是重提；每个外部调用均保留可关联的状态或回执。
-### Step 5：验证交付
-
-验证产物存在性、格式、哈希/标识、成本状态和质量门禁，并把事实、推断和未验证项分开陈述。
-
-## Validation checklist
-
-- [ ] 技能触发条件与用户意图一致，没有把相邻任务误路由到本技能。
-- [ ] 输入、目标对象、版本和输出位置均已明确，且没有使用猜测值替代必填值。
-- [ ] 所有写入、付费、发布或不可逆动作都在用户授权范围内。
-- [ ] 结果已用独立检查验证；仅有“命令成功”或“文件存在”不算完整验收。
-- [ ] 输出包含实际证据、失败/跳过项、剩余风险和可执行的下一步。
-
-## Gotchas
-
-1. **把计划当结果**：文档或提示词不等于真实执行；必须标明实际运行层级。
-2. **错误重试**：超时或响应丢失可能已经产生远端状态，先查询再决定是否重试。
-3. **隐式扩大范围**：批量、全量、发布、覆盖和付费不是普通读写的自然延伸。
-4. **版本漂移**：引用外部资源时记录版本、tag 或提交；不要把可变分支当发布证据。
-5. **证据过期**：缓存、旧截图和历史测试不能证明当前环境；在交付前刷新关键证据。
-
-## 不适用与边界
-
-付费、发布、覆盖、上传或外部写入必须使用当前任务的显式授权；不自动扩大次数和预算。 如果请求需要别的技能，不复制其正文；按技能名称进行交接，并保留当前任务上下文。
-
-## Progressive disclosure
-
-- 需要确定输入/输出、状态和授权点时，读取 `references/workflow-contract.md`。
-- 需要交付前自检时，读取 `references/validation-checklist.md`。
-- 遇到超时、部分成功或恢复场景时，读取 `references/error-recovery.md`。
-- 首次运行、拒绝越权和失败恢复分别参考 `examples/happy-path.md`、`examples/boundary-refusal.md`、`examples/failure-recovery.md`。
-
-复核用途、节奏描述和授权范围时加载[复核指南](references/review-guide.md)。
+另见[复核问答](references/review-guide.md)、[常见误区](references/anti-patterns.md)和[进阶问题](references/faq-deep.md)。

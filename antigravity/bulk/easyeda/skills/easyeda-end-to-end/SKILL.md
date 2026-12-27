@@ -6,6 +6,7 @@ metadata:
   source-kind: extension-derived
 ---
 > [中文示例 · 新板已有原理图和布局，下一步从哪里接？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 原理图改了一颗器件，能沿用昨天的生产文件吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -7,14 +7,14 @@
   "releaseStatus": "published-release",
   "sourceRef": "v1.8.0",
   "skills": {
-    "dreamina-novel-cli": "928e17a4bc13d7f0e4768d2714c7658d41bc3f260bb6c32646e96329baef6f89",
-    "dreamina-novel-cli-setup": "654c428c460e59c8769accb71a34d0ad92a5636ea688ca9ba29d0b3c1d470659",
-    "dreamina-novel-cli-script": "ca7873f8dd5de16ab8c9a8b91db6af4656ee3f258cb1520b6ebeed6230324736",
-    "dreamina-novel-cli-assets": "6f3aa25d742bed907ee9e8c32dcca03c725bd3a9a7d29cf0171ad385d020579f",
-    "dreamina-novel-cli-storyboard": "3930ff5941b5b89e3cd77376c799c34084112342aabeadbfb3027f0392145508",
-    "dreamina-novel-cli-production": "a4ee5c03858d1f8b0523c153c30a13ba3987738dba20892e935bdca0b73cb45c",
-    "dreamina-novel-cli-post": "f755181e21cab6eac4b66c352fef70214645a365f0ce9729eee42b55dfb30b22",
-    "dreamina-novel-use": "364204c8033ba59d67155cf6493001076ddb0eda53bd5bc8d7a6b8e8d464e03c"
+    "dreamina-novel-cli": "8010e7c5d563b7ec47187a5bda798722c64a06ba20e270e0f4f84cbae2cd5502",
+    "dreamina-novel-cli-setup": "8779737c1f31b6107f19022a7cee8e395c63790bd874c5e491e4dbaab3cdfce9",
+    "dreamina-novel-cli-script": "e70955cf90cef525c5cf86bcac36a9447bda855df82051732a53dfa77f25bc37",
+    "dreamina-novel-cli-assets": "2b9612bc295510a28cb8e6604c3d4af5b5ff912e7899c5c2dc4b4e9788437b30",
+    "dreamina-novel-cli-storyboard": "0a64aedfa79bf6b092b8c69786fcb81903863ac13a7400e832bfdb81b38aaa9e",
+    "dreamina-novel-cli-production": "7cb0fbb9310106f5b79c6f80c51be5ef95ed02cac44d75734c01b2748830cf10",
+    "dreamina-novel-cli-post": "551c7581ed998ade602083d4f138c00cae01f5f6898ca37023086e8e704c2425",
+    "dreamina-novel-use": "b2a581e9e0dcbf37815f9d3476015a65b4b38dcd18790fc2dbbc74600ebebf7f"
   },
   "distribution": {
     "upstreamLock": "ai.partme/upstream-skills.lock.json",

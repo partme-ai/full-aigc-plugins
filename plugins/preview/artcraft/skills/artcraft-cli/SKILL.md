@@ -4,6 +4,7 @@ description: 需要查询本机支持的交付命令时使用ArtCraft的此项�
 license: Apache-2.0
 ---
 > [中文示例 · 昨天能用的导出命令今天提示找不到子命令，怎么查？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 界面能导出 SVG，命令行也一定能吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公布的货号与素材库路径。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

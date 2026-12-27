@@ -3,6 +3,7 @@ name: blender-quality-validation
 description: 需要检查交付前模型质量时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“打印模型看起来封闭，能直接交付吗？” 需要验证动作、接触或相机是否通过指定阈值时，只用任务明确给出的对象、骨骼、帧段、接触点、碰撞代理和数值上限。
 ---
 > [中文示例 · 打印模型看起来封闭，能直接交付吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 检查日志无错误，模型就能交游戏端吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

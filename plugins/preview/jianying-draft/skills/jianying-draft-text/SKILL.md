@@ -4,6 +4,7 @@ description: 需要检查标题里的数字能否完整显示时使用剪映草�
 license: Apache-2.0
 ---
 > [中文示例 · 标题最后一位价格数字被挤到画外。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 标题改成双行后第二行被裁掉，字号要继续减吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

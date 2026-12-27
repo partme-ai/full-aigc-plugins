@@ -1,96 +1,21 @@
 ---
 name: blender-video-original
-description: 需要为原创短片核查镜头衔接时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“原创短片上镜开门用右手，下镜突然换左手。” Turn a prose video concept into a timed, editable Blender white-model scene with articulated action, camera motion, preview evidence, and an optional authorized model-video handoff. Use for original concepts without a required reference-video reconstruction. 需要为原创短片核查镜头衔接时使用。
+description: 需要为原创短片核查镜头衔接时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“原创短片上镜开门用右手，下镜突然换左手。”适用于把原创文字方案拆成三维镜头。梳理主题、总时长、画幅、动作和声音节奏。没有参考视频时按原创方式规划镜头。
 ---
 > [中文示例 · 原创短片上镜开门用右手，下镜突然换左手。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 只有三句文字，如何先排出 6 秒片头？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Blender original white-model video
+# 把原创文字方案拆成三维镜头
 
-Convert prose into an executable shot contract, then build and validate an editable Blender white
-model before spending time or money on final styling. A mood image may guide appearance; if a video
-must be followed for action or camera timing, use `blender-video-recreate` instead.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-## 什么时候使用（When to Use）
+## 操作顺序
 
-Use for an original short, one-take action, product beat, scene concept, or story moment that needs
-3D blocking, articulated motion, camera timing, and a white-model preview. Do not use for editing
-existing clips or for rebuilding a supplied reference video's observable movement.
-
-## 输入与前置条件（Prerequisites）
-
-- A concept, required subjects/actions, output root, and explicit must-preserve/forbidden elements.
-- Duration, FPS, dimensions, aspect ratio, and shot structure when specified. If absent, select
-  reversible defaults and label them in `shot-plan.md`; defaults are not user requirements.
-- A Blender control route capable of scene inspection and mutation. Missing tools do not authorize
-  installation or a substitute provider.
-- Read [shot-planning.md](references/shot-planning.md) before mutation and
-  [white-model-production.md](references/white-model-production.md) before animation.
-- Read [generation-handoff.md](references/generation-handoff.md) only when downstream generation is
-  in scope.
-
-## 执行流程（Workflow）
-
-Step 1. Create `shot-plan.md` with stable shot ids, integer frame intervals, role ids, environment
-anchors, action beats, contact/trigger events, camera intent, ending state, and documented defaults.
-Cause must precede effect; allocate preparation, action, follow-through, and settling time.
-
-Step 2. Build scale, floor, environment masses, articulated characters, persistent props, and the
-delivery camera. Hand off domain work by installed Skill name:
-
-- `blender-scene-assembly` for scene structure;
-- `blender-character-rigging` and `blender-character-animation` for bodies and props;
-- `blender-cinematography` for framing and motion;
-- `blender-quality-validation` for measurable acceptance;
-- `blender-render-compositing` and `blender-sequence-editing` for approved output.
-
-Install a missing dependency with
-`npx skills add full-aigc-skills/blender-skills --skill <skill-name>`; do not assume sibling files
-exist after a granular install.
-
-Step 3. Animate in dependency order: root motion and balance, planted feet, opposing limbs,
-interaction contacts, prop constraints/free flight, gaze, secondary motion, then camera response.
-Keep one persistent object for a prop across grip, release, flight, catch, and recovery.
-
-Step 4. Render a cheap full-duration preview and inspect the intervals listed in
-[acceptance-checklist.md](references/acceptance-checklist.md). Repair bounded defects without
-rebuilding unrelated approved work. Technical validation and visual review are both required.
-
-Step 5. Save the editable `.blend`, white-model preview, `shot-plan.md`, prompt package, and
-acceptance record. Stop here when the user asks only for a white model.
-
-Step 6. If authorized model-video generation is requested, discover the actual provider
-capability, bind upload consent and budget, submit at most the authorized request, persist its task
-id, and validate its result independently from the white model.
-
-## 验证与交付证据（Validation）
-
-Record assumptions, scene revision/snapshot, project FPS and exact frame range, role/object map,
-action intervals, measured gait/contact/floor/camera results, inspected playback ranges, preview
-and `.blend` hashes, encoding properties, and remaining risks. Status each layer separately as
-`PASS`, `FAIL`, or `UNVERIFIED`; use [examples/validation.md](examples/validation.md).
-
-## Rules 与能力边界（不适用场景）
-
-- Do not silently add characters, shots, props, or narrative events that contradict the concept.
-- Do not use a sliding rigid placeholder when articulated action is an acceptance target.
-- Do not treat a successful render, keyframe count, or tool response as proof of good motion.
-- Do not upload, publish, install, charge, or overwrite without the authority required for that
-  action.
-- Windows foreground Blender and real paid-provider behavior remain `UNVERIFIED` until exercised;
-  local macOS evidence cannot be generalized to them.
-
-## Gotchas（常见问题与恢复）
-
-- Too many beats for the duration: simplify or lengthen the plan before animation; do not compress
-  contacts until they become unreadable.
-- Same-side gait or sliding: correct phase, root speed, step length, and foot-lock intervals.
-- Trigger occurs early: drive the effect from the verified contact frame, not an approximate beat.
-- Camera interpolation overshoots: inspect adjacent frames and adjust handles/path timing.
-- Encoded video is valid but performance is not: keep encoding PASS and motion FAIL/UNVERIFIED.
-- Two bounded repairs fail: preserve the best version, report the exact interval, and follow
-  [examples/recovery.md](examples/recovery.md).
+1. **准备**　梳理主题、总时长、画幅、动作和声音节奏。没有参考视频时按原创方式规划镜头。
+2. **处理**　在镜头表记录场景、角色动作、机位、入出点和复用资产。先验证动作预演，再依次完善绑定、灯光与渲染。
+3. **交付**　核对每镜时长、相邻动作和最终帧范围，交付镜头计划、工程及实际可用的预览，标清待制作内容。
 
 ## 快速开始与能力边界说明
 

@@ -74,3 +74,7 @@
 #### Scenario: Complete a first response with the available evidence
 - **WHEN** 只需检查本地视频、整理创作需求或改写已有内容
 - **THEN** 无上传的已有视频回执可由公开命令在无 Maya 环境下生成并复核。需求整理不启动生成。内容任务在入口列明首轮交付项及无法核实事实时的处理方式。
+
+#### Scenario: Choose the right skill from a concrete request
+- **WHEN** 使用者需要区分相邻功能、根据已有材料判断或拒绝超范围操作
+- **THEN** 每项技能提供实际请求、依据、可直接使用的答复及相邻需求的去向。三类边界各列三个具体例子，单项使用不依赖其他技能文件。中文入口保留所有原有业务指导和原参数，检查时可逐字还原。

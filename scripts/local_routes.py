@@ -152,7 +152,10 @@ def verify_route(skill, cases, *, packaged=False):
     folder = skill.parent
     text = skill.read_text(encoding="utf-8")
     if packaged:
-        text = verify_guide(skill, prefix, original_workflow(skill, verify(skill, cases)))
+        from business_examples import original_entry
+
+        old = original_entry(skill, cases)
+        text = verify_guide(skill, prefix, original_workflow(skill, verify(skill, cases, old)))
     _, header, body = text.split("---", 2)
     original = yaml.safe_load(
         (folder / "references/route-source.yaml").read_text(encoding="utf-8")

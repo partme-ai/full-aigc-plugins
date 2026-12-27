@@ -4,6 +4,7 @@ description: 需要校验剪辑任务描述中的时间字段时使用剪映草�
 license: Apache-2.0
 ---
 > [中文示例 · 同一张任务表里时长有 2 秒和 2000 毫秒，算冲突吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 同一任务中开始填 1500，时长填 2，怎样检查单位？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露本机素材路径、草稿标识与口播原声。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

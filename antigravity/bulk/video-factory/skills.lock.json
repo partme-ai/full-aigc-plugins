@@ -15,11 +15,11 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "video-factory-use": "88df59f2186aeace60f1cd8d43a5aef140e5081ed4403a931aecc35831020c07",
-        "video-factory-plan": "9a41f01a8a576c8966d8e05585ed7cd53ff2334f36e5d8d8750cb21751c1b0ca",
-        "video-factory-run": "5b94ee267b98c09e9781bb3ac0e011ebb3b14370c0c06e60f8c0eb681403b0e4",
-        "video-factory-judge": "06ef593469ba6d33c998f9b6baabe00c12739e25a9a11e0489bb6f4b56b8622a",
-        "video-factory-recover": "b6ded5a581d5c7d9f7d9ebfb782163794375b43406eced549ac555ae7ed713fa"
+        "video-factory-use": "b50a99dd6d727f1332a60ddd718c4640287add9b4b4d419fcfae9ba32fea5f8c",
+        "video-factory-plan": "c27fe4a25d3075765d30120c5f24535f8c75f217c066e82b1cc3f7cbf2cfe2f0",
+        "video-factory-run": "79ce91411917a938346c591fdf2e0f34487551d887b95b59bb6a33388f6aa834",
+        "video-factory-judge": "0474d7a6132d3d5f6c932af7c0574da101e8e47ed3f2f62a376bf317ff48fdf9",
+        "video-factory-recover": "6ed30ad35ec7b76f8bcf6d2571e76fd05a073d83e6e259df92ba3d4be79dead3"
       }
     }
   ],

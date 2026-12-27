@@ -1,6 +1,6 @@
 ---
 name: maya-seedance-pipeline
-description: 需要为视频生成准备 Maya 预演素材时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想用 Maya 预演做生成参考，哪个相机的画面能交？” Drive a Maya Playblast through the validated Dreamina 3D pipeline. Use when the user has a Maya scene and wants a Seedance 2.5 render from it. 需要为视频生成准备 Maya 预演素材时使用。
+description: 需要为视频生成准备 Maya 预演素材时使用Maya的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“想用 Maya 预演做生成参考，哪个相机的画面能交？”适用于从 Maya 预演交接到即梦视频。核对镜头相机的完整名称、场景恢复结果、预演模式、视频摘要及实际可用的运行时。
 metadata:
   type: workflow
   plugin: maya-design
@@ -8,46 +8,19 @@ metadata:
   status: experimental
 ---
 > [中文示例 · 想用 Maya 预演做生成参考，哪个相机的画面能交？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 给即梦的预演回执路径相同，文件却换过，能接着用吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# maya-seedance-pipeline
+# 从 Maya 预演交接到即梦视频
 
-> **Experimental — runtime gate `NOT_RUN`.** This Skill preserves fixture and
-> contract compatibility only. It is not part of the current production
-> release because no licensed Maya runtime has passed end-to-end acceptance.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-## When to use
+## 操作顺序
 
-The user explicitly requests the experimental Maya path and understands that
-its runtime acceptance is `NOT_RUN`. Do not route ordinary production requests
-here.
-
-## Workflow
-
-Identical to `blender-seedance-pipeline` (partme-blender-plugin), but:
-
-1. **Source DCC.** `maya-design` — preview mode defaults to `local_video`.
-2. **Restore state.** Confirm the Maya adapter reports
-   `restoration.status == 'confirmed'`. Reject otherwise.
-3. **Camera.** Maya cameras often have `*Shape` suffixes; pass through the
-   user-supplied camera name verbatim.
-
-All other steps (validate → capability → quote → approve → submit →
-query → download + verify) match the Blender workflow.
-
-## Ledger transitions
-
-Same machine as the Blender workflow: `Draft → DccSelected →
-PreviewSpecified → PreviewValidated → CapabilityResolved → Quoted →
-Approved → Submitted → Querying → Completed | Failed | Unknown`.
-
-## Never do
-
-- Never reuse a previous Playblast if the user has touched the scene
-  since it was generated — invalidate the preview hash and re-export.
-- Never send Maya scene data to the design plugin.
-- Never auto-approve a quote.
+1. **准备**　核对镜头相机的完整名称、场景恢复结果、预演模式、视频摘要及实际可用的运行时。
+2. **处理**　优先生成并核验本地预演。恢复状态不明确时停下。需要跨工具交接时核实账号、授权、报价及有效任务标识。
+3. **交付**　分列本地产物、远端进度与未执行步骤。未真正调用的环节标为 NOT_RUN，不能从文件名推断交接成功。
 
 ## 快速开始与能力边界说明
 

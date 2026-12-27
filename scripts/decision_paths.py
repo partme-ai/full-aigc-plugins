@@ -114,9 +114,10 @@ def attach(skill, cases):
     skill.write_text(new, encoding="utf-8", newline="\n")
 
 
-def verify(skill, cases):
+def verify(skill, cases, raw=None):
     intro, files = documents(skill, cases)
-    raw = skill.read_text(encoding="utf-8")
+    if raw is None:
+        raw = skill.read_text(encoding="utf-8")
     if raw.count(intro) != 1 or any(
         (skill.parent / key).read_text(encoding="utf-8") != value
         for key, value in files.items()

@@ -3,6 +3,7 @@ name: minimax-multimodal-toolkit
 description: 需要核查多模态请求的素材类型时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“有一段采访录音和一张照片，想把说话内容整理成文字。” 在本地核查 mmx 能力，按支持情况使用对话、图像、视频、语音、视觉和搜索命令。
 ---
 > [中文示例 · 有一段采访录音和一张照片，想把说话内容整理成文字。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 同一段脚本想做配音和插图，输入能直接共用吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

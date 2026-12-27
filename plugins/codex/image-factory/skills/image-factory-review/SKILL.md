@@ -1,91 +1,21 @@
 ---
 name: image-factory-review
-description: 需要对照原图检查包装文字是否准确时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“瓶身标了 250 mL，成品里像是 250 m1，怎么复核？” Use when a governed Factory round needs an independent dimensioned critique of its generated images, when convergence across rounds must be shown with named-dimension evidence, or when a single opaque advisory score cannot direct the next rewrite. Writes the machine-readable advisory document that `evaluate` and `optimize` consume; the user-facing verdict stays with `image-factory-judge`. 需要对照原图检查包装文字是否准确时使用。
+description: 需要对照原图检查包装文字是否准确时使用图像工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“瓶身标了 250 mL，成品里像是 250 m1，怎么复核？”适用于复核图组的视觉一致性。先读已确认的角色设定、服装、道具、风格和场景要求。明确本轮是审阅还是提出修改建议。
 ---
 > [中文示例 · 瓶身标了 250 mL，成品里像是 250 m1，怎么复核？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 瓶盖边缘多了一圈亮线，怎么向修图同事说明？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公开商品图、文件定位信息与人脸。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Independent dimensioned review
+# 复核图组的视觉一致性
 
-## When to use
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-Use this skill inside a governed Factory batch, after a round has artifacts and
-before the next round is planned. It produces one thing: a dimensioned advisory
-document for the round's `evaluate` step. It never generates images, never
-spends the allowance, and never delivers a verdict to the user.
+## 操作顺序
 
-Do not use it for direct (Baoyu) generation, for approvals or receipts, or as a
-second opinion on a batch that already has the user's decision. For presenting
-results and capturing the user's decision, hand off to the
-**`image-factory-judge`** skill and its conversation contract.
-
-## Workflow
-
-1. **Review in a separate context.** Take only three inputs: the round's
-   artifacts, the requirements the plan declared for each item, and the previous
-   round's critique when one exists. Do not read the conversation that produced
-   the images, and do not score artifacts you generated yourself in this
-   session. The review is only as independent as its inputs.
-
-2. **Score named dimensions, not a mood.** For each item, record bounded
-   per-dimension scores, each with a short gap statement that names observable
-   evidence ("the mark reads amber, not the declared deep emerald"), together
-   with the total score between 0 and 1. Write the advisory file in the object
-   form the evaluator accepts:
-
-   ```json
-   {
-     "item-01": {
-       "score": 0.72,
-       "reason": "close to the declared layout",
-       "dimensions": [
-         {"name": "character_identity", "score": 0.9, "evidence": "the left eyebrow scar and round glasses match the identity anchor"},
-         {"name": "wardrobe", "score": 0.5, "evidence": "the coat is amber rather than the declared deep emerald"}
-       ]
-     }
-   }
-   ```
-
-   A dimension whose statement names no observable evidence is left without
-   evidence; the evaluator records it as incomplete, so it is reported but
-   never counted as a gap. A missing dimension is honest; an invented one is
-   not.
-
-   For a series item, names are closed to `character_identity`, `wardrobe`,
-   `prop_continuity`, `style`, `scene_state`, `text_absence`, and
-   `aspect_ratio`. OCR, anatomy, identity similarity, and semantic continuity
-   remain advisory observations; do not rewrite them as deterministic failures.
-
-3. **Let the score fall.** Compare against the previous critique for
-   consistency, but do not match or raise the previous total to appear
-   consistent. When this round is worse, record the lower total; the drop is
-   kept and reported as a regression. Do not settle for a flattering number.
-
-4. **Stay inside the platform.** Every gap you record must be addressable by a
-   different prompt or different reference images. Never record a gap whose fix
-   requires a size, quality, background, image count, or model change, and
-   never describe a further attempt that would start without an explicit
-   instruction for that item.
-
-5. **Stop at the document.** Hand the advisory file to the `evaluate` step of
-   **`image-factory-judge`**. The deterministic gates, the human labels, and
-   the user conversation stay there. This skill is part of the evidence chain,
-   not of the conversation.
-
-## Never do
-
-- Never score artifacts you generated yourself, and never read the generation
-  conversation as review input.
-- Never present the critique, to the user or in the record, as a verdict. It is
-  advisory: it cannot fail a batch and cannot outrank a human rejection.
-- Never raise a total to keep continuity with a previous round when the images
-  got worse.
-- Never record a gap that requires a generation parameter this plugin does not
-  control, and never describe an attempt that would occur without an explicit
-  per-item instruction.
-- Never copy the body of another skill; hand off by name.
-- Never promise a visual match beyond what the recorded evidence shows.
+1. **准备**　先读已确认的角色设定、服装、道具、风格和场景要求。明确本轮是审阅还是提出修改建议。
+2. **处理**　逐张对照目标和相邻画面，给出具体部位与可见偏差，身份和服装连续性分开评。没有原图时注明证据不足。
+3. **交付**　返回逐图记录与可复查理由。审阅结果供后续筛选使用，不能代替实际运行状态或写入批准。
 
 ## 快速开始与能力边界说明
 

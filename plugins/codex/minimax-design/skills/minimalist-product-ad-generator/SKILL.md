@@ -6,6 +6,7 @@ metadata:
   trigger-words: '["minimalist product ad", "premium product ad", "minimalist product film", "极简产品广告", "高质感产品广告", "产品广告片", "电商产品视频", "新品发布广告"]'
 ---
 > [中文示例 · 极简白底广告中，白色耳机轮廓快看不见了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 极简产品广告中想同时演示六种颜色，能不挤吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

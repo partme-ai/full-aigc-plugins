@@ -1,6 +1,6 @@
 ---
 name: blender-seedance-pipeline
-description: 需要检查 3D 预演能否交给视频生成阶段时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“已有三维预演，怎么交给视频生成环节？” Drive a Blender preview through the validated Dreamina 3D pipeline. Use when the user has a Blender scene and wants a Seedance 2.5 render from it. 需要检查 3D 预演能否交给视频生成阶段时使用。
+description: 需要检查 3D 预演能否交给视频生成阶段时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“已有三维预演，怎么交给视频生成环节？”适用于从 Blender 预演交接到即梦视频。核对预演文件、目标时长、上传权限、执行模式及费用上限。只评审时停在本地检查。
 metadata:
   type: workflow
   plugin: blender-design
@@ -8,81 +8,19 @@ metadata:
   status: stable
 ---
 > [中文示例 · 已有三维预演，怎么交给视频生成环节？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 预演有 72 帧，24 帧每秒，目标却是 4 秒？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# blender-seedance-pipeline
+# 从 Blender 预演交接到即梦视频
 
-## When to use
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-The user wants a Dreamina 3D render from a Blender scene. Companion
-`blender-design` is already installed.
+## 操作顺序
 
-## Workflow
-
-### Automatic run policy
-
-When the user provides one `auto_with_budget` envelope — approved reference
-upload, model/resolution/duration preferences, a maximum charge, and
-permission for one remote submission — perform the following workflow without
-asking at every state transition. Resolve capability, validate the preview,
-obtain and compare the quote, submit once only when it is within the cap,
-query the recorded identifier, download, and independently verify the final
-artifact. Return one final artifact inventory.
-
-Stop and ask only when the quote exceeds the cap, a required reference was
-not authorized for upload, a platform-mandated confirmation or web
-prerequisite is pending, validation fails, or recovery would require another
-paid submission. `interactive` retains the review at each gate; `review_only`
-does not upload or submit.
-
-Because Dreamina Design currently exposes no authoritative quote tool,
-`auto_with_budget` stops at `QUOTE_UNAVAILABLE`. The user may instead approve
-one fully specified `auto_exact_request`; that grants one submission only and
-does not bypass the native paid-action approval in Dreamina Design.
-
-1. **Inspect.** Call `inspect_scene(executable=blender-design_adapter,
-   scene=<user_scene>)`. Reject if the scene cannot be inspected.
-2. **Specify preview.** Collect user-approved camera, frame range, output
-   path, and dimensions. Build a `PreviewSpec`.
-3. **Export.** Call `request_preview_export(...)` with the user's prompt
-   metadata embedded in the request payload. Independent re-hash is
-   performed by the orchestrator — never trust the producer's declared
-   sha256 alone.
-4. **Validate.** Run `validate_artifact(receipt, current_file)` from
-   `the dreamina-design plugin scripts/seedance_pipeline/handoff_validator.py`. On any error, transition the job to
-   `Failed` with the classified `error_category`.
-5. **Resolve readiness.** Use the `dreamina-design` MCP tools to call
-   `dreamina_cli_status` and `dreamina_account`. On user action required, stop
-   with the returned remediation.
-6. **Bind request.** Build `QuoteInputs(prompt, model, resolution, ratio,
-   duration)` and the validated preview reference. Record that an authoritative
-   quote is unavailable; never synthesize one.
-7. **Authorize.** Require `auto_exact_request` (or a future authoritative
-   quote within `auto_with_budget`) plus reference-upload and one-submit flags.
-8. **Submit.** Let the `dreamina-design` MCP tools call `dreamina_submit_video`; Dreamina
-   Design obtains native approval internally. Persist `submit_id` before
-   reporting `Submitted`.
-9. **Query.** Let the `dreamina-design` MCP tools call `dreamina_query_task` for the stored
-   identifier and approved download root. `Unknown` is query-only.
-10. **Download + verify.** Re-hash the downloaded artifact and compare to
-    the declared hash; reject on mismatch.
-
-## Ledger transitions
-
-Drive the job through `Draft → DccSelected → PreviewSpecified →
-PreviewValidated → CapabilityResolved → Quoted → Approved → Submitted →
-Querying → Completed | Failed | Unknown` exactly once each.
-
-## Never do
-
-- Never resubmit a job whose `design_submit_id` is already set.
-- Never skip the preview validation gate.
-- Never send DCC scene data to the design plugin — only the validated
-  artifact reference (artifact_id + sha256), the user prompt, and the
-  quote inputs.
-- Never use `the dreamina-design fixture-only design_handoff.py` for a production route. It is a
-  fixture-only compatibility harness for deterministic tests.
+1. **准备**　核对预演文件、目标时长、上传权限、执行模式及费用上限。只评审时停在本地检查。
+2. **处理**　按原流程校验预演并核对估价。报价不可用时保留停止原因，不能把预估当成已授权消费。提交后保留任务标识。
+3. **交付**　按同一标识查询并验收成片。断线时先查原任务，分别报告本地预演、上传、生成和下载所处阶段。
 
 ## 快速开始与能力边界说明
 

@@ -3,6 +3,7 @@ name: blender-preview
 description: 需要复核预览是否来自当前相机时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“看起来还是昨天那张预览，怎么确认新机位生效？” 需要对当前版本与快照留图复核时调用 `preview.capture`。
 ---
 > [中文示例 · 看起来还是昨天那张预览，怎么确认新机位生效？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 视口预览里灯光变了，最终渲染也会变吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

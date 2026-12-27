@@ -1,6 +1,6 @@
 {
   "name": "maya-design",
-  "version": "0.2.3-preview.20261227.9",
+  "version": "0.2.3-preview.20261227.10",
   "private": true,
   "type": "module",
   "main": "./dsh/lib/index.js",

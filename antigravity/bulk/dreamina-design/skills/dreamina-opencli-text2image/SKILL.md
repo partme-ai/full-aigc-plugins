@@ -4,6 +4,7 @@ description: 需要排查页面模型与请求模型不一致时使用即梦设�
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 网页上一次出了四张图，我只想下载第三张。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 网页文生图按了提交后页面刷新，历史里有同一句描述两次？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

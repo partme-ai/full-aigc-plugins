@@ -4,6 +4,7 @@ description: 需要复核画布文生图的主体约束时使用即梦画布的�
 license: Complete terms in LICENSE
 ---
 > [中文示例 · 海报需要一只红色保温杯，右边空出三分之一。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 竖屏封面上方要放两行字，怎样描述留白？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露画布分享链接、登录信息与人物身份。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

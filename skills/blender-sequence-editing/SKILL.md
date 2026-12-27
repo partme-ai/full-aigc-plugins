@@ -3,6 +3,7 @@ name: blender-sequence-editing
 description: 需要检查序列编辑器中空白区间时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“片段 A 占第 1 到 48 帧，B 从第 51 帧开始，中间黑几帧？” 对已有时间线进行剪辑时使用。
 ---
 > [中文示例 · 片段 A 占第 1 到 48 帧，B 从第 51 帧开始，中间黑几帧？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 第一个片段末帧和第二个首帧重复，删哪一帧？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

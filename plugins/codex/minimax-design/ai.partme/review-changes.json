@@ -1,58 +1,58 @@
 {
   "3d-animation-short-generator": {
     "source": "01b8fd08a77a19fbb23e05f2af788e036ae56a47e8d6a491454cc59fbbab3cc9",
-    "packaged": "99044b35f48a447c625616c40e55d06c85dce084103f437f2618b9f2b258dd14"
+    "packaged": "44370b73f0086f2e013b7db2e718e2df7f686486d1280d8c112509a4b7853627"
   },
   "brand-promo-video-generator": {
     "source": "335072460580f9b9c6bf0cd6c5088d034cb984deb9999fa7f525ed572ff431b7",
-    "packaged": "32289c0776be5431da4d08ef92e11ced7a50752dad16b34d16715048b8664c64"
+    "packaged": "5dfd4f7dcf35e0781ed3d64e9c47356b81d0c8c6a3302a8cf50559982ba55479"
   },
   "co-op-game-intro-generator": {
     "source": "451302fc5449cca38ca5016a7d20d24fdb662d2cacb7f62c9ecd234067945561",
-    "packaged": "1900638ed844031875435b5cd0e78ba555f9c7270edbc7c4e1de94fab3738234"
+    "packaged": "c7778a5e01e208cc8f0f7e699fd670d9edfe0ce7d6b8363e44eb45f1ea22f44a"
   },
   "h3-prompt-writing": {
     "source": "075030d1a314d1e4373c17f360d6c3b0d6081507f3c9c2637b366eed12d9cd12",
-    "packaged": "7d060f1342e6bf05085d9c5121cac367e8faa05955468852999c71dfbb3d1435"
+    "packaged": "9689cdb8a26cf7a5766dabc723fca03e6f6d50a5e493dce41280967dcc78d026"
   },
   "handdrawn-live-video-generator": {
     "source": "7c80b4e52db8bf0671c68f6dc2713337b881ae88e3dd313b75f0c2174949e309",
-    "packaged": "08706222812c7d27ffd1ce070a60f2a2cf455550cdcad3dff8d92407a283eb23"
+    "packaged": "5427d4e6b25d2d338dd77e6d0a8d88d4d0946cb7e5f87cbd885526c4155ff453"
   },
   "minimalist-product-ad-generator": {
     "source": "d0397ee2aa5ba03800423774876a603e87c89ea0faeb70d61c426192ffe5fa00",
-    "packaged": "7266a4fd90dc874b1e960d67213c9d48eaad7c5b65521f0a10f45daed28b82a5"
+    "packaged": "1f423764cda07a18170684db80ebb16ff4f4bd7fdf9211edfb21ed4152a88515"
   },
   "minimax-design-use": {
     "source": "b37acc3e77b9c4e3516821e7db3045bb729dd65bc28e106066a60bc7698b3531",
-    "packaged": "b666d42056314e28ee3f49b54676f666ede0ef696ede485a4fe6b50f180304d0"
+    "packaged": "9606bd418221eaad2d2c1076993c017b0df353fe41517ad24534c0aa6e7debe6"
   },
   "minimax-multimodal-toolkit": {
     "source": "e5764abce608451b5a039a573561dd0a8417a54d2cabdd08db5a8400079d8b08",
-    "packaged": "6074d64a869b90b25b7b53dae16d3367ad1e748bd88118fd6982092fc27e8163"
+    "packaged": "bb0278e5af4aa4ea1806cbb0726673f8aa3fb1b66bf8d4954b07ffea8d3b9093"
   },
   "minimax-music-gen": {
     "source": "c2b3216f4491aa6f8a9018735a627130132cf9ca07194567c8ac918085b554c3",
-    "packaged": "7c77f0236a2ba55c6ebc934c0056c9f61c146ef5f71c5430f8cf881bde3ccb6f"
+    "packaged": "e6e6370ab73afa5c00a852b1d60efe5dcc162ec210231e30933fcec7c7055c89"
   },
   "minimax-music-playlist": {
     "source": "bfe856aa210b1d8266f585f8084bb942d55c069d3d1254251ae89f9514e42bd9",
-    "packaged": "dbd79b384fa9f553cc28699ba27f632e576b3905e034e71a05083cbe962ad237"
+    "packaged": "d213ffb3329c6fa25ca71463476478db880a60ee6ae696f00e0f0384cf3a141b"
   },
   "minimax-video-generation": {
     "source": "b89cb3952da585cdea2a6847a410e4e6c6776396d27d8dcce54075c85a580212",
-    "packaged": "5eed7e84524f5fc49302afe9bbcdf41991205c1da805263c16b971b04c0b60ba"
+    "packaged": "b6d09edf83e502cda3e5d417c6c2741cb1dada80b76bc73ed8c55bd33aeb5cdc"
   },
   "music-video-subtitle-generator": {
     "source": "d5ead1fdf8aadca5e4dcd8df251f592c95ad7096555caa4833d00a69ed756e9d",
-    "packaged": "27e84da7f1ed9986702b48aaa4196bd4bdc28b450a95718599d690702b925178"
+    "packaged": "41a97940af397b381d13593ad8ab223e7edc8fab232be6126658ddb794d3d25e"
   },
   "paper-collage-explainer-generator": {
     "source": "6aa3de04d1dcd7699ba0bafbef4c92f4df94e65d763423633c1c182053686cf7",
-    "packaged": "87f0da25d8bebc3461f727f00fc2189ea798f1b4010634ec6ac8d9df14b822c3"
+    "packaged": "5ee3976ddfe9c977a034e21849ddc6221f17e57b0d53040acc67a4f08e202f36"
   },
   "papercraft-stop-motion-explainer": {
     "source": "8472af050491dbc6d4c610489145dfbde2bf7a78bcbc50ef01d67e974371d001",
-    "packaged": "321e2ccf0ee3c94b7eda48875b889f84555c4745b3d60a1ccb08708b45a33b17"
+    "packaged": "5a2dfdde8967b8ec077637e2766e190fac59b1bb2d26a21e8a1b652d5d227ac4"
   }
 }

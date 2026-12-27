@@ -21,17 +21,17 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "artcraft-use": "00ad4322681d509c812cc14656743634dcaf85120ea886aed39dbe6762b19391",
-        "artcraft-cli": "b8d1ffb850d5638071b4697b12e626d8ec000298147e5ebcd4a7624753773159",
-        "artcraft-cli-setup": "eede92cbc520158180035bae70789a421e509d9cad88c712e347cb92b860d366",
-        "artcraft-cli-plan": "51d7249574fc8aa8abf3d34aa162c69f2370e4a0a1e0f6d373c1fa5b824bfad2",
-        "artcraft-cli-execute": "a27dca03b458e42c3ced5816b54bba8d8a1a9aa0cdbba60e7b00dff8ed7e91e6",
-        "artcraft-cli-assets": "9d2834577de334d1a40302af72b2ab8025cd357672a696dc7433089101f4beb4",
-        "artcraft-cli-revise": "42c39f75c4ff620c444947cc901bd9a569eed14438253fac472f741204aa5fad",
-        "artcraft-cli-recover": "6a2c5209db3dc0a7c25a9f3f189eabefc9b4c1b7bb489f9af5679c10a86f884c",
-        "artcraft-cli-deliver": "57522a3e110a340e2956444c6a41d89c53af6bca35be77291477f685b4793e8d",
-        "artcraft-cli-review": "2620839b485a4ce28ed7b3e20e715da58fe806c4fac3137f6dd8c9ccc2bbc4a0",
-        "artcraft-harness": "c4f1aff0d936d57ea7e52f03a4de15c0cb8007b58debe39421b84f241e6f1ded"
+        "artcraft-use": "348965c6fbc21b07453d7def80ddb2c8ff619ee29b5fa8728b748b52f08f0aec",
+        "artcraft-cli": "799f68fb9ac43d14ac558bcae84e398f676dcaf130c1f6b8689d7e169de170df",
+        "artcraft-cli-setup": "8a7fad38b9afa10748df557034b518c946eb15b9b2c9e5bfc753a682e84caabb",
+        "artcraft-cli-plan": "6a1489298a534957fe416c700cacf19aec6aa88e74f9b8bff7de5a565d40fc71",
+        "artcraft-cli-execute": "fc6a3f6e76723316146f2bf1f430d040e661007bfeeeaee941d27616acb8f3db",
+        "artcraft-cli-assets": "3e1c8926ac8d77e917d629125e94c6ec29aae4b4c75c091ebe327ee0cae07f30",
+        "artcraft-cli-revise": "4f9a848532929704648a142c057366494d6ed3034392b8907a3eef2e5a4c4c96",
+        "artcraft-cli-recover": "10835381e282e1a9bd8f2ef342381d364a06d6b4ea9ade0d533369ccddac37ed",
+        "artcraft-cli-deliver": "e9a2a4a1c5433b4eb02f561c92aea8d5bdc64c20671c8476e87bd7a305b23f67",
+        "artcraft-cli-review": "f68a5206fd6f7d598fa96c70b9b716b56847aa494f79e52ea9fb1eaa6279d704",
+        "artcraft-harness": "d9d35bad943689ccf9b485a990ec771f2b1e1330342dacb96252b6ee500ca8c0"
       }
     }
   ],

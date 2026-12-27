@@ -4,6 +4,7 @@ description: 需要确认页面首帧与生成设置时使用即梦设计的此�
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 网页端要让这张图动起来，上传后只显示文字卡片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 网页上传了两张图片，想让第一张成为开头，第二张成为结尾？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

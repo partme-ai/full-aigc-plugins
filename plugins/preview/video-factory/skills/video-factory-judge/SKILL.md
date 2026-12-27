@@ -3,6 +3,7 @@ name: video-factory-judge
 description: 需要检查自动剪辑成片是否满足原方案时使用视频工厂的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“一分钟成片看似正常，结尾的免责声明却缺了半句。” Use when a rough or final video needs deterministic media gates, advisory semantic review, and explicit human acceptance or rework labels. 需要检查自动剪辑成片是否满足原方案时使用。
 ---
 > [中文示例 · 一分钟成片看似正常，结尾的免责声明却缺了半句。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 成片时长正确，但片尾最后一帧是黑的，验收怎么算？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露受访人联系方式、录制地点与未播画面。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

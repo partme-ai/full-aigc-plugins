@@ -1,52 +1,21 @@
 ---
 name: blender-design
-description: 需要为展台检查建模比例和预览机位时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“做一个可继续编辑的香水瓶，先交哪版？” Turn a user's idea into a Blender scene through milestone-based modeling, materials, lighting, camera, and animation commands. 需要为展台检查建模比例和预览机位时使用。
+description: 需要为展台检查建模比例和预览机位时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“做一个可继续编辑的香水瓶，先交哪版？”适用于在 Blender 中设计并修改场景。通过 session.status 核对前台工程和场景修订，先提出里程碑、可接受的改动范围与停止条件。
 ---
 > [中文示例 · 做一个可继续编辑的香水瓶，先交哪版？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 柜体标注 1 米，读到 1000，尺寸错了吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Blender Design Workflow
+# 在 Blender 中设计并修改场景
 
-Inspect, then create an implementation brief before mutation: requested assets, supplied
-references, missing references, scene constraints, camera route, animation beats, duration, and
-required exports. If a required reference is missing, ask the user for it by default. Create a
-Blender-designed proxy only when the user explicitly requests design of the missing asset, and
-record its assumptions and deviations in the delivery receipt.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-For an `auto_with_budget` request, execute the approved brief through every safe milestone
-without asking after each preview. Capture the same previews and validation evidence, but present
-them together with the final artifact inventory. Stop only for a forbidden missing asset, path
-escape, deletion/overwrite, expert Python or failed validation requiring recovery. Remote budget
-enforcement is owned by the downstream plugin.
+## 操作顺序
 
-Translate the approved brief into named components, then complete Scene Structure, Modeling,
-Materials, Lighting and Camera, Animation, and Final Preview milestones. Use one transaction per
-milestone and `expectedSceneRevision` on every mutation.
-
-Delegate each milestone to the precise domain Skill advertised by `capability.describe`; do not
-keep advanced animation, cinematography, quality validation, background jobs, or simulation under
-this general workflow. Multi-domain recipes may load multiple Skills declared by the capability.
-
-Prefer registered commands over expert Python. Read `session.status` and show the actual scene
-in the foreground before work. Update `session.set_progress` with an honest stage and optional
-progress fraction; report actual objects changed, not a synthetic completion percentage.
-Default cadence is plan-first autonomy. Before mutating the scene, present an overall plan
-(structure, milestone order, deliverable formats, output location) and get ONE confirmation;
-unless the user opts into interactive review, then run milestones end to end in
-auto_with_budget mode: after each milestone generate fresh previews, assess them against the
-approved brief, and commit without another prompt. Only irreversible operations (delete,
-overwrite, expert Python, path escape, budget exceeded) interrupt for approval.
-On failure recover the transaction only if the user has not taken over. Command success alone is not
-design acceptance. Before final export, verify all brief constraints that are observable in the
-scene and preview: object count and uniqueness, animation beat order, frame range, camera route,
-and required deliverable formats. Return the artifact inventory and explicitly ask whether the
-user wants to finish locally or hand off only when that choice was not already made.
-Downstream AI rendering is outside this Skill.
-
-Read [foreground control and recovery](references/foreground-policy.md).
-On `SESSION_PAUSED`, stop design commands. Only a user resume permits continuation; then inspect
-again and begin a new transaction. Never roll back the pre-takeover transaction over user edits.
+1. **准备**　通过 session.status 核对前台工程和场景修订，先提出里程碑、可接受的改动范围与停止条件。
+2. **处理**　用 capability.describe 查询可用领域命令。每个里程碑独立开启事务，修改时传入 expectedSceneRevision，失败则回滚并停止依赖步骤。
+3. **交付**　读回实际变化对象、场景修订和警告，用 session.set_progress 报告真实阶段。保存和导出各自复核，不虚报完成比例。
 
 ## 快速开始与能力边界说明
 

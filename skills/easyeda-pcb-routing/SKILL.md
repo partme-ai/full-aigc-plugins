@@ -6,6 +6,7 @@ metadata:
   source-kind: extension-derived
 ---
 > [中文示例 · 布线后飞线少了一条，可以说全部接通了吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 移走一段线后又放回去，为什么端点仍显示未连接？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

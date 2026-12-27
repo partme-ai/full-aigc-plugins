@@ -4,6 +4,7 @@ description: 需要检查画布修图是否保留品牌文字时使用即梦画�
 license: Complete terms in LICENSE
 ---
 > [中文示例 · 只把餐盘从白色改成蓝色，盘沿的字要保留。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 想把画布上花瓶改成红色，桌布必须保留？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露画布分享链接、登录信息与人物身份。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

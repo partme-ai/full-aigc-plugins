@@ -1,68 +1,21 @@
 ---
 name: blender-to-dreamina
-description: 需要准备一组即梦能辨认机位的参考图时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“只有一张主视图，要做即梦绕拍，背面怎么办？” Use an already enabled official Jimeng Blender uploader to render or select a local video and create a Jimeng Web handoff link. 需要准备一组即梦能辨认机位的参考图时使用。
+description: 需要准备一组即梦能辨认机位的参考图时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“只有一张主视图，要做即梦绕拍，背面怎么办？”适用于用官方上传工具交接 Blender 预览。先区分渲染并上传与上传已有文件，核对源文件、可公开范围和官方工具实际状态。
 ---
 > [中文示例 · 只有一张主视图，要做即梦绕拍，背面怎么办？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 正侧面两张参考图大小不同，能直接交给即梦吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Official Jimeng Web Handoff
+# 用官方上传工具交接 Blender 预览
 
-Use this Skill only when the user explicitly asks to upload/open a Blender
-preview in Jimeng Web or use the official uploader. It delegates to the user's
-installed add-on; this plugin does not bundle, install, enable, or reproduce
-the uploader.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-## 能力边界说明
+## 操作顺序
 
-### ✅ 能做
-
-- 检查前台 Blender Connector 中是否已启用官方上传插件。
-- 调用官方 `render_upload` 完成相机渲染并生成 Web 交接链接。
-- 调用官方 `upload_existing` 将已有本地视频交接到即梦网页。
-- 查询链接状态，并在用户明确要求时打开当前链接。
-
-### ⚠ 需要用户准备
-
-- Blender 必须处于前台 Connector 模式并由用户主动授权连接。
-- 官方 `jimeng_blender_uploader` 必须由用户自行安装并启用。
-- 相机、帧范围、输出目录或已有视频路径必须明确。
-
-### ❌ 超出范围
-
-- 不安装、复制、启用或修改官方插件。
-- 不持久化本地 Bridge token、`thirdparty_id`、Cookie 或账号凭据。
-- 不把网页链接就绪描述为 Seedance 生成完成。
-- 不在失败或超时后自动再次渲染或上传。
-
-## Workflow
-
-1. Call `official_uploader.inspect`. If unavailable, stop with official
-   installation guidance; do not mutate Blender.
-   This command exists only in a foreground Connector session; managed and
-   background sessions must report the route as unavailable.
-2. For camera intent, collect the approved camera, resolution, frame range,
-   output directory under the Connector's approved output root and prompt,
-   then call
-   `official_uploader.render_and_link` exactly once.
-3. For an existing video, require a regular non-symlink file under an approved
-   asset root, then call `official_uploader.link_existing` exactly once.
-4. Call `official_uploader.status`. Report only the redacted origin and state.
-5. Completion is `JimengLinkReady`. This does not mean Seedance Completed.
-6. Call `official_uploader.open_link` only when the user explicitly asks to
-   open the link; browser opening is a separate gated action.
-
-## Privacy and safety
-
-Treat scene paths, prompts, video paths and account context as private user
-data. Keep them out of durable audit text where a hash or status is enough.
-Never expose the loopback resource URL or its token. The official add-on owns
-the Bridge lifetime and web protocol.
-
-Durable audit output may contain only command, request ID, result status,
-official task state, link origin, input SHA-256, and error category. It must
-never contain raw prompt, input/output path, redirect URL, loopback token, or
-`thirdparty_id`.
+1. **准备**　先区分渲染并上传与上传已有文件，核对源文件、可公开范围和官方工具实际状态。
+2. **处理**　按对应模式调用已验证的官方入口。仅在获准时上传；需要用户操作的环节说明对象和目的，不复制登录材料。
+3. **交付**　区分文件已就绪、桥接已建立和在线任务已提交。临时链接不写进持久记录，未得到回执时标明待核。
 
 ## 快速开始与能力边界说明
 

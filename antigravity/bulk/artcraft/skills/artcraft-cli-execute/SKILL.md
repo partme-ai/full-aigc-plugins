@@ -4,6 +4,7 @@ description: 需要按已批准的任务图继续制作片头时使用ArtCraft�
 license: Apache-2.0
 ---
 > [中文示例 · 字幕已批准，配音失败了，能先合成片头吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 封面和片尾获批，能连中间三镜一起跑吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露未公布的货号与素材库路径。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

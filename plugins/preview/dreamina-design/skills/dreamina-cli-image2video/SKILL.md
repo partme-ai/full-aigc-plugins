@@ -4,6 +4,7 @@ description: 需要检查旧版图生视频任务的输入比例时使用即梦�
 license: Complete terms in LICENSE.txt
 ---
 > [中文示例 · 旧版图生视频只剩下首帧和提交号，能恢复吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 旧版静帧生成的视频第一帧不是选中的图，怎么办？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露签名下载地址、账号名和私有产品图。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

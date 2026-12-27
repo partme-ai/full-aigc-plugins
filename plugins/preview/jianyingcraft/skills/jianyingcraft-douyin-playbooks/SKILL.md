@@ -4,6 +4,7 @@ description: 需要检查抖音口播模板里的互动遮挡时使用剪辑工�
 license: Apache-2.0
 ---
 > [中文示例 · 抖音竖屏口播，右侧互动图标挡住产品要点。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 同一条带货剪法换商品，哪些内容不能照搬？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露编辑会话、私有素材地址与出镜人信息。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

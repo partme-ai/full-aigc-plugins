@@ -3,6 +3,7 @@ name: minimax-design-use
 description: 需要从一段品牌文案选择合适的视频入口时使用MiniMax的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“只有品牌文案，想先判断做静态图还是广告片。” 预检 mmx 和 MINIMAX_API_KEY，按区域和输入类型分流到 H3 视频、提示词、图像、语音、搜索或音乐接口。
 ---
 > [中文示例 · 只有品牌文案，想先判断做静态图还是广告片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 我只有图片，想判断可以走哪种工具，能不发请求吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露请求头、声纹素材与临时下载链接。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

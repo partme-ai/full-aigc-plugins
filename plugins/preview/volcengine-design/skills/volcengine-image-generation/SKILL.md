@@ -4,6 +4,7 @@ description: '需要复查生成图片的细节一致性时使用火山引擎的
 license: Apache-2.0
 ---
 > [中文示例 · 要求三张产品图的瓶盖都是蓝色，第二张却变成黑色。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 图片里包装正面是中文，侧面是小字，能只核对大标题吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露访问令牌、录音中的个人信息及临时资源地址。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

@@ -1,200 +1,22 @@
 ---
 name: blender-ai-replication
-description: 需要检查参考图复刻的透视偏差时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“参考里杯口是扁椭圆，我的杯口快圆了，先调什么？” Replicate a reference image (ancient Chinese painting, concept art, film frame) as a 3D Blender scene through LLM-driven iteration on top of a Blender MCP bridge. Covers dream-loop orchestration, VLM critic integration, transaction-batched scene edits, and the first-version → iterate → render → export pipeline. Use when the user has a target image and wants iterative AI-driven Blender modeling (e.g., recreating 《清明上河图》 as a 3D micro-scene from a screenshot).
+description: 需要检查参考图复刻的透视偏差时使用Blender的此项技能。只要求检查时给出观察和依据，不执行修改。具体核对场景为“参考里杯口是扁椭圆，我的杯口快圆了，先调什么？”适用于按参考图校正三维场景。明确需要匹配的是构图、几何、材质还是整组镜头。记录授权参考的长宽比、地平线和能确认的物体尺寸。
 ---
 > [中文示例 · 参考里杯口是扁椭圆，我的杯口快圆了，先调什么？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 灰模边缘对齐，产品顶面却比参考更宽，先改什么？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程绝对路径与未公开的模型编号。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# Blender AI-Replication
+# 按参考图校正三维场景
 
-Drive a Blender scene from a target image via LLM-orchestrated MCP commands and a VLM critic loop. The
-pattern is: target image → first-version model → per-round screenshot + VLM critic + diff prompt →
-next round, then render → export glTF. Companion skill to **`blender-design`**, which handles
-non-iterative Blender work without an LLM critic.
+操作前必须阅读[完整操作说明、参数与原始示例](operation.original.md)。其中的路径均相对本技能，按原流程核对模式、授权和停止条件。仅咨询时可直接给判断依据。
 
-This skill is the bridge between three otherwise independent worlds: a Blender MCP transport
-(PartMe / Codex / ahujasid), an LLM driver (豆包 / Claude / OpenAI / Doubao Seed 2.1 Pro), and a
-VLM critic (豆包 vision / OpenAI vision / any multimodal model). The skill ships the
-orchestration glue — the user wires the three endpoints.
+## 操作顺序
 
-For a full first-version command sequence of a 《清明上河图》 micro-scene, see
-`references/qingming-sequence.md`. For the orchestrator, see `scripts/dream_loop.py`.
+1. **准备**　明确需要匹配的是构图、几何、材质还是整组镜头。记录授权参考的长宽比、地平线和能确认的物体尺寸。
+2. **处理**　先用简模锁定相机，再比对轮廓、接触位置与遮挡。灰模一致后再分开调整材质和光照，每轮只改变一类因素。
+3. **交付**　同机位叠图，标出画面误差与参考中不可见的部分。模型文件和可播放预览分别给出验证结果。
 
-## 什么时候使用（When to Use）
-
-Use this skill when:
-
-- 用户有一张参考图（古画、概念图、电影画面、角色三视图）想复刻为可编辑 Blender 场景。
-- 用户要"长镜头运镜复刻"模式（Blender 当摄影指导 + 下游视频生成）。
-- 用户需要 dream-loop 闭环（reference → build → VLM critic → diff prompt → next round）。
-- 非迭代单次 Blender 任务应直接触发 `blender-design`；本技能不是替代品。
-
-Three MCP ecosystems are NOT interchangeable. Pick one before installing — see `When to Use` and
-`references/ecosystem-choices.md`:
-
-| Ecosystem | Add-on name | N-panel | Setup entry | Source |
-|---|---|---|---|---|
-| **PartMe** (plugin cache v0.14.1) | PartMe Blender MCP | PartMe MCP | `blender_auto_setup` (auto) | `full-aigc-plugins/blender-design` |
-| **Codex** (local clone v1.1.0) | Blender Connector | Codex | `blender_getting_started` (manual) | `full-aigc-skills/blender-skills` |
-| **ahujasid** (community) | `blender-mcp` | varies | git clone + manual | github.com/ahujasid/blender-mcp |
-
-The original 清上河图 3D blog post links ahujasid — that URL does not satisfy the connection
-check of either packaged plugin. If the user's only goal is "follow the tutorial exactly",
-install ahujasid and stop.
-
-## 输入与前置条件（Prerequisites）
-
-- **Blender MCP session running.** Launch via `launch_harness.py --session-id <id> --output-root <path> --export-format <fmt>` (PartMe) or the equivalent for your chosen ecosystem. Save the `descriptorPath`.
-- **harness_cli.py reachable.** For PartMe: `<plugin>/scripts/harness_cli.py`.
-- **Target image.** A reference PNG/JPG readable from the orchestrator's working directory.
-- **Initial prompt.** A short Chinese or English text describing the first-version scene.
-- **Output dir inside `--output-root`.** Outside it → `OUTPUT_NOT_AUTHORIZED`.
-- **Optional: real VLM critic.** For `--critic vlm`, wire `critic_vlm()` in `scripts/dream_loop.py` with your provider's SDK call (Volcengine Ark / OpenAI vision). Default `stub` runs the loop without an API key.
-- **Disk reservation:** `max(20% 卷容量, 20GB)`. Long RENDER_ANIMATION jobs may be denied.
-- **Python 3.10+** on the orchestrator host.
-
-## 执行流程（Workflow）
-
-### 1. Pick ecosystem + launch session
-
-```bash
-# PartMe path (this skill's primary test path):
-python3 ~/.zcode/cli/plugins/cache/full-aigc-plugins/blender-design/0.14.1/scripts/launch_harness.py \
-    --session-id "qingming-v1" \
-    --output-root "$HOME/partme/blender/design-outputs" \
-    --execution-mode "auto_with_budget" \
-    --export-format "glb"
-# → save descriptor.json path
-```
-
-If `blender_auto_setup` returns `stage: enable, manualHint: "检测到 Blender 正在运行..."` but
-`ps aux | grep blender` shows no real Blender GUI, the detector has a known false-positive on
-stale `blender_mcp_server.py` processes — skip auto_setup, call `launch_harness.py` directly.
-
-### 2. First-version command sequence
-
-Run the JSON envelopes in `references/qingming-sequence.md`:
-
-1. **Probe (read, `tx="READ"` sentinel)** — `capability.list` + `scene.inspect` to get current scene revision.
-2. **Begin transaction** — capture `transactionId` + `sceneRevision` from response.
-3. **Inside the same tx** — `object.create_mesh` × N (sand base, river, bridge, buildings),
-   `material.create_pbr` × M, `material.assign`, mid-tx `scene.screenshot`.
-4. **Commit** — capture approved `snapshotId` for export.
-5. **Lighting + cameras** in their own tx — `light.create`, `camera.create`.
-6. **Render** — `job.submit kind=RENDER_STILL` per camera, `job.status` to poll.
-7. **Export** — open a new tx, commit (gives a fresh `snapshotId`), then `export.file` with that
-   snapshotId. **Do not pass `format`** — session-launch fixed it; passing it returns
-   `INVALID_ARGUMENT`.
-
-### 3. Dream-loop iteration (per round)
-
-```
-[LLM-driven edit via blender-mcp]
-            ↓
-[scene.screenshot]              ← inside the same tx as the edit
-            ↓
-[commit → approved snapshotId]
-            ↓
-[VLM critic: target vs current, returns score + diff + next_prompt]
-            ↓
-[thread sceneRevision through next round]
-            ↓ loop until score ≥ 0.9 or max_rounds
-```
-
-The orchestrator (`scripts/dream_loop.py`) implements all of this. Pluggable critic via
-`CRITICS = {"stub": ..., "vlm": ...}`.
-
-### 4. Run the orchestrator
-
-```bash
-python3 scripts/dream_loop.py \
-    --harness-cli <plugin>/scripts/harness_cli.py \
-    --descriptor <descriptor.json> \
-    --target-image ./qingming_target.png \
-    --initial-prompt "Build a tiny riverside pavilion." \
-    --max-rounds 5 \
-    --output-dir ./out \
-    --critic {stub,vlm}
-```
-
-### 5. Verify outputs
-
-| Check | Expected |
-|---|---|
-| `--output-dir/round-NN/screenshot.png` exists | One per round |
-| `critic.json` per round | Score + diff + next_prompt |
-| `dream_loop.log` | Round-by-round progression |
-| Scene revision monotonically increased | Threading works |
-| Final `qm-v1.glb` exists + `file qm-v1.glb` reports "glTF binary model" | export succeeded |
-| Local `shasum -a 256` matches `result.artifact.sha256` | producer didn't lie |
-
-### 6. Close the session
-
-```bash
-# Best effort: SIGTERM the pid from the descriptor's `pid` field.
-# Escalate to SIGKILL if needed.
-kill -TERM <pid>
-rm <descriptor.json> <descriptor.sock>   # session-private artifacts
-```
-
-User artifacts inside `--output-root` are retained.
-
-## 验证与交付证据（Validation）
-
-`scripts/lint_skills.py` must pass for the package itself. For per-round work, the orchestrator
-writes `critic.json` and a round-screenshot per round. For final export, the harness returns
-`result.artifact.validation.status: passed` (checks: `exists`, `non_empty`, `sha256`). Command
-success alone is NOT design acceptance — verify the round's screenshot against the target via
-the critic before declaring convergence.
-
-Bindings:
-
-- Each transaction's `snapshotId` + `sceneRevision` + `changedObjects` + `warnings` is the
-  audit trail for that phase.
-- `result.artifact.sha256` from `export.file` MUST equal the local `shasum -a 256` of the
-  exported file — do not trust the producer's declared hash alone.
-- The orchestrator's `dream_loop.log` is the trace of which prompt drove each round.
-
-## Rules 与能力边界（不适用场景）
-
-- This skill is **not** the Blender MCP bridge itself. Pick PartMe / Codex / ahujasid and use
-  that ecosystem's `mcp-setup` skill.
-- This skill is **not** an LLM driver. Wire your own (豆包 / Claude / OpenAI / Doubao Seed 2.1 Pro)
-  at the orchestrator level (`critic_vlm()` in `dream_loop.py`).
-- This skill is **not** `dream-loop` framework itself. The bundled `dream_loop.py` is a thin
-  reference, not a fork of `achimala/dream-loop`.
-- This skill does **not** ship web frontend (Three.js / R3F). The tutorial's "click NPC, third-
-  person roam" layer is outside this skill's scope — handle in a separate web project after
-  `qm-v1.glb` export.
-- Do not install Blender, enable Add-ons, or change MCP configuration without the user's
-  authorization (per `blender-mcp-setup` contract).
-- Do not commit skill code into `full-aigc-skills/` (catalog only); this skill ships in
-  `full-aigc-skills-repositories/blender-skills/`.
-
-## Gotchas（常见问题与恢复）
-
-- **`blender_auto_setup` false-positive.** Symptom: "Blender 正在运行" but `ps aux | grep
-  blender` shows no real Blender GUI. Root cause: `pgrep -f Blender` matches
-  `blender_mcp_server.py` stale processes. Recovery: skip auto_setup, call `launch_harness.py`
-  directly.
-- **`transactionId` must be non-empty for ALL requests.** SKILL.md claims "read commands don't
-  need tx"; the harness disagrees. Use `tx="READ"` for read-only commands.
-- **`export.file` rejects `format` field.** `INVALID_ARGUMENT: unknown argument fields:
-  ['format']`. Format is fixed at session launch.
-- **`expectedSceneRevision` is moving.** Send what the previous response said, not what you
-  think it is. `STALE_SCENE_REVISION` is retryable; threading by hand is the safer habit.
-- **`transaction.begin` echoes your `transactionId`** — it does not generate one. Use a fresh
-  unique id per logical phase (`tx-qm-build-001`, `tx-qm-lighting-001`, `tx-qm-export-001`).
-- **`scene.screenshot` result has no `sceneRevision` field.** Read it from the prior modify
-  response, not from screenshot.
-- **Path outside `--output-root`** → `OUTPUT_NOT_AUTHORIZED`. Move outputs inside.
-- **`STALE_SCENE_REVISION` may succeed-and-report-fail** in edge cases — re-verify with
-  `scene.inspect` to confirm the change landed before retrying.
-- **Disk reservation `max(20% 卷容量, 20GB)`** can silently reject long jobs. Pre-check disk
-  before `job.submit kind=RENDER_ANIMATION_FRAMES`.
-
-See `references/pitfalls.md` for the verified evidence behind these eight.
 ## 快速开始与能力边界说明
 
 什么时候使用？需要检查参考图复刻的透视偏差时，个人可直接说明目标，团队可指定版本、保留项和复核格式。

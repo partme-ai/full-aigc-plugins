@@ -6,6 +6,7 @@ metadata:
   source-kind: extension-derived
 ---
 > [中文示例 · 两份数据手册给出的引脚表不一致，采用哪份？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 同一张引脚表有顶视图和底视图，为什么左右相反？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工程编号、供应商价格与内部网络名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 

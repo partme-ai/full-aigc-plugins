@@ -4,6 +4,7 @@ description: 需要排查特效为什么作用到整条时间线时使用剪辑�
 license: Apache-2.0
 ---
 > [中文示例 · 只想让开头有颗粒特效，成片全程都有。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+> [更多场景与判断依据 · 想只让人物闪光，画面特效目录里的光晕可以吗？](references/examples.md)
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露编辑会话、私有素材地址与出镜人信息。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
