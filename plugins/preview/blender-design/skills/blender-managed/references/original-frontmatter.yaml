@@ -1,0 +1,3 @@
+
+name: blender-managed
+description: "Start a non-invasive Blender design session from Codex without installing a Blender Add-on. Use for new projects or when the user wants Codex to launch Blender."

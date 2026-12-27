@@ -1,0 +1,13 @@
+{
+  "name": "jianyingcraft",
+  "version": "0.1.0-preview.20261227.1",
+  "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full AIGC Plugins",
+    "url": "https://github.com/full-aigc-plugins"
+  },
+  "repository": "https://github.com/full-aigc-plugins/jianyingcraft-plugin",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "JianyingCraft Use"
+}

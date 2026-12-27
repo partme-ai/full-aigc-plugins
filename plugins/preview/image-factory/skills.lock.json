@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "image-factory-skills",
+      "repo": "https://github.com/full-aigc-skills/image-factory-skills.git",
+      "ref": "v1.1.0",
+      "sha": "b8ff7eb24db5da19216fbaec5aee6ea1eedf8f88",
+      "skills": [
+        "imagegen",
+        "image-factory-use",
+        "image-factory-run",
+        "image-factory-judge",
+        "image-factory-recover"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "imagegen": "c5a2a210bd565b8502ad12e04a2dd4aced9a3b8aabe4e9106907b08a4cd9602f",
+        "image-factory-use": "1390f948cc3cbc5f9a1196f08b8b9b8a0f90f145d335f41931fd466dbdfd8ac6",
+        "image-factory-run": "8956080f900320efe391462fdcaf508ee913add404728221c146ce25f4e7cd60",
+        "image-factory-judge": "8debfaa0aba8f5a33dfd82eefe68a5137ea622388cdb3aa09654777ec5e1bf21",
+        "image-factory-recover": "6578f49b1850742de11058e0668940afc31fbd01de1c73bbf06282af6feb8a85"
+      }
+    },
+    {
+      "package": "baoyu-skills",
+      "repo": "https://github.com/partme-ai/baoyu-skills.git",
+      "ref": "v2.5.2",
+      "sha": "87866b1e36a67403d9c6f3ee75b4a16482c4f83f",
+      "skills": [
+        "baoyu-image-gen",
+        "baoyu-cover-image",
+        "baoyu-xhs-images"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "baoyu-image-gen": "7cbed1492185e1e78ecd29eb231423f589cb19e3064504ed7812caef3c8fc71b",
+        "baoyu-cover-image": "c18948891820a621f0ff90fa914006c911a90f3c9bf0c3714c2964dfe5b73134",
+        "baoyu-xhs-images": "3eb20c1357766db4f3d083c11bafb8d0560d9f4b4fe44846cf4b1540cf4cc155"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

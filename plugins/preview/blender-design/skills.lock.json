@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "blender-skills",
+      "repo": "https://github.com/full-aigc-skills/blender-skills.git",
+      "ref": "v1.2.0",
+      "sha": "fe78ce4a2463d5b6ef31475c849481b77bd1f8a6",
+      "skills": [
+        "blender-background-jobs",
+        "blender-character-animation",
+        "blender-character-rigging",
+        "blender-cinematography",
+        "blender-curves",
+        "blender-export",
+        "blender-grease-pencil",
+        "blender-hair",
+        "blender-hard-surface",
+        "blender-inspect",
+        "blender-preview",
+        "blender-procedural-modeling",
+        "blender-quality-validation",
+        "blender-render-compositing",
+        "blender-retopology",
+        "blender-scene-assembly",
+        "blender-sculpt-surface",
+        "blender-sequence-editing",
+        "blender-simulation",
+        "blender-tracking",
+        "blender-uv-material",
+        "blender-video-original",
+        "blender-video-recreate",
+        "blender-ai-replication"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "blender-background-jobs": "3cefa6b50381e17aac1891a14a53e6e648c2b1cab51fab0601cd353659bc4615",
+        "blender-character-animation": "846c9cc9b8197f2dc2864a5597c27fb046fd8e2e8b1a914d87df5b7badaae012",
+        "blender-character-rigging": "0a88d7e1e27754d0e7246dd258cfc609c2d0582fd52fb919a52a3c3b4ad646be",
+        "blender-cinematography": "92b008d46aa5978a76b3c0d8ab4ca2278cc370b0c5c8f17f74d8a0e68c23c842",
+        "blender-curves": "4b5af62fad6d08b8293733069b98ca32ee7293833d7e889bcd488bd6ee6dfa7c",
+        "blender-export": "00bab976a842ee10db6b70e3d5671495e0d9d2a404133b61f3939ac8141183e6",
+        "blender-grease-pencil": "796ad8daf1f2bf4272c2129f3dce5f0facf58cb3be785b991996bfc55d1a57fd",
+        "blender-hair": "82efd3e6fa00b7e6cae575f52600bc42c9e0c6e540465df8150ddc23866b52fd",
+        "blender-hard-surface": "b9b66da12202330330309962a2b556aea6defebe2e8a302a11c61bfa4c4b8762",
+        "blender-inspect": "8ca42a6f017836accfc1428b46ed061576082ae763a66330322a46d995768dca",
+        "blender-preview": "319b60f0202f53848c011e3e808a36cf983a62244276587c4ae921f9ec716663",
+        "blender-procedural-modeling": "f8ef9b275356b19615f7097a791a323da6d2c5f7d135e8dbb8dac651b0266eab",
+        "blender-quality-validation": "c4c85942f2bdba77409bff3bfb474462fc640477c118874df614323a769494d6",
+        "blender-render-compositing": "f43d352dd5a3591c377b94559fc635990026d976f2d2444bc2c5901439476e17",
+        "blender-retopology": "8100ffa425dcb79bbd5cea6709c09c5a0c269a744236ab62110c9a93f178771a",
+        "blender-scene-assembly": "6d053a17f1a794d97855244b484cfe5f8eba07d3a6319d9da0cb90212bb36d2d",
+        "blender-sculpt-surface": "1711588a698f3d47fb2271c13a48773e3c2c008689bf5155d99907ee3a2aed30",
+        "blender-sequence-editing": "9c7c0481dd38f12ab812d1a723745dd736d69f0b99334a25622ee6f8975a8cba",
+        "blender-simulation": "66a24ff5942e1e7d38802f360fb4f5787ab5da75dcd981a2661887f3ccbaa501",
+        "blender-tracking": "cc8eeae7059f69637f13bdc27b84dfb4d23da733fb2f2b28fb5532c966df6b51",
+        "blender-uv-material": "40b14c6a2c86f0599e5886e75e0a40b72ed37c70bcb029aea7da22b96c91e694",
+        "blender-video-original": "547efe682a3701a9afe3d40cd913e16bd2ff204e9a1df9789c9bb67eff249705",
+        "blender-video-recreate": "5c3eabe9ca1c620dd7e2d84bea037af3b41dc3bbbf6119f776f4064f60092e3e",
+        "blender-ai-replication": "41b7d47412577704acb8ea8ec3ff7fe2c10d99ec72ccb46319ac23948bb43c75"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

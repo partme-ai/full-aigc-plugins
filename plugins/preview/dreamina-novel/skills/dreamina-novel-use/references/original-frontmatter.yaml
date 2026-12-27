@@ -1,0 +1,4 @@
+
+name: dreamina-novel-use
+license: Complete terms in LICENSE
+description: 当用户要创作短剧、漫剧或多集剧情视频，或从小说、剧本、分镜继续制作时使用；负责识别已有上下文、选择剧本、资产、分镜、生成和交付阶段，并把 CLI 操作交给对应短剧技能。

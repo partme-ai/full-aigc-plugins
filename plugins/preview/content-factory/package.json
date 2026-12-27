@@ -1,0 +1,50 @@
+{
+  "name": "@full-aigc-plugins/content-factory-plugin",
+  "version": "1.0.0-rc.6.preview.20261227.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node scripts/build.mjs && node --test --test-concurrency=1",
+    "lint": "node scripts/lint.mjs",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "build": "node scripts/build.mjs",
+    "audit:release": "node scripts/audit-release.mjs",
+    "release:gate": "node scripts/release-gate.mjs",
+    "doctor": "node packages/cli/src/main.ts doctor --json",
+    "zhuque:setup": "node packages/cli/src/main.ts zhuque-setup",
+    "zhuque:status": "node packages/cli/src/main.ts zhuque-status --json",
+    "mcp": "node packages/mcp/src/server.ts",
+    "skills:check": "node scripts/check-skills.mjs --offline",
+    "skills:check:upstream": "node scripts/check-skills.mjs",
+    "skills:sync": "node scripts/sync-skills.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "fflate": "0.8.3",
+    "pdfjs-dist": "6.3.289"
+  },
+  "main": "./dsh/lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  },
+  "description": "Create, review, format, and export governed content for 16 channels.",
+  "files": [
+    "dsh/lib/index.js",
+    "dsh/cordis.patch.yml",
+    "dsh/locale",
+    "dsh/icon.svg",
+    "skills",
+    "scripts",
+    "packages",
+    "assets",
+    "docs"
+  ]
+}

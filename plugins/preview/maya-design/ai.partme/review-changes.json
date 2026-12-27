@@ -1,0 +1,26 @@
+{
+  "maya-diagnose": {
+    "source": "62c6c7eb18a7d2c58331bc639bfeb9afca687316445b7d2a5de96935fb67d3e6",
+    "packaged": "24d3d890caa42b661d62af00db4e9917e708c328f34755a09dad5980c5b6d9a2"
+  },
+  "maya-export-preview": {
+    "source": "d4a4fd56bc10795370f2acfaba849cfd1928cf9c2b691490964e9d336f6862e8",
+    "packaged": "163f9217d2bfb2e9390c7ad5391996d6b5bf092c43570054ac766432608ab348"
+  },
+  "maya-harness": {
+    "source": "bc71f3cf0beb4e8a4da551187ceef073238a4772a130182b0cee0ab40c0d32eb",
+    "packaged": "f6a6ada5fba6929c6689f5f94f354d32a712828ae1e4b9c3e519ea41e7d9f41f"
+  },
+  "maya-inspect": {
+    "source": "0629c4543abecd20927dbe0b43ea8ba141ca22d7f0fa85c83edfdfda40709cf1",
+    "packaged": "846af7fb1917f2bf502662db638cfb6ee5a5e5a30931c4de57c311e4dd320f36"
+  },
+  "maya-seedance-pipeline": {
+    "source": "8d74bcf0dea910c995519f0adcc0186f8e7470e0c8a74df78cd3bdd3525e4ac7",
+    "packaged": "2e1ca5e744aee333507fb0b49c4a21d3988c9c2a031141236110736a83f3ccd2"
+  },
+  "maya-use": {
+    "source": "1bbb71fb345915b3158a1692fe98765326a455da12a98204ec9d452dfa6a42c1",
+    "packaged": "a771a1c5094d020833fe08cc8909c3a57eeb19ba1f22a29a8ca4f2afe49900be"
+  }
+}

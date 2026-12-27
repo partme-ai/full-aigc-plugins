@@ -1,0 +1,14 @@
+{
+  "name": "maya-design",
+  "version": "0.2.3-preview.20261227.1",
+  "private": true,
+  "type": "module",
+  "main": "./dsh/lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  },
+  "icon": "./dsh/icon.png",
+  "description": "Inspect Autodesk Maya scenes, create reversible Playblasts, and produce verified Jimeng links."
+}

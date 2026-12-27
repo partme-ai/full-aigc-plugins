@@ -1,84 +1,86 @@
 {
   "version": "2",
-  "displayName": "Full AIGC Plugins（内容生成工具）",
+  "displayName": "Full AIGC 多宿主验证版",
   "plugins": [
+    {
+      "id": "artcraft",
+      "displayName": "ArtCraft",
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/artcraft"
+    },
     {
       "id": "blender-design",
       "displayName": "Blender（三维建模）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/blender-design-plugin@v0.16.3/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/blender-design-plugin/releases/tag/v0.16.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/blender-design"
     },
     {
       "id": "comfy-design",
       "displayName": "Comfy（ComfyUI 工作流）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/comfy-design-plugin@v0.6.3/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/comfy-design-plugin/releases/tag/v0.6.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/comfy-design"
     },
     {
       "id": "content-factory",
       "displayName": "Content（多平台内容生产）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/content-factory-plugin@v1.0.0-rc.6/assets/content-factory.svg",
-      "source": "https://github.com/full-aigc-plugins/content-factory-plugin/releases/tag/v1.0.0-rc.6"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/content-factory"
     },
     {
       "id": "dreamina-canvas",
-      "displayName": "Dreamina Canvas",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/dreamina-canvas-plugin@v0.6.2/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/dreamina-canvas-plugin/releases/tag/v0.6.2"
+      "displayName": "Dreamina Canvas（即梦画布编排）",
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/dreamina-canvas"
     },
     {
       "id": "dreamina-design",
       "displayName": "Dreamina（即梦绘图与视频）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/dreamina-design-plugin@v0.8.3/assets/logo-approved.png",
-      "source": "https://github.com/full-aigc-plugins/dreamina-design-plugin/releases/tag/v0.8.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/dreamina-design"
     },
     {
       "id": "dreamina-novel",
       "displayName": "Dreamina Novel（即梦短剧创作）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/dreamina-novel-plugin@v0.1.0-dev.20261111.1/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/dreamina-novel-plugin/releases/tag/v0.1.0-dev.20261111.1"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/dreamina-novel"
+    },
+    {
+      "id": "easyeda",
+      "displayName": "EasyEDA",
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/easyeda"
     },
     {
       "id": "image-factory",
       "displayName": "Image（批量 AI 出图）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/image-factory-plugin@v0.9.3/assets/logo-approved.png",
-      "source": "https://github.com/full-aigc-plugins/image-factory-plugin/releases/tag/v0.9.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/image-factory"
+    },
+    {
+      "id": "jianyingcraft",
+      "displayName": "JianyingCraft Use",
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/jianyingcraft"
     },
     {
       "id": "jianying-draft",
       "displayName": "JianYing Draft（剪映草稿编排）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/jianying-draft-plugin@v0.29.8/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/jianying-draft-plugin/releases/tag/v0.29.8"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/jianying-draft"
     },
     {
       "id": "maya-design",
       "displayName": "Maya（三维场景）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/maya-design-plugin@v0.2.3/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/maya-design-plugin/releases/tag/v0.2.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/maya-design"
     },
     {
       "id": "minimax-design",
       "displayName": "MiniMax（AI 视频生成）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/minimax-design-plugin@v0.5.3/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/minimax-design-plugin/releases/tag/v0.5.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/minimax-design"
     },
     {
       "id": "video-factory",
       "displayName": "Video（自动剪辑成片）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-factory-plugin@v0.5.3/assets/logo-approved.png",
-      "source": "https://github.com/full-aigc-plugins/video-factory-plugin/releases/tag/v0.5.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/video-factory"
     },
     {
       "id": "volcengine-design",
       "displayName": "Volcengine（豆包语音与视频）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/volcengine-design-plugin@v0.2.3/assets/official-logo.png",
-      "source": "https://github.com/full-aigc-plugins/volcengine-design-plugin/releases/tag/v0.2.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/volcengine-design"
     },
     {
       "id": "xuanji",
       "displayName": "Xuanji（命理排盘 · 娱乐）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/xuanji-plugin@v0.2.3/assets/logo.png",
-      "source": "https://github.com/full-aigc-plugins/xuanji-plugin/releases/tag/v0.2.3"
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/xuanji"
     }
   ]
 }

@@ -1,0 +1,3 @@
+
+name: blender-use
+description: "Route requests to managed or Connector Blender workflows when a user wants Codex to create, modify, review, save, or export a Blender design."

@@ -1,0 +1,22 @@
+{
+  "name": "easyeda",
+  "version": "0.1.0-dev.20261019.6.preview.20261227.1",
+  "description": "嘉立创 EDA / EasyEDA 专业版技能与原生 MCP 接入；本地开发候选。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full AIGC Plugins"
+  },
+  "keywords": [
+    "easyeda",
+    "pcb",
+    "schematic",
+    "manufacturing"
+  ],
+  "skills": "./skills/",
+  "mcpServers": {
+    "easyeda-native": {
+      "type": "http",
+      "url": "http://127.0.0.1:31637/mcp"
+    }
+  }
+}

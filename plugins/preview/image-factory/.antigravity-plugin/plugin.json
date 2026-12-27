@@ -1,0 +1,13 @@
+{
+  "name": "image-factory",
+  "version": "0.9.3-preview.20261227.1",
+  "description": "批量出图先计划再执行：提示词、审批、生成、质量评估与中断恢复，每张图都有回执。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "repository": "https://github.com/full-aigc-plugins/image-factory-plugin",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "Image（批量 AI 出图）"
+}

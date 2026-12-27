@@ -5,7 +5,7 @@ import path from "node:path";
 import process from "node:process";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { validatePortableMcp } from "./portable-mcp-config.mjs";
+import { supportsManifest, validatePortableMcp } from "./portable-mcp-config.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const workspace = path.resolve(root, "..", "full-aigc-plugins-repositories");
@@ -489,7 +489,7 @@ for (let index = 0; index < (catalogOnly ? 0 : catalog.plugins.length); index +=
     : null;
   if (fs.existsSync(portableManifestPath)) {
     const portable = JSON.parse(fs.readFileSync(portableManifestPath, "utf8"));
-    if (portable.$schema !== "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json") {
+    if (!supportsManifest(portable.$schema)) {
       errors.push(`${plugin.id}: plugin.json has an unsupported Agent Plugins schema`);
     }
     if (portable.name !== plugin.id) errors.push(`${plugin.id}: plugin.json name is ${portable.name}`);

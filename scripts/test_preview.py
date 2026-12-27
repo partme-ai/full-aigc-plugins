@@ -1,0 +1,174 @@
+"""市场预览的版本、包边界与技能保留测试。"""
+
+import json
+import tempfile
+import unittest
+from pathlib import Path
+
+import build_preview as preview
+
+
+class PreviewTest(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        self.out = Path(tmp.name)
+        self.pkg = self.out / "plugins/example"
+        self.info = {"name": "example", "version": "1.2.3", "description": "示例插件"}
+        preview.write(self.pkg / ".codex-plugin/plugin.json", self.info)
+        preview.write(
+            self.pkg / "plugin.json",
+            dict(self.info, **{"$schema": preview.schema("plugin", "1.0.0")}),
+        )
+        self.skill = self.pkg / "skills/example-use/SKILL.md"
+        self.skill.parent.mkdir(parents=True)
+        self.skill.write_text(
+            "---\nname: example-use\ndescription: 需要示例时使用\n---\n# 说明\n完整保留\n"
+        )
+
+    def test_no_fake_servers_or_skill_loss(self):
+        before = self.skill.read_bytes()
+        item = preview.adapt(self.pkg)
+        preview.catalogs(self.out, [item])
+        self.assertEqual(self.skill.read_bytes(), before)
+        self.assertFalse((self.pkg / "mcp.json").exists())
+        for path in preview.HOSTS:
+            self.assertEqual(preview.read(self.pkg / path)["name"], "example")
+        for path in preview.MARKETS:
+            self.assertEqual(len(preview.read(self.out / path)["plugins"]), 1)
+
+    def test_mcp_roots_and_unknown_extensions(self):
+        doc = preview.read(self.pkg / "plugin.json")
+        doc["extensions"] = {"org.example": {"toggle": True}}
+        preview.write(self.pkg / "plugin.json", doc)
+        (self.pkg / "server.js").touch()
+        preview.write(
+            self.pkg / "mcp.json",
+            {
+                "$schema": preview.schema("mcp", "1.0.0"),
+                "mcpServers": {
+                    "server": {
+                        "type": "stdio",
+                        "command": "node",
+                        "args": ["./server.js"],
+                    }
+                },
+            },
+        )
+        preview.adapt(self.pkg)
+        self.assertEqual(
+            preview.read(self.pkg / "plugin.json")["extensions"], doc["extensions"]
+        )
+        self.assertEqual(
+            preview.read(self.pkg / "mcp.json")["$schema"], preview.schema("mcp")
+        )
+        self.assertEqual(
+            preview.read(self.pkg / ".mcp.json")["mcpServers"]["server"]["args"],
+            ["${CLAUDE_PLUGIN_ROOT}/server.js"],
+        )
+
+    def test_reject_missing_and_escaping_server(self):
+        for arg in ["./missing.js", "./../../../escape.js"]:
+            preview.write(
+                self.pkg / "mcp.json",
+                {
+                    "$schema": preview.schema("mcp", "1.0.0"),
+                    "mcpServers": {
+                        "server": {"type": "stdio", "command": "node", "args": [arg]}
+                    },
+                },
+            )
+            with self.assertRaises(ValueError):
+                preview.adapt(self.pkg)
+
+    def test_bad_name_and_yaml(self):
+        for body in [
+            "name: wrong\ndescription: test",
+            "name: example-use\ndescription: bad: yaml",
+        ]:
+            self.skill.write_text("---\n" + body + "\n---\n# 楼层平面图")
+            with self.assertRaises(ValueError):
+                preview.adapt(self.pkg)
+
+    def test_nonstandard_metadata_and_long_body_survive(self):
+        folder = self.pkg / "skills/video-sync"
+        folder.mkdir()
+        file = folder / "SKILL.md"
+        body = "# 既有操作\n" + ("保留每一条说明。\n" * 462)
+        file.write_text(
+            "---\nname: video-sync\ndescription: 镜头对齐\nversion: 1.0.0\nallowed-tools: [Read, Glob]\n---\n"
+            + body
+        )
+        preview.adapt(self.pkg)
+        data = preview.check_skill(file)
+        self.assertEqual(data["metadata"]["version"], "1.0.0")
+        self.assertEqual(data["allowed-tools"], "Read Glob")
+        self.assertIn(body, file.read_text())
+        self.assertLess(len(file.read_text().splitlines()), 500)
+        self.assertIn("原片时间戳", (folder / "references/review-guide.md").read_text())
+        self.assertIn(
+            "version: 1.0.0",
+            (folder / "references/original-frontmatter.yaml").read_text(),
+        )
+
+    def test_conflicting_reference_is_preserved(self):
+        dest = self.pkg / "skills/video-sync"
+        (dest / "references").mkdir(parents=True)
+        (dest / "SKILL.md").write_text(
+            "---\nname: video-sync\ndescription: 对齐镜头\n---\n# 说明\n"
+        )
+        original = dest / "references/anti-patterns.md"
+        original.write_text("珍贵原文")
+        with self.assertRaises(ValueError):
+            preview.adapt(self.pkg)
+        self.assertEqual(original.read_text(), "珍贵原文")
+
+    def test_hooks_translate_context_and_never_execute_a_prompt(self):
+        import subprocess
+        import sys
+
+        hook = self.pkg / "hooks/check_example_intent.py"
+        hook.parent.mkdir()
+        hook.write_text(
+            'import json,sys\nif json.load(sys.stdin)["prompt"] == "测试": print("核对来源")\n'
+        )
+        native = {
+            "hooks": {
+                "UserPromptSubmit": [
+                    {
+                        "hooks": [
+                            {
+                                "type": "command",
+                                "command": 'python3 "${CLAUDE_PLUGIN_ROOT}/hooks/check_example_intent.py"',
+                            }
+                        ]
+                    }
+                ]
+            }
+        }
+        preview.write(hook.parent / "hooks.json", native)
+        preview.adapt(self.pkg)
+        self.assertEqual(preview.read(hook.parent / "hooks.json"), native)
+        adapter = preview.read(self.pkg / "hooks.json")["hooks"]["UserPromptSubmit"][0]
+        for prompt, expected in [("测试", "核对来源"), ("$(echo bad)", None)]:
+            argv = [
+                arg.replace("${PLUGIN_ROOT}", str(self.pkg)) for arg in adapter["args"]
+            ]
+            result = subprocess.run(
+                [sys.executable, *argv],
+                check=True,
+                text=True,
+                input=json.dumps(
+                    {
+                        "hook_event_name": "UserPromptSubmit",
+                        "prompt": prompt,
+                        "session_id": "fixture",
+                        "cwd": "/",
+                    }
+                ),
+                capture_output=True,
+            )
+            self.assertEqual(
+                json.loads(result.stdout) if expected else result.stdout,
+                {"additional_context": expected} if expected else "",
+            )

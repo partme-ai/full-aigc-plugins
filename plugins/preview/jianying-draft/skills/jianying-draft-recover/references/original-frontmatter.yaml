@@ -1,0 +1,4 @@
+
+name: jianying-draft-recover
+description: "Recover JianYing Rust jobs and drafts through task inspection, audit, explicit retry, transaction snapshots, and fail-closed handling of ambiguous external operations."
+license: Apache-2.0

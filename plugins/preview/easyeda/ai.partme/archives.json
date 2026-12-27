@@ -1,0 +1,6 @@
+{
+  "skills/easyeda-format-skill/references/v2-examples.zip": {
+    "destination": "skills/easyeda-format-skill/upstream/companions/easyeda-file-format-v2/examples/easyeda-pro-v2.2-format-example",
+    "sha256": "2657691dfa55b6f27d68f9f1f817ebe9e06431a7c4c682a3ee93bd1667fb1f8a"
+  }
+}

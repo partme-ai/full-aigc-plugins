@@ -1,0 +1,13 @@
+{
+  "name": "comfy-design",
+  "version": "0.6.3-preview.20261227.1",
+  "description": "一条链路跑完本地 ComfyUI 图、视频、音频与 3D 工作流；云模型只在你明确选择时启用。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "repository": "https://github.com/full-aigc-plugins/comfy-design-plugin",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "Comfy（ComfyUI 工作流）"
+}

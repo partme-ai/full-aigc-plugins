@@ -1,0 +1,3 @@
+
+name: blender-render-compositing
+description: Configure Blender Eevee or Cycles, render passes, color management, material baking, dependency packing, compositor nodes, and verified extended exports.

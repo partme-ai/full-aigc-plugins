@@ -1,0 +1,3 @@
+
+name: video-factory-recover
+description: Use when a Video Factory analysis, rough cut, review render, or final render was interrupted and the durable ledger must determine the only legal next action.

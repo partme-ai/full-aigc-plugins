@@ -1,0 +1,189 @@
+{
+  "schema": "jianyingcraft-tools/v1",
+  "source": "ui/tools.mjs",
+  "generatedBy": "ui/build-tools.mjs",
+  "toolCount": 17,
+  "publicToolCount": 14,
+  "tools": [
+    {
+      "name": "open_editor",
+      "public": true,
+      "description": "打开 JianyingCraft 编辑器面板。设置绝对工作区路径后，面板就绪前命令不可用。",
+      "params": {
+        "workspace": {
+          "type": "string",
+          "description": "工作区绝对路径；第一次打开时确定"
+        },
+        "path": {
+          "type": "string",
+          "description": "可选：工作区内的草稿目录相对路径"
+        }
+      }
+    },
+    {
+      "name": "open_browser_editor",
+      "public": true,
+      "description": "返回同一会话地址给宿主内置浏览器（这不等于宿主内嵌面板验收）。",
+      "params": {
+        "workspace": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "name": "editor_status",
+      "public": true,
+      "description": "查看引擎运行时、工作区与面板是否就绪。",
+      "params": {}
+    },
+    {
+      "name": "command_list",
+      "public": true,
+      "description": "列出可见引擎当前可执行的命令目录。不要凭记忆猜命令名。",
+      "params": {}
+    },
+    {
+      "name": "command_run",
+      "public": true,
+      "description": "在**可见编辑器**里执行一条引擎命令。这是真正的剪辑动作，会改用户看到的那份草稿。",
+      "params": {
+        "id": {
+          "type": "string",
+          "description": "真实引擎命令 id，先用 command_list 取目录"
+        },
+        "params": {
+          "type": "object",
+          "description": "命令参数对象"
+        }
+      }
+    },
+    {
+      "name": "inspect",
+      "public": true,
+      "description": "读取可见引擎当前草稿的真实结构与未覆盖项。",
+      "params": {}
+    },
+    {
+      "name": "open_file",
+      "public": true,
+      "description": "把工作区内的草稿目录导入可见编辑器。",
+      "params": {
+        "path": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "name": "save_project",
+      "public": true,
+      "description": "把可见引擎中的草稿导出到工作区内的全新路径。",
+      "params": {
+        "path": {
+          "type": "string",
+          "description": "把可见引擎里的草稿导出到工作区内的 NEW 路径"
+        }
+      }
+    },
+    {
+      "name": "save_file",
+      "public": true,
+      "description": "把工作区内已有文件复制到全新路径。",
+      "params": {
+        "source": {
+          "type": "string"
+        },
+        "path": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "name": "list_files",
+      "public": true,
+      "description": "列出工作区内的草稿目录与文件。",
+      "params": {}
+    },
+    {
+      "name": "screenshot",
+      "public": true,
+      "description": "让可见面板回报它当前画面的 PNG，用于人工确认 Agent 操作是否真的显示出来。",
+      "params": {}
+    },
+    {
+      "name": "engine_diagnose",
+      "public": true,
+      "description": "诊断宿主侧 jianying-cli 运行时（锁定版本、平台、缓存路径、是否可用）。",
+      "params": {}
+    },
+    {
+      "name": "engine_cli_list",
+      "public": true,
+      "description": "列出宿主侧 jianying-cli 的真实命令目录（预览渲染、结构校验、草稿库发布等）。",
+      "params": {
+        "search": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "name": "engine_cli_run",
+      "public": true,
+      "description": "在工作区内执行宿主侧 jianying-cli 命令。这些动作发生在宿主侧，不经面板引擎。",
+      "params": {
+        "argv": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "宿主侧 jianying-cli 命令，例如 [\"verify\",\"draft-a\",\"--json\"]"
+        }
+      }
+    },
+    {
+      "name": "_panel_poll",
+      "public": false,
+      "description": "",
+      "params": {
+        "pageId": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "name": "_panel_reply",
+      "public": false,
+      "description": "",
+      "params": {
+        "pageId": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "result": {},
+        "error": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "name": "_panel_download",
+      "public": false,
+      "description": "",
+      "params": {
+        "pageId": {
+          "type": "string"
+        },
+        "name": {
+          "type": "string"
+        },
+        "data": {
+          "type": "string"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,153 @@
+{
+  "repository": "https://github.com/partme-ai/full-aigc-plugins.git",
+  "base": "3512da495b5c3e773381d7a2ab42ccfaf62bd897",
+  "ref": "verify-aigc-20261227",
+  "plugins": {
+    "artcraft": {
+      "repository": "artcraft-plugin",
+      "commit": "cdd58228e3a16d9881241f87784b2163315df9f3",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/artcraft",
+      "version": "0.1.0-dev.142.preview.20261227.1",
+      "skills": 11
+    },
+    "blender-design": {
+      "repository": "blender-design-plugin",
+      "commit": "db74dab136267ec44551d10dfe034321811ae61b",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/blender-design",
+      "version": "0.16.3-preview.20261227.1",
+      "skills": 38
+    },
+    "comfy-design": {
+      "repository": "comfy-design-plugin",
+      "commit": "19769904f7273d091ff969fa1b8d5399bed1dd21",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/comfy-design",
+      "version": "0.6.3-preview.20261227.1",
+      "skills": 14
+    },
+    "content-factory": {
+      "repository": "content-factory-plugin",
+      "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/content-factory",
+      "version": "1.0.0-rc.6.preview.20261227.1",
+      "skills": 8
+    },
+    "dreamina-canvas": {
+      "repository": "dreamina-canvas-plugin",
+      "commit": "e381ec93efb4e188fe09443a59c8676b145efa86",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/dreamina-canvas",
+      "version": "0.6.2-preview.20261227.1",
+      "skills": 11
+    },
+    "dreamina-design": {
+      "repository": "dreamina-design-plugin",
+      "commit": "15f25dccad8981d0afc994cf13aa40ff1e9789ac",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/dreamina-design",
+      "version": "0.8.3-preview.20261227.1",
+      "skills": 24
+    },
+    "dreamina-novel": {
+      "repository": "dreamina-novel-plugin",
+      "commit": "2ee184e2ebcd1dc48aec9f80a11ede8cda38bf97",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/dreamina-novel",
+      "version": "0.1.0-dev.20261111.1.preview.20261227.1",
+      "skills": 8
+    },
+    "easyeda": {
+      "repository": "easyeda-plugin",
+      "commit": "70fcc7f790a41de2cb2c1abd4c808ebb64f2b851",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/easyeda",
+      "version": "0.1.0-dev.20261019.6.preview.20261227.1",
+      "skills": 33
+    },
+    "image-factory": {
+      "repository": "image-factory-plugin",
+      "commit": "20d0d8c84620081b775d9c1854b698d25ffb9e1b",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/image-factory",
+      "version": "0.9.3-preview.20261227.1",
+      "skills": 10
+    },
+    "jianyingcraft": {
+      "repository": "jianying-craft-plugin",
+      "commit": "4b024183b0a99b87bb51867100ee4862ac03f759",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/jianyingcraft",
+      "version": "0.1.0-preview.20261227.1",
+      "skills": 15
+    },
+    "jianying-draft": {
+      "repository": "jianying-draft-plugin",
+      "commit": "18de4cc9935008190bcf816d1b8573e284470014",
+      "org": "partme-ai",
+      "path": "./plugins/preview/jianying-draft",
+      "version": "0.29.8-preview.20261227.1",
+      "skills": 24
+    },
+    "maya-design": {
+      "repository": "maya-design-plugin",
+      "commit": "28c50fa4150ef39683c75d518cee34d22dff66e5",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/maya-design",
+      "version": "0.2.3-preview.20261227.1",
+      "skills": 6
+    },
+    "minimax-design": {
+      "repository": "minimax-design-plugin",
+      "commit": "aa34af20f3673a20327524bab3e1ba26b755ecf0",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/minimax-design",
+      "version": "0.5.3-preview.20261227.1",
+      "skills": 14
+    },
+    "video-factory": {
+      "repository": "video-factory-plugin",
+      "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/video-factory",
+      "version": "0.5.3-preview.20261227.1",
+      "skills": 9
+    },
+    "volcengine-design": {
+      "repository": "volcengine-design-plugin",
+      "commit": "96eb2287181d776341de1b03b5015c5f78109638",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/volcengine-design",
+      "version": "0.2.3-preview.20261227.1",
+      "skills": 7
+    },
+    "xuanji": {
+      "repository": "xuanji-plugin",
+      "commit": "0c7a6d26a88cceedc641c77460fe185adc192411",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/xuanji",
+      "version": "0.2.3-preview.20261227.1",
+      "skills": 10
+    }
+  },
+  "dsh": {
+    "artcraft": "@full-aigc-plugins/artcraft",
+    "blender-design": "blender-design",
+    "comfy-design": "comfy-design",
+    "content-factory": "@full-aigc-plugins/content-factory-plugin",
+    "dreamina-canvas": "dreamina-canvas",
+    "dreamina-design": "dreamina-design",
+    "dreamina-novel": "dreamina-novel",
+    "easyeda": "easyeda",
+    "image-factory": "image-factory",
+    "jianyingcraft": "jianyingcraft",
+    "jianying-draft": "jianying-draft",
+    "maya-design": "maya-design",
+    "minimax-design": "minimax-design",
+    "video-factory": "video-factory",
+    "volcengine-design": "volcengine-design",
+    "xuanji": "xuanji"
+  }
+}
