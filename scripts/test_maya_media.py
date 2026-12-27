@@ -1,6 +1,7 @@
 """用内存生成的 MP4 元数据验证市场分发包，无需 Maya 或 FFmpeg。"""
 import importlib.util
 import json
+import os
 import subprocess
 import shutil
 import struct
@@ -39,8 +40,8 @@ class MayaMediaTest(unittest.TestCase):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
         self.video = Path(tmp.name) / "clip.mp4"
-        root = ROOT / "plugins/preview/maya-design"
-        if not root.exists():
+        root = Path(os.environ.get("AIGC_INSTALLED_MAYA", ROOT / "plugins/preview/maya-design"))
+        if "AIGC_INSTALLED_MAYA" not in os.environ and not root.exists():
             from build_preview import protect_maya_media
             root = Path(tmp.name)
             shutil.copytree(ROOT / "plugins/maya-design/scripts", root / "scripts")
@@ -75,6 +76,16 @@ class MayaMediaTest(unittest.TestCase):
         self.video.write_bytes(movie(1000, [(20, 25), (30, 50)]))
         self.assertEqual(self.media_probe.probe(self.video)["fps"], 25)
 
+    def test_incomplete_video_rejected_even_with_matching_digest(self):
+        for key in (b"hdlr", b"stts"):
+            with self.subTest(missing=key):
+                self.video.write_bytes(movie().replace(key, b"free"))
+                receipt = dict(media_path=str(self.video), media_sha256=self.media_probe.sha256(self.video))
+                with self.assertRaises(self.media_probe.MediaProbeError):
+                    self.media_probe.probe(self.video)
+                with self.assertRaises(self.media_probe.MediaProbeError):
+                    self.media_probe.validate_receipt(receipt)
+
     def test_invalid_table(self):
         for data in [movie(extra=1), movie(runs=[]), movie(runs=[(1, 0)]), movie()[:-1]]:
             with self.subTest(size=len(data)), self.assertRaises(self.media_probe.MediaProbeError):
@@ -97,3 +108,34 @@ class MayaMediaTest(unittest.TestCase):
             else:
                 self.assertNotEqual(call.returncode, 0)
                 self.assertEqual(json.loads(call.stderr)["code"], "MEDIA_INVALID")
+
+
+class UpstreamMayaTest(unittest.TestCase):
+    def test_probe_and_playblast(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            original = ROOT / "plugins/maya-design"
+            package = Path(os.environ.get("AIGC_INSTALLED_MAYA", ROOT / "plugins/preview/maya-design"))
+            if "AIGC_INSTALLED_MAYA" not in os.environ and not package.exists():
+                from build_preview import protect_maya_media
+                shutil.copytree(original / "scripts", root / "scripts")
+                protect_maya_media(root)
+                shutil.copytree(original / "schemas", root / "schemas")
+            else:
+                for directory in ("scripts", "schemas"):
+                    shutil.copytree(package / directory, root / directory)
+            tests = root / "tests"
+            (tests / "fakes").mkdir(parents=True)
+            for file in ("test_media_probe.py", "test_playblast.py", "fakes/fake_maya_cmds.py"):
+                shutil.copyfile(original / "tests" / file, tests / file)
+            # 只校正临时测试副本。上游快照和被测脚本均保持原样。
+            fixture = ROOT / "scripts/templates/maya-media-tests.patch"
+            subprocess.run(["git", "apply", "--no-index", "--unidiff-zero", fixture],
+                           cwd=root, check=True)
+            result = subprocess.run(
+                [sys.executable, "-B", "-m", "unittest", "discover", "-v", "-s", "tests"],
+                cwd=root, capture_output=True, text=True, timeout=90,
+            )
+            self.assertEqual(result.returncode, 0, result.stderr)
+            self.assertIn("Ran 29 tests", result.stderr)
+            self.assertNotIn("skipped=", result.stderr)

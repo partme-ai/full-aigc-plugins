@@ -26,6 +26,25 @@ class PreviewTest(unittest.TestCase):
             "---\nname: example-use\ndescription: 需要示例时使用\n---\n# 说明\n完整保留\n"
         )
 
+    def test_comfy_platform_pin(self):
+        rel = "vendor/comfyui-mcp-server/requirements-pinned.txt"
+        base = Path(__file__).resolve().parents[1] / "plugins"
+        original = (base / "comfy-design" / rel).read_bytes()
+        result = original.replace(b"pywin32==312", b'pywin32==312; sys_platform == "win32"')
+        self.assertNotEqual(result, original)
+        self.assertIn(b"mcp==1.9.4", result)
+        lock = self.pkg / rel
+        lock.parent.mkdir(parents=True)
+        lock.write_bytes(original)
+        preview.protect_comfy_platform(self.pkg)
+        self.assertEqual(lock.read_bytes(), result)
+        packaged = base / "preview/comfy-design" / rel
+        if packaged.exists():
+            self.assertEqual(packaged.read_bytes(), result)
+        lock.write_bytes(original.replace(b"==312", b"==313"))
+        with self.assertRaises(ValueError):
+            preview.protect_comfy_platform(self.pkg)
+
     def test_review_language(self):
         from skill_guidance import instructions, resources
 

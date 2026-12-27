@@ -90,3 +90,14 @@
 - **WHEN** a reader needs the result of a common task or needs to distinguish neighboring tasks
 - **THEN** each skill links to a worked example with a specific request, reproducible checks, the exact reply and an alternate route if the intent changes
 - **AND** preserve prior examples and original commands, distinguish illustrative outputs from executions, and keep operation and verification headings distinct in Chinese
+
+#### Scenario: Install the local Comfy MCP dependencies
+
+- **WHEN** a user runs the packaged setup on macOS, Linux or Windows
+- **THEN** install the pinned Windows API package only on Windows and retain every other dependency pin, including the MCP server protocol dependency
+
+#### Scenario: Verify Maya frame timing independently of clock frequency
+
+- **WHEN** running the upstream probe and playblast regressions against the packaged scripts
+- **THEN** use a video handler and a valid sample timing table, distinguish 24 frames per second from 24000 ticks per second and verify the fresh receipt
+- **AND** keep rejecting missing video handlers and timing tables even with a matching file digest

@@ -25,10 +25,10 @@
       "name": "comfy-design",
       "displayName": "Comfy（ComfyUI 工作流）",
       "description": "一条链路跑完本地 ComfyUI 图、视频、音频与 3D 工作流；云模型只在你明确选择时启用。",
-      "version": "0.6.3-preview.20261227.12",
+      "version": "0.6.3-preview.20261227.13",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/comfy-design.zip",
-        "sha256": "a7668a7e2149e3aff7d962d52fa832419518d6f7853780031b5012eb2441f005"
+        "sha256": "cd498827e8d28de988ac07274b1215e8f5b5f66c4c09cc6f2764fa1cc2da6a50"
       }
     },
     {

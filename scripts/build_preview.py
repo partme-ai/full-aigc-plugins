@@ -41,7 +41,7 @@ MARKETS = (
     ".codebuddy-plugin/marketplace.json",
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
-BUILD = "preview.20261227.12"
+BUILD = "preview.20261227.13"
 
 
 def read(path):
@@ -195,6 +195,15 @@ def protect_minimax_preflight(root):
         raise ValueError("MiniMax 预检补丁结果与已测版本不符")
 
 
+def protect_comfy_platform(root):
+    """保留依赖锁定版本，仅在 Windows 安装 pywin32。"""
+    path = root / "vendor/comfyui-mcp-server/requirements-pinned.txt"
+    data = path.read_bytes()
+    if hashlib.sha256(data).hexdigest() != "05d946c17bfa54cfb1693baf6b2d00bb84daf7a7f54786d1595aed989986b0d4":
+        raise ValueError("Comfy MCP 依赖锁已变更，请重新核对平台条件")
+    path.write_bytes(data.replace(b"pywin32==312", b'pywin32==312; sys_platform == "win32"'))
+
+
 def protect_maya_media(root):
     """在市场包内校正 Maya 的视频回执，来源或结果变化时停止。"""
     def hashes():
@@ -235,6 +244,8 @@ def adapt(root):
         if change:
             changes[file.parent.name] = change
             check_skill(file)
+    if root.name == "comfy-design":
+        protect_comfy_platform(root)
     if root.name == "maya-design":
         protect_maya_media(root)
     if root.name == "minimax-design":
@@ -292,7 +303,7 @@ def adapt(root):
         raise ValueError(f"{root.name} 与清单不一致")
     display = iface.get("displayName") or doc.get("displayName") or root.name
     original = doc["version"].split("+")[0]
-    build = BUILD
+    build = BUILD if root.name == "comfy-design" else "preview.20261227.12"
     version = original + ("." if "-" in original else "-") + build
     doc.update(
         {"$schema": schema("plugin"), "displayName": display, "version": version}
