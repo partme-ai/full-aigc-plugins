@@ -1,0 +1,4 @@
+
+name: comfy-generate-audio
+description: "Generate audio using Comfy Cloud based on the user's description: $ARGUMENTS"
+license: Apache-2.0

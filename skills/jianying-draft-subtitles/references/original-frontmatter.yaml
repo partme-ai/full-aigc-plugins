@@ -1,0 +1,4 @@
+
+name: jianying-draft-subtitles
+description: "Import, edit, style, translate, export, and verify JianYing captions through Rust CLI commands while preserving measured timing and evidence boundaries."
+license: Apache-2.0

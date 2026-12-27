@@ -252,3 +252,31 @@ class PreviewTest(unittest.TestCase):
             with self.subTest(skill=key):
                 for fact in mandatory:
                     self.assertIn(fact, cases[key]["answer"])
+
+    def test_gemini_uses_aggregate_git_root_without_server_collisions(self):
+        from gemini_market import servers_for
+
+        root = "${extensionPath}/plugins/preview/artist"
+        servers = servers_for(
+            "artist",
+            {
+                "stdio": {"command": "node", "args": ["${extensionPath}/start.mjs"]},
+                "pkg": {
+                    "command": "python3",
+                    "args": ["-m", "scripts.main"],
+                    "env": {"PYTHONPATH": "${extensionPath}"},
+                },
+                "remote": {"serverUrl": "https://example.test/mcp"},
+            },
+        )
+        self.assertEqual(servers["stdio"]["args"], [root + "/start.mjs"])
+        self.assertEqual(servers["pkg"]["env"]["PYTHONPATH"], root)
+        self.assertEqual(servers["pkg"]["cwd"], root)
+        self.assertEqual(servers["remote"], {"httpUrl": "https://example.test/mcp"})
+        with self.assertRaises(ValueError):
+            servers_for(
+                "artist",
+                {"bad": {"serverUrl": "https://example.test/mcp", "command": "node"}},
+            )
+        with self.assertRaises(ValueError):
+            servers_for("../bad", {})

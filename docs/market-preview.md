@@ -43,3 +43,18 @@ ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个�
 在临时配置中打开自定义插件索引后，添加 [同仓验证索引](https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/dsh/preview.json)。索引固定到已同步的 Git 提交，使用实际的组合包名。正式索引仍位于 `dsh/index.json`。
 
 更新验证包后，先提交并同步插件内容，再从本市场 Git 克隆运行 `python3 -B scripts/check_preview_channels.py --pin HEAD`。检查索引变更后提交。省略 `--pin` 只检查索引和归档，不写文件。归档大小为本地 Git 估算，最终由 ZCode 下载结果确认。
+
+## 使用完整市场的其他宿主
+
+所有验证都使用同一个 Git 市场及验证分支。在新的隔离配置中操作，避免重名市场覆盖。安装后核对实际版本、来源和技能目录。仅查看市场列表不会安装插件。
+
+- Grok Build 使用 `grok plugin marketplace add https://github.com/partme-ai/full-aigc-plugins.git --git-ref verify-aigc-20261227`，再按该市场列出的名称选择插件。确认来源后才允许加载其工具。
+- Qoder CLI 的 `plugins marketplace add`、CodeBuddy 和 WorkBuddy 的 `plugin marketplace add` 可接收上面通过 Git 同步的**整个市场根目录**。先核对 `git remote get-url origin` 和 `git rev-parse HEAD`，然后通过 `插件名@full-aigc-plugins` 选取条目。不要使用子目录作为市场。
+- Kimi Code 用 `/plugins marketplace https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/kimi-marketplace.json` 进入同仓验证目录，逐项核对工作区、来源和加载权限。
+- Gemini CLI 按仓库安装扩展。根扩展合并了本市场所列插件的技能和 MCP 配置，使用一个开关控制整套扩展。用 `gemini extensions install https://github.com/partme-ai/full-aigc-plugins.git --ref verify-aigc-20261227` 从 Git 拉取，核对请求的服务与权限，再用 `gemini extensions list` 和 `gemini skills list` 检查。不要给 Git 源码 ZIP 配置该入口。ZIP 已含完整标准包，不再重复展开 Gemini 根扩展。
+
+在尚未生成根扩展的验证暂存目录运行 `python3 -B scripts/gemini_market.py --generate`。命令只读取 `preview-sources.json` 声明的本市场插件，逐个校验插件名、版本和技能目录，将本地服务的工作目录指向对应的标准包。省略 `--generate` 仅比对所有技能内容和服务清单。若需重建，先产生新的暂存目录，不直接改写已安装的扩展。
+
+## 中文使用案例
+
+每个技能的 `examples/decision.md` 用一个具体请求说明可交付内容、判断依据和常见误判。请求与答复按技能名维护在 `scripts/field-cases.tsv`。构建会检查技能与案例的一一对应关系，已有资料冲突时停止。示例中的时间、文件或任务号仅为说明，实际操作要使用用户当前的输入和授权。

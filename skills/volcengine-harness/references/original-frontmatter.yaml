@@ -1,0 +1,3 @@
+
+name: volcengine-harness
+description: "Volcengine calling spec: the two independent credential families (ARK_API_KEY for Seedream/Seedance/chat; VOLCENGINE_APP_ID+ACCESS_TOKEN for Doubao ASR/TTS), the four deterministic clients, cost gates (discovery free, generation billed), and the submit-once discipline for video tasks. Read this before any Volcengine call."

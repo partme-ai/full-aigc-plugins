@@ -13,3 +13,8 @@ antigravity/bulk/** -text
 /antigravity/bulk export-ignore
 # ZCode 上限 20,000 个 ZIP 条目。Codex 使用 Git 克隆读取兼容副本。
 /plugins/codex export-ignore
+
+# Gemini CLI 使用 Git 根扩展。源码 ZIP 中已有标准包，无需再次展开。
+skills/** -text
+/skills export-ignore
+/gemini-extension.json export-ignore

@@ -1,0 +1,61 @@
+---
+name: blender-managed
+description: Start a non-invasive Blender design session from Codex without installing a Blender Add-on. Use for new projects or when the user wants Codex to launch Blender. 需要核查受管 Blender 实例能否复用时使用。
+---
+> [中文示例 · 我正在手工改模型，能另开一个会话做预览吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+
+# Managed Blender Session
+
+Use `python3 scripts/launch_harness.py --session-id <unique-id> --output-root <approved-root>`.
+For an authorized automatic task add `--execution-mode auto_with_budget` and repeated
+`--export-format blend --export-format mp4` for its requested formats; add
+`--allow-designed-proxies` only when the user permitted original substitute assets.
+Use `--execution-mode review_only` for a read-only session. Omission remains interactive.
+The launcher starts `scripts/managed_bootstrap.py` in foreground mode with
+`--disable-autoexec`. Do not change Blender preferences. A project path must be an authorized
+regular `.blend`; omit it for a new design.
+
+Wait for the private `0600` session descriptor, then communicate through `harness_cli.py`.
+Keep Blender alive until the user closes it or authorizes `session.close`. Never fall back to
+unreviewed arbitrary Python when the Harness fails to start.
+
+Verify `session.status` reports the requested mode. The temporary Codex Live Session panel and
+viewport header expose progress and takeover controls. Use `view.set`, `view.focus`,
+`playback.set_frame` and `playback.set` rather than an expert script for UI review.
+If no foreground viewport exists, report that specific condition; do not claim the user can
+see operations. Read [command reference](references/foreground-policy.md).
+
+## 快速开始与能力边界说明
+
+什么时候使用？需要核查受管 Blender 实例能否复用时，个人可直接说明目标，团队可指定版本、保留项和复核格式。
+- “核查受管 Blender 实例能否复用，先只读检查。”
+- “请对照两个版本，列出实例归属、应用版本和工程路径的差异。”
+- “出现了‘误关用户自行打开的实例’，先给修复建议，保留原件。”
+
+- **擅长**　核对实例归属、应用版本和工程路径，比较版本差异，复查“误关用户自行打开的实例”。
+- **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
+- **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
+
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
+
+## 复核流程
+
+### Step 1 确认范围
+先看[只读检查](examples/review-request.md)。只复核时不写入。多项任务先保全原件，再排查阻塞，最后调整格式。缺资料时先给假设方案，再说明缺少的具体版本、应从何处补充，避免直接粘贴报错。
+### Step 2 确定基准
+核对实例归属、应用版本和工程路径，有多版时加载[对照示例](examples/review-comparison.md)。
+### Step 3 定位风险
+重点排查“误关用户自行打开的实例”。证据不足时标待核，不能用假设替代观测。
+### Step 4 提出修正
+建议先只操作本任务明确拥有的实例。实际操作按原流程的权限、工具和依赖约束执行。
+### Step 5 自检交付
+逐项列出观察、判断依据与下一步。核查原稿和未授权区域未被改动，按[交接示例](examples/review-delivery.md)列出依据和未验证项。
+
+## Gotchas · 常见问题
+
+1. **只有一句需求？**　给假设方案，先确认影响判断的版本与输入。
+2. **先检查什么？**　从实例归属、应用版本和工程路径开始。
+3. **容易误判什么？**　误关用户自行打开的实例。参见[反模式](references/anti-patterns.md)。
+4. **如何修正？**　只操作本任务明确拥有的实例。先给[影响范围](examples/review-correction.md)。
+5. **执行中断？**　按[恢复示例](examples/review-interrupted.md)查原状态，避免重复计费。
+6. **要换宿主或交给团队？**　查[进阶问题](references/faq-deep.md)，核实可用工具并脱敏。

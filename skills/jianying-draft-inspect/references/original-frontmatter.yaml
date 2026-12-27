@@ -1,0 +1,4 @@
+
+name: jianying-draft-inspect
+description: "Inspect JianYing media and drafts read-only through Rust CLI probes, structural summaries, validation, and explicit evidence-level reporting."
+license: Apache-2.0

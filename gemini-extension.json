@@ -1,0 +1,45 @@
+{
+  "name": "full-aigc-plugins",
+  "version": "0.1.0-preview.20261227.3",
+  "description": "通过 Full AIGC 市场提供图像、短片、三维、内容制作和工程设计能力。",
+  "mcpServers": {
+    "partme_blender": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/plugins/preview/blender-design/scripts/mcp_bootstrap.mjs"
+      ],
+      "cwd": "${extensionPath}/plugins/preview/blender-design"
+    },
+    "comfy-mcp": {
+      "command": "python3",
+      "args": [
+        "${extensionPath}/plugins/preview/comfy-design/scripts/comfy_mcp_bootstrap.py"
+      ],
+      "cwd": "${extensionPath}/plugins/preview/comfy-design"
+    },
+    "comfy-cloud": {
+      "httpUrl": "https://cloud.comfy.org/mcp"
+    },
+    "dreamina_design": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "scripts.dreamina_mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "${extensionPath}/plugins/preview/dreamina-design"
+      },
+      "cwd": "${extensionPath}/plugins/preview/dreamina-design"
+    },
+    "easyeda-native": {
+      "httpUrl": "http://127.0.0.1:31637/mcp"
+    },
+    "jianyingcraft-editor": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/plugins/preview/jianyingcraft/ui/dist/adapter.mjs"
+      ],
+      "cwd": "${extensionPath}/plugins/preview/jianyingcraft"
+    }
+  }
+}

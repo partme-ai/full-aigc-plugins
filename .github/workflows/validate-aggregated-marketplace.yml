@@ -51,6 +51,7 @@ jobs:
           python -B -m unittest discover -s scripts -p test_preview.py
           python -B scripts/check_preview.py . --schemas .
           python -B scripts/check_preview_channels.py
+          python -B scripts/gemini_market.py
           node scripts/sync-codex-local-manifests.mjs
       - name: Verify production indexes, DSH, Codex, distribution and release tests
         env:

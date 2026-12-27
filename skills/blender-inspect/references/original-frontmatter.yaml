@@ -1,0 +1,3 @@
+
+name: blender-inspect
+description: "Inspect an active Blender scene read-only before Codex designs, modifies, previews, or exports it."
