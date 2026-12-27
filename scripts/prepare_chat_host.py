@@ -3,7 +3,9 @@ import argparse
 import json
 from pathlib import Path
 import os
+import secrets
 import shlex
+import shutil
 import subprocess
 import tempfile
 import sys
@@ -55,13 +57,44 @@ def register_codex(root, path):
     print("请重启 Codex，通过 /hooks 审阅 UserPromptSubmit 后再验证。")
 
 
+def open_blank_scene(runtime, folder):
+    if os.environ.get("PARTME_BLENDER_DESCRIPTOR") or os.environ.get("CODEX_BLENDER_DESCRIPTOR"):
+        raise ValueError("当前指定了其他 Blender 会话，请先使用独立环境")
+    blender = shutil.which("blender")
+    if not blender and sys.platform == "darwin":
+        blender = "/Applications/Blender.app/Contents/MacOS/Blender"
+    if not blender or not Path(blender).is_file():
+        raise FileNotFoundError("找不到 Blender 可执行文件")
+    sdk = Path(subprocess.check_output(
+        [runtime["python"], "-I", "-B", "-c",
+         "import sysconfig; print(sysconfig.get_path('purelib'))"], text=True, timeout=20).strip())
+    if not (sdk / "partme_blender_mcp/harness/server.py").is_file():
+        raise FileNotFoundError("未找到 PartMe Blender SDK")
+    folder = folder.absolute()
+    folder.mkdir(parents=True, exist_ok=False)
+    output = folder / "output"
+    output.mkdir()
+    env = os.environ.copy()
+    for name in ("CONFIG", "SCRIPTS", "DATAFILES", "RESOURCES"):
+        path = folder / name.lower()
+        path.mkdir()
+        env["BLENDER_USER_" + name] = str(path)
+    command = [blender, "--factory-startup", "--disable-autoexec", "--python-exit-code", "17",
+               "--python", str(Path(__file__).resolve().with_name("blank_blender.py")),
+               "--", str(sdk), str(output), secrets.token_hex(4)]
+    subprocess.run(command, cwd=folder, env=env, check=True)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--blender", type=Path)
     parser.add_argument("--comfy", type=Path)
     parser.add_argument("--workbuddy-config", type=Path)
     parser.add_argument("--codex-hooks", type=Path)
+    parser.add_argument("--blank-scene", type=Path, help="以新目录启动独立空白 Blender，关闭该实例后命令返回")
     args = parser.parse_args()
+    if args.blank_scene and (not args.blender or args.comfy):
+        parser.error("空白场景需要单独指定 --blender 安装目录")
     if args.codex_hooks and (not args.comfy or args.workbuddy_config):
         parser.error("Codex 钩子需要单独指定 --comfy 安装目录")
     if not (args.comfy or args.blender) or (args.workbuddy_config and not args.comfy):
@@ -75,6 +108,8 @@ def main():
         if not Path(runtime["python"]).is_file():
             raise RuntimeError("Blender MCP 运行环境未就绪")
         print("Blender MCP", runtime["version"], "就绪")
+        if args.blank_scene:
+            open_blank_scene(runtime, args.blank_scene)
     if args.comfy:
         root = validate(args.comfy, "comfy-design", "codex" if args.codex_hooks else "preview")
         subprocess.run([sys.executable, "-B", "scripts/setup_comfy_mcp.py"],
