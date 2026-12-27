@@ -1,6 +1,6 @@
 {
   "name": "comfy-design",
-  "version": "0.6.3+market.1",
+  "version": "0.6.3+market.2",
   "private": true,
   "type": "module",
   "main": "./dsh/lib/index.js",

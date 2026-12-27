@@ -12,8 +12,8 @@ from host_preview import CODEX, codex_copy, google_archive
 from preview_integrity import verify_lock
 from stage_preview import REPO, REF, archive
 
-ACCEPTED = "85079b33033c3b638e1d5a43d542971b99e124b7"
-VERSION = "1.0.0"
+ACCEPTED = "aa770d41c5334096320a1a5c63c6287a0f0a8e60"
+VERSION = "1.0.1"
 
 
 def build(source, out):
@@ -40,9 +40,9 @@ def build(source, out):
         info = original["plugins"][name]
         old = info["version"]
         upstream = item["version"]
-        if old not in [upstream + sep + "preview.20261227.15" for sep in (".", "-")]:
+        if old not in [upstream + sep + "preview.20261227.19" for sep in (".", "-")]:
             raise ValueError("验收版本与目录不匹配 " + name)
-        version = upstream + "+market.1"
+        version = upstream + "+market.2"
         path = "./plugins/market/" + name
         release["plugins"][name] = dict(info, version=version, path=path,
                                          channel=channel, sourceVersion=upstream)

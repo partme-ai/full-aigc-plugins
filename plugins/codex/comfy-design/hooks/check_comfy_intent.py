@@ -1,36 +1,29 @@
-#!/usr/bin/env python3
-"""UserPromptSubmit hook: point Comfy-shaped requests at the plugin commands. Advisory only."""
-from __future__ import annotations
-
+"""Codex 本地任务在提交时加载当前安装包的 Comfy 调用规范。"""
 import json
+from pathlib import Path
 import re
 import sys
 
-INTENT_RE = re.compile(
-    r"comfy|comfyui|工作流生成|文生图|文生视频|图生视频|换背景|去背景|放大图|3d\s*生成",
-    re.IGNORECASE,
-)
 
-
-def main() -> int:
-    try:
-        payload = json.load(sys.stdin)
-    except Exception:
-        payload = {}
-    prompt = str(payload.get("prompt") or "") if isinstance(payload, dict) else ""
-    if prompt.strip().startswith("/"):
-        return 0
-    if INTENT_RE.search(prompt):
-        print(
-            "提示：该请求疑似 Comfy 相关。可用 /comfy-help 总览或细分命令 "
-            "(/comfy-generate-image /comfy-generate-video /comfy-generate-audio "
-            "/comfy-generate-3d /comfy-search-models /comfy-search-nodes "
-            "/comfy-search-templates /comfy-upscale-image /comfy-remove-background)；"
-            "默认走本地 comfy-mcp，本地无等价工具时"
-            "（partner_generate / upload_file / run_template 等）才升级 comfy-cloud。"
-        )
-    return 0
+def main():
+    request = json.loads(sys.stdin.buffer.read().decode("utf-8"))
+    if not isinstance(request, dict) or request.get("hook_event_name") != "UserPromptSubmit":
+        return
+    prompt = request.get("prompt")
+    if not isinstance(prompt, str) or prompt.lstrip().startswith(("/", "$")):
+        return
+    if not re.search(r"(?<!\w)comfy(?:ui|-mcp)?\b|comfyui", prompt, re.I):
+        return
+    skill = Path(__file__).resolve().parents[1] / "skills/comfy-harness/SKILL.md"
+    content = skill.read_text(encoding="utf-8")
+    print(json.dumps({"hookSpecificOutput": {
+        "hookEventName": "UserPromptSubmit",
+        "additionalContext": f"已加载 comfy-design:comfy-harness，来源 {skill}。遵循用户授权范围。\n{content}",
+    }}, ensure_ascii=True))
 
 
 if __name__ == "__main__":
-    sys.exit(main())
+    try:
+        main()
+    except (ValueError, OSError):
+        pass

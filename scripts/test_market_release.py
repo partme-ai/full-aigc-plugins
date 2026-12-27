@@ -1,6 +1,8 @@
 """对照完整验收基线，校验正式渠道的范围、版本和每一个文件。"""
 
 import os
+import shutil
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -14,6 +16,8 @@ class MarketRelease(unittest.TestCase):
     def test_release(self):
         catalog = read(ROOT / "catalog.json")
         release = read(ROOT / "market-release.json")
+        self.assertEqual(release["release"], "1.0.1")
+        self.assertEqual(release["verifiedCommit"], "aa770d41c5334096320a1a5c63c6287a0f0a8e60")
         entries = release["plugins"]
         stable = {p["id"]: p["version"] for p in catalog["plugins"]}
         candidates = {p["id"]: p["version"] for p in catalog["candidatePlugins"]
@@ -27,7 +31,7 @@ class MarketRelease(unittest.TestCase):
             with self.subTest(name=name):
                 item = entries[name]
                 self.assertEqual(item["channel"], "stable" if name in stable else "candidate")
-                self.assertEqual(item["version"], version + "+market.1")
+                self.assertEqual(item["version"], version + "+market.2")
                 src, dst = BASE / name, ROOT / "plugins/market" / name
                 original = read(src / "plugin.json")["version"]
                 expected, actual = file_hashes(src), file_hashes(dst)
@@ -38,3 +42,15 @@ class MarketRelease(unittest.TestCase):
                     expected.pop(path)
                     actual.pop(path)
                 self.assertEqual(expected, actual)
+
+    def test_host_preparation_validates_official_package(self):
+        from prepare_chat_host import validate
+
+        with tempfile.TemporaryDirectory() as tmp:
+            for name in ("comfy-design", "blender-design"):
+                target = Path(tmp).resolve() / name
+                shutil.copytree(ROOT / "plugins/market" / name, target)
+                self.assertEqual(validate(target, name), target)
+                (target / "plugin.json").write_text("{}")
+                with self.assertRaises(ValueError):
+                    validate(target, name)

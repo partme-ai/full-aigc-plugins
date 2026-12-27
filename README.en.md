@@ -21,7 +21,9 @@
 
 </div>
 
-> **Marketplace v1.0.0** ships 11 stable plugins with 167 skills. Content Factory and Dreamina Novel offer 16 more skills for opt-in testing. The Gemini root extension loads only stable plugins. Marketplace builds append `+market.1` to the upstream versions listed below. See the [distribution manifest](market-release.json).
+> **Marketplace v1.0.1** ships 11 stable plugins with 167 skills. Content Factory and Dreamina Novel offer 16 more skills for opt-in testing. The Gemini root extension loads only stable plugins. Marketplace builds append `+market.2` to the upstream versions listed below. See the [distribution manifest](market-release.json).
+>
+> [Native chat setup and checks (Chinese)](docs/原生聊天验证.md) cover ComfyUI, Codex hooks, WorkBuddy connectors and Blender in ZCode.
 >
 > Install from this Git repository. Standard, Codex and Antigravity packages are in `plugins/market`, `plugins/codex` and `antigravity/bulk`. GitHub source archives omit duplicate packages to fit ZCode limits.
 

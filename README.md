@@ -21,7 +21,9 @@
 
 </div>
 
-> **市场 v1.0.0** 包含 11 个稳定插件（167 项技能）。内容工厂和即梦短剧创作共 16 项技能，仅供选择安装测试。Gemini 根扩展只加载稳定插件。独立仓库版本见下表，市场包增加 `+market.1` 构建标识。详见[分发清单](market-release.json)。
+> **市场 v1.0.1** 包含 11 个稳定插件（167 项技能）。内容工厂和即梦短剧创作共 16 项技能，仅供选择安装测试。Gemini 根扩展只加载稳定插件。独立仓库版本见下表，市场包增加 `+market.2` 构建标识。详见[分发清单](market-release.json)。
+>
+> [原生聊天准备与验收](docs/原生聊天验证.md) · 包含 ComfyUI 多 Python 环境、Codex 技能触发、WorkBuddy 连接器与 ZCode Blender 准备步骤。
 >
 > 通过本仓库的 Git 地址安装。标准包、Codex 兼容包和 Antigravity 批量包分别位于 `plugins/market`、`plugins/codex` 和 `antigravity/bulk`。GitHub 自动生成的源码压缩包为适配 ZCode 省略了部分副本。
 

@@ -1,15 +1,15 @@
 {
   "repository": "https://github.com/partme-ai/full-aigc-plugins.git",
   "ref": "main",
-  "release": "1.0.0",
-  "verifiedCommit": "85079b33033c3b638e1d5a43d542971b99e124b7",
+  "release": "1.0.1",
+  "verifiedCommit": "aa770d41c5334096320a1a5c63c6287a0f0a8e60",
   "plugins": {
     "blender-design": {
       "repository": "blender-design-plugin",
       "commit": "db74dab136267ec44551d10dfe034321811ae61b",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/blender-design",
-      "version": "0.16.3+market.1",
+      "version": "0.16.3+market.2",
       "skills": 38,
       "channel": "stable",
       "sourceVersion": "0.16.3"
@@ -19,7 +19,7 @@
       "commit": "19769904f7273d091ff969fa1b8d5399bed1dd21",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/comfy-design",
-      "version": "0.6.3+market.1",
+      "version": "0.6.3+market.2",
       "skills": 14,
       "channel": "stable",
       "sourceVersion": "0.6.3"
@@ -29,7 +29,7 @@
       "commit": "e381ec93efb4e188fe09443a59c8676b145efa86",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/dreamina-canvas",
-      "version": "0.6.2+market.1",
+      "version": "0.6.2+market.2",
       "skills": 11,
       "channel": "stable",
       "sourceVersion": "0.6.2"
@@ -39,7 +39,7 @@
       "commit": "15f25dccad8981d0afc994cf13aa40ff1e9789ac",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/dreamina-design",
-      "version": "0.8.3+market.1",
+      "version": "0.8.3+market.2",
       "skills": 24,
       "channel": "stable",
       "sourceVersion": "0.8.3"
@@ -49,7 +49,7 @@
       "commit": "20d0d8c84620081b775d9c1854b698d25ffb9e1b",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/image-factory",
-      "version": "0.9.3+market.1",
+      "version": "0.9.3+market.2",
       "skills": 10,
       "channel": "stable",
       "sourceVersion": "0.9.3"
@@ -59,7 +59,7 @@
       "commit": "18de4cc9935008190bcf816d1b8573e284470014",
       "org": "partme-ai",
       "path": "./plugins/market/jianying-draft",
-      "version": "0.29.8+market.1",
+      "version": "0.29.8+market.2",
       "skills": 24,
       "channel": "stable",
       "sourceVersion": "0.29.8"
@@ -69,7 +69,7 @@
       "commit": "28c50fa4150ef39683c75d518cee34d22dff66e5",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/maya-design",
-      "version": "0.2.3+market.1",
+      "version": "0.2.3+market.2",
       "skills": 6,
       "channel": "stable",
       "sourceVersion": "0.2.3"
@@ -79,7 +79,7 @@
       "commit": "aa34af20f3673a20327524bab3e1ba26b755ecf0",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/minimax-design",
-      "version": "0.5.3+market.1",
+      "version": "0.5.3+market.2",
       "skills": 14,
       "channel": "stable",
       "sourceVersion": "0.5.3"
@@ -89,7 +89,7 @@
       "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/video-factory",
-      "version": "0.5.3+market.1",
+      "version": "0.5.3+market.2",
       "skills": 9,
       "channel": "stable",
       "sourceVersion": "0.5.3"
@@ -99,7 +99,7 @@
       "commit": "96eb2287181d776341de1b03b5015c5f78109638",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/volcengine-design",
-      "version": "0.2.3+market.1",
+      "version": "0.2.3+market.2",
       "skills": 7,
       "channel": "stable",
       "sourceVersion": "0.2.3"
@@ -109,7 +109,7 @@
       "commit": "0c7a6d26a88cceedc641c77460fe185adc192411",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/xuanji",
-      "version": "0.2.3+market.1",
+      "version": "0.2.3+market.2",
       "skills": 10,
       "channel": "stable",
       "sourceVersion": "0.2.3"
@@ -119,7 +119,7 @@
       "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/content-factory",
-      "version": "1.0.0-rc.6+market.1",
+      "version": "1.0.0-rc.6+market.2",
       "skills": 8,
       "channel": "candidate",
       "sourceVersion": "1.0.0-rc.6"
@@ -129,7 +129,7 @@
       "commit": "2ee184e2ebcd1dc48aec9f80a11ede8cda38bf97",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/dreamina-novel",
-      "version": "0.1.0-dev.20261111.1+market.1",
+      "version": "0.1.0-dev.20261111.1+market.2",
       "skills": 8,
       "channel": "candidate",
       "sourceVersion": "0.1.0-dev.20261111.1"

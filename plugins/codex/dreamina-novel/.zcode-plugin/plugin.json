@@ -1,7 +1,7 @@
 {
   "name": "dreamina-novel",
   "displayName": "Dreamina Novel（即梦短剧创作）",
-  "version": "0.1.0-dev.20261111.1+market.1",
+  "version": "0.1.0-dev.20261111.1+market.2",
   "description": "承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付。",
   "author": {
     "name": "Full AIGC Skills / PartMe.AI",

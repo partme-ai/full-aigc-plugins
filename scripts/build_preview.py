@@ -41,7 +41,7 @@ MARKETS = (
     ".codebuddy-plugin/marketplace.json",
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
-BUILD = "preview.20261227.15"
+BUILD = "preview.20261227.19"
 
 
 def read(path):
@@ -212,6 +212,21 @@ def persist_comfy_runtime(root):
     shutil.copyfile(templates / "comfy_runtime.py", root / "scripts/comfy_runtime.py")
 
 
+def chat_compatibility(root):
+    """保留 hook 逻辑，去掉 Grok 不支持的可选显示字段。"""
+    path = root / "hooks/hooks.json"
+    if path.exists() and '"statusMessage"' in path.read_text(encoding="utf-8"):
+        data = read(path)
+        for groups in data["hooks"].values():
+            for group in groups:
+                for handler in group["hooks"]:
+                    handler.pop("statusMessage", None)
+        write(path, data)
+    if root.name == "comfy-design":
+        src = Path(__file__).resolve().parent / "templates/register_workbuddy.py"
+        shutil.copyfile(src, root / "scripts/register_workbuddy.py")
+
+
 def protect_maya_media(root):
     """在市场包内校正 Maya 的视频回执，来源或结果变化时停止。"""
     def hashes():
@@ -277,6 +292,7 @@ def adapt(root):
     if changes:
         write(root / "ai.partme/review-changes.json", changes)
         verify_lock(root, package=True)
+    chat_compatibility(root)
     hooks = advisory_hooks(root)
     if hooks:
         write(root / "hooks.json", {"$schema": schema("hooks"), "hooks": hooks})
