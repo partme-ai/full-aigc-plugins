@@ -6,3 +6,6 @@
 *.yaml text eol=lf
 plugins/** -text
 antigravity/bulk/** -text
+
+# ZCode 下载整个归档，上限 200 MiB。Antigravity 直接从同仓原始 URL 读取 ZIP。
+/antigravity/*.zip export-ignore
