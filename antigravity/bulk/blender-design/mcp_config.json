@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "b": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/scripts/mcp_bootstrap.mjs"
+      ]
+    }
+  }
+}

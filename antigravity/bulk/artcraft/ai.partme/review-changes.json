@@ -1,0 +1,46 @@
+{
+  "artcraft-cli": {
+    "source": "258dc328c57abc664327d2605f98d607d9b338d8b0cc056fb29352c990559f73",
+    "packaged": "e5a055249422ab6d49103bb8d16b84991a03e1943c9f038d326f290c96ca3647"
+  },
+  "artcraft-cli-assets": {
+    "source": "b0d574dd7c0c5b265a73a90dbce69b0ee8a562ebc1040fe83ced995976035bfc",
+    "packaged": "78c2fbfaf818f8924e37d1d71c825fb39a0c949e791648a56abd25123766153c"
+  },
+  "artcraft-cli-deliver": {
+    "source": "ad263d0578dc0bed1fc9835ee9b2a95639d6f979e6012d46505961b67adb39ee",
+    "packaged": "d022af4fc5267ec28957d02d07755aa422751eb5c51bcaae18ff36fde768db5e"
+  },
+  "artcraft-cli-execute": {
+    "source": "c626c889505bf145655e6a3618049241d15e92aa5998789c365f5420a83b0c80",
+    "packaged": "f6f54ed318df43985229f7b7c089f7fa3f424aa1ce228887a679b9c7b2730959"
+  },
+  "artcraft-cli-plan": {
+    "source": "41e417bb010c0b00a91936ea15a23c52271555cf5028cb8f9c3d5a8afc67cf43",
+    "packaged": "ec06b249ae8a4b04afebe7659032f1892811663f6d37e2b78841d2cf00e7491e"
+  },
+  "artcraft-cli-recover": {
+    "source": "e6c3865de8b7316a929571258a34846a1dbe73cd7929392f1d8fcc05e4718236",
+    "packaged": "9a909ee3d2be1dd333feae709b4852b4d46ed9b7ff56d982242701386ed9e379"
+  },
+  "artcraft-cli-review": {
+    "source": "c3fbb67c5c1cf0b8b383292928d0a96cb1685b0772a4c49c8f54a802a4b0decc",
+    "packaged": "491c0301e32349e1383fd7d62de7923620de1003e191ec4f05abe0a7a7a0f272"
+  },
+  "artcraft-cli-revise": {
+    "source": "78a2cea44295c42a95fefffffa991a9bf0f18c35cec8bde2d6bfd273aa2129a2",
+    "packaged": "b06fc966913d482eca81c657101c48b50162d865792b70763bd208feb62463d0"
+  },
+  "artcraft-cli-setup": {
+    "source": "085032bfaefa87243b5e437300b4684dcc5f6fc417ff8146660a58a79b93d945",
+    "packaged": "1811c6cced0a6d96d768e3089788339818ad27b6748de2992cc162272acafb25"
+  },
+  "artcraft-harness": {
+    "source": "bd48c4e4ec1f414200ee26e31083a18b969c58a3a3e3db3ccb0adb34035f4024",
+    "packaged": "e4b7304d9d86ecf72c8e61a75538da0731d52b4c0bd3b4f22f8deeef510502fb"
+  },
+  "artcraft-use": {
+    "source": "80a1d37c7039bd75d5448a3a18a2a45d7372c8103a8e24b2b6e65d9eab37502c",
+    "packaged": "def2a06dd3139a06151110be95e756a294705bdb3248aaf6fbecc23b4781af33"
+  }
+}

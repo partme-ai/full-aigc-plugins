@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "jianying-skills",
+      "repo": "https://github.com/full-aigc-skills/jianying-skills.git",
+      "ref": "v2.5.2",
+      "skills": [
+        "jianying-draft-media",
+        "jianying-draft-audio",
+        "jianying-draft-text",
+        "jianying-draft-stickers",
+        "jianying-draft-effects",
+        "jianying-draft-transitions",
+        "jianying-draft-subtitles",
+        "jianying-draft-smart-package",
+        "jianying-draft-filters",
+        "jianying-draft-adjustments",
+        "jianying-draft-templates",
+        "jianying-draft-digital-human",
+        "jianying-draft-editing-console",
+        "jianying-draft-edit",
+        "jianying-draft-schema",
+        "jianying-draft-setup",
+        "jianying-draft-narration",
+        "jianying-draft-motion",
+        "jianying-draft-inspect",
+        "jianying-draft-export-prep",
+        "jianying-draft-recover",
+        "jianying-draft-harness",
+        "jianying-draft-video-planning"
+      ],
+      "dest": "skills/",
+      "minimumCliVersion": "1.6.19",
+      "minimumCapabilities": [
+        "capabilities",
+        "job.run",
+        "schema.job_v2"
+      ],
+      "sha": "f90abe7ddb5af6878cb21be186acc9e56d59ab48",
+      "sha256": {
+        "jianying-draft-media": "ce4e6887c3bbffc7229b794b16c646419adacd443792a73e30f68ffc304543a7",
+        "jianying-draft-audio": "ebf5c3bceee32f269c78a401be4c4d077c728bf50022a466738a932e9d237e93",
+        "jianying-draft-text": "a49b90671466064819b44d7adc3492fbe765f9f01b600d06c55d40f3cc5490a8",
+        "jianying-draft-stickers": "f3a0c5746361cf11854bfe6638fc7821b0aa2762b9647036c766dc2e778d08f5",
+        "jianying-draft-effects": "3bec3942710f1ea773b450b01af6dc4d037354f2df4b29f85b52a430a851998c",
+        "jianying-draft-transitions": "df5aa46462854a8fc47e6f9aa9ca432ebc29a9e8e09dbe504ab4c512c6a76c10",
+        "jianying-draft-subtitles": "30c13282c514de8d23f31f94b79f83f89482be848515b74a5e37ccb96ec76611",
+        "jianying-draft-smart-package": "be203297ffc83743d7bc536d420904b47e61d08c350f4fca4b5e690cce05ba25",
+        "jianying-draft-filters": "c81f2ea5d48a943b2746e2b0ca768cb12d493273d3fc474235dbac0772ab5e9b",
+        "jianying-draft-adjustments": "3daffc63d4b97452e0bbb897dc77a39b97c78b5e07ed4038145b86dc057f912a",
+        "jianying-draft-templates": "245e89b7e648c9541eff3c3175b3afbbd07c9f3fd3579f7baa365289aa2ad9a5",
+        "jianying-draft-digital-human": "91648c0faaa82aeccd2b09d07100a53de4c72cebdd76ae15415a8c8912c541e4",
+        "jianying-draft-editing-console": "7cde34c8e227a03b9873c9a83d6bd19ab60453c1f34e101219b13c7fe98862cc",
+        "jianying-draft-edit": "0900a4e24ff3b2d838cae5b72551f6f669fbf57708bc80021ddd03f962a900c3",
+        "jianying-draft-schema": "f0bc614f1e54d2269b3e94a9f7dd9fad4c3e74310ffc55eed27016abbc5292df",
+        "jianying-draft-setup": "d7af9c0d27998486bc1c0f777d9ca0a846a58f054aeff1b59bd384b049d56b49",
+        "jianying-draft-narration": "760025b0a8d921ef20f7f607452be7cb993f9fc3493405270e5066fd61b33895",
+        "jianying-draft-motion": "6aad0f12f9848d778b3b3ed2d5bc6d8ac84bf036f3dc2ffcfc5ed57b5fa07493",
+        "jianying-draft-inspect": "ee75079a0c08480aaa69122a2694cad6722424addddefbd800e6167d1f7c5f96",
+        "jianying-draft-export-prep": "6f2b075cf42cb830df81c1431822f096a8be15a669802023abdc1560f6d24c7d",
+        "jianying-draft-recover": "7e2789442f45c01d56846bcea94fafc46c004c34d311c87d714018f9b8fc56a4",
+        "jianying-draft-harness": "8dda02a411b74af89f1848c392e421db1989f085e96a33ccfbe655c496740ec2",
+        "jianying-draft-video-planning": "9a30ae67b1234cb8f32754c62f56d8792cbf296d09be167183a25aad78e91b72"
+      },
+      "releaseVersion": "2.5.2",
+      "manifestSchema": "jianying-skills-manifest/v1",
+      "manifestSha256": "4f70a1c9e48921dbf2e9c3415d3030ee7f950c95e21f0bc87fa31ba4da9ad578"
+    }
+  ],
+  "localSkills": [
+    "jianying-draft-use"
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

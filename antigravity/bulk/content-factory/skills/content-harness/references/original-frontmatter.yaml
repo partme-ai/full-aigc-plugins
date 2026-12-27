@@ -1,0 +1,3 @@
+
+name: content-harness
+description: Content Factory's single plugin-local orchestration skill. Use for content production, editing, formatting, detection, delivery, or local Zhuque API Key setup. Resolve the requested task mode first, preserve supplied context, route only the stages needed for that mode, and leave canonical state/approval/delivery authority to the Runtime Kernel.

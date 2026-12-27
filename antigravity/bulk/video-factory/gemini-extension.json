@@ -1,0 +1,5 @@
+{
+  "name": "video-factory",
+  "version": "0.5.3-preview.20261227.1",
+  "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。"
+}

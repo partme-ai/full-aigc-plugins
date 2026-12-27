@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "j": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/ui/dist/adapter.mjs"
+      ]
+    }
+  }
+}

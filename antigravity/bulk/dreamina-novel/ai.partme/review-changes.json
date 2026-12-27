@@ -1,0 +1,34 @@
+{
+  "dreamina-novel-cli": {
+    "source": "476e714abd0b5000313f20c727b720eab6de461769e5bf4231e7759d7688b798",
+    "packaged": "63e03217ccc9bb24f1753ee950e664d72e53000187670bc89f0f7c7e85ee2797"
+  },
+  "dreamina-novel-cli-assets": {
+    "source": "5f6b59aae88e18c894f081b630a9c057ddcaf17d0473718e4faa6a428fb16dfa",
+    "packaged": "a008b1e5ff011812bf653dd726c98b5e3516a13969a656f334f201f81f346bd5"
+  },
+  "dreamina-novel-cli-post": {
+    "source": "edd61678682853590069a095c25bab02d5ecb9a1ff3ba4ad6d3f05ffb028cbc0",
+    "packaged": "093bc72a2c28e65ebbc4efe1ac749159e8c4dfc59881b85a439155b778daeff4"
+  },
+  "dreamina-novel-cli-production": {
+    "source": "163085ec330d7d182be62a0ac46d4cd641e24e301c0699f4e27bd45a8847fa07",
+    "packaged": "fdc1e2fc8c9fdadad2e557d9dbb28c0320683b51a585a68af0474b950902bd87"
+  },
+  "dreamina-novel-cli-script": {
+    "source": "e403754e596a24cd8bf67f97e9bdce75d9fe2f7ce526ecaf06fef9c4ec0f7814",
+    "packaged": "5381391f0025b64abe2bdc3b5b2a1826a6133f880a75701a54b7d26c2820636c"
+  },
+  "dreamina-novel-cli-setup": {
+    "source": "2de5b353fd18087bce8d730c5aa3b9fe5d2b227c2aa069ef17aaf9fa7070871d",
+    "packaged": "d5044dd2997fb321067a68d3bcead08ae365224bbea1421c210dbcec86601fd8"
+  },
+  "dreamina-novel-cli-storyboard": {
+    "source": "8555c5ca708478f898f7f772916f4d7a74173ab1b7f2dd1f0098aefd2c54a583",
+    "packaged": "09a9a0742ea0d2cf47f43df5752621cd17201d7d6ff41c62a69aaff831dba3ef"
+  },
+  "dreamina-novel-use": {
+    "source": "aa718888cafd4773f0ea8b147bf3948fa8c2cf1270694e1ec4a2ffb4e1a88c59",
+    "packaged": "ee0b1a9f06662f3cd78e38d63ae8b246c71e960e1a7e112c5c5e0f85b1304b54"
+  }
+}

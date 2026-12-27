@@ -1,0 +1,17 @@
+{
+  "name": "easyeda",
+  "version": "0.1.0-dev.20261019.6.preview.20261227.1",
+  "private": true,
+  "description": "嘉立创 EDA / EasyEDA 专业版技能与原生 MCP 接入；本地开发候选。",
+  "scripts": {
+    "check": "python3 -B scripts/validate_package.py",
+    "test": "python3 -B -m unittest discover -s tests"
+  },
+  "main": "./dsh/lib/index.js",
+  "type": "module",
+  "dsh": {
+    "bundle": {
+      "patch": "./dsh/cordis.patch.yml"
+    }
+  }
+}

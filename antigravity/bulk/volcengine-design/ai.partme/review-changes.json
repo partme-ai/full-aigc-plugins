@@ -1,0 +1,30 @@
+{
+  "volcengine-asr-transcribe": {
+    "source": "288c3dd06ae2f80f802ae4241a1902f1ce8a2d942c5e7fb335c5e2deed4d7df2",
+    "packaged": "265c7655428370ab57db39b6e7a869092d15a577ebeaccce187f3ae557651fde"
+  },
+  "volcengine-audio-spec": {
+    "source": "b6d06c83bab5dd0cedf96b2e510023cf63f267be624ac78375a7acac4f59260c",
+    "packaged": "a701342885edb1de9fbf0905a51d356943fb515a4f2be1666e0c0f000c9e6aac"
+  },
+  "volcengine-design-use": {
+    "source": "f975a365ff26b40dd2ef14eb09facc4263395c07948a4f1a0b78289c5faa011d",
+    "packaged": "d6e4eabb76afaebca90c3d57bc734aad89eb5f9b3d2b69a4ac427a94adc11db3"
+  },
+  "volcengine-harness": {
+    "source": "1e0310f7e1fd426c28704d2a6d226deba36b81b8f3716ff4a48422e299b21e83",
+    "packaged": "b287dd7192a041a7df3bbf2a242943e8b38ca6077931bd1ca10a121db7c5882b"
+  },
+  "volcengine-image-generation": {
+    "source": "5de1db0233accd7699f377a9b700c13c3fc960f1e15031f0bb930a95e4d2dae5",
+    "packaged": "70cc1160e8bc9a4120fe1e836a577eecd9095825a1ec227876634a16808b850d"
+  },
+  "volcengine-tts-narration": {
+    "source": "84393a01a03bbcc80165a86b0d3ba80c5fcd4d8cfede52f9617ee6f484360371",
+    "packaged": "eec2463e2bd9afdc09c1dee7607a6a4545a5232072a040644cc13cbdc2309c51"
+  },
+  "volcengine-video-generation": {
+    "source": "b79f2f58cc865251c24400c79432369a087cf71673f18090c713eb5a8ec1d52e",
+    "packaged": "6dcf4368e3bb505dea3730c7c8263c43e9c3f28d50612fbb5c3dade1cf3fe7d8"
+  }
+}

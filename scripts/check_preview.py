@@ -80,6 +80,11 @@ def verify(root, schemas):
                     expected = Path(tmp) / name
                     shutil.copytree(root / path, expected)
                     google_layout(expected)
+                    require(
+                        {Path(n): hashlib.sha256(z.read(n)).digest() for n in z.namelist()}
+                        == file_hashes(root / "antigravity/bulk" / name),
+                        name + " 批量包与 ZIP 不一致",
+                    )
                     for f in z.namelist():
                         require(
                             z.read(f) == local_file(expected, f).read_bytes(),

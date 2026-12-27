@@ -1,0 +1,4 @@
+
+name: artcraft-cli
+description: 当需要查询实际命令参数和能力，调用公开 CLI、MCP 与诊断时使用 ArtCraft；本技能自带首次安装与公开 CLI 入口。
+license: Apache-2.0

@@ -8,7 +8,7 @@
       "version": "0.1.0-dev.142.preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/artcraft.zip",
-        "sha256": "d4e483865c5fdaeebe0c04751d2aa92ba87f7e523d0a33675b5d73be9c9266ab"
+        "sha256": "e8791072cfb694a65925cb23fa2e21d359a12d2ba06c47c7cfba845d97f36d41"
       }
     },
     {
@@ -18,7 +18,7 @@
       "version": "0.16.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/blender-design.zip",
-        "sha256": "d3a9cb5d138b2fd6b388b00b5aa061524835d07267ad53049310baf058427ae5"
+        "sha256": "90f872daca141dc016a55868407f7e9deac8589f1688a00fad4a1c6b64c26740"
       }
     },
     {
@@ -28,7 +28,7 @@
       "version": "0.6.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/comfy-design.zip",
-        "sha256": "3260afd6a76a4d3f7d0a35e124abee2970b0a93abfe9eb03fc18f149b5097fcf"
+        "sha256": "bf2d4cab7cf90693e270aaca6f54b077a05e8e1260580393c4643061e9d007fd"
       }
     },
     {
@@ -38,7 +38,7 @@
       "version": "1.0.0-rc.6.preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/content-factory.zip",
-        "sha256": "03af0a0a9762e90366fcc6231c77d06f6678bc9a6818f824e63d752afdfbcbe5"
+        "sha256": "6b083b1a22eaef7b576118db61a5cce85fabe363aec561715a2524e13a7b9d79"
       }
     },
     {
@@ -48,7 +48,7 @@
       "version": "0.6.2-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-canvas.zip",
-        "sha256": "b4766c157937281b82829bc73fb61b4f0cc9adc8be34472eaf1d3a0284a9813f"
+        "sha256": "9978273482b7cf389da8845affb37b44e80add8afb2b6cd0a333cbc831ae48bc"
       }
     },
     {
@@ -58,7 +58,7 @@
       "version": "0.8.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-design.zip",
-        "sha256": "26a90d27c9deaff6d48826d4656fe90edc081a5bc496eeca5ab4a95fc39c0d64"
+        "sha256": "296e8b5d28321d4ec96f6b9cf5228084809f069091286fcf4bbc26faafe3846a"
       }
     },
     {
@@ -68,7 +68,7 @@
       "version": "0.1.0-dev.20261111.1.preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-novel.zip",
-        "sha256": "b57a8c80e8e4a7e2f252c86bc768cd99cd4193cc0fd61a0febe8bae255b1669a"
+        "sha256": "de1f7a329a7439da6d2879bd9e2e5aa16d20d23abd9ef4c5b5b5045443ed37e1"
       }
     },
     {
@@ -78,7 +78,7 @@
       "version": "0.1.0-dev.20261019.6.preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/easyeda.zip",
-        "sha256": "76f2b39e8c331f63f7d4052dce6e279c3f2fcaeda5fe09a39b03f7e8b7099548"
+        "sha256": "776bebe925a41bacbf6c39450384c70974d69d9522185b6e118511ac4e623ba0"
       }
     },
     {
@@ -88,7 +88,7 @@
       "version": "0.9.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/image-factory.zip",
-        "sha256": "3ba519c9815f7f6ebbf7553adc6107f1b54cde4f446ce965e3339adc77ab3212"
+        "sha256": "7b382bba926b1c1d4c66dda27eef4170de74fc7bea631523c6e29cceaa0f8066"
       }
     },
     {
@@ -108,7 +108,7 @@
       "version": "0.29.8-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/jianying-draft.zip",
-        "sha256": "bc5e9cfc197e1016a5e8d5971251fe6e67f2dee2461500fe23213dedb82ee68f"
+        "sha256": "a7e300b6f2f0fce4eb1f225c48a398f2bef553d24bbeb908bdf0fcff004ea4d6"
       }
     },
     {
@@ -118,7 +118,7 @@
       "version": "0.2.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/maya-design.zip",
-        "sha256": "1ffc6b68d7690af104da53c3ee85c91e22e950efc944ffddd96436b7db487b90"
+        "sha256": "71cf4ac1dfec1a58339ac38405430d8a5ae79d9b0eb35846c9c7ca9af3e17fc3"
       }
     },
     {
@@ -128,7 +128,7 @@
       "version": "0.5.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/minimax-design.zip",
-        "sha256": "bcbcae00593c17f1a72327371fc01fb5a79982b127a2a1d27e18e38e0ca7e4f5"
+        "sha256": "bdd68c185266f374acee9d740f056d0923d67253ea4b6402d6d252543931073e"
       }
     },
     {
@@ -138,7 +138,7 @@
       "version": "0.5.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/video-factory.zip",
-        "sha256": "8d523425a05ad69a0588667117d3015ec66000fc1eff9811d93efcf7fa1384ce"
+        "sha256": "0865d0006cce6c2e2267513bbc9ccc1e377bab04feb12ed4f9225c31adfd5aae"
       }
     },
     {
@@ -148,7 +148,7 @@
       "version": "0.2.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/volcengine-design.zip",
-        "sha256": "5ec4bc045a9fad2bc97aef2878f65ef6dbae4a39605d1f5604aa5ca8b0a60abf"
+        "sha256": "d1468dda624da6c0a013ca45467f2e8b6c7830c635895c7ae179dedb1ba71644"
       }
     },
     {
@@ -158,7 +158,7 @@
       "version": "0.2.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/xuanji.zip",
-        "sha256": "5eabea4783ef80050ae7339b61fca24270dbdbaea08947449424d8e1dd28c196"
+        "sha256": "f4496a62ba0a8662f0b79bf849a5d930b45a7fad5156e42da81f13bee3285ae4"
       }
     }
   ]

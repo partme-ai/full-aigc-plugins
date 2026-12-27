@@ -28,3 +28,10 @@ codex plugin list --json
 Antigravity 仍使用 1.1.0。为避免 64 字符工具名限制，Blender、即梦设计、剪映时间轴在该宿主上的 MCP 服务名分别为 `b`、`d`、`j`，工具本名不变。超过 24,000 字节的技能按连续章节分段，正文链接的章节仍为必读内容。
 
 验证分支的正式入口副本位于 `channels/production/`，执行 `python3 -B scripts/check_release_channel.py` 可在独立目录重跑正式发布校验。不要在验证分支根目录使用正式市场的 `--write` 生成命令。
+
+Antigravity CLI 可直接批量读取分支中的市场目录。不要省略目录，省略后会发现正式渠道的旧包。
+
+```sh
+agy plugin install https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/antigravity/bulk
+agy plugin list --json
+```

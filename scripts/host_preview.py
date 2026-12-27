@@ -2,7 +2,6 @@
 
 import hashlib
 import shutil
-import tempfile
 from pathlib import Path
 
 from build_preview import read, schema, write
@@ -75,12 +74,12 @@ def google_layout(folder):
         ref = entry.parent / "references/extended-workflow.md"
         if ref.exists():
             raise ValueError("不可覆盖已有参考文档")
-        ref.write_text(raw[i:j])
+        ref.write_text(raw[i:j], encoding="utf-8", newline="\n")
         link = f"继续之前必须阅读[{title}](references/extended-workflow.md)，按原顺序执行。文中相对路径以本技能根目录为准。\n\n"
         body = raw[:i] + link + raw[j:]
         if len(body.encode()) >= 24000 or body.replace(link, ref.read_text()) != raw:
             raise ValueError("分段不完整 " + name)
-        entry.write_text(body)
+        entry.write_text(body, encoding="utf-8", newline="\n")
         report = folder / "ai.partme/review-changes.json"
         changes = read(report)
         changes[name]["packaged"] = hashlib.sha256(entry.read_bytes()).hexdigest()
@@ -94,18 +93,17 @@ def google_layout(folder):
 
 
 def google_archive(root, dest, archive):
-    with tempfile.TemporaryDirectory() as tmp:
-        folder = Path(tmp) / root.name
-        shutil.copytree(root, folder)
-        google_layout(folder)
-        return archive(
-            folder,
-            dest,
-            (
-                ".antigravity-plugin",
-                ".mcp.json",
-                "hooks/hooks.json",
-                "AGENTS.md",
-                "commands",
-            ),
-        )
+    # agy 按仓库子目录批量安装。ZIP 与批量路径来自同一份文件。
+    folder = dest.parent / "bulk" / root.name
+    omit = {".antigravity-plugin", ".mcp.json", "AGENTS.md", "commands"}
+
+    def ignored(path, names):
+        if Path(path) == root:
+            return omit
+        if Path(path) == root / "hooks":
+            return {"hooks.json"}
+        return set()
+
+    shutil.copytree(root, folder, ignore=ignored)
+    google_layout(folder)
+    return archive(folder, dest)

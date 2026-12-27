@@ -1,0 +1,31 @@
+{
+  "name": "dreamina-design",
+  "version": "0.8.3-preview.20261227.1",
+  "description": "即梦文生图、图生图和文生视频：提示词、分镜标注与镜头评审走同一条链路。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/dreamina-design-plugin",
+  "repository": "https://github.com/full-aigc-plugins/dreamina-design-plugin",
+  "keywords": [
+    "dreamina",
+    "design",
+    "image-generation",
+    "video-generation",
+    "codex"
+  ],
+  "mcpServers": {
+    "dreamina_design": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "scripts.dreamina_mcp_server"
+      ],
+      "env": {
+        "PYTHONPATH": "."
+      }
+    }
+  }
+}

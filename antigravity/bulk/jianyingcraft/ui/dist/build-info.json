@@ -1,0 +1,41 @@
+{
+  "schema": "jianyingcraft-dist/v1",
+  "files": {
+    "adapter.mjs": {
+      "bytes": 639692,
+      "sha256": "d5b557edd12cc9a4e91b3595d98b3db062ba0e74833bbe8c1f498bdc78168e4c"
+    },
+    "panel.js": {
+      "bytes": 1127819,
+      "sha256": "cd4c7ffb7ea3ce423721094deb3948397a198185ee581089248c1ac4d7dc04ab"
+    },
+    "panel.html": {
+      "bytes": 2594,
+      "sha256": "ec9d211dc6c70cc500fd27b405d5611239a2ebb57fc262a5506993bad9643ab4"
+    },
+    "panel-editor.html": {
+      "bytes": 1693,
+      "sha256": "277aa02cbc21b52c67a4b21247be152330cd547349f150b654d3d9a3671f535d"
+    },
+    "editor-boot.mjs": {
+      "bytes": 3251,
+      "sha256": "a3821c3f18218453054b26630747857f2301212d6d16be1fed82e130744915f9"
+    },
+    "connect.js": {
+      "bytes": 2402,
+      "sha256": "3505dac006d567c3fd2844411b5713cf568b9445019210d3c82cd5efcb4a421f"
+    },
+    "cli.lock.json": {
+      "bytes": 2301,
+      "sha256": "334b8a1f6336525f5777affaf5bfcee4feb86173a6ac9615505eaa5f929a53f4"
+    },
+    "config.json": {
+      "bytes": 52,
+      "sha256": "a639f50833571a9b49fe33e7a552a6e6955b465a1f82a8cbc830b976f573b0a3"
+    },
+    "tools.json": {
+      "bytes": 4885,
+      "sha256": "13fcd50189073763d9fdf5c2881d47f70c41e669acc1554ca8ebbd860cd9fbce"
+    }
+  }
+}

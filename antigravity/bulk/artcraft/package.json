@@ -1,0 +1,20 @@
+{
+  "name": "@full-aigc-plugins/artcraft",
+  "version": "0.1.0-dev.142.preview.20261227.1",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "test:native": "node --test --test-concurrency=1 test/*.test.ts"
+  },
+  "main": "./dsh/lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "icon": "./dsh/icon.png"
+}

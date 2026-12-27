@@ -21,14 +21,14 @@ def main():
     hook = (root / "hooks" / name).resolve()
     if hook.parent != root / "hooks" or not hook.is_file():
         return
-    request = json.load(sys.stdin)
+    request = json.loads(sys.stdin.buffer.read().decode("utf-8"))
     if not isinstance(request, dict) or request.get("hook_event_name") != event:
         return
     prompt = request.get("prompt", "")
     if not isinstance(prompt, str):
         return
     result = subprocess.run(
-        [sys.executable, "-I", "-B", str(hook)],
+        [sys.executable, "-I", "-B", "-X", "utf8", str(hook)],
         cwd=root,
         input=json.dumps({"prompt": prompt}),
         text=True,

@@ -1,0 +1,4 @@
+
+name: comfy-search-models
+description: "Search for ComfyUI models available on Comfy Cloud: $ARGUMENTS"
+license: Apache-2.0

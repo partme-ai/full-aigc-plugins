@@ -1,0 +1,31 @@
+{
+  "name": "comfy-design",
+  "version": "0.6.3-preview.20261227.1",
+  "description": "一条链路跑完本地 ComfyUI 图、视频、音频与 3D 工作流；云模型只在你明确选择时启用。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/comfy-design-plugin",
+  "repository": "https://github.com/full-aigc-plugins/comfy-design-plugin",
+  "keywords": [
+    "comfy",
+    "comfyui",
+    "text2image",
+    "text2video",
+    "workflow"
+  ],
+  "mcpServers": {
+    "comfy-mcp": {
+      "command": "python3",
+      "args": [
+        "./scripts/comfy_mcp_bootstrap.py"
+      ]
+    },
+    "comfy-cloud": {
+      "type": "http",
+      "url": "https://cloud.comfy.org/mcp"
+    }
+  }
+}

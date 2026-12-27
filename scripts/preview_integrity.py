@@ -96,7 +96,11 @@ def verify_lock(root, *, package=False):
             "upstreamLock": "ai.partme/upstream-skills.lock.json",
             "changes": "ai.partme/review-changes.json",
         }
-        path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
+        path.write_text(
+            json.dumps(data, ensure_ascii=False, indent=2) + "\n",
+            encoding="utf-8",
+            newline="\n",
+        )
         verify_lock(root)
 
 
