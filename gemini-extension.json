@@ -26,9 +26,6 @@
         "-m",
         "scripts.dreamina_mcp_server"
       ],
-      "env": {
-        "PYTHONPATH": "${extensionPath}/plugins/preview/dreamina-design"
-      },
       "cwd": "${extensionPath}/plugins/preview/dreamina-design"
     },
     "easyeda-native": {

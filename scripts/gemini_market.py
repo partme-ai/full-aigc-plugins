@@ -34,6 +34,16 @@ def servers_for(name, servers):
             config["httpUrl"] = config.pop("serverUrl")
         if "command" in config:
             config.setdefault("cwd", location)
+        # Gemini 会拒绝注入 PYTHONPATH。python3 -m 已从 cwd 查找模块。
+        env = config.get("env", {})
+        if (
+            config.get("command") == "python3"
+            and config.get("args", [])[:1] == ["-m"]
+            and env.get("PYTHONPATH") == config.get("cwd") == location
+        ):
+            del env["PYTHONPATH"]
+            if not env:
+                del config["env"]
         result[key] = config
     return result
 

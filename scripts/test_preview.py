@@ -270,7 +270,8 @@ class PreviewTest(unittest.TestCase):
             },
         )
         self.assertEqual(servers["stdio"]["args"], [root + "/start.mjs"])
-        self.assertEqual(servers["pkg"]["env"]["PYTHONPATH"], root)
+        self.assertNotIn("env", servers["pkg"])
+        self.assertEqual(servers["pkg"]["args"], ["-m", "scripts.main"])
         self.assertEqual(servers["pkg"]["cwd"], root)
         self.assertEqual(servers["remote"], {"httpUrl": "https://example.test/mcp"})
         with self.assertRaises(ValueError):
@@ -280,3 +281,19 @@ class PreviewTest(unittest.TestCase):
             )
         with self.assertRaises(ValueError):
             servers_for("../bad", {})
+
+    def test_gemini_python_module_uses_cwd_without_overriding_host_path(self):
+        from gemini_market import servers_for
+
+        module = {
+            "command": "python3",
+            "args": ["-m", "scripts.dreamina_mcp_server"],
+            "env": {"PYTHONPATH": "${extensionPath}", "LANG": "zh_CN.UTF-8"},
+        }
+        actual = servers_for("dreamina-design", {"dreamina_design": module})
+        self.assertEqual(actual["dreamina_design"]["env"], {"LANG": "zh_CN.UTF-8"})
+        self.assertEqual(
+            actual["dreamina_design"]["cwd"],
+            "${extensionPath}/plugins/preview/dreamina-design",
+        )
+        self.assertIn("PYTHONPATH", module["env"])
