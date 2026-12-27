@@ -9,26 +9,26 @@
   },
   "content-harness": {
     "source": "09488ec9f140de8d73b701f2e80370b570e45cbfc4f11ede10bf477b7b10962d",
-    "packaged": "a1e7d687b5eeb9012b529157d2c6017a435fced93e54e1d0d4ebd2e0fd876185"
+    "packaged": "4af081b9bfc3adf42af7a34473e6725d5b0552a92adea0f4b65be8044c8d8cdf"
   },
   "content-strategy": {
     "source": "0611532b2a0dce8d0d5b783c99bba10d13a6d5fd7eecd829974012f74ea33258",
-    "packaged": "8bce27b609485ce46df5fa4eb6cd5158f657b1da34bf37e3549cf97b4278b1e0"
+    "packaged": "a0918419c36078e22ff7c0aae4309f59af38f861876c1f85ac8d5b657a0827c3"
   },
   "copy-editing": {
     "source": "9b5a20be3dc5513c8f0b4f4c4960857e4d28ed83698a5b33c8dde9dc75a47bf6",
-    "packaged": "75a2bf5796017a69ac7260c8aaadbdec4f86ea7b528af0699450b9b7794b6050"
+    "packaged": "d355d54012915284f9fc3bf5a1eea19bbc219e681c766a926976c178951e3806"
   },
   "copywriting": {
     "source": "ecdaabca28863d1472f79ba637842fdf4ac2fd9acc92b215ab7f152e757b2a33",
-    "packaged": "690df28a1aa44e6650e16b59ee2b9f653e4abab3b5263d5afca50b35e12c3071"
+    "packaged": "8b158475bb56d100a415c57a152f79c47d6146e07de6955f84e142cb4741beae"
   },
   "product-marketing": {
     "source": "6dfd6bd485f62448385844cb9eceefcee0977c843d7a1c9e6077590d4e19d1ec",
-    "packaged": "710d529c150dd8cdeaaa9445949395ffff29d1a515ecf944d1e67988ecce29fb"
+    "packaged": "b76e51d2a3cdf0643e85be9e7a7ca994c4d78f0da54997108acb9ba16a622586"
   },
   "social": {
     "source": "8cc93d9b361622cdb640e87969747b85603bed2d268e923179f8dfb4799ec8c7",
-    "packaged": "158cd630a8b44e1a3bd4e5e2249e0d1d528d72c843ad62141447013cfb112290"
+    "packaged": "e98f379afec7f4ad005dd4ac6dcfd77f54b51a4db85e956882ea9958b33bce1d"
   }
 }

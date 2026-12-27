@@ -61,7 +61,7 @@
     },
     {
       "name": "content-factory",
-      "version": "1.0.0-rc.6.preview.20261227.4",
+      "version": "1.0.0-rc.6.preview.20261227.5",
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
       "source": {
         "source": "local",

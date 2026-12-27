@@ -32,7 +32,7 @@
       "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/content-factory",
-      "version": "1.0.0-rc.6.preview.20261227.4",
+      "version": "1.0.0-rc.6.preview.20261227.5",
       "skills": 8
     },
     "dreamina-canvas": {

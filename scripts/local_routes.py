@@ -128,7 +128,7 @@ def enrich_route(skill, cases):
     revised = "\n" + yaml.safe_dump(
         data, allow_unicode=True, sort_keys=False, width=3000
     )
-    text = "---" + revised + "---" + body
+    text = "---" + revised + "---" + body + content_route(skill.parent.name)
     if len(text.splitlines()) >= 500:
         raise ValueError(f"入口超长 {skill}")
     original.write_text(header, encoding="utf-8", newline="\n")
@@ -151,6 +151,8 @@ def verify_route(skill, cases):
         (folder / "references/route-source.yaml").read_text(encoding="utf-8")
     )
     old = original.pop("description")
+    if not body.endswith(content_route(skill.parent.name)):
+        raise ValueError(f"缺少内容任务分流 {skill}")
     current = yaml.safe_load(header)
     description = current.pop("description")
     if (
@@ -168,3 +170,40 @@ def verify_route(skill, cases):
     for key, value in files.items():
         if (folder / key).read_text(encoding="utf-8") != value:
             raise ValueError(f"案例内容不一致 {skill} {key}")
+
+
+def content_route(name):
+    """覆盖内容工厂随包评估中的跨任务交接，保留全部英文方法和原始评估题。"""
+    guide = {
+        "content-harness": """先分清用户需要的是定位材料、选题计划、文案、编辑还是发布准备。只有请求实际写作时才生成候选稿，交付清单不表示已发布。
+通用缺项案例只演示如何解释问题，不可把演示假设写入业务字段。缺失字段进入 `missingInputs`。除非用户明确同意，`assumptions` 保持为空。
+""",
+        "product-marketing": """“这个产品卖给谁、和竞品差在哪”属于定位梳理。先查 `.agents/product-marketing.md` 和兼容的 `.claude/product-marketing.md`，优先复用已有信息。
+“帮我写官网首页”属于页面写作。交给同一内容工厂内的 **copywriting**，带上目标客户、核心承诺、证据和行动按钮。缺少定位文件时只询问影响文案的事实，不创建或覆盖定位档案。若当前宿主没有写作入口，先交一份可复制的页面简报。
+""",
+        "content-strategy": """### 存量文章审计（Content audit）
+
+已有大量文章但流量停滞，先判断是否选题分散、相同意图重复或关键问题缺失，不能仅按总浏览量删稿。
+
+1. 在相同周期整理文章地址、发布日期、搜索意图、入口流量、转化目标、转化量和引用来源。没有数据标“未知”，不要按零计。
+2. 以客户问题建立三至五个内容支柱。每个主题簇标记一篇主文、回答细分问题的文章以及双向链接。把每篇旧文放入一个主要意图组。
+3. 逐篇列出保留、更新、合并或建议归档及证据。示例中，两篇都解释“如何导入账单”，旧文步骤过期且仍有外链，可将有效段落合并到新版，并先列出重定向和回滚计划。仅提供建议，不自动下架。
+4. 在同一评分尺度按客户影响 40%、内容与市场匹配 30%、搜索潜力 20%、资源可行性 10% 排序。投入越少、可行性越高。缺数据的项单列待核。交付下一轮选题、负责人、复查窗口与同口径指标。
+
+用户只要求一篇成稿时，转给同包 **copywriting**，附目标读者、证据和预期行动，不强制重做内容策略。
+""",
+        "copy-editing": """已有草稿时，按清晰度、语气、读者利益、证据、具体性、情绪和风险逐项检查。只要求快改时列出原句、建议句与理由，保留原有限定条件。
+没有原稿、需要从零写首页时交给同包 **copywriting**，带上读者、页面目标、可验证事实和行动按钮，不把新写稿件当作用户原文。
+""",
+        "copywriting": """先查已有定位材料，用一句话说清谁在什么场景得到什么结果。首页先给标题、副标题、可信依据和行动按钮，再展开模块。原文含“最高”“约”或适用条件时，改短也要保留限定词。用户只要校对现稿时优先采用同包 **copy-editing**。
+""",
+        "social": """同一选题改投小红书和公众号时，先锁定可复用的事实与引用。前者先给首图标题和逐页要点，后者先给开头问题、证据段和结尾行动。轮播稿先查 [轮播结构](references/carousel-frameworks.md)，选择结构再安排每页内容。没有后台数据时只给待验证的传播假设。
+""",
+    }.get(name)
+    if not guide:
+        return ""
+    if name in ("copywriting", "social", "content-strategy"):
+        guide += """
+**邮件序列单列处理。** 用户要五封欢迎信时，不沿用页面或社交帖结构。下文提到的 `emails` 未随本市场提供，不能假定已加载。若宿主已有获准使用的邮件技能，交接受众、触发点、发送间隔与退出条件。否则提供可编辑的五封信提纲，按“欢迎与预期、首次操作、常见阻碍、使用案例、下一步”逐封列出目标、主题及行动按钮。只交草稿，不发送、不导入联系人、不自动安装依赖。
+"""
+    return "\n\n## 中文任务分流\n\n" + guide

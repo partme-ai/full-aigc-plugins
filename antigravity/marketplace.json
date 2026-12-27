@@ -35,10 +35,10 @@
       "name": "content-factory",
       "displayName": "Content（多平台内容生产）",
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
-      "version": "1.0.0-rc.6.preview.20261227.4",
+      "version": "1.0.0-rc.6.preview.20261227.5",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/content-factory.zip",
-        "sha256": "4a1ac8f29b45939899ec5b46873b846cccdfd7cd0efd80ade43c378ea9bb9f4a"
+        "sha256": "bb8d460018f78b3246971c5d3d671310fa629df3a48600f3205fe0ba3914441f"
       }
     },
     {

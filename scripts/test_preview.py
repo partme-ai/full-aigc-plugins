@@ -364,3 +364,21 @@ class PreviewTest(unittest.TestCase):
         (folder / "examples/missing-input.md").write_text("空", encoding="utf-8")
         with self.assertRaises(ValueError):
             verify_route(skill, cases)
+
+    def test_content_routes_cover_existing_cases_without_implied_email_tools(self):
+        from local_routes import content_route
+
+        product = content_route("product-marketing")
+        self.assertIn("**copywriting**", product)
+        self.assertIn(".agents/product-marketing.md", product)
+        self.assertIn("不创建", product)
+        audit = content_route("content-strategy")
+        for expected in ("Content audit", "主题簇", "合并", "归档", "40%", "未知"):
+            self.assertIn(expected, audit)
+        for skill in ("copywriting", "social", "content-strategy"):
+            hint = content_route(skill)
+            self.assertIn("emails", hint)
+            self.assertIn("未随本市场提供", hint)
+            self.assertIn("不发送", hint)
+        self.assertIn("missingInputs", content_route("content-harness"))
+        self.assertEqual(content_route("blender-use"), "")

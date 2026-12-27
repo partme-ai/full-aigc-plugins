@@ -289,3 +289,9 @@ After gathering information, create `.agents/product-marketing.md` with this str
 4. **如何修正？**　先对齐时间和版本再下结论。先给[影响范围](examples/review-correction.md)。
 5. **执行中断？**　按[恢复示例](examples/review-interrupted.md)查原状态，避免重复计费。
 6. **要换宿主或交给团队？**　查[进阶问题](references/faq-deep.md)，核实可用工具并脱敏。
+
+
+## 中文任务分流
+
+“这个产品卖给谁、和竞品差在哪”属于定位梳理。先查 `.agents/product-marketing.md` 和兼容的 `.claude/product-marketing.md`，优先复用已有信息。
+“帮我写官网首页”属于页面写作。交给同一内容工厂内的 **copywriting**，带上目标客户、核心承诺、证据和行动按钮。缺少定位文件时只询问影响文案的事实，不创建或覆盖定位档案。若当前宿主没有写作入口，先交一份可复制的页面简报。

@@ -87,3 +87,9 @@ Generated visual production is delegated to Image Factory. Channel/profile-aware
 4. **如何修正？**　分别绑定渠道、账号和待审稿。先给[影响范围](examples/review-correction.md)。
 5. **执行中断？**　按[恢复示例](examples/review-interrupted.md)查原状态，避免重复计费。
 6. **要换宿主或交给团队？**　查[进阶问题](references/faq-deep.md)，核实可用工具并脱敏。
+
+
+## 中文任务分流
+
+先分清用户需要的是定位材料、选题计划、文案、编辑还是发布准备。只有请求实际写作时才生成候选稿，交付清单不表示已发布。
+通用缺项案例只演示如何解释问题，不可把演示假设写入业务字段。缺失字段进入 `missingInputs`。除非用户明确同意，`assumptions` 保持为空。
