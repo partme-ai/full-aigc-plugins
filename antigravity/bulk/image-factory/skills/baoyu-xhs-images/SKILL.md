@@ -5,6 +5,7 @@ metadata:
   openclaw: '{"homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-xhs-images"}'
   version: 2.0.1
 ---
+> [中文示例 · 小红书笔记八个步骤，首图要让人一眼看懂主题。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Image Card Series Generator
 

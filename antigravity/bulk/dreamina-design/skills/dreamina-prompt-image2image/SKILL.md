@@ -3,6 +3,7 @@ name: dreamina-prompt-image2image
 description: Use when the user wants to edit an existing image with 即梦 (Dreamina/Jimeng) models 4.0+ via style transfer (风格迁移), background replacement (背景替换), detail enhancement (细节增强), color adjustment (色彩调整), element add/remove (元素添加移除), season/time change (季节时间变换), restoration (修复), outfit change (换装), creative transformation (创意变形), or multi-reference compositing (多图合成); mentions "图生图", "image2image", "编辑图片", "换背景", "改风格", "修图", "把这张图变成"; or supplies a reference image and asks to transform it. Uses a Keep/Change framework that declares what stays and what transforms, with 10 edit categories, 30 annotated examples, and I2I-specific templates.
 license: Complete terms in LICENSE.txt
 ---
+> [中文示例 · 只要修图提示词，去掉窗外电线，室内不许变。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # dreamina-prompt-image2image — 即梦图生图提示词
 
@@ -234,7 +235,7 @@ When using 2+ reference images, clearly assign each one's role:
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

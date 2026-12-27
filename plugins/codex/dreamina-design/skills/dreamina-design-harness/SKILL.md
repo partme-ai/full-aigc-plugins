@@ -2,6 +2,7 @@
 name: dreamina-design-harness
 description: Dreamina Design invocation spec for WorkBuddy - the image/video generation CLI (trusted_cli), text2image/image2image/text2video/image2video families across cli/opencli/prompt variants, shot annotation, video evaluation, and the paid submit-once gates with real submit_id verification. Read this before any Dreamina generation task. 需要判断现有参考图该走哪个即梦入口时使用。
 ---
+> [中文示例 · 工作台里既有提示词入口又有生成工具，哪个能接这张图？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # 即梦设计调用规范（智能体通用）
 
@@ -70,7 +71,7 @@ description: Dreamina Design invocation spec for WorkBuddy - the image/video gen
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

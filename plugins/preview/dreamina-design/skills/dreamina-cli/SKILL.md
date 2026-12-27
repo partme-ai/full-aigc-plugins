@@ -3,6 +3,7 @@ name: dreamina-cli
 description: 仅在用户明确要求旧版 dreamina CLI、恢复旧版 submit_id 或排查历史命令时使用；冻结兼容技能，新任务转交对应 dreamina-canvas-cli 技能。 例如需要核对旧版命令仍可使用的范围时，核对实际 CLI 版本和支持参数，排查“将新版 Canvas 参数传给旧版”。
 license: Complete terms in LICENSE.txt
 ---
+> [中文示例 · 去年留了一串旧版提交标识，现在还查得到吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Dreamina CLI
 
@@ -241,7 +242,7 @@ If you are running a test sweep, keep results in a machine-readable format so yo
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

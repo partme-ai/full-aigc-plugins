@@ -12,8 +12,8 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "baoyu-format-markdown": "62db23f49ece829249891ad03c77f454ffc5d5bec88420e7777a547779f4989b",
-        "baoyu-markdown-to-html": "89b615151e2d2a7ad504556f52bd85c436c5e385e3dba580135188ffac67d6bc"
+        "baoyu-format-markdown": "abbb3a20386a61cb67877536882421e7f1ad239673b3d758b37d4a16fcd7bdba",
+        "baoyu-markdown-to-html": "78f9a6625e7922c70f247123bae3a11487f38d6fb58e8f5a98cc5a8c4ad45812"
       },
       "license": {
         "spdx": "MIT",
@@ -34,11 +34,11 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "content-strategy": "551f5ca888454c3dfa433cb27e54d19d2e9b4b4fc116e269f7ba9ec630689c9c",
-        "product-marketing": "c2c8288380313261bb517cb8b164e3949737e9937db499162fc82d6c31d7c41f",
-        "copywriting": "e457376b078e1ac91afb832fb9cb7715674bef3c87e58b81d977a77a4f53b63a",
-        "copy-editing": "77c9fe20ca07d5bb6fd9d47fa105fc03c1efe6f0ae8fc293cb30703a5b0d28f1",
-        "social": "a66964087798ebe90965b71efb5168d365f8b60f17b7b9e2627b5f74ccd92f9b"
+        "content-strategy": "199e21241aabe8d5a08bda909de11d27daf7acb48ef05bccedd9a33756fab5b0",
+        "product-marketing": "d483d69edfcb2f681224bcb3cc2c16e3a65e8b79abcf45924336016cdf26988c",
+        "copywriting": "93027704bf363a9808fa875205111c47545ea8c94f13585509b04fcd17f330e3",
+        "copy-editing": "6511b0b8f764e6a68703fcdef591b6fdc33057ebbde1f7d71a79b8b503f290a1",
+        "social": "6b0d89064bde9ff0fb18cd48be3d6a0f0efa7e45fd3aeb07d990d28a2f1b35cc"
       },
       "license": {
         "spdx": "MIT",

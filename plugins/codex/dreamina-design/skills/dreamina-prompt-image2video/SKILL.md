@@ -3,6 +3,7 @@ name: dreamina-prompt-image2video
 description: "Use when the user has reference image(s) and wants to animate them into a video with 即梦 (Dreamina/Jimeng) Seedance 2.0; mentions \"图生视频\", \"image2video\", \"图片转视频\", \"让这张图动起来\", \"首尾帧\", \"故事板\", \"多帧故事\", \"frames2video\"; or supplies images and asks for a video. Covers 4 sub-modes: single image→video (单图生视频), first-last frame transition (首尾帧), multi-frame storyboard (多帧故事), and multi-modal reference compositing (全能参考), with 18 annotated examples, a mode decision tree, and incremental description vocabulary — the reference supplies visuals, the prompt only describes what moves."
 license: Complete terms in LICENSE.txt
 ---
+> [中文示例 · 根据静帧写一句运镜词，人物站着不动。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # dreamina-prompt-image2video — 即梦图生视频提示词
 
@@ -233,7 +234,7 @@ Unlike text-to-video where camera can go anywhere, I2V camera movement is bound 
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

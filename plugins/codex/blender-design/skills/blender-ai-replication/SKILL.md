@@ -2,6 +2,7 @@
 name: blender-ai-replication
 description: "Replicate a reference image (ancient Chinese painting, concept art, film frame) as a 3D Blender scene through LLM-driven iteration on top of a Blender MCP bridge. Covers dream-loop orchestration, VLM critic integration, transaction-batched scene edits, and the first-version → iterate → render → export pipeline. Use when the user has a target image and wants iterative AI-driven Blender modeling (e.g., recreating 《清明上河图》 as a 3D micro-scene from a screenshot)."
 ---
+> [中文示例 · 参考里杯口是扁椭圆，我的杯口快圆了，先调什么？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Blender AI-Replication
 
@@ -203,7 +204,7 @@ See `references/pitfalls.md` for the verified evidence behind these eight.
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

@@ -4,6 +4,7 @@ description: When the user wants help creating, scheduling, or optimizing social
 metadata:
   version: 2.2.0
 ---
+> [中文示例 · 一篇上新稿同时发小红书和公众号，怎么分？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Social Content
 

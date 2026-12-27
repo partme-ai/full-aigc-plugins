@@ -20,16 +20,16 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "dreamina-canvas-cli": "2a0cb6ba4d589e18c60511487e9ed625601809c792fe2ff77176721517c87ba4",
-        "dreamina-canvas-cli-setup": "02d2476b615c4bea47201be85194f8bb3c0ca0de9f8fed9b36c0f54cc689035b",
-        "dreamina-canvas-cli-auth": "59e5d5e1991bb712bb5dffa806f9aa78c06e65293183ce380da3d3aaaaf50496",
-        "dreamina-canvas-cli-text2image": "27d4a69fb6386a2cf86a2e9985600684bb59b6c3b39be12f44ecdf068465f9fe",
-        "dreamina-canvas-cli-image2image": "cd66399dcf415c72f435249ea3205ac8f25283d0cad5c96fcb4650f217c15455",
-        "dreamina-canvas-cli-text2video": "cc2d8675912494c0f3bf9ebf0579eab8cf0b6ab046b9f8dc1d0048c739e9a76e",
-        "dreamina-canvas-cli-ref2video": "9e28d92754feafbf4eb73b5112af167c90c49c9297f1cf1bf6987f8a8e26b7bd",
-        "dreamina-canvas-cli-text2voice": "184e4de924fd5bf8895acaed75519e5b7e3d782fac40ef82b93b48ce836d93b8",
-        "dreamina-canvas-cli-text2audio": "847f9d6abaef95ea4af553f84935c72f439b3a3632c7c6907de9b11e7386bdae",
-        "dreamina-canvas-use": "3058bb332673e460e8a5ce767f3be5ed6703679bedf9cb90c3e82e4c79ad4a7a"
+        "dreamina-canvas-cli": "bb39d292753ee5ef10ff7aeb3a7a3b7d6cb3a7be07895d823ac11f1e16e4a851",
+        "dreamina-canvas-cli-setup": "bd39ada1b085eab72a62740017cfecd04a1d656152df139c9b56e24a57ef4a7a",
+        "dreamina-canvas-cli-auth": "520065919e3887c02d93dea9ddda9dd3eaaaad6b2df258573a713eae21317668",
+        "dreamina-canvas-cli-text2image": "19307de2b8ebc6a4b890c89bc7d7d01212844e9bcb967a5722e9ddca093add5a",
+        "dreamina-canvas-cli-image2image": "5d2662ec23de4bd49712bf415de46166de3b94c89178557d5e55998afd54a99a",
+        "dreamina-canvas-cli-text2video": "b280cebb9d89f69c62bc86ada1be680bd0f54ca3cd03382b74d2633820d9c5cb",
+        "dreamina-canvas-cli-ref2video": "539cf9e81608d153ce25c3757fd8af851fe51a1690b7577bdfa559d85da6d99a",
+        "dreamina-canvas-cli-text2voice": "a978b7d0f2b412868ca2315f2f69d5e0aea203415263e718ccbd097c70850f57",
+        "dreamina-canvas-cli-text2audio": "bb2fa2234d8a3f36dff087e34700b35b4acc5a1bb028c51522ee07298ff064f4",
+        "dreamina-canvas-use": "f9d3631ad89a0bc99c2526fc9ea247d235295a3b9adea35cac2f16b0e4fbc86b"
       }
     }
   ],

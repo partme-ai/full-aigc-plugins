@@ -6,6 +6,7 @@ metadata:
   exported-by: MiniMax-hub
   trigger-words: '["paper collage explainer", "paper-collage animation", "halftone collage", "collage explainer", "纸拼贴", "拼贴科普", "定格拼贴", "拼贴动画"]'
 ---
+> [中文示例 · 拼贴科普视频里元素太多，看不出先后关系。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 ## Tool mapping (mmx-cli edition)
 

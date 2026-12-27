@@ -3,6 +3,7 @@ name: jianyingcraft-resource-transition
 description: 剪映转场官方资源技能。写 action plan 时查真实转场编号（3D空间、上下翻页、叠化、故障…），再映射到 JianyingCraft 的转场命令。当用户说"加转场""片段怎么衔接""要个翻页/叠化/故障效果"时使用。
 license: Apache-2.0
 ---
+> [中文示例 · 开盖动作被转场吃掉了最后几帧。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # 转场资源（jianyingcraft-resource-transition）
 
@@ -170,7 +171,7 @@ jianying timeline transition <draft> <segment_id> "3D空间" --jianying --durati
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

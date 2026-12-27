@@ -1,42 +1,42 @@
 {
   "xuanji-bazi": {
     "source": "97832b9622f8c0fe4c6210ebc4f9ffca4548489bc421d0400d98f5438c77649d",
-    "packaged": "abbd5f34cefc048620f0f34cd18c40d6306f43a971b8fad769068da49a3f358f"
+    "packaged": "194d7d543e3ac8ff52fb3069037662cd8b91e295fc41447c7c667daa73631f6e"
   },
   "xuanji-chart": {
     "source": "449c32557bfa606d844c813be5ad870aec2f59c0fee5ac31147622ba138828fd",
-    "packaged": "d8c625ee9e947b5a65e5b66c40b9732cf6ece525cdd7b0da770a96459ee60754"
+    "packaged": "9b4712108797e2041b8c10e40b6613ea31eb8b7bcc16710dacf1b8d89ab3ebe0"
   },
   "xuanji-fengshui": {
     "source": "081f622584773e26d199cb94e4a30edb1ef47a97b227cb0477f967d32423c73e",
-    "packaged": "e780b5bc91528889143ee3d949dcfcdc09ea814d69027d941b78a31e3efa7cf2"
+    "packaged": "3006c3068a1883c37c726dbaa1bc7d3796d6881fe79b1b404730c348c869d532"
   },
   "xuanji-fu": {
     "source": "bc958497f8d1c9bd41aaef2b432f1cb680252bd1db1b30fb471921b591cb6366",
-    "packaged": "eea19f2b6c5485a84b7fce2d405aa3a34d98c6aed13fc28f1af63b826b5f75fe"
+    "packaged": "edb66d59a809ae263b14a5a75b70dca1c1c5729ae8f848eb32b741b822df6b36"
   },
   "xuanji-harness": {
     "source": "5fedb6b0cd0a3666171b0494aa1bf9e5ed49af9fea9add30e812aa64d5280e84",
-    "packaged": "b89a65dede9867ebce12023c7e6515dea3cb8410a7409a6e2767f6900dadae94"
+    "packaged": "46d39a452df2554c351c174ad5282080db22dd95a6ebc2a2774f76f4a3c0d320"
   },
   "xuanji-loop": {
     "source": "45413760c1b7e6427cfd533aab86ef899458ef12cf64d1e0c63608649e465e75",
-    "packaged": "aba69e4eb8453d52ca12f965ac8b51e354785a4ef7e65b706f64a80f4a541154"
+    "packaged": "ea39d5c1a79eb261675a06af3280af605d246c3af2180770cb336827441fb60b"
   },
   "xuanji-qimen": {
     "source": "098076a6600bece0cc87aef0de0fd742e4d4f8e4a3c2fc49d38e36e718785680",
-    "packaged": "632d0b04dd73adc85e650e1ab7319d150156257507c3680180d555d9fce83480"
+    "packaged": "266fb020c07833a543f3fcac0eb13528ad485806345a998e01bab641080c1b61"
   },
   "xuanji-tarot": {
     "source": "6b9ca9cba456128c8ade5c0b1ef41e440e74498778f212ed2f40f4bd38c297ce",
-    "packaged": "e8ba62ca3e4acafcd4a2916fa10050ba0716f8c762e817e475420c3cca0ca451"
+    "packaged": "9ed5f12dbbe2ad1d6a4924a154a0c5b2dc69f2828774aa263ec72662b6a70c43"
   },
   "xuanji-yinyuan": {
     "source": "18d2e83aca1e07a376527712f460a71da458395ab39597369e84a1de1a1b366b",
-    "packaged": "f62d078812fa0d9f7346fb3cc3a63a78848383f15d915c499ade353fec0f639d"
+    "packaged": "a87d9784fe90b165817710be2f39c14f508bfb67d86af6a1b226b4674132345b"
   },
   "xuanji-ziwei": {
     "source": "0cf6297e7f618503a0ee5822cd8e38d44833eb5db582db430e5235f0637cd70b",
-    "packaged": "41f4f599cc5c5cd6069568089ce8bddea39592857469da27deacaf109cdff4d8"
+    "packaged": "8c4924f4c04784367fcc1953773326b310e285d64fcb1ba2aca9a030ce6d3ca6"
   }
 }

@@ -3,6 +3,7 @@ name: dreamina-shot-annotator
 description: Use when labelling contact sheets or keyframes with shot semantics before a Dreamina redesign, producing shot_annotation.schema.json content only. 需要核查镜头标注的景别与实际画面时使用。
 license: Complete terms in LICENSE
 ---
+> [中文示例 · 第一个镜头有推近和摇摄，要拆成两镜吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Dreamina Shot Annotator
 
@@ -117,7 +118,7 @@ or make an acceptance decision.
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

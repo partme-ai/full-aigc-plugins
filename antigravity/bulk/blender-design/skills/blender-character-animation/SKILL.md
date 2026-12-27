@@ -2,6 +2,7 @@
 name: blender-character-animation
 description: Animate a registered Blender character rig and a single interactive prop with editable timing, IK controls, constraints, and continuity checks. 需要核对步行动画的脚底接触时使用。
 ---
+> [中文示例 · 脚在第 8 到 12 帧应该踩稳，鞋底却往后滑。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Character and prop animation
 
@@ -56,7 +57,7 @@ Step 4. 检查关键姿态与完整播放，在不重建无关动画的前提下
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

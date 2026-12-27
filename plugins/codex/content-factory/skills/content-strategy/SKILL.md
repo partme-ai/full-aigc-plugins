@@ -4,6 +4,7 @@ description: When the user wants to plan a content strategy, decide what content
 metadata:
   version: 2.0.0
 ---
+> [中文示例 · 小店每周只能更新两次，怎么验证顾客关心价格还是用法？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Content Strategy
 

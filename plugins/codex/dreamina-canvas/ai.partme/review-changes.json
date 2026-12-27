@@ -1,46 +1,46 @@
 {
   "dreamina-canvas-cli": {
     "source": "e897dc0f210edb6beb99f5994338cbbefa07f2bf809b9893c2f1ca0e397da79b",
-    "packaged": "7642ae9b4a4501fdfae19c60712ff83820821cce3629fbad3efaf78e40505626"
+    "packaged": "231898d5169d5ccde1d06f334847d25b2fdc6581faf1f5a0105f6c2f6ceafd6a"
   },
   "dreamina-canvas-cli-auth": {
     "source": "d903bd3c839ba65cc4be4c121aedb4d6656bacc31a09e0bac01f9188e7b73e81",
-    "packaged": "94974585ca8d1b400601eaf400ba31921f271df5d2c53c85b1c51a724d929bb5"
+    "packaged": "bea622c75e31c1b47d3a5a004dcaa55ffe3f393cc75c7cdf283b94bda3d6fe5c"
   },
   "dreamina-canvas-cli-image2image": {
     "source": "b0f6cb2d9a4cab615d1798b6c10c4365ebb9bcc889dac72bdb4fb092cb80e50b",
-    "packaged": "03e6e09558a9cfb14af58b502d1e501156cc804bc3db22f44ceece1b964366dc"
+    "packaged": "f48bdf2a2e455fa2f642647a313bd319d17253c717e8f58a8c9b67ead491fb45"
   },
   "dreamina-canvas-cli-ref2video": {
     "source": "bc1649a8807d35425cc48e50d9799876e44edea22a22a6aac6942e07b2a3c141",
-    "packaged": "f47753be9a76143df290bc6bb848c63b508c96778a804b6ee2436523cc37ded2"
+    "packaged": "10d3c561822118af7a07cd5f3d43d41f43f50c8e8284d0224f4ed1556bb29b34"
   },
   "dreamina-canvas-cli-setup": {
     "source": "bca27656d5469cd7e27b2d128b98bc908b0727611124cbeb3e403773591a4c0a",
-    "packaged": "715ccfa331233586b1f95fdde7c002f3bbd1a359a5049744e92f7246d9178643"
+    "packaged": "7d47980bbbe87c77cab3216dea586934122e0cc35ec8935a437bd65e27c76de1"
   },
   "dreamina-canvas-cli-text2audio": {
     "source": "8d856eac10213565a5eaeda82ec4f6f27776cac213bf0f95e354766d7b85bd21",
-    "packaged": "f5e6980f31d393deab10d6238fc4d70b6e0a34ade17ce122f7aa5846bc9eab49"
+    "packaged": "8e16b050cca9e967e2ad744537abbe9514cbe01caed7e17d7308bcd12e9fa109"
   },
   "dreamina-canvas-cli-text2image": {
     "source": "c5d5bfbce9d9dc450f8e316b099ffbded6b1e89e2b8aa8db50d18f3e44e4ab17",
-    "packaged": "a1b03556e6b151029711f252412f22d1eb10acedad5d556b9ad129705d4de969"
+    "packaged": "501b8bd3583bd8ff77c2b772708b313d102c606f62088eed20c7a7ce813b1429"
   },
   "dreamina-canvas-cli-text2video": {
     "source": "92502c1066d3ba30d7ff675a69b73694e983e0cda1d10d29306f3b3c60c68130",
-    "packaged": "61726e274a65bf7b57472681f16fa5391c0064f7c61185d45131ff4897b524a2"
+    "packaged": "d3a0be8b6e7bc6c3e276f821a00b6473a2cb71882959332a9ca5437f9a47470c"
   },
   "dreamina-canvas-cli-text2voice": {
     "source": "80b1399e68234450023b88382dc4fdb9e3208a06b58778d74889dabb9450fd9d",
-    "packaged": "ca7a383f80a110c2834034153495fe2761da3f98097836ae5033182d886f50bc"
+    "packaged": "4e2cb616874124bfc5fe8a476fa85a52ab27507e685c8649da6f562cd4b01556"
   },
   "dreamina-canvas-harness": {
     "source": "8b7486d0d1f96bdaa687090e7069738a82b84aca5528c79b3352cea18a5ee780",
-    "packaged": "ef9589bb2f23ab7b80abde6b9f7ebe72529ca62392827b73ab94ba330b741876"
+    "packaged": "b335416273b1f57d9602d4ce2987bfca607b584cdf9e824f6ad5519ed0e2c84c"
   },
   "dreamina-canvas-use": {
     "source": "f2d12bc2740798b434ed2d4328a8304994054baf9096932e0def9488d1c365f5",
-    "packaged": "eee60dd751efc7e7b24500511dd5f589a4d28a5e344613eec2575e60163d7d45"
+    "packaged": "74670de449b218651b6b0a7589a01f4e247ecd91aa3ce4e35a5881b9d35b367f"
   }
 }

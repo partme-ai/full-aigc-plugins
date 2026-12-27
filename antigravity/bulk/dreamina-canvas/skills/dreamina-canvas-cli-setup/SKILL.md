@@ -3,6 +3,7 @@ name: dreamina-canvas-cli-setup
 description: Use when the user wants to install, update, or verify the dreamina-canvas CLI — mentions 安装即梦画布, 安装 dreamina-canvas, command not found, PATH, 升级 CLI, or asks for the quick-start install command for macOS / Linux / Windows PowerShell / Windows CMD. Runs the official installer for the current OS, verifies availability (--help / version / schema), troubleshoots PATH, then hands off to the authorization Skill. Installation changes the user's machine and always requires explicit authorization first.
 license: Complete terms in LICENSE
 ---
+> [中文示例 · 终端能启动，画布子命令却不存在，怎么判断版本？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Dreamina Canvas CLI Install Task
 
@@ -183,7 +184,7 @@ Default prompt:
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

@@ -2,6 +2,7 @@
 name: blender-procedural-modeling
 description: Build or update reusable Blender Geometry Nodes systems and parameterized environments with version-probed node and socket semantics. 需要排查节点阵列间距异常时使用。
 ---
+> [中文示例 · 排十块砖，首尾中心相距 90 厘米，间距是多少？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Procedural modeling
 
@@ -53,7 +54,7 @@ Step 5. 更新时复用稳定名称，只改变已声明参数，不重建无关
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

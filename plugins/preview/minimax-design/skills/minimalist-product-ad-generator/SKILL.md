@@ -5,6 +5,7 @@ compatibility: Portable — runs on any agent harness with shell access. Generat
 metadata:
   trigger-words: '["minimalist product ad", "premium product ad", "minimalist product film", "极简产品广告", "高质感产品广告", "产品广告片", "电商产品视频", "新品发布广告"]'
 ---
+> [中文示例 · 极简白底广告中，白色耳机轮廓快看不见了。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 ## Tool mapping (mmx-cli edition)
 

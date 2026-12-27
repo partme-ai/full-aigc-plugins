@@ -3,6 +3,7 @@ name: maya-use
 description: Router for Maya integration workflows. Use when a Maya request is ambiguous or when the user asks what the plugin can do, how to start, or which Maya capability fits their goal - this Skill decides whether the request belongs to maya-inspect (read-only scene inventory), maya-export-preview (reversible Playblast export), or maya-diagnose (error classification without installing anything), then hands off. Also use for "打开 Maya 插件", "Maya 插件能做什么", "我该用哪个 Maya 功能", and other orientation questions. Do not use this Skill for a request that already maps to exactly one dedicated Skill - call that Skill directly instead. This Skill performs no Maya work itself, never invokes Maya, never installs software, and never modifies files outside its own directory.
 license: Apache-2.0 — see LICENSE
 ---
+> [中文示例 · 我要查模型尺寸，没有要求改单位。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # maya-use — 即梦 Maya 插件路由
 
@@ -168,7 +169,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

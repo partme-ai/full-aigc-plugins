@@ -2,6 +2,7 @@
 name: video-factory-harness
 description: 'Video Factory calling spec: the Node CLI surface (probe/analyze/validate-plan/quote/run/review-sync/episode-*), the rough→human-review→final approval gate, hard rules from verification records, and delivery discipline. Read this before producing or cutting any video. 需要核查粗剪批准后哪些镜头需要重渲染时使用。'
 ---
+> [中文示例 · 粗剪已批准，只替换第三个镜头的图片。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # 视频工厂调用规范
 
@@ -107,7 +108,7 @@ video-factory episode-roughcut <cutlist.json> --output rough-cut.mp4
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

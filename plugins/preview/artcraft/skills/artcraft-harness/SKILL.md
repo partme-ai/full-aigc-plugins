@@ -3,6 +3,7 @@ name: artcraft-harness
 description: ArtCraft 内置执行 harness——所有 artcraft 领域技能（artcraft-use、artcraft-cli 及各场景技能）的统一执行通道。执行 workflow 编排、公开 CLI 调用、领域命令交接、审阅、修订、打包或首次安装固定运行时时，经由本技能的入口脚本执行；领域技能只提供场景知识、计划与示例，不自带脚本。
 license: Apache-2.0
 ---
+> [中文示例 · 封面审核退回，视频已经在排队，怎么控制后续任务？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # ArtCraft Harness（内置执行通道）
 
@@ -66,7 +67,7 @@ python3 -I -B "$HARNESS_DIR/scripts/domain_commands.py" list --domain effectcraf
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

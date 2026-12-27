@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   source-kind: extension-derived
 ---
+> [中文示例 · 原理图检查过了，可以在评审表写 PCB 也通过吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # easyeda-drc-dfm
 

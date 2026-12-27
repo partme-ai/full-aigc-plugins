@@ -213,3 +213,42 @@ class PreviewTest(unittest.TestCase):
         launcher.write_text("unexpected_bootstrap()")
         with self.assertRaises(ValueError):
             preview.protect_blender_stdio(self.pkg)
+
+    def test_field_examples_keep_the_original_and_reject_overwrites(self):
+        from field_cases import extend, load_cases, validate
+
+        name = "example-use"
+        case = {name: load_cases()["blender-mcp-setup"]}
+        old = self.skill.read_text()
+        extend(self.skill, case)
+        validate(self.skill, case)
+        self.assertIn(old.split("---", 2)[-1], self.skill.read_text())
+        with self.assertRaises(ValueError):
+            extend(self.skill, case)
+        answer = self.skill.parent / "examples/decision.md"
+        answer.write_text("这是另一项技能的回答")
+        with self.assertRaises(ValueError):
+            validate(self.skill, case)
+        with self.assertRaises(ValueError):
+            extend(self.skill, {})
+
+    def test_concrete_decisions_and_no_accidental_reruns(self):
+        from field_cases import load_cases
+
+        cases = load_cases()
+        for key, mandatory in {
+            "blender-background-jobs": ["4 帧", "解码"],
+            "blender-procedural-modeling": ["九段", "10 厘米"],
+            "comfy-harness": ["状态未知", "查重"],
+            "dreamina-canvas-cli-text2audio": ["音乐模式", "不提交"],
+            "dreamina-design-use": ["不上传", "不调用"],
+            "easyeda-netlist-review": ["端点", "重命名"],
+            "jianying-draft-schema": ["单位", "换算"],
+            "maya-export-preview": ["50 帧", "两秒"],
+            "video-factory-plan": ["63 秒", "减 3 秒"],
+            "volcengine-design-use": ["转写", "合成"],
+            "xuanji-tarot": ["缺失", "分开"],
+        }.items():
+            with self.subTest(skill=key):
+                for fact in mandatory:
+                    self.assertIn(fact, cases[key]["answer"])

@@ -3,6 +3,7 @@ name: dreamina-prompt-text2image
 description: Use when the user wants to write, refine, optimize, or translate an image-generation prompt for 即梦 (Dreamina/Jimeng) — mentions "提示词", "文生图", "text2image", "文字成图", "AI绘画", "AI生图", "prompt", "帮我写一个...的画面", "生成一张...的图片", "写一个...的提示词"; describes an image they want; or supplies a rough description to turn into a production-ready prompt. Covers 35 scenario categories with 115+ annotated examples, a word library across 60+ thematic subcategories, and complete color references (159 Chinese traditional colors, the 384-color Forbidden City palette, Pantone, RAL).
 license: Complete terms in LICENSE.txt
 ---
+> [中文示例 · 写一条茶叶包装主图提示词，别把店名画进去。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # dreamina-prompt-text2image — 即梦文生图提示词
 
@@ -190,7 +191,7 @@ Each component is optional. Select and weight components based on the scenario:
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

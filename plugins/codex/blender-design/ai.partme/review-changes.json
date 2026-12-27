@@ -1,154 +1,154 @@
 {
   "blender-ai-replication": {
     "source": "a3ccad0fd43694bedfa7e257347e3ae870fc2ea5ea9a9c19917bf796a2057a1f",
-    "packaged": "e783b5d257b91f95751008fd79c77b5aa4ef2edd281d8c6ff1fe612837e3168f"
+    "packaged": "9ec328764f0711f52da2752f2527d60ef33f8615952ffc129d13f4ae10064a26"
   },
   "blender-asset-library": {
     "source": "e8c3d8ad268499373c91fa1ee7d587d67d92a8692bf83c88d4adb0ad0b73fd24",
-    "packaged": "5fa4edbaae3dfd1fbfec229bc63bf3216df1d1e3efe39da180f622f0c8095e1d"
+    "packaged": "8f565ec210365606c54b87b4e37a2c6bae5e93e7f00da06c93a29a0adc443d0d"
   },
   "blender-background-jobs": {
     "source": "da2eea3c1c07667c5f7166c43c1a89e3b0e6b6740388ac7de18626b18b56daa6",
-    "packaged": "ea23325a8dacade2738ef474a6657f1cd0fa53e65d94d5ea0f51d70a0e3e25a6"
+    "packaged": "1e350dcd0c442438fdcff9f7712dd95a9f86a5c4260ecadb2c11b86a5797ae72"
   },
   "blender-character-animation": {
     "source": "bc5c1d3fa4c7343ccd30b4f4c8a65e455dd114e6869180566ae4194ecd829190",
-    "packaged": "2df47da741eb4946ecf4e978fa8e3eb2b01faf6b83855d62bf6d46e349ea6007"
+    "packaged": "223fe3e726e6ba022e4a523477e648f3c59c2b21107a6ac633f679da530bcba3"
   },
   "blender-character-rigging": {
     "source": "4e76fab470fcc635c281860cf6a4d55cceeb2542daa62e6b8a316bb580f414c0",
-    "packaged": "b127226e6e2006d184e7a6fb34d070a73016a8b991144d35d8744e90ad4abd33"
+    "packaged": "595a17b84ba7bad4fdeb31ce9dd4147f4e62db8d7ac4bcf2747fe825eab9e89c"
   },
   "blender-cinematography": {
     "source": "50c987f058458b5ec1777c8ec3d92689bee4661b258fb69db481d5699afd21ef",
-    "packaged": "3f1e79575fe020280c5dc56be016b85fe1e6e55ab71895a392438d6f7858fdd1"
+    "packaged": "781f1752c6c6ebd94e63e095c94741bd4af1404a96d6612665f823499169a595"
   },
   "blender-connector": {
     "source": "5556c61773c1925da6c2f61c430da3d9e15b20e1542234b7736f1eaa8ea30b84",
-    "packaged": "9327ce988818b85c8537294b8d9f18e6fad2073afe0f22525c8cb232c43ed6ed"
+    "packaged": "72f61be62729872d890c931adfe2f01518b94c10c9ab00d75b1080db18bf6fee"
   },
   "blender-curves": {
     "source": "9f95433bc8dc3f67989d37a88082d9e7682a9009177bc26c9181997fd1d8fc98",
-    "packaged": "9f587878cb2c9708ad9b9b03f79839179d23a279844b60f15ddb256eb71e3bf8"
+    "packaged": "a3605b183a42c33cca33ec4595d9d096322da256a34592c2cc5ec47d19d22d8d"
   },
   "blender-design": {
     "source": "bade93d309b5d7ef2498333411e7a8d9538f2b96aed0664918d7ab8133ffa334",
-    "packaged": "8c0999d3924383a6cd6a9c76b7a49da4a5979c975b2724153f5985d154316a6d"
+    "packaged": "af544a5a0229b9d095f5e0b9d47bbd42decc07d31bdeed5d26dbc1a21f98cd24"
   },
   "blender-design-loop": {
     "source": "fadc65cb6f05ffaa4411c39328239aded9381c046b997de2585e1f351d5379ae",
-    "packaged": "d2a75c3b385d71c411ba613fabd07be02a11b7f0d40f58ea6b3d5c2377ff37af"
+    "packaged": "ed741ffc09eab9b6e3019f4ac50b7e6350c0742f0a583106f79a9a5f50aeff18"
   },
   "blender-export": {
     "source": "4cba92f12a7bed89d2550ad616299562ad540e979199ddb322adc4eb012c8210",
-    "packaged": "1ea2c1885025ee7526e3bd0ef6302c609528cb092377c46b22df06ab2f2a1ac6"
+    "packaged": "e4232b76a079019a68785bd5ce5f155bec99be536bb2fd3fe785c969f3ad9708"
   },
   "blender-grease-pencil": {
     "source": "f7af9277bd5babc08e1f21c9b585d633c813c44979d0e69998ae830648ca4c8a",
-    "packaged": "85a650cfd9a25c280d2274af8ef2dfa2bde578a7173bf13d4b0fb204f78dbca5"
+    "packaged": "35a329f5918cd179e30ad989a6f5d21e5d8e7623d183a84e95059125442bd6a9"
   },
   "blender-hair": {
     "source": "d373a3c08bf6d87803d19f7d56cd8682fa6399edfc53bd512e7232dbaacc41b3",
-    "packaged": "8cb9805209ffc7e3eba29de4f6098641389d6c5933dec24c53b74b463481da99"
+    "packaged": "eeebaa88d9757bffab0bac17f6195578533c85f7a02d995439129178a91dd842"
   },
   "blender-hard-surface": {
     "source": "3531ac69a545d698aaa08477a4513d70d93db3c075af7a1c17653f1e4516a86c",
-    "packaged": "c4e0402654ea5fb9dd7cac98cca976fe824effe1e119a31ff1d4b60ba92d24c7"
+    "packaged": "4bbf2f0354d69dac318e59a8c95de51761f3ad516d2bfb0dabddd70421c4086b"
   },
   "blender-harness": {
     "source": "79156fbcd02d3aed4345f055d87671258760a00a02fe200f2d3a830137572e2f",
-    "packaged": "b00b8b7d535396bda0c1fe2473e009886414a77acf74b03ee7ff7a7aa6ddfe39"
+    "packaged": "a0cdd75e5ca241e458a78adf1182a29515e5d747c446d30c7d7d3861f21f8d24"
   },
   "blender-harness-driving": {
     "source": "a28972a56bc6ad1223aa5702718c50f384b660f3e63491cc3c3fc0894919232d",
-    "packaged": "31829bcd87593ca5490076b5af96740a989f57e0b3f1ef100c4c4cbbc5cf849a"
+    "packaged": "ec9c3b0ac0ed4ba802a01cc2d6030f8714df2609936d8acb88a97817906133ab"
   },
   "blender-inspect": {
     "source": "004a4a2cdb44d3f9f61c8cc43ece5578cb3865f9be42d8c3df28093a6750e537",
-    "packaged": "4cae70339136fcbe95a8afef1d89b11d423b85215500cd97d4d2aaca54aa05c5"
+    "packaged": "ffeebd7ee5c88e7423f00c5c22f124c67cd3e5ef3e5f408820d9c42e6146c0f6"
   },
   "blender-managed": {
     "source": "a0b998ea0db7ce824a904b9ee6affd8c8c9d942de56ff519858885a384f903a0",
-    "packaged": "c3276fc25909d4d839bf49387733cbca17ad791a5b42bd173b7b41b57da45b31"
+    "packaged": "e3b04db8e117f5a1df4b4ca29a8d28068f9ad7d8668b6e973d9e9f6c986e0075"
   },
   "blender-mcp-setup": {
     "source": "1a17fb2c76a32b0c341e7b94a043fee5788ebd961295d306dd6e33b9896ba2fe",
-    "packaged": "a02d203e7cc429399d806d79c3837ac9fb23a22eb38cd5969eca5de7ffcb7f92"
+    "packaged": "c7b0373915ad71abf354bf557e90ef31e49f227a374ca71451fdf330e66dd363"
   },
   "blender-preview": {
     "source": "478eeb1c1a76f59e0c54db01b3500c1d25211c92e15622b8fba9ce6b6b7c3114",
-    "packaged": "a62c60a4860c57f5dfaa48e531de45c07d7418417a5552766e03da4ee6949d88"
+    "packaged": "1ed20edaefd3cb0a5a2fbc4567500c089ff3c6b5e617b2be5d6272a986a693b9"
   },
   "blender-previs": {
     "source": "eb644f348a7c9726a3550acb43d5df46769a0a9b6bb41b435183308e8979db01",
-    "packaged": "03317814fbd1f19dd3f248923da1fd4d20160ff83c319b8291d5db70c35a04d7"
+    "packaged": "1fb80758d2cdf6e0520bf34a215892ea878f53bdeb8cb075eacaa87726019a41"
   },
   "blender-procedural-modeling": {
     "source": "fa8dcfc896de455bba85ac634897e0a3823b80d83dfbfc5572e3f717e0de49da",
-    "packaged": "fa6e7327c3a78e8451d32714711d3abdcdda7cfedd3c39bb215a25d677e25ad7"
+    "packaged": "310cf58d88dd8c7027627b4ce255e3a45025dab51e41f6379fc9d64fddb47445"
   },
   "blender-quality-validation": {
     "source": "98349c176bdeebd483733bc06c329f1470b9e888e21d658035d18a6101fea284",
-    "packaged": "d9ad4a330c2420110d3bc6af40ba05ff976cf9cb594637d8a229b8ef375cdab6"
+    "packaged": "125a7d05d31c3fd73d044cc0340ca2021835ef06ba3aed3866e95085721fec26"
   },
   "blender-recover": {
     "source": "7a64dc3dd34437f9233393352561cbe23bf051a4e0f9c71f2dc82a32029afa32",
-    "packaged": "e4244ccc5c0ac49356d4e5e8d077b498c1b0b2f846afa87bfb6b2902127bb753"
+    "packaged": "c9044c7767e827bd6c26724311c307c6a114c61b0a88b3f5f341d38beca2cbf0"
   },
   "blender-render-compositing": {
     "source": "20c6c64895c807c884fdf30ed5e2a26ae35a4ea5ec42f9ab14f5a8de61b1ce6f",
-    "packaged": "c9a2eadafbd2cc1f3b7f602ed03cd7a19603c15a152429ae1856b90340fdf921"
+    "packaged": "b77fb55012c76ca8c6cc821ab445333914a9d23fb7a2609a567d2f39733c29d9"
   },
   "blender-retopology": {
     "source": "cf53c36a103b412a4be9b7abd59f8337e5c70d84732941af11921373dda74142",
-    "packaged": "05a78272c1a702df0fe17a26844eee5d0317f75abce7c206d069b0c2d7f6dfcc"
+    "packaged": "0b6254c9358810eb9de0328d95492df3e8ad1a3024c1733d4cb9a7aaed674efd"
   },
   "blender-scene-assembly": {
     "source": "92d8370102f82ee17dac9eb407c33706fc449af2fc168f3688ce9d0f56f404d3",
-    "packaged": "37827f8e91c61ba5df5bd57b2877e7d1133463d80a59c1960a03efddd3026b53"
+    "packaged": "d005cae26b9187219d696b3f55ca8d6c7fd5a4d6e00b6cfd3d10311f80f20f85"
   },
   "blender-sculpt-surface": {
     "source": "5943cdacb900724eb306cd067cc20648811738ccc1d35307bf20d8fc2f1e549c",
-    "packaged": "04270db945ec7c7265a4e220fc1e1c2bf2f1724c22cf7b2472ecf44722624103"
+    "packaged": "0277886cd71cc58189c1ecfcbd545d90803e03d6fed14dfde118c88bb327d9e4"
   },
   "blender-seedance-pipeline": {
     "source": "be526e6ce08b1c7c0e69961d35ef63ce24984993be5a87eefa9a1fe97d847639",
-    "packaged": "db9178c7a3e43e03ee336bda4394fbeb283f943d9686bb60aa7915953c12f2e6"
+    "packaged": "fc4c985270cc3770b895d78a1983fa149a6deaa5936e5de520adf3d2eac6666e"
   },
   "blender-sequence-editing": {
     "source": "984c421750fd154c5c7ffef95c2e98f12c564af4474716d18492106cd4d51fb1",
-    "packaged": "dbc933d4bee815217184d7676d1c76a4f7b7931f4f76f414ab12b5a90c1aa55a"
+    "packaged": "463f7a2b58b55b00ed9c050bb250e64354b377137be4ffffbe8458a249994344"
   },
   "blender-simulation": {
     "source": "6d9a103fa4dc5e7bb787fb61d5690a8d22474e3bdfb85df5f0652a4e61710f2d",
-    "packaged": "48f285884d4978b06d0d4a655a59911f32463e665c6909025e29e1b90b346b63"
+    "packaged": "268b44715c425bd36b01b7a5480ce1001598ec02ce0ff8298d8b159219de7cd4"
   },
   "blender-to-dreamina": {
     "source": "d0a69f6b5ed332ec4b8f9eef31be0f50f42c841341d661a06b77ff3f11b87566",
-    "packaged": "fb49f3cbb898bbcd1429ad43f3aead83229699213894981521c72129cb638921"
+    "packaged": "73c2fe970b7ec8fd6816e641ca7357d496595b1e411f66c90b6e4d5ea1ce1cd6"
   },
   "blender-tracking": {
     "source": "1927fbd10eb01dc1939792c2f960165ad571e3aac8749c54ac8be3cacf710e52",
-    "packaged": "0cb4f58593693a74716204ffe197ca82541e5d4b10565374792ed1d88215f532"
+    "packaged": "bfa2fb44d5df884eef1867cd3ceeb749e1e5f76ee7a98b80402e82fabfd3a180"
   },
   "blender-use": {
     "source": "564661a059c45947a678ab97985de2f0d3a1ff291d19a81f712709ae56b14d88",
-    "packaged": "8ed7d9d00b6b6bb023f4630f5cacde5ef0e860fd0589031cfe5acc3cf62a6201"
+    "packaged": "d5044088d2edfada0cfe162cf67ba464be4652559b1050976c944fe3441bef31"
   },
   "blender-uv-material": {
     "source": "30ea782df168741825fa4b37358c4b08af4b379956b46bb9aa2caa3bf68a64fd",
-    "packaged": "341a63cbef49447c54b245844b4c26ec357cd0443708e4ee0cb3079f19984b9a"
+    "packaged": "b3215639214a0758b30073fca677dcf76bd3fa6065d54d3ca7726b8a3bf73e45"
   },
   "blender-video-original": {
     "source": "9d53a1dc7b05c047fb83f506ea66e635017a4c8ff52e7fe3b7d9fdd18f7dd55c",
-    "packaged": "fae1970681aed702171bcc0d7a365dbb3bf71bd1ab2e3a03d1f434281c114041"
+    "packaged": "fcd1c00ec591c4e1ced8d78b83b27189863656e5033f076dbbea842079c8116a"
   },
   "blender-video-recreate": {
     "source": "591f4acbd88eae9cf29f386f99c72bbefa6e85d19e9e3152b10a551ea8988ab8",
-    "packaged": "7bb8ef253f4195eb41624cafe49540a5519c598777a207ba08b361b99ac6bae9"
+    "packaged": "dea5b4d69ec2ab3c7d8306c7e22f5d0c222f63039584ed5ae049945c852afb55"
   },
   "blender-visual-loop": {
     "source": "53782d02ae847c395430c15b9edc76bb8d365f173c5d2b2800b329e78155c7d3",
-    "packaged": "a4770ff3aaeffca9b167f400f181b20f136b0e76d7c1a0bc85eccc55272418ab"
+    "packaged": "1dc216f755d4d586ff20e032842e6ca7fca48297ea5c22f4046e5e21dbdc136d"
   }
 }

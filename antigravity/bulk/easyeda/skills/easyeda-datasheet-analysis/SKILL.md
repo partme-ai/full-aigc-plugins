@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   source-kind: extension-derived
 ---
+> [中文示例 · 两份数据手册给出的引脚表不一致，采用哪份？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # easyeda-datasheet-analysis
 

@@ -2,6 +2,7 @@
 name: blender-connector
 description: Connect Codex to an already-open Blender window through the pinned PartMe Blender MCP Add-on. 例如需要确认当前连接的是哪一个 Blender 窗口时，核对会话信息与活动场景名称，排查“旧连接仍指向另一个工程”。
 ---
+> [中文示例 · 宿主列出工具了，为什么读不到正在编辑的场景？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Connector Blender Session
 
@@ -30,7 +31,7 @@ Connector and managed modes use the same commands and receipts.
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

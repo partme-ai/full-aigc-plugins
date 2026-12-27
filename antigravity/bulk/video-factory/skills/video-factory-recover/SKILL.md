@@ -2,6 +2,7 @@
 name: video-factory-recover
 description: Use when a Video Factory analysis, rough cut, review render, or final render was interrupted and the durable ledger must determine the only legal next action. 需要找出异常中止的最后有效产物时使用。
 ---
+> [中文示例 · 合成到一半电脑重启，目录里有一个不完整的视频。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Recover a Video Factory job
 
@@ -108,7 +109,7 @@ EditDecision 均保留。若台账损坏，报告具体文件和最后可验证�
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

@@ -3,6 +3,8 @@ name: dreamina-novel-cli-setup
 license: Complete terms in LICENSE
 description: 当用户要求安装、升级或检查 jimeng-novel 短剧创作 CLI 与配套 Skill，或遇到 command not found、登录失败时使用；核实已安装版本、PATH、登录与模型可用性。 例如需要检查短剧 CLI 是否具备所需能力时，核对程序版本和模型命令可见性，排查“缺少登录却反复重新安装”。
 ---
+> [中文示例 · 短剧工具能看项目但没有创建分镜的选项。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
+
 # 即梦短剧 CLI 安装与自检
 
 先执行 `command -v jimeng-novel`、`jimeng-novel version`、`jimeng-novel --help`。已安装且满足当前任务时不重复安装。安装或升级会修改本机 CLI 与 Skill，按用户授权执行官方命令；不要直接运行未经核实的下载脚本。
@@ -69,7 +71,7 @@ jimeng-novel model list --type image
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

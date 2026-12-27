@@ -3,6 +3,7 @@ name: dreamina-vision-judge
 description: Compare a candidate image against a target image using a fresh-context vision subagent and a 4-dimension rubric (composition / lighting / materials / details, total /10). Use when the user asks for visual evaluation against a target image, wants to score image fidelity, or wants a structured gap list to drive the next iteration of an image-generation prompt; mentions "视觉评审", "视觉对比", "视觉打分", "对标", "目标图对比", "target.png 对比", "看看哪里不像", "和目标图差距", "vision judge", "vision evaluation", "image rubric", "compare candidate to target", "score image fidelity". Sits next to `dreamina-prompt-text2image` / `-image2image` / `-text2video` / `-image2video` — same prompt layer, different output. NEVER confuse with `dreamina-video-evaluator` (the latter judges measured video clip gates against design intent for the Dreamina video project; this skill judges two still images against each other).
 license: Complete terms in LICENSE.txt
 ---
+> [中文示例 · 要求只出现一只白杯，图里还有一只倒影，算两只吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # dreamina-vision-judge — 即梦图像视觉评审
 
@@ -255,7 +256,7 @@ vision-judge 是软评估，不替代用户的最终验收。skip 路径：用�
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

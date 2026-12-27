@@ -7,8 +7,8 @@ import zipfile
 from pathlib import Path
 
 from build_preview import BASE, MARKETS, ROOT, git, read, write
+from field_cases import load_cases, package_cases
 from host_preview import CODEX, codex_copy, google_archive
-from preview_integrity import verify_lock
 
 REPO = "https://github.com/partme-ai/full-aigc-plugins"
 REF = "verify-aigc-20261227"
@@ -103,6 +103,7 @@ def stage(build, out):
     pins = read(Path(__file__).with_name("preview-inputs.json"))
     sources = read(build / "preview-sources.json")
     out.mkdir(parents=True, exist_ok=False)
+    cases = load_cases()
     entries, google, packages = {}, {}, {}
     for name, pin in pins.items():
         if pin["org"] == "full-work-plugins":
@@ -118,7 +119,7 @@ def stage(build, out):
             and ".preview." not in info["version"]
         ):
             raise ValueError("身份无效 " + name)
-        verify_lock(root)
+        package_cases(root, cases)
         if name == "easyeda":
             short_paths(root)
         packages[name] = dsh(root, info)

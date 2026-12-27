@@ -2,6 +2,7 @@
 name: minimax-multimodal-toolkit
 description: Use mmx to generate text, images, video, speech, and music via the MiniMax AI platform. Use when the user wants to create media content, chat with MiniMax models, perform web search, or manage MiniMax API resources from the terminal. 需要核查多模态请求的素材类型时使用。
 ---
+> [中文示例 · 有一段采访录音和一张照片，想把说话内容整理成文字。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # MiniMax CLI — Agent Skill Guide
 

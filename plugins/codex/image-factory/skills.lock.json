@@ -15,11 +15,11 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "imagegen": "3850fb2417e527f66987a5f266f3afe52f9bda42f562e4e7e98474ad9c3faf3d",
-        "image-factory-use": "1390f948cc3cbc5f9a1196f08b8b9b8a0f90f145d335f41931fd466dbdfd8ac6",
-        "image-factory-run": "8956080f900320efe391462fdcaf508ee913add404728221c146ce25f4e7cd60",
-        "image-factory-judge": "8debfaa0aba8f5a33dfd82eefe68a5137ea622388cdb3aa09654777ec5e1bf21",
-        "image-factory-recover": "900053d35b8591fe090aae9a066f523e9355543374be981fce4fdebff366c3c1"
+        "imagegen": "46522eee629c6796bded4eec3a06a9117a01ca90daac53d01af0ba732f1cf1d4",
+        "image-factory-use": "15bd743844450465514aed906c030447883e8e7d3ccd51a2afc57ad5a0ecec43",
+        "image-factory-run": "f5e305f725e654458c3a638b9a1eefa05c3de9f5d48dc291cafc9ed2d72a0c9b",
+        "image-factory-judge": "b5e63d2fc94fdfa4c306f4ec8c95cb7053d667d19e2b9b6663c84ee6f02cde11",
+        "image-factory-recover": "0ed9cf2f4f8e3fd67ad25d79558effccd0a4b03be05a58ae72f6417a63247ca2"
       }
     },
     {
@@ -34,9 +34,9 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "baoyu-image-gen": "bc6edb2acfe814a73e7d06600b808adf0ad01bbaddb02d5064aad13ada5ef65a",
-        "baoyu-cover-image": "c18948891820a621f0ff90fa914006c911a90f3c9bf0c3714c2964dfe5b73134",
-        "baoyu-xhs-images": "3eb20c1357766db4f3d083c11bafb8d0560d9f4b4fe44846cf4b1540cf4cc155"
+        "baoyu-image-gen": "cfd10ad3e0ec2da34128cbf4e20dc38c9f2a754ef6a6e83f00699f22b5b0618d",
+        "baoyu-cover-image": "e74ea51c014c69a3e3cfcf09511b311596cdafd586d81ce463d214399f846363",
+        "baoyu-xhs-images": "ae07dd0cc1e6c80d04e545116569c95cb8525ae20a4065dc13f3d982028989ba"
       }
     }
   ],

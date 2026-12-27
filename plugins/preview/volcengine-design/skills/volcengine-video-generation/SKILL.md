@@ -3,6 +3,7 @@ name: volcengine-video-generation
 description: "Generate video with Doubao Seedance via Ark task API: t2v, i2v (first frame), FL2VA (first+last frame — white-model previs anchoring), and reference-image mode; submit-once with persisted task_id, resumable polling, verified download. Use for 生视频 on Volcengine."
 license: Apache-2.0
 ---
+> [中文示例 · 视频生成超过预期时间，能否换个入口再发？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Seedance — Video Generation (task API)
 
@@ -118,7 +119,7 @@ Step 7：交付摘要、验证证据、剩余风险与后续动作；生产变�
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

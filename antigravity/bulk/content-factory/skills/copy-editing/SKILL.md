@@ -4,6 +4,7 @@ description: When the user wants to edit, review, or improve existing marketing 
 metadata:
   version: 2.0.0
 ---
+> [中文示例 · 把“续航最长约八小时”写简洁些，测试条件别丢。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Copy Editing
 

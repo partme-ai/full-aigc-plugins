@@ -10,6 +10,7 @@ import zipfile
 from pathlib import Path
 
 from build_preview import HOSTS, MARKETS, check_skill, local_file, read
+from field_cases import load_cases, validate
 from host_preview import CODEX, codex_copy, google_layout
 from jsonschema import Draft202012Validator
 from preview_integrity import verify_lock
@@ -32,6 +33,8 @@ def file_hashes(folder):
 def verify(root, schemas):
     preview = read(root / "preview-sources.json")
     entries = preview["plugins"]
+    cases = load_cases()
+    checked = set()
     require(
         preview["repository"] == REPO + ".git" and preview["ref"] == REF, "市场地址不符"
     )
@@ -129,6 +132,9 @@ def verify(root, schemas):
         verify_lock(folder)
         for skill in skills:
             meta = check_skill(skill)
+            validate(skill, cases)
+            require(skill.parent.name not in checked, "技能重复 " + skill.parent.name)
+            checked.add(skill.parent.name)
             require(
                 re.search("[一-龥]", meta["description"]), str(skill) + " 缺中文触发语"
             )
@@ -152,6 +158,7 @@ for (const path of process.argv.slice(1)) {
         cwd=Path(__file__).resolve().parents[1],
         check=True,
     )
+    require(checked == cases.keys(), "案例与市场技能不一致")
     return counts
 
 

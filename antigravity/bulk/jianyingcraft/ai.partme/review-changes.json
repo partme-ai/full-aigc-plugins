@@ -1,62 +1,62 @@
 {
   "jianyingcraft-batch-remix": {
     "source": "270147065c4a9af3c17dd31daefdbf2516f8f4c6c9a0e639c18fb94b63dbf89c",
-    "packaged": "e6b0cf7789bb98c93b683f73aa815f50036d5f3643dfb03dba79f2be681992f1"
+    "packaged": "832866db5fb1ef3ee0b5cc645a311ab5bf385860873b1f3b0a1df926b0363fc8"
   },
   "jianyingcraft-captions": {
     "source": "eb50db86061acefb93ba9c35cd97206a05616130fdf9def81825176cade3c513",
-    "packaged": "aebc67b25acaaf69ab41ffc0e3bfc6c37ee1b7d2574fcbbb58be389d5c675af0"
+    "packaged": "a1bc60883dd8a142382a7526d1821ad6543575a8435c96e22d5bbf166794812c"
   },
   "jianyingcraft-douyin-playbooks": {
     "source": "01da93079c8af3f4d8a5624f880ec147d0762c43443294f9b16577313bf252d4",
-    "packaged": "6eb765bdd81feaaa9c0fa4f32f2768343ca369d07a1e714aa18c08035806f964"
+    "packaged": "a723ff75fb701914298d31dd174d64bf8049d3d733e2a67e00d44d41619d2f34"
   },
   "jianyingcraft-editor": {
     "source": "b4c0eaa0807e559c98302bf56ce11e77eeb79aa7921c0cf561452e1358a883ab",
-    "packaged": "7e97e6952d71ccfd329beef1a16ec20dd517275180234df5d2ca3e211f6a166e"
+    "packaged": "c53261d747f3c4163779928520a47679d87f1a62dc615937463f8b15bbde2108"
   },
   "jianyingcraft-resource-audio": {
     "source": "ba488903652424b64481482c43706abae395ea92ba852b570f59d67272e52c3a",
-    "packaged": "612dda21f4361ed0cb552f9fb9ebb342363ab349bad85ac91058f8bdea087683"
+    "packaged": "e9d91af2439ac6009cc92eb8b85433856f55ef2ea9c34a2589d1ceb3077a13af"
   },
   "jianyingcraft-resource-caption": {
     "source": "940db797ace6e631400b9518306347be6ea8ad119b3f294a96406fb37ad8658f",
-    "packaged": "f0eb986baf8af346c04de4beff33df01727d99089e4fa87202c40478327c95a7"
+    "packaged": "44edd4377568209d777ce4e03ab5e68e60683f0954ac76ef2c539a9655bed356"
   },
   "jianyingcraft-resource-effect": {
     "source": "a969398af211b7052361682e7edfe4ed0ac4fb255bcd55a4eb47c535d340aa4d",
-    "packaged": "830b7256c07f8c9ac2417ab622fe28b5409ce486af8d87ae5e1ed1989b9c65a3"
+    "packaged": "a7452d6a19a6940d23893bcb19ac3fda299ebe1c001cc21a7b7f0eeebf2a021d"
   },
   "jianyingcraft-resource-filter": {
     "source": "10024a32fbfebda6b36b6f196813eb43518e7468dbeea028d96545858a3c069d",
-    "packaged": "49223f816ae461030127c3055d4f0c39504cd998006b18d34ce111667c02daeb"
+    "packaged": "c9f4f5c31eaae7ad8af7ef570aab97f07d37fa86770d056f466cf8412429d631"
   },
   "jianyingcraft-resource-sticker": {
     "source": "231a6aad3cf61309e6f86317df8d8a76981fe5e04cbd1fbdcf3cc5ab7a947e36",
-    "packaged": "810d5ba306f91bebd604fea08c03eace81538344eae12b8fb62ac77f7dcfd556"
+    "packaged": "99c5741187bed1b139d8ff34bfa2bdad645e2f9067122dad6d43c184cbad7a7f"
   },
   "jianyingcraft-resource-text": {
     "source": "ac173332c78f100675bf8f2485aa79a298c5513069fef05ea523f0478a6c4694",
-    "packaged": "bc03d3995db023028bbeac8ca90820aa4d3bce8c632695f718de58cbe2f78069"
+    "packaged": "d0193fb4340dea107f565c25cc916589d364d019016e3f738141dafbe65b9fc5"
   },
   "jianyingcraft-resource-transition": {
     "source": "9c974085586e83862e40b50da3e0f3dc6fa9ea2d46bc6f690e6eb74799bfa259",
-    "packaged": "ed9131e63023ebda021863457cb07e656349c81c6ef398a12189c2a24c1758c2"
+    "packaged": "ab4dee5ac631ce0dd07c43a8a41be97785dacde8a15ea7f9dac32df429b487cf"
   },
   "jianyingcraft-scenario-playbooks": {
     "source": "95adb1798cb68f56d6c27c6e1fcbe2a755ac86857326234e036604e46eee1402",
-    "packaged": "96561bea4c57ab76ad86e3c337ff28b1d90df5a4e73eda10b9f8a526a7cc1e2b"
+    "packaged": "21d2c3a97e065277334c80898927563af1fb23e44d3afb28824f77a350e4e5b8"
   },
   "jianyingcraft-shot-timeline": {
     "source": "6f23b813b6404df976bc6f8b2efeb323541299b93067d5d58af08ac138a406ca",
-    "packaged": "7436dc2d602a3c3a751c0577e1a51c5ec9c963ee44b8e943f7ad474e814e6ecb"
+    "packaged": "0563eabddb15cc885f722c487a61a67b4502bb39a095913179aa1290ffd12eb9"
   },
   "jianyingcraft-text-to-video": {
     "source": "aa27bb70ef1a5e09354c3b5fc43ce5ac03b2e2f6c163b1262bcc333033525f29",
-    "packaged": "8112f3cbc82f7bf34309942c927a5e1fd4b7079a6da78f146d3c9605d1970b88"
+    "packaged": "f096e8eae9e1667c88a2fef521d9201a3705cb9d8c8f28deade15d9cce2f13b2"
   },
   "jianyingcraft-use": {
     "source": "4462e28e78e6999775995a6ac8029fb5bb588b24eb33a7e4cc4b2ce7c98b1a0f",
-    "packaged": "eb01431cea9877cb76ede69461a62755929f14d7ecd1bea7ac5338e0ccd7c78b"
+    "packaged": "f2cbdaa7bf517083230d37b988968f40e2edbdf48cc0106e5835752b18bf2e33"
   }
 }

@@ -5,6 +5,7 @@ metadata:
   openclaw: '{"homepage": "https://github.com/JimLiu/baoyu-skills#baoyu-format-markdown", "requires": {"anyBins": ["bun", "npx"]}}'
   version: 1.56.1
 ---
+> [中文示例 · 整理这篇公众号草稿，代码块里的井号别变成标题。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # Markdown Formatter
 

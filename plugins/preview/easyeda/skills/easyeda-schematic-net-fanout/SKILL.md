@@ -5,6 +5,7 @@ license: Apache-2.0
 metadata:
   source-kind: official-adapted
 ---
+> [中文示例 · 一个复位信号接了三张图页，怎样列出所有负载？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # easyeda-schematic-net-fanout
 

@@ -3,6 +3,7 @@ name: dreamina-visual-target
 description: Obtain the target image for a visual-quality loop when the user has not supplied one — generate it with the approved paid image tool, or baseline-refine from an existing artifact so the target converges instead of diverging. Use when the user asks to "iterate to a target", has no reference image, says "帮我定个目标图", "生成目标图", "对标图", "target image", "goal image", or when a visual loop needs a target but `lock_target` has nothing to lock. Enforces the anti-concept-art discipline (the target is a screenshot-exact rendering to compare against, NOT a stylized interpretation) and fail-closed behavior without paid-generation approval. NEVER generates without the user's explicit approval — target generation is a paid submission. Do not use for judging (that is `dreamina-vision-judge`).
 license: Complete terms in LICENSE.txt
 ---
+> [中文示例 · 把“更高级”改成可检查的视觉要求。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # dreamina-visual-target — 目标素材获取
 
@@ -92,7 +93,7 @@ license: Complete terms in LICENSE.txt
 - **需材料**　比对需要两个版本，排错需要原稿或脱敏回执，实际修改需要明确保留范围。
 - **不适用**　代签改为交付核查表，代付改为估算用量，代发改为本地预览。
 
-**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。删除凭据，用代号替换姓名和内部路径。
+**禁止行为与隐私**　不伪造结果，不擅自上传私有素材。对外说明中隐去凭据，用代号替换姓名和内部路径。
 
 ## 复核流程
 

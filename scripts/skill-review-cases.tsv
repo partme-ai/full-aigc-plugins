@@ -190,7 +190,7 @@ dreamina-canvas-cli-auth	确认即梦登录状态和团队归属	当前账号代
 dreamina-canvas-cli-image2image	检查画布修图是否保留品牌文字	原图区域、保护项和输出图	全幅重绘改变文字排版	对照原图标出允许调整范围
 dreamina-canvas-cli-ref2video	核对参考图和首尾帧的顺序	素材标识、参考用途和时间顺序	把风格参考误当尾帧	先确认每张图的绑定角色
 dreamina-canvas-cli-setup	诊断画布命令版本不匹配	可执行位置、版本和功能帮助	旧可执行文件遮蔽新版	列出实际命中路径和缺失子命令
-dreamina-canvas-cli-text2audio	核对环境声的持续时间与场景	声音事件、音量和起止区间	生成结果遮住已有旁白	先在旁白区间抽听混合效果
+dreamina-canvas-cli-text2audio	核对画布音乐草稿的时长与旁白区间	配乐用途、音量和起止区间	生成结果遮住已有旁白	先在旁白区间抽听混合效果
 dreamina-canvas-cli-text2image	复核画布文生图的主体约束	提示词、比例和实际构图	输出尺寸与指定方向颠倒	读取成图尺寸再核对构图边界
 dreamina-canvas-cli-text2video	核对单镜头动作是否按顺序发生	动作分段和输出时间码	多段动作在短片内相互冲突	优先保留核心动作并标出缺失段
 dreamina-canvas-cli-text2voice	复核旁白中的人名和停顿	台词、发音和句间时长	数字和缩写读法不合语境	逐句核对并列出读音修正建议

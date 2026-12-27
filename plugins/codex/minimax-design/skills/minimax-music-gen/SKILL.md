@@ -6,6 +6,7 @@ metadata:
   version: '1.1'
   category: creative
 ---
+> [中文示例 · 想为自己的短片准备原创配乐需求，先不要生成音频。](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # MiniMax Music Generation Skill
 

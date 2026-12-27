@@ -6,6 +6,7 @@ metadata:
   version: '2.0'
   category: creative
 ---
+> [中文示例 · 有三段已授权的自有音频，怎么安排试听顺序？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
 # MiniMax Music Playlist — Personalized Playlist Generator
 
