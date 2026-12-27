@@ -1,0 +1,98 @@
+{
+  "dreamina-auto-seedance": {
+    "source": "c2bbbef9e3bd095e0b413ffbffbc1a2d1e685a19b82af4a077fb7146533474b3",
+    "packaged": "713dedc7d2ed143bb5de0afd6cfc8cd38cec63f88a03f204fcfe66f02781bff9"
+  },
+  "dreamina-cli": {
+    "source": "6c08006604523efd4c07d9b7c12383cba54e8f013b38a2e41a8c0ae18bf10c54",
+    "packaged": "a66e16de5461fe4044720b86fc39cf144f3b786cb0c341b97589ba9e5251c7f0"
+  },
+  "dreamina-cli-image2image": {
+    "source": "99beed24069f5dc294a7746e293be9954f7a89d7e4f9b118d70a550a993dec44",
+    "packaged": "547782803fef85d5a1dd3e2b4abc4902c797ce8523b974a3ad9cd05328ad3cb8"
+  },
+  "dreamina-cli-image2video": {
+    "source": "3a64f7ab6d0a4475411fd0b21b16d72e170c1c5ecab18881d34025289485dbc0",
+    "packaged": "647a50a42a2bc0aab3ebda41bb1cdb39d3e280ad82e35a0c7be5bfed0d2132ef"
+  },
+  "dreamina-cli-text2image": {
+    "source": "d1c081a801772ef027be34948c57ee574be5d8c7e39ab8d0bfb11dee1ce64615",
+    "packaged": "f8e35c6d575283fe09edd2d61c37beb27bdfce06e4cc5a0e7c88d73bf2f009ee"
+  },
+  "dreamina-cli-text2video": {
+    "source": "399f1f7432e54bf07141c43aab75879ec44d8d2f85b09c7b12676f05107edf50",
+    "packaged": "7e12c89898e9aac7bc2a7d48cf6f628b5064ca12a401e4417cd5218c11c1b467"
+  },
+  "dreamina-design-harness": {
+    "source": "351d7e2d7178b8c4d9cdf3842eade1188f6ef7d16da3cea5f394eb60acd4d5ea",
+    "packaged": "1dfc3a306202ea616300a0574259125fe7c74e10866c36c048e9687f036e2f5a"
+  },
+  "dreamina-design-use": {
+    "source": "a4bc53381006f632d117666bccb3e3f510cdf14f4bbe196ddd8346b7f6415792",
+    "packaged": "59dcb5ca8cc96ab3e3c1a72c43f2fa1ea0e4db9f579d008146e2d1215e4ef58e"
+  },
+  "dreamina-opencli-image2image": {
+    "source": "b0d35043ca497b2a084b52ce5e4ada53b46878ed1a0b3e64e8a30f0112389250",
+    "packaged": "ff264a323be1061ad0400d515a9d149f0e72bf9dcadf94bbc60780b5d1d35a26"
+  },
+  "dreamina-opencli-image2video": {
+    "source": "0f4f896338b97de42d799eb3d6c681b660a4c26a493ce2eb733ffc01e6eade9f",
+    "packaged": "760647a284ee81fac36b1f549cc5af3ac9817724288914df04b9a5b8bf436e27"
+  },
+  "dreamina-opencli-text2image": {
+    "source": "c4143ac08eb51008332093838cf0c35a3a7d2ac1bb8f5e8002d1ed72dcb2e53d",
+    "packaged": "7daded90ab3c8f53b96d8e7760f331d1456f94ea77e11c512c6f17aeffb59bfe"
+  },
+  "dreamina-opencli-text2video": {
+    "source": "d098059d046df5e4cee0cb130a8b5c5468aee5fc0e897d3c7550d738a4f734f1",
+    "packaged": "209f703542020ae94161d83227f1370820e97c00b280ea9f63ba131424d81b47"
+  },
+  "dreamina-prompt-image2image": {
+    "source": "32525c32cde8485c5bbaf2bc836e0a7986eebdc4f33460c560ac6aeb1dd09261",
+    "packaged": "ff8576ed449c01097816819ac982131e62f90d4964cd2ce67c8cbdca93e64649"
+  },
+  "dreamina-prompt-image2video": {
+    "source": "82f17629573e38d04cacd8bd671445898513124b2a1a4019b074963707645b08",
+    "packaged": "4c62fd1ba4df733d9dcf0de414c88c10a78a6c95caae47168fa5d4ffbf2be0c4"
+  },
+  "dreamina-prompt-text2image": {
+    "source": "19d30f8a0646f5a8ca113267020c3f53558b8413b23786e053e642750a74b6ad",
+    "packaged": "6bd5d21c277332c964e223fdf4398b418298bfdd574590a9b4605ad19884e78c"
+  },
+  "dreamina-prompt-text2video": {
+    "source": "507d726ba8963d2a578e102b9dc4700b6ef0b1c26d3951c3c5cb43419a3d7564",
+    "packaged": "1f5f78ce066328fd9760f86ed8f107cb57503cbdc79fdb5aa0ad87c71cc32d28"
+  },
+  "dreamina-seedance-resume": {
+    "source": "be3063b425ac906e0059660ba020408285f4fc0c9a2c4594c31c56444c30629b",
+    "packaged": "fd4ef6b8725953b19950f2017d79cc9be76c08e755e24925178d640fced60029"
+  },
+  "dreamina-shot-annotator": {
+    "source": "5575fd238617244387db49116ce8013c185b522620ebcb8931e8493fe55c1852",
+    "packaged": "ea7c48f1a7e1914df68e56f1e16157e07708c20d84895a69bd852e08a0d519f5"
+  },
+  "dreamina-video-evaluator": {
+    "source": "0c4ff3708077a6bb5a7131e255f454371573dfbb3fd2fb86f2300d3f96d4b124",
+    "packaged": "96e6b5afc14d51f93f9edb568e2dd84c66efbbd81e3e6fbb54bae0282ccb9bdc"
+  },
+  "dreamina-video-production": {
+    "source": "833932723f513a1f7cdc8342b9ac613f8f67a19c9e00acdf32183fcddb0b23bf",
+    "packaged": "d0e33dc3ea2c791a8955e854dc1199ca646612e8e613275b8e7bbd29829b3c56"
+  },
+  "dreamina-video-shots": {
+    "source": "5ebcdddbac2cd4d7279f5c0d98a5fe79a97b98a15951f63301587aba1365012b",
+    "packaged": "18da68d2f25a8b8aa8d4ba681fa1605fe0365e751b801aa5a3c81ae9b88c8823"
+  },
+  "dreamina-video-sync": {
+    "source": "ca5b69679736b54b635803974a13230d79fa21285cc8ef6eb6155d339ec31f2b",
+    "packaged": "1dbc16eac763b13778ca48a750af97ca5ac7a7c970fc8e39bde01307dce4d657"
+  },
+  "dreamina-vision-judge": {
+    "source": "6754998cb7e97d5f701cb98de990f1373159cf70a2e31a73aaf7388d260f3d7e",
+    "packaged": "0a7956c86c9ed77a2eda1fe1f8ae4404b20746e1105df90da527efef55b63949"
+  },
+  "dreamina-visual-target": {
+    "source": "1ab767942a98f15136ab27decacbd6702b2910598123db08a2ffa7bb8159b86b",
+    "packaged": "1c564ee6377ff5708ef8d57fbded78e906b7047abafa233fe8033453db3c2430"
+  }
+}

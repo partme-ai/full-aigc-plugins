@@ -3,8 +3,9 @@ import path from "node:path";
 import net from "node:net";
 
 const isObject = value => value !== null && typeof value === "object" && !Array.isArray(value);
-const mcpSchema = "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json";
-const pluginSchema = "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json";
+const schemaVersions = ["1.0.0", "1.1.0"];
+const schemaId = (version, type) => `https://agent-plugins.org/schemas/${version}/${type}.schema.json`;
+export const supportsManifest = id => schemaVersions.some(version => id === schemaId(version, "plugin"));
 
 /** 检查标准 MCP 文件及其宿主服务覆盖；不启动或连接服务。 */
 export function validatePortableMcp(repo) {
@@ -26,34 +27,51 @@ export function validatePortableMcp(repo) {
       return undefined;
     }
   };
-  const collect = value => {
-    if (isObject(value)) {
-      for (const name of Object.keys(value)) nativeServers.add(name);
-      if (Object.keys(value).length > 0) usesMcp = true;
+  const collect = (value, relative) => {
+    if (!isObject(value)) {
+      errors.push(`${relative}: invalid native mcpServers map`);
+      return;
     }
+    for (const name of Object.keys(value)) nativeServers.add(name);
+    if (Object.keys(value).length > 0) usesMcp = true;
   };
-  for (const relative of [".codex-plugin/plugin.json", ".zcode-plugin/plugin.json", "kimi.plugin.json"]) {
+  for (const relative of [
+    ".codex-plugin/plugin.json", ".zcode-plugin/plugin.json", "kimi.plugin.json",
+    ".claude-plugin/plugin.json", ".cursor-plugin/plugin.json", ".codebuddy-plugin/plugin.json",
+    ".trae-plugin/plugin.json", "gemini-extension.json", ".mcp.json", "mcp_config.json",
+  ]) {
     if (!fs.existsSync(path.join(root, relative))) continue;
-    const declaration = read(relative)?.mcpServers;
-    if (typeof declaration === "string" && declaration.length > 0) {
+    const manifest = read(relative);
+    const standalone = relative === ".mcp.json" || relative === "mcp_config.json";
+    if (!standalone && !Object.hasOwn(manifest ?? {}, "mcpServers")) continue;
+    const declaration = manifest?.mcpServers;
+    if (standalone) {
+      collect(declaration, relative);
+      continue;
+    }
+    for (const item of Array.isArray(declaration) ? declaration : [declaration]) {
+      if (typeof item !== "string") {
+        collect(item, relative);
+        continue;
+      }
       usesMcp = true;
-      if (!declaration.startsWith("./")) errors.push(`${relative}: MCP path must start with ./`);
-      else collect(read(declaration)?.mcpServers);
-    } else collect(declaration);
+      if (!item.startsWith("./")) errors.push(`${relative}: MCP path must start with ./`);
+      else collect(read(item)?.mcpServers, item);
+    }
   }
-  if (fs.existsSync(path.join(root, ".mcp.json"))) collect(read(".mcp.json")?.mcpServers);
 
   if (!fs.existsSync(path.join(root, "mcp.json"))) {
     if (usesMcp) errors.push("missing mcp.json for plugin declaring MCP servers");
     return errors;
   }
   const config = read("mcp.json");
-  if (!isObject(config) || config.$schema !== mcpSchema || !isObject(config.mcpServers)
+  const version = schemaVersions.find(v => config?.$schema === schemaId(v, "mcp"));
+  if (!isObject(config) || !version || !isObject(config.mcpServers)
       || Object.keys(config).some(key => !["$schema", "mcpServers"].includes(key))) {
     errors.push("mcp.json: expected canonical $schema and mcpServers object only");
     return errors;
   }
-  if (read("plugin.json")?.$schema !== pluginSchema) errors.push("plugin.json: schema must match MCP specification version 1.0.0");
+  if (read("plugin.json")?.$schema !== schemaId(version, "plugin")) errors.push(`plugin.json: schema must match MCP specification version ${version}`);
   for (const name of nativeServers) {
     if (!Object.hasOwn(config.mcpServers, name)) errors.push(`mcp.json: missing native server ${name}`);
   }
@@ -64,6 +82,12 @@ export function validatePortableMcp(repo) {
       continue;
     }
     const allowed = server.type === "stdio" ? ["type", "command", "args", "env", "cwd"] : ["type", "url", "headers"];
+    if (version === "1.1.0") {
+      allowed.push("extensions");
+      if ("extensions" in server && (!isObject(server.extensions) || !Object.values(server.extensions).every(isObject))) {
+        fail("extensions must be an object of namespace objects");
+      }
+    }
     if (Object.keys(server).some(key => !allowed.includes(key))) fail("unknown transport fields");
     if (server.type === "stdio") {
       const command = server.command;

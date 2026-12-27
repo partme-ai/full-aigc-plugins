@@ -1,0 +1,13 @@
+{
+  "name": "jianying-draft",
+  "version": "0.29.8+market.1",
+  "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "repository": "https://github.com/full-aigc-plugins/jianying-draft-plugin",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "JianYing Draft（剪映草稿编排）"
+}

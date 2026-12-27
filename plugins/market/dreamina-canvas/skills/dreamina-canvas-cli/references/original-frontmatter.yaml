@@ -1,0 +1,4 @@
+
+name: dreamina-canvas-cli
+description: 当需要调用即梦画布 dreamina-canvas 的公共操作时使用，包括空间与画布、素材、导演台、节点编辑、后处理、工作流发现、报价运行和恢复；具体生成模式、安装和登录分别交给对应 CLI 技能。
+license: Complete terms in LICENSE

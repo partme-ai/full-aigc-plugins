@@ -1,0 +1,3 @@
+
+name: video-factory-use
+description: Use when a request involves automatic video editing, rough cuts, final cuts, synchronized shot review, media verification, or recovery and must be routed to the correct Video Factory workflow. 需要区分拉片分析与实际剪辑需求时使用。

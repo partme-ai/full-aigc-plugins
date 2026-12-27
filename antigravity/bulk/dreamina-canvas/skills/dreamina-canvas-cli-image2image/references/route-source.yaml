@@ -1,0 +1,4 @@
+
+name: dreamina-canvas-cli-image2image
+description: 当用户要求即梦画布图生图与图片放大时使用；仅负责 i2i 模式的输入、参数校验、草稿与场景验收，公共画布素材、付费运行和恢复由 dreamina-canvas-cli 维护。 例如需要检查画布修图是否保留品牌文字时，核对原图区域、保护项和输出图，排查“全幅重绘改变文字排版”。
+license: Complete terms in LICENSE

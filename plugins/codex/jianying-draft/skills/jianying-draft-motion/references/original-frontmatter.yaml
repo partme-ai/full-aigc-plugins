@@ -1,0 +1,4 @@
+
+name: jianying-draft-motion
+description: "Plan JianYing transforms, keyframes, animations, speed changes, and frame quantization through Rust timeline capabilities with explicit partial-capability and playback gates."
+license: Apache-2.0

@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "video-factory-skills",
+      "repo": "https://github.com/full-aigc-skills/video-factory-skills.git",
+      "ref": "v1.0.2",
+      "sha": "083f1e0af434433ae3a394d075ab67793fae6d95",
+      "skills": [
+        "video-factory-use",
+        "video-factory-plan",
+        "video-factory-run",
+        "video-factory-judge",
+        "video-factory-recover"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "video-factory-use": "e511c2b980e87582d3e23e267860c77cefa97dc57b808a1e20582ca9837e35c4",
+        "video-factory-plan": "036c50e998f932165a6a2b60997858b10d879f8a910994425551c3a1c8c44e3f",
+        "video-factory-run": "b5d9ca2e05d64dce27e16a9f97869c989d9c52192a7c82b30b7756b5d9618077",
+        "video-factory-judge": "4c124c81eead603b8c98231e2bc56f2dc59ef400c936d6649f3c884c025cc2fe",
+        "video-factory-recover": "189cedba4ee26dc8b43b00b8834dbec1bc8e59aae4c11c244ad0b2fb074ecf2b"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

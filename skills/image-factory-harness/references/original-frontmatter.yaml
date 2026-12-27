@@ -1,0 +1,3 @@
+
+name: image-factory-harness
+description: Route confirmed image generation by current-session host capability, prefer Codex imagegen before any external provider, allow Baoyu fallback only after explicit Codex image quota exhaustion, preserve governed Image Factory boundaries, and normalize delivery evidence. Use when selecting an image workflow, handling a generation failure, or preparing image outputs for downstream media work.

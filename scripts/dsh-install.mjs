@@ -16,7 +16,7 @@ import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 
 const root = path.resolve(import.meta.dirname, '..')
-const index = JSON.parse(fs.readFileSync(path.join(root, 'dsh/index.json'), 'utf8'))
+
 const argv = process.argv.slice(2)
 const has = (name) => argv.includes(name)
 const value = (name, fallback) => {
@@ -26,6 +26,26 @@ const value = (name, fallback) => {
   return next && !next.startsWith('--') ? next : true
 }
 
+// 验证分支只允许从本市场的固定 Git 提交和受控子目录安装。
+function previewIndex() {
+  const url = 'https://github.com/partme-ai/full-aigc-plugins.git'
+  const git = (...args) => execFileSync('git', ['-C', root, ...args], { encoding: 'utf8' }).trim()
+  if (git('remote', 'get-url', 'origin') !== url) throw new Error('Unexpected preview origin')
+  const commit = git('rev-parse', 'HEAD')
+  const manifest = JSON.parse(git('show', commit + ':preview-sources.json'))
+  if (manifest.repository !== url) throw new Error('Unexpected preview source')
+  return { plugins: Object.entries(manifest.plugins).map(([name, entry]) => {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(name) || entry.path !== './plugins/preview/' + name) {
+      throw new Error('Invalid preview path')
+    }
+    return { name, title: name, repository: { url }, versions: [{
+      version: entry.version, source: { type: 'git', url, commit, path: entry.path.slice(2) }
+    }] }
+  }) }
+}
+
+const official = fs.existsSync(path.join(root, 'market-release.json'))
+const index = has('--preview') ? previewIndex() : JSON.parse(fs.readFileSync(path.join(root, official ? 'dsh/market.json' : 'dsh/index.json'), 'utf8'))
 const profile = String(value('--profile', 'desktop'))
 const dryRun = has('--dry-run')
 const all = has('--all')
@@ -65,7 +85,8 @@ for (const plugin of index.plugins) {
   const slug = plugin.name.split('/').pop()
   const repositoryName = plugin.repository.url.split('/').pop()
   const catalogSlug = repositoryName.replace(/-plugin$/, '')
-  if (!all && !only.has(slug) && !only.has(repositoryName) && !only.has(catalogSlug)) continue
+  const marketName = plugin.versions[0].source.path?.split('/').pop()
+  if (!all && !only.has(marketName) && !only.has(slug) && !only.has(repositoryName) && !only.has(catalogSlug)) continue
   const version = plugin.versions[0]
   if (version.source.type === 'npm') {
     specs.push({ slug, spec: `${plugin.name}@${version.version}` })

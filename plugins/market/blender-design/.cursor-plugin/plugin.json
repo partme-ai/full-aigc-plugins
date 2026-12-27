@@ -1,0 +1,28 @@
+{
+  "name": "blender-design",
+  "version": "0.16.3+market.1",
+  "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/blender-design-plugin",
+  "repository": "https://github.com/full-aigc-plugins/blender-design-plugin",
+  "keywords": [
+    "blender",
+    "3d-design",
+    "modeling",
+    "animation",
+    "export",
+    "codex"
+  ],
+  "mcpServers": {
+    "partme_blender": {
+      "command": "node",
+      "args": [
+        "${CURSOR_PLUGIN_ROOT}/scripts/mcp_bootstrap.mjs"
+      ]
+    }
+  }
+}

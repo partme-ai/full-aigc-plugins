@@ -1,7 +1,5 @@
 <div align="center">
 
-`plugins/` contains generated Craft distribution snapshots from pinned independent repository releases so Codex can read icons before installation. Author skills and code in the independent repositories; do not edit these snapshots by hand.
-
 # Full AIGC Plugins
 
 **11 plugins. The full AIGC pipeline. One unified ecosystem.**
@@ -23,6 +21,10 @@
 
 </div>
 
+> **Marketplace v1.0.0** ships 11 stable plugins with 167 skills. Content Factory and Dreamina Novel offer 16 more skills for opt-in testing. The Gemini root extension loads only stable plugins. Marketplace builds append `+market.1` to the upstream versions listed below. See the [distribution manifest](market-release.json).
+>
+> Install from this Git repository. Standard, Codex and Antigravity packages are in `plugins/market`, `plugins/codex` and `antigravity/bulk`. GitHub source archives omit duplicate packages to fit ZCode limits.
+
 ---
 
 ## About
@@ -40,7 +42,7 @@ The CADCraft, DeckCraft, DesignCraft, EffectCraft, FigCraft, FilmCraft, GridCraf
 | Domain | Problem | Solution (plugins) |
 |--------|---------|--------------------|
 | **Image generation** | Text-to-image, batch production, quality evaluation | image-factory, dreamina-design, comfy-design |
-| **Video creation** | Text/image-to-video, editing to final cut | minimax-design, video-factory, jianying-edit, volcengine-design |
+| **Video creation** | Text/image-to-video, editing to final cut | minimax-design, video-factory, jianying-draft, volcengine-design |
 | **3D production** | Scene building, previs, rendering | blender-design, maya-design |
 | **Multimodal workflows** | Node canvases, structured orchestration | dreamina-canvas, comfy-design, volcengine-design |
 | **Film production planning** | Story → shot list → storyboard | partme-cine-planning (planning repo, unreleased) |
@@ -75,18 +77,20 @@ The CADCraft, DeckCraft, DesignCraft, EffectCraft, FigCraft, FilmCraft, GridCraf
 ### Codex
 
 ```bash
-codex plugin marketplace add partme-ai/full-aigc-plugins
+codex plugin marketplace add https://github.com/partme-ai/full-aigc-plugins.git --ref main
 codex plugin add blender-design@full-aigc-plugins
 codex plugin add comfy-design@full-aigc-plugins
 codex plugin add content-factory@full-aigc-plugins  # RC preview, testing only
 codex plugin add dreamina-canvas@full-aigc-plugins
 codex plugin add dreamina-design@full-aigc-plugins
 codex plugin add image-factory@full-aigc-plugins
-codex plugin add jianying-edit@full-aigc-plugins
+codex plugin add jianying-draft@full-aigc-plugins
 codex plugin add maya-design@full-aigc-plugins
 codex plugin add minimax-design@full-aigc-plugins
 codex plugin add video-factory@full-aigc-plugins
 codex plugin add volcengine-design@full-aigc-plugins
+codex plugin add xuanji@full-aigc-plugins
+codex plugin add dreamina-novel@full-aigc-plugins  # testing only
 ```
 
 ### ZCode
@@ -114,7 +118,6 @@ The plugins below belong to **AIGC**. Open a plugin name or repository link for 
 | [🎬 **Dreamina Novel**](https://github.com/full-aigc-plugins/dreamina-novel-plugin) | `dreamina-novel` | 0.1.0-dev.20261111.1 | Plan episodes, scripts, characters, shots and delivery for short dramas | [dreamina-novel-plugin](https://github.com/full-aigc-plugins/dreamina-novel-plugin) |
 | [🖼️ **Dreamina Design**](https://github.com/full-aigc-plugins/dreamina-design-plugin) | `dreamina-design` | 0.8.3 | Create images and videos with Dreamina | [dreamina-design-plugin](https://github.com/full-aigc-plugins/dreamina-design-plugin) |
 | [🏭 **Image Factory**](https://github.com/full-aigc-plugins/image-factory-plugin) | `image-factory` | 0.9.3 | Discover, batch-produce, and evaluate images | [image-factory-plugin](https://github.com/full-aigc-plugins/image-factory-plugin) |
-| [✂️ **JianYing Edit**](https://github.com/full-aigc-plugins/jianying-edit-plugin) | `jianying-edit` | 0.28.1 | Rust-only JianYing workflow orchestration and editable drafts | [jianying-edit-plugin](https://github.com/full-aigc-plugins/jianying-edit-plugin) |
 | [**JianYing Draft**](https://github.com/full-aigc-plugins/jianying-draft-plugin) | `jianying-draft` | 0.29.8 | Cross-host JianYing/CapCut workflow orchestration through the checksum-verified Rust jianying-cli Runtime Adapter: jianying-job/v2, editable drafts, captions, audio/TTS/ASR, batch recovery, approvals, and MCP stdio/HTTP/SSE. No Python engine or external fork runtime. | [jianying-draft-plugin](https://github.com/full-aigc-plugins/jianying-draft-plugin) |
 | [🎬 **Maya Production**](https://github.com/full-aigc-plugins/maya-design-plugin) | `maya-design` | 0.2.3 | Inspect Maya scenes, create reversible Playblasts, produce verified Jimeng links | [maya-design-plugin](https://github.com/full-aigc-plugins/maya-design-plugin) |
 | [🎵 **MiniMax Design**](https://github.com/full-aigc-plugins/minimax-design-plugin) | `minimax-design` | 0.5.3 | Generate H3 videos with MiniMax — white-model first/last-frame anchoring | [minimax-design-plugin](https://github.com/full-aigc-plugins/minimax-design-plugin) |
@@ -195,14 +198,12 @@ Made with ❤️ by PartMe.AI Team
 
 </div>
 
-> PrintCraft is an installable development candidate with production gates BLOCKED. Chinese OCR, other native platforms and mobile delivery remain open; marketplace metadata does not establish host acceptance.
-
 ## DeepSeek Harness plugin index
 
 Enable the experimental Custom plugin indexes bundle in DSH Plugins, then add this HTTPS index source in Discover:
 
 ```text
-https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/main/dsh/index.json
+https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/main/dsh/market.json
 ```
 
-DSH has no built-in third-party index sources. This index pins immutable release commits from independent plugin repositories and installs each bundle from the repository root so skills and scripts are included. A local CLI and its authorization remain separate setup steps. Unpublished `local_candidate` entries stay out of the index. See the [official DSH plugin market guide](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market).
+Bundles are pinned to a commit and subdirectory of this marketplace. Local tools and service authorization require separate setup. See the [official DSH plugin market guide](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market).

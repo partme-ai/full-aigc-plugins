@@ -1,0 +1,3 @@
+
+name: blender-harness-driving
+description: 'Drive the Blender Design Harness from a shell client: launch a session, dispatch the closed request contract, keep the sceneRevision chain coherent, sign action-bound authorizations for gated commands, and verify exported artifacts independently. 需要检查分步驱动场景时卡在哪一步时使用。'

@@ -1,0 +1,4 @@
+
+name: jianying-draft-narration
+description: Condense narration video through measured media analysis, governed ASR reuse, protected speech boundaries, isolated timeline edits, and playback-level acceptance. 需要检查旁白停顿是否留足转场时间时使用。
+license: Apache-2.0

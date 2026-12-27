@@ -1,0 +1,4 @@
+
+name: jianying-draft-transitions
+description: Select and apply JianYing transitions through Rust catalogue and timeline capability gates, validating adjacent segments, resource authorization, duration, and playback. 需要核对镜头间的转场是否有效时使用。
+license: Apache-2.0

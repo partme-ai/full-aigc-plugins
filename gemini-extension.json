@@ -1,0 +1,39 @@
+{
+  "name": "full-aigc-plugins",
+  "version": "1.0.0",
+  "description": "通过 Full AIGC 市场提供图像、短片、三维、内容制作和工程设计能力。",
+  "mcpServers": {
+    "partme_blender": {
+      "command": "node",
+      "args": [
+        "${extensionPath}/plugins/market/blender-design/scripts/mcp_bootstrap.mjs"
+      ],
+      "cwd": "${extensionPath}/plugins/market/blender-design",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    },
+    "comfy-mcp": {
+      "command": "python3",
+      "args": [
+        "-B",
+        "${extensionPath}/scripts/gemini_comfy.py"
+      ],
+      "cwd": "${extensionPath}/plugins/market/comfy-design"
+    },
+    "comfy-cloud": {
+      "httpUrl": "https://cloud.comfy.org/mcp"
+    },
+    "dreamina_design": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "scripts.dreamina_mcp_server"
+      ],
+      "cwd": "${extensionPath}/plugins/market/dreamina-design",
+      "env": {
+        "PYTHONDONTWRITEBYTECODE": "1"
+      }
+    }
+  }
+}

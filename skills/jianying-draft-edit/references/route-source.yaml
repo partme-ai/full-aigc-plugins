@@ -1,0 +1,4 @@
+
+name: jianying-draft-edit
+description: Create a new JianYing draft or edit an existing draft through an isolated Rust jianying-job/v2 workflow with measured media facts and explicit evidence gates. 需要检查一次粗剪修改是否保留锁定段时使用。
+license: Apache-2.0

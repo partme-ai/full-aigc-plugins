@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "volcengine-skills",
+      "repo": "https://github.com/full-aigc-skills/volcengine-skills.git",
+      "ref": "v0.1.0",
+      "sha": "d5a73e38bbf825fc1e21fc635f65dca7ad06a8ce",
+      "skills": [
+        "volcengine-asr-transcribe",
+        "volcengine-audio-spec",
+        "volcengine-design-use",
+        "volcengine-image-generation",
+        "volcengine-tts-narration",
+        "volcengine-video-generation"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "volcengine-asr-transcribe": "aa124901a4216ee9d5f64b884791924234ffabf788469d157f45312ade1fa033",
+        "volcengine-audio-spec": "001872ef4e1f5b0a0b0d276a24cfbc46718823842ca51989788de5b64a2ee82d",
+        "volcengine-design-use": "be186d7dd0112f39eae8d85301a052c5916c2c2f2ad041cf3282ba82d05ca064",
+        "volcengine-image-generation": "39ee981afbe1992e196bbff2560a92a0d74fc1c552be3daf498b376251e5d878",
+        "volcengine-tts-narration": "7597e2cef4c9763da76a62d22ea02fe53f265260d4f6840d0d0b24b361d8220a",
+        "volcengine-video-generation": "8ed09544741268c49365afee3fc5c7ea0ecd3ea7e725829f136ca921abb0f73f"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

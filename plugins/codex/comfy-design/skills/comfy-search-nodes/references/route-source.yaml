@@ -1,0 +1,4 @@
+
+name: comfy-search-nodes
+description: 'Search for ComfyUI nodes available on Comfy Cloud: $ARGUMENTS 例如需要寻找能接受现有遮罩的节点时，核对节点输入类型和输出端口，排查“名称相符但数据类型不匹配”。'
+license: Apache-2.0

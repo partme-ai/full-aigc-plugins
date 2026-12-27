@@ -1,0 +1,25 @@
+--- a/tests/test_media_probe.py
++++ b/tests/test_media_probe.py
+@@ -31 +31 @@
+-    """Build a tiny ISO BMFF MP4 with mvhd/tkhd/mdhd/stsd boxes."""
++    """Build a tiny ISO BMFF MP4 with a timed video track."""
+@@ -100 +100,5 @@
+-    stbl = _build_box(b"stbl", stsd)
++    count = int(duration_seconds * fps)
++    delta = timescale // fps
++    assert count * delta == duration_movie
++    stts = _build_full_box(b"stts", 0, 0, struct.pack(">III", 1, count, delta))
++    stbl = _build_box(b"stbl", stsd + stts)
+@@ -103 +107,2 @@
+-    mdia = _build_box(b"mdia", mdhd + minf + _build_box(b"hdlr", b"\x00" * 8))
++    hdlr = _build_full_box(b"hdlr", 0, 0, bytes(4) + b"vide" + bytes(12) + b"VideoHandler\x00")
++    mdia = _build_box(b"mdia", mdhd + hdlr + minf)
+@@ -128 +133,3 @@
+-        self.assertEqual(info["fps"], 24000.0)  # timescale = fps*1000
++        self.assertEqual(info["timescale"], 24000)
++        self.assertEqual(info["fps"], 24.0)
++        self.assertEqual(info["duration_seconds"], 2.0)
+@@ -164,0 +172,3 @@
++        self.assertEqual(info["media_sha256"], receipt["media_sha256"])
++        self.assertEqual(info["fps"], 24.0)
++        self.assertEqual(info["duration_seconds"], 2.0)

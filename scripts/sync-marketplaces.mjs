@@ -5,9 +5,12 @@ import path from "node:path";
 import process from "node:process";
 import { execFileSync } from "node:child_process";
 import { fileURLToPath } from "node:url";
-import { validatePortableMcp } from "./portable-mcp-config.mjs";
+import { supportsManifest, validatePortableMcp } from "./portable-mcp-config.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+// 目录同步只更新独立发行快照的索引，不覆盖多宿主分发入口。
+const indexRoot = fs.existsSync(path.join(root, "market-release.json"))
+  ? path.join(root, "channels/production") : root;
 const workspace = path.resolve(root, "..", "full-aigc-plugins-repositories");
 const catalog = JSON.parse(fs.readFileSync(path.join(root, "catalog.json"), "utf8"));
 const mode = process.argv.includes("--write") ? "write" : "check";
@@ -90,7 +93,7 @@ const zcodeSource = (plugin) => {
   if (!release && publishedPackages.some((entry) => entry.plugin === plugin.id)) {
     if ((remotePluginIds.size > 0 && !remotePluginIds.has(plugin.id))
         || (filteredCandidateIds.size > 0 && !filteredCandidateIds.has(plugin.id))) {
-      const existing = JSON.parse(fs.readFileSync(path.join(root, "marketplace.json"), "utf8"));
+      const existing = JSON.parse(fs.readFileSync(path.join(indexRoot, "marketplace.json"), "utf8"));
       const previous = existing.plugins?.find((entry) => entry.name === plugin.id);
       if (previous?.source) return previous.source;
     }
@@ -132,9 +135,9 @@ const kimi = {
 };
 
 const outputs = new Map([
-  [path.join(root, ".agents/plugins/marketplace.json"), codex],
-  [path.join(root, "marketplace.json"), zcode],
-  [path.join(root, "kimi-marketplace.json"), kimi]
+  [path.join(indexRoot, ".agents/plugins/marketplace.json"), codex],
+  [path.join(indexRoot, "marketplace.json"), zcode],
+  [path.join(indexRoot, "kimi-marketplace.json"), kimi]
 ]);
 
 // 候选库保留同版本的独立Git来源；主库包路径不能越过候选市场根。
@@ -489,7 +492,7 @@ for (let index = 0; index < (catalogOnly ? 0 : catalog.plugins.length); index +=
     : null;
   if (fs.existsSync(portableManifestPath)) {
     const portable = JSON.parse(fs.readFileSync(portableManifestPath, "utf8"));
-    if (portable.$schema !== "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json") {
+    if (!supportsManifest(portable.$schema)) {
       errors.push(`${plugin.id}: plugin.json has an unsupported Agent Plugins schema`);
     }
     if (portable.name !== plugin.id) errors.push(`${plugin.id}: plugin.json name is ${portable.name}`);

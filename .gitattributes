@@ -1,7 +1,22 @@
 *.json text eol=lf
 *.mjs text eol=lf
 *.py text eol=lf
+scripts/templates/maya-*.patch text eol=lf
+scripts/templates/comfy-runtime.patch text eol=lf
 *.md text eol=lf
 *.yml text eol=lf
 *.yaml text eol=lf
 plugins/** -text
+antigravity/bulk/** -text
+
+# ZCode 下载整个归档，上限 200 MiB。Antigravity 直接从同仓原始 URL 读取 ZIP。
+/antigravity/*.zip export-ignore
+# agy 从 Git 克隆批量目录。通用归档仍保留完整的标准插件及 Codex 兼容副本。
+/antigravity/bulk export-ignore
+# ZCode 上限 20,000 个 ZIP 条目。Codex 使用 Git 克隆读取兼容副本。
+/plugins/codex export-ignore
+
+# Gemini CLI 使用 Git 根扩展。源码 ZIP 中已有标准包，无需再次展开。
+skills/** -text
+/skills export-ignore
+/gemini-extension.json export-ignore

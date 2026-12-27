@@ -1,0 +1,4 @@
+
+name: jianying-draft-use
+description: Route JianYing editing requests through the single Rust jianying CLI, asking only essential questions and stopping on missing capabilities or insufficient evidence. 需要判断用户要可编辑草稿还是成片时使用。
+license: Apache-2.0

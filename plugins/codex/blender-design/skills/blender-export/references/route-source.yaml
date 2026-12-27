@@ -1,0 +1,3 @@
+
+name: blender-export
+description: Export an approved Blender snapshot to verified model, image, video, EXR, USD, or Alembic artifacts using compatible receipt contracts. 需要核对导出模型的轴向和比例时使用。

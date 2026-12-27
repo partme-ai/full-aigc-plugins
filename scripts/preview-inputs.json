@@ -1,0 +1,147 @@
+{
+  "artcraft": {
+    "repository": "artcraft-plugin",
+    "commit": "cdd58228e3a16d9881241f87784b2163315df9f3",
+    "org": "full-aigc-plugins"
+  },
+  "blender-design": {
+    "repository": "blender-design-plugin",
+    "commit": "db74dab136267ec44551d10dfe034321811ae61b",
+    "org": "full-aigc-plugins"
+  },
+  "cadcraft": {
+    "repository": "cadcraft-plugin",
+    "commit": "f0619a06c8d69ffd6fa07db95c05336cd1f51d2a",
+    "org": "full-work-plugins"
+  },
+  "comfy-design": {
+    "repository": "comfy-design-plugin",
+    "commit": "19769904f7273d091ff969fa1b8d5399bed1dd21",
+    "org": "full-aigc-plugins"
+  },
+  "content-factory": {
+    "repository": "content-factory-plugin",
+    "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
+    "org": "full-aigc-plugins"
+  },
+  "deckcraft": {
+    "repository": "deckcraft-plugin",
+    "commit": "0be833d460d242ccc6c424e89d5c2020f2813026",
+    "org": "full-work-plugins"
+  },
+  "designcraft": {
+    "repository": "designcraft-plugin",
+    "commit": "f6d2b5912afdf732a0637dcfb5c487aa2aef37cd",
+    "org": "full-work-plugins"
+  },
+  "dreamina-canvas": {
+    "repository": "dreamina-canvas-plugin",
+    "commit": "e381ec93efb4e188fe09443a59c8676b145efa86",
+    "org": "full-aigc-plugins"
+  },
+  "dreamina-design": {
+    "repository": "dreamina-design-plugin",
+    "commit": "15f25dccad8981d0afc994cf13aa40ff1e9789ac",
+    "org": "full-aigc-plugins"
+  },
+  "dreamina-novel": {
+    "repository": "dreamina-novel-plugin",
+    "commit": "2ee184e2ebcd1dc48aec9f80a11ede8cda38bf97",
+    "org": "full-aigc-plugins"
+  },
+  "easyeda": {
+    "repository": "easyeda-plugin",
+    "commit": "70fcc7f790a41de2cb2c1abd4c808ebb64f2b851",
+    "org": "full-aigc-plugins"
+  },
+  "effectcraft": {
+    "repository": "effectcraft-plugin",
+    "commit": "61c3648fcdf6e547b036bc1280e5c5f96285977d",
+    "org": "full-work-plugins"
+  },
+  "figcraft": {
+    "repository": "figcraft-plugin",
+    "commit": "b5e7935ae7e1efd77287f59c5b05a552b0bd7958",
+    "org": "full-work-plugins"
+  },
+  "filmcraft": {
+    "repository": "filmcraft-plugin",
+    "commit": "b50aa95883add76a15df22bc71ad3ba200a61d32",
+    "org": "full-work-plugins"
+  },
+  "gridcraft": {
+    "repository": "gridcraft-plugin",
+    "commit": "1ecf58704f8cf2e2efbb72f54f6cc2e09bc24672",
+    "org": "full-work-plugins"
+  },
+  "image-factory": {
+    "repository": "image-factory-plugin",
+    "commit": "20d0d8c84620081b775d9c1854b698d25ffb9e1b",
+    "org": "full-aigc-plugins"
+  },
+  "jianyingcraft": {
+    "repository": "jianying-craft-plugin",
+    "commit": "4b024183b0a99b87bb51867100ee4862ac03f759",
+    "org": "full-aigc-plugins"
+  },
+  "jianying-draft": {
+    "repository": "jianying-draft-plugin",
+    "commit": "18de4cc9935008190bcf816d1b8573e284470014",
+    "org": "partme-ai"
+  },
+  "lightcraft": {
+    "repository": "lightcraft-plugin",
+    "commit": "6eb1ec0d6f49be2ba902b46c0318662fe56e3a18",
+    "org": "full-work-plugins"
+  },
+  "maya-design": {
+    "repository": "maya-design-plugin",
+    "commit": "28c50fa4150ef39683c75d518cee34d22dff66e5",
+    "org": "full-aigc-plugins"
+  },
+  "minimax-design": {
+    "repository": "minimax-design-plugin",
+    "commit": "aa34af20f3673a20327524bab3e1ba26b755ecf0",
+    "org": "full-aigc-plugins"
+  },
+  "pdfcraft": {
+    "repository": "pdfcraft-plugin",
+    "commit": "ee1d46b21ef031592469e6ed63f59910aa1a8fea",
+    "org": "full-work-plugins"
+  },
+  "photocraft": {
+    "repository": "photocraft-plugin",
+    "commit": "04b8e1cc2552454c983157d1b1c8a20c861ccd85",
+    "org": "full-work-plugins"
+  },
+  "soundcraft": {
+    "repository": "soundcraft-plugin",
+    "commit": "674f95d70f3e87390b91383418753639a52c84d1",
+    "org": "full-work-plugins"
+  },
+  "vectorcraft": {
+    "repository": "vectorcraft-plugin",
+    "commit": "a8cda796425b7619ca32aa1b94fd665b7de98632",
+    "org": "full-work-plugins"
+  },
+  "video-factory": {
+    "repository": "video-factory-plugin",
+    "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e",
+    "org": "full-aigc-plugins"
+  },
+  "volcengine-design": {
+    "repository": "volcengine-design-plugin",
+    "commit": "96eb2287181d776341de1b03b5015c5f78109638",
+    "org": "full-aigc-plugins"
+  },
+  "wordcraft": {
+    "repository": "wordcraft-plugin",
+    "commit": "c4642e4e02a88dfcfa5d46c5cebb96b8ff45873d",
+    "org": "full-work-plugins"
+  },
+  "xuanji": {
+    "repository": "xuanji-plugin",
+    "commit": "0c7a6d26a88cceedc641c77460fe185adc192411",
+    "org": "full-aigc-plugins"
+  }
+}

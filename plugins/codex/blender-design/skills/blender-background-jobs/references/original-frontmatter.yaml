@@ -1,0 +1,3 @@
+
+name: blender-background-jobs
+description: Run snapshot-isolated Blender exports, durable animation frame sequences, explicit frame recovery, verified video composition, still renders, and simulation baking without blocking the foreground scene.

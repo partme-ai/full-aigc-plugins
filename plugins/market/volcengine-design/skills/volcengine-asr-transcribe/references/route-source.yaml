@@ -1,0 +1,4 @@
+
+name: volcengine-asr-transcribe
+description: "Transcribe speech audio with Doubao bigmodel ASR: submit → wait → millisecond word-level timeline. This is the slicing base for 口播/short-form video editing — word timestamps drive cut points. Use for 口播、访谈、任何需要按语音切片的任务。"
+license: Apache-2.0

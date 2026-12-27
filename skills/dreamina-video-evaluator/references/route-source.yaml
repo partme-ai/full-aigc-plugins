@@ -1,0 +1,4 @@
+
+name: dreamina-video-evaluator
+description: Use when judging generated Dreamina shot clips against measured gates, producing shot_evaluation.schema.json content only. 需要检查片段是否符合已批准的分镜时使用。
+license: Complete terms in LICENSE

@@ -1,0 +1,3 @@
+
+name: video-episode-slicing
+description: "Talking-head slicing scenario: word-level ASR timeline → deterministic cut points (sentence punctuation + silence gaps) → rough-cut MP4 + aligned SRT + cutlist JSON for manual fine-tune in any editor. Use when the user wants to cut a long 口播/voiceover recording down, or mentions 切片/粗剪/口播精剪."

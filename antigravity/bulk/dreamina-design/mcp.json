@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/mcp.schema.json",
+  "mcpServers": {
+    "d": {
+      "type": "stdio",
+      "command": "python3",
+      "args": [
+        "-m",
+        "scripts.dreamina_mcp_server"
+      ],
+      "cwd": "./"
+    }
+  }
+}

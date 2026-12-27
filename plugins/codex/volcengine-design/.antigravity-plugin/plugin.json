@@ -1,0 +1,13 @@
+{
+  "name": "volcengine-design",
+  "version": "0.2.3+market.1",
+  "description": "豆包 ASR 词级时间轴、TTS 旁白、Seedream 生图与 Seedance 生视频，两套凭据分离。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "repository": "https://github.com/full-aigc-plugins/volcengine-design-plugin",
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "displayName": "Volcengine（豆包语音与视频）"
+}

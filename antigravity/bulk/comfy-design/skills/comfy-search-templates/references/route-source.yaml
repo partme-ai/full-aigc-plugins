@@ -1,0 +1,4 @@
+
+name: comfy-search-templates
+description: 'Search for ComfyUI workflow templates available on Comfy Cloud: $ARGUMENTS 例如需要筛选适合产品静物的模板时，核对模板输入、依赖模型与节点列表，排查“模板包含本机不可用节点”。'
+license: Apache-2.0

@@ -1,0 +1,4 @@
+
+name: comfy-generate-video
+description: "Generate, edit, or extend a video using Comfy Cloud based on the user's description: $ARGUMENTS"
+license: Apache-2.0

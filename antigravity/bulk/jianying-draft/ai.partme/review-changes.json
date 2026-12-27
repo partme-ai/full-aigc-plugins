@@ -1,0 +1,98 @@
+{
+  "jianying-draft-adjustments": {
+    "source": "8aee6dd52c8e21a5b223b4dc2cf667ee1ad207aba73068aea28ebb7e3b7bde60",
+    "packaged": "0a4af1b01bfcb415031c7753055f2ff3cd079ce333afe3188fb83531470f1c42"
+  },
+  "jianying-draft-audio": {
+    "source": "be8f8e855a8b33d7f9cbcaa2d455e87b28198180ca8ebb2c6e2ea211cddbcb01",
+    "packaged": "93453a3bb375142036e8adbf6e7c1775414f7701553c74fe5adc9b723af5506d"
+  },
+  "jianying-draft-digital-human": {
+    "source": "744e5ff37d002977677dfdcb8a548a5f00ba47bee8036a7904f1c09f208e1571",
+    "packaged": "a160cfe392418d657ec4e79ba97bd2c75a5ffe5aa57d085316bd338aebf7e7ff"
+  },
+  "jianying-draft-edit": {
+    "source": "43d73dc6b3f99825839db5e93aadd56e1753abadd4b4bcd2a70b4e2721d1d1c9",
+    "packaged": "050d3c1177479ae29e255ba55ef370dcef0494b75ca6c9d771a9c9f120f7b91b"
+  },
+  "jianying-draft-editing-console": {
+    "source": "09ef56f8a51ddd0bfa280bdc3e173816a34af541983f19a0fed4d5186690d1fa",
+    "packaged": "912259ca9af9f30463973dfa2add226df6cbe16f14ae166949d21ecc860ae135"
+  },
+  "jianying-draft-effects": {
+    "source": "4e1e518b9fd84815cadeed88777380e672e8552f1193241d1393dd13be7b027b",
+    "packaged": "6626000a171ec5a9faa1e7395635dfb11ff7dec77bbd2b4151014a98e870e21a"
+  },
+  "jianying-draft-export-prep": {
+    "source": "b58d6969fb390448b62246653778a371946bffa05eea3ddbef5345e7db909fa4",
+    "packaged": "581c2ed47a5f3ef154c9baa71519862258eb7f9acbe87a92148f0f4addf2e249"
+  },
+  "jianying-draft-filters": {
+    "source": "559d3faccbffbbd7a7f80c7e7ca48d920e211cb3f9be2b02c9ff3f827951b4b8",
+    "packaged": "5e02dc8b36292e7db51e8ab4e1cbb92862886cd255c95c02c0b16d0d8dcd0d67"
+  },
+  "jianying-draft-harness": {
+    "source": "ef5eadce8fd006fd71d16a0c599263a385adff8e3978dcc96dc01fdb9729e087",
+    "packaged": "568f97ecc530d132aafa9b49f04e72ad8ff4402ca5bc157733506a862712eb51"
+  },
+  "jianying-draft-inspect": {
+    "source": "cc4d9ed162320bbd29b1234684751962835cc0514f8cf0f6481643b8035a273c",
+    "packaged": "65c6416ff1986a3700cf000b0d4e7900cdb55388b46f8c87afff577b79efb97e"
+  },
+  "jianying-draft-media": {
+    "source": "eb55f3e32bde917e5c933499919e19afa7d4f80838dd81d8540e4f85a1c2f4e9",
+    "packaged": "f9fe1d78894cd0656f609f2632ef98c2556f3c0b4476a4fe8810d0a6f99a4457"
+  },
+  "jianying-draft-motion": {
+    "source": "dfae90ab2169f884e1d051ec86db2cbcbe29acc83744b0feac2d3259c113d48b",
+    "packaged": "556765d0f46cf93a6e33dff755271bbb8a0164d2887019d0ff50451dac81bfea"
+  },
+  "jianying-draft-narration": {
+    "source": "a025e91e9550a11ac1174abb4280fbcf0dc38729f74c386dfd9802fc477eee34",
+    "packaged": "f18bf447c8e430e999281aa129ed66914df869ecd82455646cb0e3b6edab2ccf"
+  },
+  "jianying-draft-recover": {
+    "source": "b55ebc518a28fa63fe3fa2ec7fe0d2167618258743819f88b1693cbccb82dfe8",
+    "packaged": "04b636648cc976af172ce0a57fa9bf5d7541fa40c191de8d19b406c8a53cce2a"
+  },
+  "jianying-draft-schema": {
+    "source": "28acee0eaec27f60ecb29517292aa2ae393820b6b920bbc3aae85a38b7b42981",
+    "packaged": "f7299fd89856310ad40d711655b100ddd2c6f58f29f0b0ad446b8fc868c03318"
+  },
+  "jianying-draft-setup": {
+    "source": "b7b59b3b17bb2f72f862772afe7583f37a02f829837a91a90f11bdb5e44cbaf3",
+    "packaged": "c87bac8457f11ed474e1489a2581245ac5322210c6c1be99759455bd79e1267d"
+  },
+  "jianying-draft-smart-package": {
+    "source": "1410f784f72354a12c0584e3e18695ef4999a78b7b54ec0d350702829a58d9c9",
+    "packaged": "4bc73794c4bf71db47f18688da5e6cbffb9eb977a5cc6d5388a76801955dd563"
+  },
+  "jianying-draft-stickers": {
+    "source": "ae2734fa0cc0186b223ef67f1a9118aded179a81620a8df7c782c245a86ea1bc",
+    "packaged": "f13b34dfff6c2e9dcba6e56919b32594786f1ae9287aa903147c7b0c5f0d5bf0"
+  },
+  "jianying-draft-subtitles": {
+    "source": "87ee98bdaea76ef52f0788ab2ac26777ff7865568aed104f272486ef55820c58",
+    "packaged": "9453a03d889dc7d76cdd346a1b4aa9286c38698e49dcd2c018ff783472f13978"
+  },
+  "jianying-draft-templates": {
+    "source": "72ba79dacfa796201025fc972caf887316b26a1ca495a8947b60414169c9c2d8",
+    "packaged": "d336e2bcb77cc16e33a307a079d9d7689b85ea251bcafd08c504c6c33df68d77"
+  },
+  "jianying-draft-text": {
+    "source": "360b9a7d7e44778c7e718fd1ea29beb2e10ac75891b205e6899c9b03452c3fc9",
+    "packaged": "de952ab6e35ff91be334bbebe1c73948f5da9d4c117db4693a0dbb0230a421e5"
+  },
+  "jianying-draft-transitions": {
+    "source": "ce7bde974410a068acc82c603a4a4cf3699fc7f0076fe13e151f641a3a57d5c9",
+    "packaged": "2a37c0aba7a6948c8fa8f0cbb2f3b5872223dadc821cfa7a109abc8af4c62e88"
+  },
+  "jianying-draft-use": {
+    "source": "05f5bef2e2782913bd00ce4402d0b6b25b46d9b23ad847e34dc0315dcde5c425",
+    "packaged": "6d4b730edd300f99ffdd7e695b031f8f26ce75fd6a70aa7fc1ad54c1d197ce7b"
+  },
+  "jianying-draft-video-planning": {
+    "source": "d3e7e294b92104e4c4c11b80b404e9d6468c19d41e3dca480eebf7b014254bc3",
+    "packaged": "87cedae985ff2b2835b9568fcf82144d17ec14357bd369d16d4b5dd5a101c336"
+  }
+}

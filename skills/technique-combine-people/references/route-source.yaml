@@ -1,0 +1,4 @@
+
+name: technique-combine-people
+description: 'Combine a user''s photo with another person (real or fictional) into a single composite image: $ARGUMENTS 需要核对合照中人物的尺度和方向时使用。'
+license: Apache-2.0

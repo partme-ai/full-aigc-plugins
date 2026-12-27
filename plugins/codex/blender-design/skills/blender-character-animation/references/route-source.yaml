@@ -1,0 +1,3 @@
+
+name: blender-character-animation
+description: Animate a registered Blender character rig and a single interactive prop with editable timing, IK controls, constraints, and continuity checks. 需要核对步行动画的脚底接触时使用。

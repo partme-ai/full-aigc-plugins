@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "minimax-skills",
+      "repo": "https://github.com/full-aigc-skills/minimax-skills.git",
+      "ref": "v1.1.1",
+      "sha": "6c27146be4289280fc5bf8bed05a4c0cad4678d6",
+      "dest": "skills/",
+      "skills": [
+        "minimax-multimodal-toolkit",
+        "minimax-music-gen",
+        "minimax-music-playlist",
+        "3d-animation-short-generator",
+        "brand-promo-video-generator",
+        "co-op-game-intro-generator",
+        "handdrawn-live-video-generator",
+        "minimalist-product-ad-generator",
+        "music-video-subtitle-generator",
+        "paper-collage-explainer-generator",
+        "papercraft-stop-motion-explainer",
+        "h3-prompt-writing"
+      ],
+      "sha256": {
+        "minimax-multimodal-toolkit": "60ed64a8ca132836da5565569841c0cd4164833141a108d1626f423a98eb5155",
+        "minimax-music-gen": "e97dbb938e30635e9a92c4017253bca15a188e427c9b3c68f9e8d0624cf5a6e6",
+        "minimax-music-playlist": "ec8bb822977dfbf2444d2d0df22f4da2896d98759763135e9fdd61f208b1a203",
+        "3d-animation-short-generator": "b7a1b5e1d54eba3eb6e455d089e379247d57aa6b0abc4b87dfec441bae8996b6",
+        "brand-promo-video-generator": "4aae809db9b99be021d8c520a33ca0a9e9dfee2a6cd56e298e590b6452765b04",
+        "co-op-game-intro-generator": "1033fcda057394e8a7664ea0499d518c18d1b96c284de7cfb015b5364670386e",
+        "handdrawn-live-video-generator": "873ac3af5e409ae6bf83a6aeba40897bec6211da1f7b7974e4fdfac2a3acece9",
+        "minimalist-product-ad-generator": "a746a373e9ad4750e8e700d31950066793d1f252c07829b5bf8a97a0b93f4dd8",
+        "music-video-subtitle-generator": "7d2fce2ef93bfc5ffa520e98bcd513f7ecb4974916a038621845b2731c459e7a",
+        "paper-collage-explainer-generator": "8d38f3678a925fdccab0ed8558b98bc21b2dabc571bc5669fa9763834f962059",
+        "papercraft-stop-motion-explainer": "3bf3f4d69fc2c527df77461a714147e1d77b2aea4740288ef24f764f160a0053",
+        "h3-prompt-writing": "33afd1cbf0b6ed9338c1f820036db7b9efdecf2a12ab59fe9c3eec74a67c69a0"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

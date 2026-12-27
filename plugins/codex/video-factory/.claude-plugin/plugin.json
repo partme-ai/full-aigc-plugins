@@ -1,0 +1,20 @@
+{
+  "name": "video-factory",
+  "version": "0.5.3+market.1",
+  "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/video-factory-plugin",
+  "repository": "https://github.com/full-aigc-plugins/video-factory-plugin",
+  "keywords": [
+    "video",
+    "editing",
+    "ffmpeg",
+    "reelbench",
+    "codex"
+  ],
+  "skills": "./skills/"
+}

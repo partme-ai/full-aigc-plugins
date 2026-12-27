@@ -1,0 +1,7 @@
+
+name: minimax-music-playlist
+description: Generate personalized music playlists by analyzing the user's music taste and generation feedback history. Triggers on any request involving playlist generation, music taste profiling, or personalized music recommendations. Supports multilingual triggers — match equivalent phrases in any language. 需要核对已授权音频的播放编排时使用。
+license: MIT
+metadata:
+  version: '2.0'
+  category: creative

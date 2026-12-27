@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "comfy-skills",
+      "repo": "https://github.com/full-aigc-skills/comfy-skills.git",
+      "ref": "v0.1.0",
+      "sha": "7d21bb5d279d1fecdd50c99e89432b8f900a7483",
+      "skills": [
+        "comfy-generate-3d",
+        "comfy-generate-audio",
+        "comfy-generate-image",
+        "comfy-generate-video",
+        "comfy-help",
+        "comfy-remove-background",
+        "comfy-search-models",
+        "comfy-search-nodes",
+        "comfy-search-templates",
+        "comfy-upscale-image",
+        "technique-combine-people"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "comfy-generate-3d": "06133e2e3fd411ef28e1137e3f912a662f6690ae6c205ad94d28e5fb474d1a17",
+        "comfy-generate-audio": "a1157d97e765657f561c20dea6bd43fe40b5583729f02b0f29e30c2a3a67e1dc",
+        "comfy-generate-image": "c19b46c93a67389ea1730eb0cbbf18bcb202c759dfecbd5c0f2921346f265fe2",
+        "comfy-generate-video": "075c8ee13fd5d7f1a23e8b6c99d1e0d3a47520fed30524e62479c56995ed662d",
+        "comfy-help": "57f7b18691e4a4211c70121afd15594c395bdf678b0b3c3a1909820922aa645f",
+        "comfy-remove-background": "49bc112439ef6dbb5e37b439b99e9e5a2e5d0784e4cf861474ea378ed6b7b28e",
+        "comfy-search-models": "67b3e872ff6f41c26e7a3d963ad7784e1c9183ee8c6082c827c9404845345409",
+        "comfy-search-nodes": "cc75526e5cb30ddd942f2632772f6c037053023c8034eca40038b2a191d29478",
+        "comfy-search-templates": "12d0ea34b08f48e9d0e17b495d33ccd12d4f17c92d41618342f36fc3e168f2c8",
+        "comfy-upscale-image": "1ca5d5b0cee38b8866a6da7bc22a56144cf3de54aabcbc96d20cc570fdc27d57",
+        "technique-combine-people": "6d1c3b0fcd79c7d6890e8d425dbee2df75ad382bcb3c8746dfb9e4987dfffb18"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

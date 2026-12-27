@@ -1,0 +1,3 @@
+
+name: minimax-video-generation
+description: 'Generate videos with MiniMax H3 via the v2 API: t2v, i2v, first/last-frame FL2VA anchored by white-model previs frames, and reference-image mode. Deterministic client, resumable queries, verified download. Prompts are drafted through the vendored h3-prompt-writing skill. 需要核查视频任务是否真正生成完毕时使用。'

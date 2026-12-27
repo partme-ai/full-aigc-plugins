@@ -1,0 +1,3 @@
+
+name: blender-visual-loop
+description: Iterate a Blender scene against a target image with immutable screenshots, structured visual verdicts, explicit transaction commit or rollback, and either single-agent or judge-subagent orchestration.

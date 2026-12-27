@@ -1,0 +1,4 @@
+
+name: comfy-generate-image
+description: "Generate, edit, or modify an image using Comfy Cloud based on the user's description: $ARGUMENTS"
+license: Apache-2.0

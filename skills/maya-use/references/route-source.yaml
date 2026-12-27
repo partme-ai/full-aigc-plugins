@@ -1,0 +1,4 @@
+
+name: maya-use
+description: Router for Maya integration workflows. Use when a Maya request is ambiguous or when the user asks what the plugin can do, how to start, or which Maya capability fits their goal - this Skill decides whether the request belongs to maya-inspect (read-only scene inventory), maya-export-preview (reversible Playblast export), or maya-diagnose (error classification without installing anything), then hands off. Also use for "打开 Maya 插件", "Maya 插件能做什么", "我该用哪个 Maya 功能", and other orientation questions. Do not use this Skill for a request that already maps to exactly one dedicated Skill - call that Skill directly instead. This Skill performs no Maya work itself, never invokes Maya, never installs software, and never modifies files outside its own directory.
+license: Apache-2.0 — see LICENSE

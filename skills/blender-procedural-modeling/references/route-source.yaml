@@ -1,0 +1,3 @@
+
+name: blender-procedural-modeling
+description: Build or update reusable Blender Geometry Nodes systems and parameterized environments with version-probed node and socket semantics. 需要排查节点阵列间距异常时使用。

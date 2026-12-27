@@ -1,0 +1,4 @@
+
+name: comfy-search-nodes
+description: "Search for ComfyUI nodes available on Comfy Cloud: $ARGUMENTS"
+license: Apache-2.0

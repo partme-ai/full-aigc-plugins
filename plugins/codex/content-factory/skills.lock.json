@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "baoyu-skills",
+      "repo": "https://github.com/full-aigc-skills/baoyu-skills.git",
+      "ref": "v1.63.0",
+      "sha": "c1e1526c84fd07d71d9d12e9845dceeb366d1b42",
+      "skills": [
+        "baoyu-format-markdown",
+        "baoyu-markdown-to-html"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "baoyu-format-markdown": "070d1e61f6eb58380be1f5efc8e27b08e7b9f5817a7fe095516b0ca2682a5adc",
+        "baoyu-markdown-to-html": "fff7bc964b134453ec19bcab6de8f682e128e8b4bc1a777da9bdf6ee4d33a3d8"
+      },
+      "license": {
+        "spdx": "MIT",
+        "evidence": "https://github.com/full-aigc-skills/baoyu-skills/blob/v1.63.0/LICENSE"
+      }
+    },
+    {
+      "package": "marketingskills",
+      "repo": "https://github.com/coreyhaines31/marketingskills.git",
+      "ref": "v2.9.1",
+      "sha": "2c13accb72ee1feb847dedf16c6e59a53ee45c9b",
+      "skills": [
+        "content-strategy",
+        "product-marketing",
+        "copywriting",
+        "copy-editing",
+        "social"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "content-strategy": "e248293f784e912194b8af422c2f01ea575ce03ecdf1e71621346bbf1f0b54d0",
+        "product-marketing": "e3ef9dad1ab5b3b498e865a860d7f4f60a335b283ed9adef2be7e9730a3f2026",
+        "copywriting": "77d73005c810da76c596120d6ea0a568ee2ca4d91a55628b35f05b0efd4bb84a",
+        "copy-editing": "0edb816a43f08fbe2da9d2ed26ab22967fe20fd280edff45fd0ac23eab75ee00",
+        "social": "a0f0ed1f416f8cf076d4336e1a5aac1563e944a66508245ec336acfabfe5085d"
+      },
+      "license": {
+        "spdx": "MIT",
+        "evidence": "https://github.com/coreyhaines31/marketingskills/blob/v2.9.1/LICENSE"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

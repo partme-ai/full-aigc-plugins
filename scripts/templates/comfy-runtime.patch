@@ -1,0 +1,81 @@
+--- a/scripts/comfy_mcp_bootstrap.py
++++ b/scripts/comfy_mcp_bootstrap.py
+@@ -21 +21 @@
+-  1. vendored venv exists            -> else "run scripts/setup_comfy_mcp.py"
++  1. user venv exists            -> else "run scripts/setup_comfy_mcp.py"
+@@ -36,0 +37,2 @@
++
++import comfy_runtime
+@@ -64,5 +66 @@
+-    if os.name == "nt":
+-        candidate = os.path.join(SERVER_DIR, ".venv", "Scripts", "python.exe")
+-    else:
+-        candidate = os.path.join(SERVER_DIR, ".venv", "bin", "python")
+-    return candidate if os.path.isfile(candidate) else None
++    return comfy_runtime.ready(os.path.join(SERVER_DIR, "requirements-pinned.txt"))
+@@ -139 +137 @@
+-        lines.append("  ✓ vendored venv 已就绪")
++        lines.append("  ✓ 用户虚拟环境已就绪")
+@@ -141 +139 @@
+-        lines.append("  ✗ venv 缺失 → python3 scripts/setup_comfy_mcp.py")
++        lines.append("  ✗ venv 未配置或依赖不匹配 → python3 scripts/setup_comfy_mcp.py")
+@@ -184 +182 @@
+-    return subprocess.call([python, "-m", "src"], cwd=SERVER_DIR, env=env)
++    return subprocess.call(comfy_runtime.command(python), cwd=SERVER_DIR, env=env)
+--- a/scripts/comfy_local_setup.py
++++ b/scripts/comfy_local_setup.py
+@@ -30,0 +31,2 @@
++
++import comfy_runtime
+@@ -156,2 +158 @@
+-    exe = SERVER_DIR / ".venv" / ("Scripts/python.exe" if os.name == "nt" else "bin/python")
+-    return exe.is_file()
++    return comfy_runtime.ready(SERVER_DIR / "requirements-pinned.txt") is not None
+@@ -166 +167,2 @@
+-    print(f"venv: {'ready' if venv_ready() else 'missing -> python3 scripts/setup_comfy_mcp.py'}")
++    state = comfy_runtime.status(SERVER_DIR / "requirements-pinned.txt")
++    print("venv: " + state + ("" if state == "ready" else " -> python3 scripts/setup_comfy_mcp.py"))
+--- a/scripts/setup_comfy_mcp.py
++++ b/scripts/setup_comfy_mcp.py
+@@ -4 +4 @@
+-Creates ``vendor/comfyui-mcp-server/.venv`` and installs the pinned dependency
++Creates a persistent per-user environment and installs the pinned dependency
+@@ -16,0 +17,2 @@
++
++import comfy_runtime
+@@ -45 +47 @@
+-def _create_venv(python: str) -> int:
++def _create_venv(python: str, venv_dir) -> int:
+@@ -47 +49 @@
+-    rc = subprocess.call([python, "-m", "venv", os.path.join(SERVER_DIR, ".venv")])
++    rc = subprocess.call([python, "-m", "venv", venv_dir])
+@@ -57 +59 @@
+-                                os.path.join(SERVER_DIR, ".venv")])
++                                venv_dir])
+@@ -71,0 +74,7 @@
++    rc = comfy_runtime.prepare(REQS, lambda folder: _install(python, str(folder)))
++    if rc == 0:
++        print("用户数据目录中的依赖已就绪，服务将从当前插件启动。")
++    return rc
++
++
++def _install(python, venv_dir):
+@@ -73 +82 @@
+-    if _create_venv(python) != 0:
++    if _create_venv(python, venv_dir) != 0:
+@@ -79 +87,0 @@
+-    venv_dir = os.path.join(SERVER_DIR, ".venv")
+@@ -92,11 +99,0 @@
+-    if rc == 0:
+-        # Editable-install the vendored package (no deps — already pinned above):
+-        # makes `python -m src` importable. Required because embedded-Python base
+-        # interpreters use a ._pth file that keeps cwd OUT of sys.path.
+-        if uv:
+-            rc = subprocess.call([uv, "pip", "install", "-p", venv_dir,
+-                                  "--no-deps", "-e", SERVER_DIR])
+-        else:
+-            rc = subprocess.call([venv_python, "-m", "pip", "install",
+-                                  "--disable-pip-version-check", "--no-deps",
+-                                  "-e", SERVER_DIR])
+@@ -107 +103,0 @@
+-    print("\n✓ 就绪。宿主即可经 scripts/comfy_mcp_bootstrap.py 启动本地 ComfyUI MCP。")

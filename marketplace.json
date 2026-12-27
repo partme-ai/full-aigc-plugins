@@ -1,282 +1,142 @@
 {
   "name": "full-aigc-plugins",
-  "displayName": "Full AIGC Plugins（内容生成工具）",
-  "description": "Full AIGC plugin marketplace for Codex, ZCode, and Kimi Code: image, video, audio, music, 3D, and multimodal content creation.",
+  "owner": {
+    "name": "PartMe.AI"
+  },
+  "description": "Full AIGC Plugins",
   "plugins": [
     {
       "name": "blender-design",
-      "source": "./plugins/blender-design",
-      "displayName": "Blender（三维建模）",
+      "version": "0.16.3+market.1",
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
-      "version": "0.16.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/blender-design",
+      "displayName": "Blender（三维建模）",
       "componentTypes": [
         "skills",
         "mcp"
-      ],
-      "tags": [
-        "blender",
-        "3d",
-        "previs"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/blender-design-plugin@v0.16.3/assets/official-logo.png",
-      "strict": true
+      ]
     },
     {
       "name": "comfy-design",
-      "source": "./plugins/comfy-design",
-      "displayName": "Comfy（ComfyUI 工作流）",
+      "version": "0.6.3+market.1",
       "description": "一条链路跑完本地 ComfyUI 图、视频、音频与 3D 工作流；云模型只在你明确选择时启用。",
-      "version": "0.6.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/comfy-design",
+      "displayName": "Comfy（ComfyUI 工作流）",
       "componentTypes": [
         "skills",
         "mcp"
-      ],
-      "tags": [
-        "comfy",
-        "comfyui",
-        "workflow"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/comfy-design-plugin@v0.6.3/assets/official-logo.png",
-      "strict": true
+      ]
     },
     {
       "name": "content-factory",
-      "source": {
-        "source": "github",
-        "repo": "full-aigc-plugins/content-factory-plugin",
-        "ref": "v1.0.0-rc.6"
-      },
-      "displayName": "Content（多平台内容生产）",
+      "version": "1.0.0-rc.6+market.1",
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
-      "version": "1.0.0-rc.6",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/content-factory",
+      "displayName": "Content（多平台内容生产）（测试候选）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "content",
-        "editorial",
-        "workflow",
-        "rc"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/content-factory-plugin@v1.0.0-rc.6/assets/content-factory.svg",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "dreamina-canvas",
-      "source": "./plugins/dreamina-canvas",
-      "displayName": "Dreamina Canvas",
-      "description": "类型化节点与时间线编排；免费保存与计费运行分离，产物下载带校验。",
-      "version": "0.6.2",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "version": "0.6.2+market.1",
+      "description": "在即梦画布上编排节点与时间线：免费保存和付费运行分开，产物下载带校验。",
+      "source": "./plugins/market/dreamina-canvas",
+      "displayName": "Dreamina Canvas（即梦画布编排）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "dreamina",
-        "canvas",
-        "timeline"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/dreamina-canvas-plugin@v0.6.2/assets/official-logo.png",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "dreamina-design",
-      "source": "./plugins/dreamina-design",
-      "displayName": "Dreamina（即梦绘图与视频）",
+      "version": "0.8.3+market.1",
       "description": "即梦文生图、图生图和文生视频：提示词、分镜标注与镜头评审走同一条链路。",
-      "version": "0.8.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/dreamina-design",
+      "displayName": "Dreamina（即梦绘图与视频）",
       "componentTypes": [
         "skills",
         "mcp"
-      ],
-      "tags": [
-        "dreamina",
-        "seedance",
-        "text2video"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/dreamina-design-plugin@v0.8.3/assets/logo-approved.png",
-      "strict": true
+      ]
     },
     {
       "name": "dreamina-novel",
-      "source": {
-        "source": "github",
-        "repo": "full-aigc-plugins/dreamina-novel-plugin",
-        "ref": "v0.1.0-dev.20261111.1"
-      },
-      "displayName": "Dreamina Novel（即梦短剧创作）",
+      "version": "0.1.0-dev.20261111.1+market.1",
       "description": "承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付。",
-      "version": "0.1.0-dev.20261111.1",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/dreamina-novel",
+      "displayName": "Dreamina Novel（即梦短剧创作）（测试候选）",
       "componentTypes": [
         "skills"
-      ],
-      "tags": [
-        "dreamina",
-        "novel",
-        "short-drama",
-        "storyboard"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/dreamina-novel-plugin@v0.1.0-dev.20261111.1/assets/official-logo.png",
-      "strict": true
+      ]
     },
     {
       "name": "image-factory",
-      "source": "./plugins/image-factory",
-      "displayName": "Image（批量 AI 出图）",
+      "version": "0.9.3+market.1",
       "description": "批量出图先计划再执行：提示词、审批、生成、质量评估与中断恢复，每张图都有回执。",
-      "version": "0.9.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/image-factory",
+      "displayName": "Image（批量 AI 出图）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "image",
-        "batch",
-        "receipts"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/image-factory-plugin@v0.9.3/assets/logo-approved.png",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "jianying-draft",
-      "source": "./plugins/jianying-draft",
-      "displayName": "JianYing Draft（剪映草稿编排）",
+      "version": "0.29.8+market.1",
       "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
-      "version": "0.29.8",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/jianying-draft",
+      "displayName": "JianYing Draft（剪映草稿编排）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "jianying",
-        "capcut",
-        "video-editing"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/jianying-draft-plugin@v0.29.8/assets/official-logo.png",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "maya-design",
-      "source": "./plugins/maya-design",
-      "displayName": "Maya（三维场景）",
+      "version": "0.2.3+market.1",
       "description": "先体检 Maya 场景再导出：只读检查、可逆 Playblast、错误诊断，交接官方即梦上传。",
-      "version": "0.2.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/maya-design",
+      "displayName": "Maya（三维场景）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "maya",
-        "3d",
-        "playblast"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/maya-design-plugin@v0.2.3/assets/official-logo.png",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "minimax-design",
-      "source": "./plugins/minimax-design",
-      "displayName": "MiniMax（AI 视频生成）",
+      "version": "0.5.3+market.1",
       "description": "H3 文生/图生视频：白模首尾帧锚定、可恢复查询与校验下载，凭据走环境变量。",
-      "version": "0.5.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/minimax-design",
+      "displayName": "MiniMax（AI 视频生成）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "minimax",
-        "hailuo",
-        "video-generation"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/minimax-design-plugin@v0.5.3/assets/official-logo.png",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "video-factory",
-      "source": "./plugins/video-factory",
-      "displayName": "Video（自动剪辑成片）",
+      "version": "0.5.3+market.1",
       "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "version": "0.5.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/video-factory",
+      "displayName": "Video（自动剪辑成片）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "video",
-        "editing",
-        "receipts"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-factory-plugin@v0.5.3/assets/logo-approved.png",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "volcengine-design",
-      "source": "./plugins/volcengine-design",
-      "displayName": "Volcengine（豆包语音与视频）",
+      "version": "0.2.3+market.1",
       "description": "豆包 ASR 词级时间轴、TTS 旁白、Seedream 生图与 Seedance 生视频，两套凭据分离。",
-      "version": "0.2.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/volcengine-design",
+      "displayName": "Volcengine（豆包语音与视频）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "volcengine",
-        "doubao",
-        "asr",
-        "tts",
-        "video"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/volcengine-design-plugin@v0.2.3/assets/official-logo.png",
-      "strict": true
+        "skills"
+      ]
     },
     {
       "name": "xuanji",
-      "source": "./plugins/xuanji",
-      "displayName": "Xuanji（命理排盘 · 娱乐）",
+      "version": "0.2.3+market.1",
       "description": "八字、奇门、紫微、姻缘、风水和塔罗：排盘由脚本校验、引文可追溯，仅供娱乐。",
-      "version": "0.2.3",
-      "category": "Creativity",
-      "line": "full-aigc",
+      "source": "./plugins/market/xuanji",
+      "displayName": "Xuanji（命理排盘 · 娱乐）",
       "componentTypes": [
-        "skills",
-        "mcp"
-      ],
-      "tags": [
-        "bazi",
-        "qimen",
-        "ziwei",
-        "fengshui",
-        "tarot",
-        "divination",
-        "entertainment"
-      ],
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/xuanji-plugin@v0.2.3/assets/logo.png",
-      "strict": true
+        "skills"
+      ]
     }
   ]
 }

@@ -21,6 +21,10 @@
 
 </div>
 
+> **市场 v1.0.0** 包含 11 个稳定插件（167 项技能）。内容工厂和即梦短剧创作共 16 项技能，仅供选择安装测试。Gemini 根扩展只加载稳定插件。独立仓库版本见下表，市场包增加 `+market.1` 构建标识。详见[分发清单](market-release.json)。
+>
+> 通过本仓库的 Git 地址安装。标准包、Codex 兼容包和 Antigravity 批量包分别位于 `plugins/market`、`plugins/codex` 和 `antigravity/bulk`。GitHub 自动生成的源码压缩包为适配 ZCode 省略了部分副本。
+
 ---
 
 ## 简介
@@ -29,14 +33,14 @@
 
 本仓库与技能侧的 [Full AIGC Skills](https://github.com/partme-ai/full-aigc-skills) 对位：技能侧沉淀「怎么想」的领域知识（提示词工程、工作流方法论），插件侧提供「能做到」的可执行能力（MCP 工具、生成流水线、审批与校验门禁）。两者按同一套领域划分共建同一个生态。
 
-> 本仓库包含市场元数据和已发布插件的固定版本聚合包；Craft 候选包仍从远程 Release 安装。每个插件在各自独立仓库中维护，通过 `catalog.json` 单一事实源对齐 ID、名称、版本、分类与仓库地址。
+> 本仓库包含市场元数据和已发布插件的固定版本聚合包。每个插件在各自独立仓库中维护，通过 `catalog.json` 单一事实源对齐 ID、名称、版本、分类与仓库地址。
 
 ### 覆盖领域
 
 | 领域 | 问题 | 解决方案（插件） |
 |------|------|------------------|
 | **图像生成** | 文生图、批量生产、质量评估 | image-factory、dreamina-design、comfy-design |
-| **视频创作** | 文生视频、图生视频、剪辑成片 | minimax-design、video-factory、jianying-edit、volcengine-design |
+| **视频创作** | 文生视频、图生视频、剪辑成片 | minimax-design、video-factory、jianying-draft、volcengine-design |
 | **3D 制作** | 场景搭建、预演、渲染出图 | blender-design、maya-design |
 | **多模态工作流** | 节点画布、结构化编排 | dreamina-canvas、comfy-design、volcengine-design |
 | **影视制片规划** | 故事 → 镜头表 → 分镜 | cine-planning（规划仓，未发布） |
@@ -66,25 +70,27 @@
 
 ---
 
-聚合目录与本地市场的构建方式参考 [ZCode 官方插件仓的市场结构](https://github.com/zai-org/zcode-plugins)：市场清单使用相对 `./plugins/<id>` 来源，插件运行目录随本地分发目录复制。Image Factory 的非运行时上游研究快照留在独立源码仓，聚合时省略以避免 Windows 临时检出路径过长。独立插件代码和历史来源见各包仓库；本仓只生成固定版本副本。
+聚合目录与本地市场的构建方式参考 [ZCode 官方插件仓的市场结构](https://github.com/zai-org/zcode-plugins)：市场清单使用相对 `./plugins/market/<id>` 来源，插件运行目录随本地分发目录复制。Image Factory 的非运行时上游研究快照留在独立源码仓，聚合时省略以避免 Windows 临时检出路径过长。独立插件代码和历史来源见各包仓库；本仓只生成固定版本副本。
 
 ## 安装
 
 ### Codex
 
 ```bash
-codex plugin marketplace add partme-ai/full-aigc-plugins
+codex plugin marketplace add https://github.com/partme-ai/full-aigc-plugins.git --ref main
 codex plugin add blender-design@full-aigc-plugins
 codex plugin add comfy-design@full-aigc-plugins
 codex plugin add content-factory@full-aigc-plugins  # RC 预览，仅用于测试
 codex plugin add dreamina-canvas@full-aigc-plugins
 codex plugin add dreamina-design@full-aigc-plugins
 codex plugin add image-factory@full-aigc-plugins
-codex plugin add jianying-edit@full-aigc-plugins
+codex plugin add jianying-draft@full-aigc-plugins
 codex plugin add maya-design@full-aigc-plugins
 codex plugin add minimax-design@full-aigc-plugins
 codex plugin add video-factory@full-aigc-plugins
 codex plugin add volcengine-design@full-aigc-plugins
+codex plugin add xuanji@full-aigc-plugins
+codex plugin add dreamina-novel@full-aigc-plugins  # 仅限测试
 ```
 
 ### ZCode
@@ -101,7 +107,7 @@ codex plugin add volcengine-design@full-aigc-plugins
 
 ## 插件目录
 
-CADCraft、DeckCraft、DesignCraft、EffectCraft、FigCraft、FilmCraft、GridCraft、LightCraft、PdfCraft、PhotoCraft、SoundCraft、VectorCraft、WordCraft 的市场入口已迁至 [Full Work Plugins](https://github.com/partme-ai/full-work-plugins)；独立插件仓和预发布 Release 仍由 [full-aigc-plugins](https://github.com/full-aigc-plugins) 维护。
+13 款办公类 Craft 插件已迁至 [Full Work Plugins](https://github.com/partme-ai/full-work-plugins)。
 
 以下为 **AIGC** 插件；点击插件名称或仓库链接查看各插件文档，另一分类请使用上方市场入口。
 
@@ -114,7 +120,6 @@ CADCraft、DeckCraft、DesignCraft、EffectCraft、FigCraft、FilmCraft、GridCr
 | [🎬 **Dreamina Novel（即梦短剧创作）**](https://github.com/full-aigc-plugins/dreamina-novel-plugin) | `dreamina-novel` | 0.1.0-dev.20261111.1 | 承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付 | [dreamina-novel-plugin](https://github.com/full-aigc-plugins/dreamina-novel-plugin) |
 | [🖼️ **即梦设计**](https://github.com/full-aigc-plugins/dreamina-design-plugin) | `dreamina-design` | 0.8.3 | 即梦图像与视频创作 | [dreamina-design-plugin](https://github.com/full-aigc-plugins/dreamina-design-plugin) |
 | [🏭 **图片工厂**](https://github.com/full-aigc-plugins/image-factory-plugin) | `image-factory` | 0.9.3 | 图像的发现、批量生产与评估闭环 | [image-factory-plugin](https://github.com/full-aigc-plugins/image-factory-plugin) |
-| [✂️ **剪映剪辑**](https://github.com/full-aigc-plugins/jianying-edit-plugin) | `jianying-edit` | 0.28.1 | Rust-only 剪映工作流编排与可编辑草稿 | [jianying-edit-plugin](https://github.com/full-aigc-plugins/jianying-edit-plugin) |
 | [**JianYing Draft**](https://github.com/full-aigc-plugins/jianying-draft-plugin) | `jianying-draft` | 0.29.8 | Cross-host JianYing/CapCut workflow orchestration through the checksum-verified Rust jianying-cli Runtime Adapter: jianying-job/v2, editable drafts, captions, audio/TTS/ASR, batch recovery, approvals, and MCP stdio/HTTP/SSE. No Python engine or external fork runtime. | [jianying-draft-plugin](https://github.com/full-aigc-plugins/jianying-draft-plugin) |
 | [🎬 **Maya 制作**](https://github.com/full-aigc-plugins/maya-design-plugin) | `maya-design` | 0.2.3 | Maya 场景检查与可逆 Playblast，产出经核验的即梦链接 | [maya-design-plugin](https://github.com/full-aigc-plugins/maya-design-plugin) |
 | [🎵 **MiniMax 设计**](https://github.com/full-aigc-plugins/minimax-design-plugin) | `minimax-design` | 0.5.3 | MiniMax H3 视频生成（白模首尾帧锚定） | [minimax-design-plugin](https://github.com/full-aigc-plugins/minimax-design-plugin) |
@@ -145,7 +150,7 @@ full-aigc-plugins/
 └── scripts/                            # 同步与发版工具
 ```
 
-每个独立插件仓负责自己的运行时适配：对应宿主的插件清单；Craft 当前入口见下方便携安装说明。
+每个独立插件仓负责自己的运行时适配：对应宿主的插件清单。
 
 `scripts/sync-release-tooling.mjs` 默认只补齐缺失的 `AGENTS.md`，不会覆盖仓库已有的项目级指令。
 只有维护者明确传入 `--refresh-agents` 时才更新既有模板；`--dry-run` 可先查看影响范围。
@@ -194,40 +199,12 @@ Made with ❤️ by PartMe.AI Team
 
 </div>
 
-> PrintCraft 由 candidatePlugins 管理为受控测试预发布，生产门禁仍为 BLOCKED。中文 OCR、其他原生平台与移动端验收开放；可安装清单不代表全部宿主已验收。
-
-## Craft 编辑器与场景技能候选
-
-2026-10-16 本地候选覆盖十三种编辑器、78 个场景技能和十三个编辑器入口。接入方法与实际验证边界见 [交付说明](docs/craft-editor-delivery.md)。尚未发布，不将当前市场版本等同于本地候选。
-
-### Craft 独立插件候选（13 款）
-
-[源码增强接入说明](docs/craft-source-integration.md) · [独立插件与源码清单](docs/craft-plugin-map.json)。本地开发候选，不改变已发布市场的固定版本。
-
-- **CADCraft Use**：`cadcraft-plugin`，7 个候选技能（含编辑器入口）。
-- **DesignCraft Use**：`designcraft-plugin`，15 个候选技能（含编辑器入口）。
-- **EffectCraft Use**：`effectcraft-plugin`，7 个候选技能（含编辑器入口）。
-- **PhotoCraft Use**：`photocraft-plugin`，7 个候选技能（含编辑器入口）。
-- **FigCraft Use**：`figcraft-plugin`，7 个候选技能（含编辑器入口）。
-- **FilmCraft Use**：`filmcraft-plugin`，10 个候选技能（含编辑器入口）。
-- **LightCraft Use**：`lightcraft-plugin`，7 个候选技能（含编辑器入口）。
-- **PdfCraft Use**：`pdfcraft-plugin`，20 个候选技能（含编辑器入口）。
-- **VectorCraft Use**：`vectorcraft-plugin`，11 个候选技能（含编辑器入口）。
-- **DeckCraft Use**：`deckcraft-plugin`，7 个候选技能（含编辑器入口）。
-- **SoundCraft Use**：`soundcraft-plugin`，7 个候选技能（含编辑器入口）。
-- **GridCraft Use**：`gridcraft-plugin`，7 个候选技能（含编辑器入口）。
-- **WordCraft Use**：`wordcraft-plugin`，14 个候选技能（含编辑器入口）。
-
-### Craft 便携安装
-
-当前 13 款 Craft 候选优先使用 [便携插件市场](docs/craft-portable-installation.md)，分别提供标准插件、Codex 和 Claude Code 入口。旧的逐项本机 MCP 配置不再作为推荐安装方式；当前候选不修改已发布市场版本。
-
 ## DeepSeek Harness 插件市场
 
 在 DSH 的「插件」中启用实验性的「自定义插件市场」，打开「发现」→「添加索引源」，填入：
 
 ```text
-https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/main/dsh/index.json
+https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/main/dsh/market.json
 ```
 
-DSH 不预置第三方索引源；索引按独立插件仓的不可变发布标签生成，Git 安装源指向仓库根目录，使技能及所需脚本随组合包一起安装。安装某个 CLI 插件后，按其 setup 技能配置本机 CLI 与授权。未发布的 `local_candidate` 不进入索引。参见 [DSH 官方插件市场说明](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market)。
+组合包的 Git 来源固定为本市场提交及对应子目录。外部服务需要单独配置和授权。参见 [DSH 官方插件市场说明](https://deepseek-harness.github.io/deepseek-harness/guide/plugin-market)。

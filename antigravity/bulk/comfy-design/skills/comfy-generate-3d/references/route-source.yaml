@@ -1,0 +1,4 @@
+
+name: comfy-generate-3d
+description: 'Generate a 3D model using Comfy Cloud based on the user''s description: $ARGUMENTS 例如需要核查生成模型能否继续编辑时，核对网格文件、材质与纹理引用，排查“只有预览视频没有模型”。'
+license: Apache-2.0

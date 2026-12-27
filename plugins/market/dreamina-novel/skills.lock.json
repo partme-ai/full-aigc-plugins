@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "sourcePackage": "dreamina-skills",
+  "sourceRepository": "https://github.com/full-aigc-skills/dreamina-skills.git",
+  "sourceCommit": "87c7f92d38fab1e937ae1c1231a229f7237b1ec0",
+  "sourceVersion": "1.8.0",
+  "releaseStatus": "published-release",
+  "sourceRef": "v1.8.0",
+  "skills": {
+    "dreamina-novel-cli": "7ffd1e6d980fd1df4fa7eba6228b694c05eface9613e86c3e6b59bd26d391c3a",
+    "dreamina-novel-cli-setup": "8516c14bbd09afeffd0d7622020587c2a4cbad776fecf2392de3c63d2ec31758",
+    "dreamina-novel-cli-script": "e3eb7d9cc217c9be9f8acbffdcf1790a136f776977f03f9dccc55eabdd93f085",
+    "dreamina-novel-cli-assets": "28686ac1095b32fdb209009f7b2a8a5d022b03dafdfe7a6b6d579d98a5eb4bb8",
+    "dreamina-novel-cli-storyboard": "b5b948571b75c115cfc69e5dc769c608b17cefaf9050ded3107ad79b79c4da72",
+    "dreamina-novel-cli-production": "a2d6d39f08c576054cb001934b76cdf3de2d40bb5f58e0783dbb0f9221128061",
+    "dreamina-novel-cli-post": "9249571fbec6664470ab3ef8704667dc5fc99f90c433c0ce42f5044983094ee6",
+    "dreamina-novel-use": "1f0d9c21255160b89e39b10f24b14c326f268940b86295a995f411f117562f2a"
+  },
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

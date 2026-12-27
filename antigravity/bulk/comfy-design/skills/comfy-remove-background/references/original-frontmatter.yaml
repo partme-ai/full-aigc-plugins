@@ -1,0 +1,4 @@
+
+name: comfy-remove-background
+description: "Remove the background from an image using Comfy Cloud: $ARGUMENTS"
+license: Apache-2.0

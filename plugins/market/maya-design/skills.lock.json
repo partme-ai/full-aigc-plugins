@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "maya-skills",
+      "repo": "https://github.com/full-aigc-skills/maya-skills.git",
+      "ref": "v1.0.2",
+      "sha": "815fffca43349e26f6b7e6b834321985b550bf9c",
+      "skills": [
+        "maya-diagnose",
+        "maya-export-preview",
+        "maya-inspect",
+        "maya-use"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "maya-diagnose": "ac2686dc17fa1f124cb92fc2682af6d92348bcfb9f850cf7259e4a98d010c4d5",
+        "maya-export-preview": "e7ffdd773c3de22e6510243fb2e82e6e4466db7ea851e5b9ebe5719a31d86455",
+        "maya-inspect": "136a16df6f3101c1e1faf3aae2c7332499cfaf7084736b78aa0a8abc0b5bf757",
+        "maya-use": "023edb4036ef9523a6f2dee839428a461e5619a13f8e47114b6299ff59cd24b9"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

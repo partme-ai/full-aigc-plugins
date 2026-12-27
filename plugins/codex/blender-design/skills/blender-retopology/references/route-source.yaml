@@ -1,0 +1,3 @@
+
+name: blender-retopology
+description: Set up, project, transfer data layers for, and validate editable retopology surfaces against source meshes using registered retopo commands. 需要核对重拓扑后的关节边流时使用。

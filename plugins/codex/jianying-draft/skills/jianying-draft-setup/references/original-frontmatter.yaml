@@ -1,0 +1,4 @@
+
+name: jianying-draft-setup
+description: "Diagnose the Rust jianying CLI, media tools, draft roots, configuration profile, and native runtime readiness without silently installing or mutating the host."
+license: Apache-2.0

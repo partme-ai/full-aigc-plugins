@@ -1,0 +1,4 @@
+
+name: jianying-draft-media
+description: "Import, inspect, replace, relink, concatenate, select, download, and verify JianYing video or image materials through released Rust CLI commands and approval-gated native resource adapters."
+license: Apache-2.0

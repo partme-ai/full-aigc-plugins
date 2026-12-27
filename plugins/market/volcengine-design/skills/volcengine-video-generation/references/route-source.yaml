@@ -1,0 +1,4 @@
+
+name: volcengine-video-generation
+description: "Generate video with Doubao Seedance via Ark task API: t2v, i2v (first frame), FL2VA (first+last frame — white-model previs anchoring), and reference-image mode; submit-once with persisted task_id, resumable polling, verified download. Use for 生视频 on Volcengine."
+license: Apache-2.0

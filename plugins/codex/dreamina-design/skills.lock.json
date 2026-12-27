@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "sources": [
+    {
+      "package": "dreamina-skills",
+      "repo": "https://github.com/full-aigc-skills/dreamina-skills.git",
+      "ref": "v1.8.0",
+      "sha": "87c7f92d38fab1e937ae1c1231a229f7237b1ec0",
+      "skills": [
+        "dreamina-cli",
+        "dreamina-cli-image2image",
+        "dreamina-cli-image2video",
+        "dreamina-cli-text2image",
+        "dreamina-cli-text2video",
+        "dreamina-design-use",
+        "dreamina-opencli-image2image",
+        "dreamina-opencli-image2video",
+        "dreamina-opencli-text2image",
+        "dreamina-opencli-text2video",
+        "dreamina-prompt-image2image",
+        "dreamina-prompt-image2video",
+        "dreamina-prompt-text2image",
+        "dreamina-prompt-text2video",
+        "dreamina-shot-annotator",
+        "dreamina-video-evaluator",
+        "dreamina-video-production"
+      ],
+      "dest": "skills/",
+      "sha256": {
+        "dreamina-cli": "e634533e74dc314cb975bc79a3f4929b0bd6edc383eb8ff8c66c72327451fb7f",
+        "dreamina-cli-image2image": "4f3b9cc28dd1896f805dd2ec88660f9b612648d12a94f9105fcf7ab635edef8b",
+        "dreamina-cli-image2video": "c920fde70ccdb044d35b3a45627da6dbd979510d7addcae2fef53813c277fcfd",
+        "dreamina-cli-text2image": "e315c4fa1155f6abc9d01b142e1abd6e55c46a3bc531a93264dbfc2859145cae",
+        "dreamina-cli-text2video": "4c3fd569147ccccad35d4124ad0961e05901977876b03899828f0898cc8fb3b7",
+        "dreamina-design-use": "b9a20cc9fc0b49cd5369557c50be3fb4ebee1a5be9083905d474d71944aa72fb",
+        "dreamina-opencli-image2image": "321808e71e807248b17826ac8a7cd6599050ab4ab9bad83910984ccd95bfad5a",
+        "dreamina-opencli-image2video": "fd0b71b0a5347a03a6e91da827428143b43f3f02576030bd1e585cf074a76fb4",
+        "dreamina-opencli-text2image": "292eab29e506835ef97d63b27466dd7652e379a2c0281a51e0a71cacc5762cb7",
+        "dreamina-opencli-text2video": "25287a563b4d2b0225db64051f5a2286d708c741cfef6d5a2137630d592f9e91",
+        "dreamina-prompt-image2image": "6ae215f6fe41ecf990cf2034fba0bc09973dcc32669a220f01370282a33673c1",
+        "dreamina-prompt-image2video": "26ec75b65bfdc4b656708cb8ac75f05f5dc3be3dc7a8ff9cbec83880096a34af",
+        "dreamina-prompt-text2image": "eb75b229ad5e0b6adbfa9c1db339b88eb802d7fffca727999eb6924f2043dd43",
+        "dreamina-prompt-text2video": "4b10bdc84e80214be44800540e72ebb218477bdeac0835bc9b9946228c4aa9b1",
+        "dreamina-shot-annotator": "8443192a387bd2010c06210743df99e9e0c00afa97cfe97e0ce23ecaab9125aa",
+        "dreamina-video-evaluator": "420cb10d63d6f4feceff416a013554de58c1a951b4542a64a34d80a01f6f499e",
+        "dreamina-video-production": "3d627ac8b8cc9f40678a68db41e8e2ff2d230dc5c1d002d69046aca8433f51b0"
+      }
+    }
+  ],
+  "distribution": {
+    "upstreamLock": "ai.partme/upstream-skills.lock.json",
+    "changes": "ai.partme/review-changes.json"
+  }
+}

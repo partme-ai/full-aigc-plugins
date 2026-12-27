@@ -1,0 +1,4 @@
+
+name: jianying-draft-filters
+description: "Search, preview, apply, tune, inspect, remove, and verify JianYing color filters over explicit timeline ranges using released Rust catalogues and reversible edits."
+license: Apache-2.0

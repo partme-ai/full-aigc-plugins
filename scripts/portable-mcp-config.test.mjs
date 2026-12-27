@@ -80,3 +80,37 @@ test("MCP and plugin schema versions must match", t => {
   const root = fixture(t, { "plugin.json": { $schema: "unsupported", name: "fixture" }, "mcp.json": document() });
   assert.match(validatePortableMcp(root).join("\n"), /schema must match/);
 });
+
+const currentManifest = { name: "fixture", $schema: "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json" };
+const currentMcp = mcpServers => ({ $schema: schema.replace("1.0.0", "1.1.0"), mcpServers });
+
+test("1.1.0 accepts per-server extensions with matching plugin versions only", t => {
+  for (const transport of [service, { type: "streamable-http", url: "https://example.com/mcp" }]) {
+    const native = { ...transport, extensions: { "org.example": { title: "本地工具" } } };
+    const files = { "plugin.json": currentManifest, "mcp.json": currentMcp({ native }) };
+    assert.deepEqual(validatePortableMcp(fixture(t, files)), []);
+    assert.match(validatePortableMcp(fixture(t, { "mcp.json": files["mcp.json"] })).join(), /schema must match/);
+    assert.ok(validatePortableMcp(fixture(t, { "mcp.json": document({ native }) })).length);
+    for (const extensions of [null, [], { "org.example": "invalid" }]) {
+      const bad = currentMcp({ native: { ...native, extensions } });
+      assert.match(validatePortableMcp(fixture(t, { ...files, "mcp.json": bad })).join(), /extensions/);
+    }
+  }
+});
+
+test("Claude, Gemini and other native adapters cannot hide missing portable services", t => {
+  for (const file of [".claude-plugin/plugin.json", ".cursor-plugin/plugin.json", ".codebuddy-plugin/plugin.json", ".trae-plugin/plugin.json", "gemini-extension.json", "mcp_config.json"]) {
+    const root = fixture(t, { [file]: { mcpServers: { local: service } }, "mcp.json": document() });
+    assert.match(validatePortableMcp(root).join(), /missing native server local/, file);
+  }
+});
+
+test("native MCP arrays, invalid maps and escaped references are checked", t => {
+  for (const mcpServers of [["./services.json"], ["../outside.json"], 1, ["./invalid.json"]]) {
+    const root = fixture(t, {
+      ".claude-plugin/plugin.json": { mcpServers }, "services.json": { mcpServers: { local: service } },
+      "invalid.json": { mcpServers: [] }, "mcp.json": document(),
+    });
+    assert.ok(validatePortableMcp(root).length);
+  }
+});

@@ -1,0 +1,4 @@
+
+name: jianying-draft-schema
+description: "Design and validate jianying-job/v2 or compatible plan documents using the Rust domain model, schema gates, microsecond timing, and evidence-aware output contracts."
+license: Apache-2.0

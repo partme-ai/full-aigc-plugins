@@ -1,0 +1,3 @@
+
+name: minimax-design-use
+description: 'Route MiniMax design requests: capability preflight first (mmx CLI login or MINIMAX_API_KEY), then H3 video generation (t2v, i2v, first/last-frame FL2VA), vendored h3-prompt-writing for prompt structure, or mmx toolkit for text, image, speech, and search. 需要从一段品牌文案选择合适的视频入口时使用。'

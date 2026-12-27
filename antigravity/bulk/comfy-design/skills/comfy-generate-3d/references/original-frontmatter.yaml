@@ -1,0 +1,4 @@
+
+name: comfy-generate-3d
+description: "Generate a 3D model using Comfy Cloud based on the user's description: $ARGUMENTS"
+license: Apache-2.0
