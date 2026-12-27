@@ -66,3 +66,11 @@
 #### Scenario: Inspect an existing Maya video without starting a DCC
 - **WHEN** 通过市场插件核对已有 MP4，输入未提供帧率、画幅或时长
 - **THEN** 对可读媒体按同一视频轨道的采样数和采样时长计算平均帧率，补齐回执。不得把时间刻度当作有效帧率，拒绝截断或无效的采样表。保留显式填写的字段和不上传的本地流程。
+
+#### Scenario: Preserve embedded images during package installation
+- **WHEN** 从市场安装包含上游忽略文件的 EasyEDA 资料
+- **THEN** 构建时对照原始快照摘要保存忽略文件原文，防止其改变分发结果。API 阅读版直接引用经校验的本技能内图片，无需另装相邻技能。
+
+#### Scenario: Complete a first response with the available evidence
+- **WHEN** 只需检查本地视频、整理创作需求或改写已有内容
+- **THEN** 无上传的已有视频回执可由公开命令在无 Maya 环境下生成并复核。需求整理不启动生成。内容任务在入口列明首轮交付项及无法核实事实时的处理方式。

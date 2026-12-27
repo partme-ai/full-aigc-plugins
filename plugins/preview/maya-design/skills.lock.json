@@ -15,7 +15,7 @@
       "dest": "skills/",
       "sha256": {
         "maya-diagnose": "16d56b8f5eec9d4ab5d7fae70975c7679d1b6a920d4dd9a0da9e6eb6607bd956",
-        "maya-export-preview": "a4edf9c4f585828900fcac08ce8b6d062f2ff585d2090f64d94e2829fe8ff818",
+        "maya-export-preview": "08e3f6d56bac2588f03e6db16f56e3715afef37fa288bb3c9cedca0cb66eed8b",
         "maya-inspect": "3e22ccde15487b2c0286634ad18035d7b904f657ffccb6385c16fb156eaa5e01",
         "maya-use": "91d5a936dbacdad3856c6754cbbc8d98da2b76db340db15a11bcedd30af4081a"
       }

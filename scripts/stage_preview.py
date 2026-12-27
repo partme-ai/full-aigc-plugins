@@ -121,6 +121,8 @@ def stage(build, out):
             raise ValueError("身份无效 " + name)
         package_cases(root, cases)
         if name == "easyeda":
+            from portable_guides import preserve_rules
+            preserve_rules(root)
             short_paths(root)
         packages[name] = dsh(root, info)
         path = f"./{SUBDIR}/{name}"

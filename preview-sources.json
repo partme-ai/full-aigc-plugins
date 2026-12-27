@@ -32,7 +32,7 @@
       "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/content-factory",
-      "version": "1.0.0-rc.6.preview.20261227.7",
+      "version": "1.0.0-rc.6.preview.20261227.9",
       "skills": 8
     },
     "dreamina-canvas": {
@@ -64,7 +64,7 @@
       "commit": "70fcc7f790a41de2cb2c1abd4c808ebb64f2b851",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/easyeda",
-      "version": "0.1.0-dev.20261019.6.preview.20261227.7",
+      "version": "0.1.0-dev.20261019.6.preview.20261227.9",
       "skills": 33
     },
     "image-factory": {
@@ -96,7 +96,7 @@
       "commit": "28c50fa4150ef39683c75d518cee34d22dff66e5",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/maya-design",
-      "version": "0.2.3-preview.20261227.8",
+      "version": "0.2.3-preview.20261227.9",
       "skills": 6
     },
     "minimax-design": {
@@ -104,7 +104,7 @@
       "commit": "aa34af20f3673a20327524bab3e1ba26b755ecf0",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/minimax-design",
-      "version": "0.5.3-preview.20261227.6",
+      "version": "0.5.3-preview.20261227.9",
       "skills": 14
     },
     "video-factory": {

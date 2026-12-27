@@ -6,6 +6,14 @@ license: Apache-2.0 — see LICENSE
 > 原始触发说明（完整保留）　Reversible Playblast export from an authorized Autodesk Maya scene, producing a Codex artifact receipt with codec, fps, dimensions, SHA-256, duration, file size, and restoration status. Supports three modes - white_model for a clean clay render, material_preview to keep the scene's own materials and textures, and existing_video to register an already-rendered local clip without touching Maya at all. Every temporary Maya state change (selection, current time, playback range, camera, active panel, displayAppearance, displayTextures, renderer, image format, resolution) is snapshotted and restored in a finally block, even on exception, cancellation, or timeout. Use when the user asks to render a preview, make a Playblast, export a white model, generate a review clip, or hand a local video to the Dreamina pipeline. Never auto-retries a failed render, never installs codecs or packages. For a read-only inventory use maya-inspect; for a failure explanation use maya-diagnose. 需要复核预演导出的帧范围时使用。
 > [中文示例 · 预演从 1001 帧到 1050 帧，按 25 帧每秒能有两秒吗？](examples/decision.md) 默认用中文解释判断与缺项，保留原命令和字段名。示例仅作说明，不代表已执行或已获授权。
 
+## 只核对本地视频
+
+已有 MP4 且不需要即梦链接时，不必启动 Maya。把下方示例中的文件名替换为已获授权的本地文件。此模式不传相机和场景参数，不需要上传权限。
+
+    {"mode":"existing_video","video_path":"review.mp4","authorize_upload":false}
+
+在插件目录执行 `python3 -B scripts/maya_runner.py export --request request.json`。本地命令直接返回回执，核对帧率、宽高、时长与文件摘要。例：50 帧、每帧 512 个时间单位、每秒 12800 个单位，平均帧率为 25，时长为 2 秒。若文件缺少采样信息，请用完整的非分片 MP4 重试。后文涉及相机和授权链接的步骤仅用于相应的渲染或桥接流程。
+
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露工作室目录、项目代号与内部资产名。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
 # maya-export-preview — 即梦 Maya 可恢复预览导出

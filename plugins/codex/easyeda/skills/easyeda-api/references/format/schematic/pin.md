@@ -1,6 +1,6 @@
 # PIN Number
 
-原站插图「image」未随包提供。原路径 `/storage/images/cn/format/schematic/pin/pin.png`。可从[格式总览](../index.md)查阅官方 V3 文档。
+![image](../images/pin.png)
 
 As shown in the figure:
 -   The `position X/Y` of all PINs is the endpoint farthest from the black rectangle.

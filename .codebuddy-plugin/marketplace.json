@@ -25,7 +25,7 @@
     },
     {
       "name": "content-factory",
-      "version": "1.0.0-rc.6.preview.20261227.7",
+      "version": "1.0.0-rc.6.preview.20261227.9",
       "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
       "source": "./plugins/preview/content-factory"
     },
@@ -49,7 +49,7 @@
     },
     {
       "name": "easyeda",
-      "version": "0.1.0-dev.20261019.6.preview.20261227.7",
+      "version": "0.1.0-dev.20261019.6.preview.20261227.9",
       "description": "嘉立创 EDA / EasyEDA 专业版技能与原生 MCP 接入；本地开发候选。",
       "source": "./plugins/preview/easyeda"
     },
@@ -73,13 +73,13 @@
     },
     {
       "name": "maya-design",
-      "version": "0.2.3-preview.20261227.8",
+      "version": "0.2.3-preview.20261227.9",
       "description": "先体检 Maya 场景再导出：只读检查、可逆 Playblast、错误诊断，交接官方即梦上传。",
       "source": "./plugins/preview/maya-design"
     },
     {
       "name": "minimax-design",
-      "version": "0.5.3-preview.20261227.6",
+      "version": "0.5.3-preview.20261227.9",
       "description": "H3 文生/图生视频：白模首尾帧锚定、可恢复查询与校验下载，凭据走环境变量。",
       "source": "./plugins/preview/minimax-design"
     },

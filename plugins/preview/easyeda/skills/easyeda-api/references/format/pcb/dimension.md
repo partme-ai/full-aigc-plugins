@@ -43,16 +43,16 @@
 
 The first coordinate of the coordinate set is the endpoint touching the ARC, and the last coordinate is the default endpoint for displaying text, as shown below.
 
-原站插图「image」未随包提供。原路径 `/storage/images/cn/format/pcb/dimension/dim_radius.png`。可从[格式总览](../index.md)查阅官方 V3 文档。
+![image](../images/dim_radius.png)
 
 ### LENGTH Length Tool
 
 The coordinate set only needs four points, as shown below.
 
-原站插图「image」未随包提供。原路径 `/storage/images/cn/format/pcb/dimension/dim_length.png`。可从[格式总览](../index.md)查阅官方 V3 文档。
+![image](../images/dim_length.png)
 
 ### ANGLE Angle Tool
 
 The coordinate set needs 3 points, as shown below.
 
-原站插图「image」未随包提供。原路径 `/storage/images/cn/format/pcb/dimension/dim_angle.png`。可从[格式总览](../index.md)查阅官方 V3 文档。
+![image](../images/dim_angle.png)

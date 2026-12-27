@@ -42,8 +42,7 @@ MARKETS = (
 )
 BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
 BUILD = "preview.20261227.6"
-GUIDE_BUILD = "preview.20261227.7"
-MEDIA_BUILD = "preview.20261227.8"
+REVIEW_BUILD = "preview.20261227.9"
 
 
 def read(path):
@@ -216,6 +215,13 @@ def protect_maya_media(root):
         "f8f9cc4695e7a7ed9558453fa8fd73753fef83693e83c0d3b4de8d390ebeb1de",
     ]:
         raise ValueError("Maya 补丁结果与已测版本不符")
+    runner = root / "scripts/maya_runner.py"
+    if hashlib.sha256(runner.read_bytes()).hexdigest() != "ab0ecd1cb08d883e45c85054008259c5a6c3486d950cb2b247cf4174c7da72d0":
+        raise ValueError("Maya 命令入口来源已变化")
+    subprocess.run(["git", "apply", "--no-index", "--unidiff-zero",
+                    patch.with_name("maya-runner.patch")], cwd=root, check=True)
+    if hashlib.sha256(runner.read_bytes()).hexdigest() != "3171159ebb25a03e9d5c9e0410fce38ddf5bfe9be901485bc964ef2d87798a98":
+        raise ValueError("Maya 命令入口与已测版本不符")
 
 
 def adapt(root):
@@ -287,9 +293,9 @@ def adapt(root):
         raise ValueError(f"{root.name} 与清单不一致")
     display = iface.get("displayName") or doc.get("displayName") or root.name
     original = doc["version"].split("+")[0]
-    build = GUIDE_BUILD if root.name in ("easyeda", "content-factory") else BUILD
-    if root.name == "maya-design":
-        build = MEDIA_BUILD
+    build = REVIEW_BUILD if root.name in (
+        "easyeda", "content-factory", "maya-design", "minimax-design"
+    ) else BUILD
     version = original + ("." if "-" in original else "-") + build
     doc.update(
         {"$schema": schema("plugin"), "displayName": display, "version": version}

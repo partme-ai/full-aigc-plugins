@@ -88,7 +88,7 @@ Buses must carry the NET attribute to identify the net name.
 
 ## BUSENTRY Bus Entry Marker
 
-原站插图「image」未随包提供。原路径 `/storage/images/cn/format/schematic/wire/ripper.png`。可从[格式总览](../index.md)查阅官方 V3 文档。
+![image](../images/ripper.png)
 
 As shown in the figure:
 -   Light yellow is `BUS`.

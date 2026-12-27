@@ -4,6 +4,7 @@ import csv
 import re
 from pathlib import Path
 
+from first_response import insert, restore
 from local_routes import PROFILES, REVIEWS
 
 with Path(__file__).with_name("comparison-cases.tsv").open(encoding="utf-8") as f:
@@ -99,7 +100,7 @@ def attach(skill, cases):
     end = raw.index("\n", start + 1) + 1
     if not intro.startswith("\n") and raw[end : end + 1] != "\n":
         raise ValueError("入口缺少可用空行")
-    new = raw[:end] + intro + raw[end:]
+    new = insert(raw[:end] + intro + raw[end:], skill.parent.name)
     if (
         intro in raw
         or len(new.splitlines()) >= 500
@@ -121,4 +122,4 @@ def verify(skill, cases):
         for key, value in files.items()
     ):
         raise ValueError(f"任务分流、风险或复核说明不符 {skill}")
-    return raw.replace(intro, "", 1)
+    return restore(raw, skill.parent.name).replace(intro, "", 1)

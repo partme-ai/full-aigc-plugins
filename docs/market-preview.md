@@ -81,4 +81,8 @@ ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个�
 
 第 7 次预览只调整内容工厂、EasyEDA 及 Gemini 汇总版本。内容策略的无头 CMS 指南分别链接到 Sanity、Contentful 与 Strapi 的官方文档。EasyEDA 的工程、原理图和 PCB 格式说明直接链接随包 Markdown。上游文档和技术说明保留，校验时核对链接数量与本地目标。
 
-EasyEDA 的 `upstream/format` 是带摘要的官方原始快照。应从 `references/bundled-official.md` 打开包内格式导航。导航对有原站路径的七份资料提供离线阅读版，其他章节直接指向原文。五处原站插图不在快照中，阅读版列出原路径和官方 V3 文档入口，不模拟缺失图片。
+EasyEDA 的 `upstream/format` 是带摘要的官方原始快照。应从 `references/bundled-official.md` 打开包内格式导航。导航对有原站路径的七份资料提供离线阅读版，其他章节直接指向原文。第 9 版从同一市场包配套的 easyeda-file-format 快照按路径读取五张原图，对照 skill-snapshot.json 后复制到 API 技能的 references/format/images。阅读版直接按相对路径引用，单项读取无需再找其他技能。
+
+为防止上游忽略规则干扰 pnpm 打包，EasyEDA 三份 .gitignore 原文按同目录 gitignore.upstream.txt 分发。核对原始快照时在临时副本中改回原名，勿直接修改安装目录。
+
+第 9 版还补足 MiniMax 文字简报的快速开始及六题问答、内容工厂五类常用交付要求。Maya 在仅用已有本地视频时允许通过 export 直接生成已复核回执，无须 Maya 运行时。损坏或缺采样表的文件会被拒绝。需要场景或授权链接时仍走原有流程。

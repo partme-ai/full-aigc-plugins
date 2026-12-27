@@ -34,11 +34,11 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "content-strategy": "7b888ac7aa22d8f2a5ba93d4f2a46d463432603d67368df724188f10c07774b3",
-        "product-marketing": "0366a9d9289c6eaec677081d6cfc8f2a8d71af016dbf3e5d9ba912167e987230",
-        "copywriting": "54cac853d6c815f548ccd330aaa77fd99f323b69f0c46223298e9297baf3f6e0",
-        "copy-editing": "39a5a0abec2e1825fe9e61f4342af9fa7547adbb37a7d3279eaec172acf2ab9a",
-        "social": "e11d390b930d9114a64a5c7c1db969f87065bd818df1efeef6d9bbcc38dbdc2c"
+        "content-strategy": "6c72eaeba8bad2afb7ec73b21a9761eabcf2e12a6a4849eb282a4acd01317b2d",
+        "product-marketing": "254c3da42a6e2e28e4f7bca8d715377269bb0bc6a48bf61188fad5acbaee2a3a",
+        "copywriting": "3e262c024e457b4ddf19d2761dd74d00c087b8a273545d43dab9b34b6b51d302",
+        "copy-editing": "3e18b900f9ecb09ee7aab99ebaedc6451787b95cbb4db52b7ecae7dfb2903d26",
+        "social": "59bd421f83f2564374b1409bba017c206714e27803af935bc0175f48dc0b6d12"
       },
       "license": {
         "spdx": "MIT",

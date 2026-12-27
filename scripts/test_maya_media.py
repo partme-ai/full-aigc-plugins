@@ -1,5 +1,7 @@
 """用内存生成的 MP4 元数据验证市场分发包，无需 Maya 或 FFmpeg。"""
 import importlib.util
+import json
+import subprocess
 import shutil
 import struct
 import sys
@@ -43,6 +45,7 @@ class MayaMediaTest(unittest.TestCase):
             root = Path(tmp.name)
             shutil.copytree(ROOT / "plugins/maya-design/scripts", root / "scripts")
             protect_maya_media(root)
+        self.runner = root / "scripts/maya_runner.py"
         for name in ("media_probe", "maya_bridge"):
             spec = importlib.util.spec_from_file_location(name, root / "scripts" / (name + ".py"))
             mod = importlib.util.module_from_spec(spec)
@@ -77,3 +80,20 @@ class MayaMediaTest(unittest.TestCase):
             with self.subTest(size=len(data)), self.assertRaises(self.media_probe.MediaProbeError):
                 self.video.write_bytes(data)
                 self.media_probe.probe(self.video)
+
+    def test_public_export_without_maya(self):
+        request = self.video.with_suffix(".json")
+        request.write_text(json.dumps(dict(mode="existing_video", video_path=str(self.video),
+                                          authorize_upload=False)), encoding="utf-8")
+        for valid in (True, False):
+            self.video.write_bytes(movie() if valid else movie(extra=1))
+            call = subprocess.run([sys.executable, "-B", str(self.runner), "export", "--request", str(request)],
+                                  capture_output=True, encoding="utf-8", timeout=15)
+            if valid:
+                self.assertEqual(call.returncode, 0, call.stderr)
+                receipt = json.loads(call.stdout)
+                self.assertEqual(receipt["frame_rate"], 25)
+                self.assertNotIn("jimeng_link", receipt)
+            else:
+                self.assertNotEqual(call.returncode, 0)
+                self.assertEqual(json.loads(call.stderr)["code"], "MEDIA_INVALID")

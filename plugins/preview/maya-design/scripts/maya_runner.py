@@ -548,6 +548,21 @@ def _cli(argv: Sequence[str] | None = None) -> int:
                 failed=True,
             )
             return 1
+        if args.command == "export" and request.get("mode") == "existing_video":
+            # 只读取用户指定的视频。链接与上传必须走另外的 jimeng-flow 操作。
+            if __package__:
+                from . import maya_bridge, media_probe
+            else:
+                import maya_bridge, media_probe
+            try:
+                receipt = maya_bridge.export_playblast(None, request)
+                media_probe.validate_receipt(receipt)
+            except (OSError, KeyError, ValueError, TypeError, OverflowError,
+                    maya_bridge.SceneNotAuthorizedError, media_probe.MediaProbeError):
+                _emit({"code": "MEDIA_INVALID", "message": "请提供可读取且含完整视频采样表的 H.264 MP4，并核对路径和媒体参数。"}, failed=True)
+                return 1
+            _emit(receipt)
+            return 0
         action = "export" if args.command == "export" else "jimeng_flow"
         payload: Mapping[str, object] = {"action": action, "request": request}
     else:
