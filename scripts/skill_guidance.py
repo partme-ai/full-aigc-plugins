@@ -25,6 +25,10 @@ def read_cases():
         return result
 
 
+def first_step(recovery):
+    return "先" + recovery.removeprefix("先")
+
+
 def resources(request, evidence, failure, recovery):
     return {
         "examples/review-request.md": f"""# 只读检查
@@ -39,7 +43,7 @@ def resources(request, evidence, failure, recovery):
 > 之前在做“{request}”，断线前没有拿到结果。先查状态，别重复执行。
 
 用已有任务标识、源文件版本或最后一份回执匹配目标。检查{evidence}。
-如发现“{failure}”，先{recovery}。无法确认执行结果时保留待核状态，
+如发现“{failure}”，{first_step(recovery)}。无法确认执行结果时保留待核状态，
 不重放写操作，不重新发起付费请求。
 """,
         "examples/review-comparison.md": f"""# 比较两个版本
@@ -51,13 +55,13 @@ def resources(request, evidence, failure, recovery):
 | A 稿 | {evidence} | 建立基准，记录证据位置 |
 | B 稿 | 沿用 A 稿范围，另列变更 | 是否出现“{failure}” |
 
-两个版本缺乏共同基准时，先{recovery}，不对不可比的项目打分。
+两个版本缺乏共同基准时，{first_step(recovery)}，不对不可比的项目打分。
 """,
         "examples/review-correction.md": f"""# 纠正误判
 
 > 复查时发现“{failure}”，先告诉我最小修正范围。
 
-建议先{recovery}。列出需改变的对象和应保持不变的部分。
+建议{first_step(recovery)}。列出需改变的对象和应保持不变的部分。
 收到相应操作授权后，再按主文档的执行边界处理。用{evidence}复核结果，
 如果仍存在异常，保留原版本和可重现的观察。
 """,
@@ -79,7 +83,7 @@ def resources(request, evidence, failure, recovery):
 """,
         "references/faq-deep.md": f"""# 复核与交接中的常见问题
 
-1. **怎么复查“{failure}”？**　先{recovery}，再核对{evidence}。把每项观察和对应来源放在同一行。
+1. **怎么复查“{failure}”？**　{first_step(recovery)}，再核对{evidence}。把每项观察和对应来源放在同一行。
 2. **两个版本的结果相反怎么办？**　固定一个输入版本、工具版本和观察范围。只改变一个因素，再看[版本对照](../examples/review-comparison.md)。
 3. **材料不全能先做什么？**　给已知部分的检查结论与待核项。样例只能演示判断方法，不能冒充用户资料。
 4. **上次提交超时怎么办？**　看[中断处理](../examples/review-interrupted.md)，用原标识查状态，无法确认时不要重放。
@@ -115,7 +119,7 @@ def instructions(request, evidence, failure, recovery):
 ### Step 3 定位风险
 重点排查“{failure}”。证据不足时标待核，不能用假设替代观测。
 ### Step 4 提出修正
-建议先{recovery}。实际操作按原流程的权限、工具和依赖约束执行。
+建议{first_step(recovery)}。实际操作按原流程的权限、工具和依赖约束执行。
 ### Step 5 自检交付
 逐项列出观察、判断依据与下一步。核查原稿和未授权区域未被改动，按[交接示例](examples/review-delivery.md)列出依据和未验证项。
 
@@ -210,7 +214,7 @@ def enrich(file, meta, case):
 
 什么时候复核？需要{case["request"]}时，先加载[复核指南](references/review-guide.md)。
 Step 1 核对{case["evidence"]}。
-Step 2 排查“{case["failure"]}”，先{case["recovery"]}。
+Step 2 排查“{case["failure"]}”，{first_step(case["recovery"])}。
 Step 3 验证原稿未改动。缺少证据时不适用自动签收，不上传隐私材料。
 """
         if len((content + extra).splitlines()) >= 500 or (

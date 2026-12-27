@@ -5,7 +5,7 @@
   },
   "baoyu-image-gen": {
     "source": "212ce2f9c4b49b165b09e8f8b47416f3cc716796ed1b79c4c3a08dc9db539ab9",
-    "packaged": "4a3fb79e9553a4a25bd774a3f33b9e6448bb0dfdff5d65039c2647ffc053d3a0"
+    "packaged": "26a58db56952f95eaab0b4da2906172d4a29df47a8a162daea946b8beefdd225"
   },
   "baoyu-xhs-images": {
     "source": "17bf5498641cc60cb98f0cc15fbea27fd42777d119a39fb54fd6418840442bba",
@@ -21,7 +21,7 @@
   },
   "image-factory-recover": {
     "source": "6b0d436f2894400145fc610a8b38f4897353c38b00a878e277601adde9365d72",
-    "packaged": "97548add803d7929e7ceea5c48dcd8538d53814c14a3ea62b20663ebe976bbb2"
+    "packaged": "d18f020f57661d39388120dcef1da4073b0ea142aab0e4e6fdff44b8453e2e22"
   },
   "image-factory-review": {
     "source": "017c1f781ebdaa27152db49377f480a4c5a309041dd701cdfe3a77eab3fb9879",
@@ -37,6 +37,6 @@
   },
   "imagegen": {
     "source": "681ddb4ad6d06a2acc78a3535b583f8d0c1ea800ecda3d56370d3310fd2cd4ba",
-    "packaged": "f1e1804d0518408200a1c459b1c2328e2aed0ff1b77cdb4ec77d5ac590bf9847"
+    "packaged": "756808de0786f0a99c634a987c501c02a35f1c7151ea165ab83e54d71d30ef99"
   }
 }

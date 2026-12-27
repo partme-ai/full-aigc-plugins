@@ -21,7 +21,7 @@
   },
   "comfy-harness": {
     "source": "0bdc90accd5ae77cb5918c5a3d77ea5ffb4612683df8334bec32e780ab374af0",
-    "packaged": "178e1e852fc291b0fd05e9431fb446a74e64b5535681715b4278b56c55deebba"
+    "packaged": "502db405ebf189b90e80e3eedb18358bb4689e6b33a2354ed3d8994e8bc14f13"
   },
   "comfy-help": {
     "source": "b1ee9cd32441b6f3cb6e25269501cdd9433a93421069aea967afea52db5a5bde",
@@ -53,6 +53,6 @@
   },
   "technique-combine-people": {
     "source": "811683e79857109838e9142e917787b310b7ce03c2a50f311842dddc7d48ed02",
-    "packaged": "93e9d3325d45fb41dd497fd9105dc4232538ebdeb36e269de5834cc826736aec"
+    "packaged": "4cebb0d2dec06176222a6063823a7c632fa2fd4781bfcefee09c0ac5fceab4e5"
   }
 }

@@ -18,7 +18,7 @@
       "sha256": {
         "volcengine-asr-transcribe": "bdc8b396ea7eee5e839293547a18af43a05a4b2048b30a0bf6dbdefb21372f02",
         "volcengine-audio-spec": "07ee7052c9a2134fbfcb242ddabc0aec3b0d69f0fffdcf3e0e4be3296f0ed94a",
-        "volcengine-design-use": "29e1cf236238f75a235f2b46c14311700ae504ef747a0310a7d9a1959534bf63",
+        "volcengine-design-use": "8e95eafbd06d1e5fd072540f89bca78f7dc71d9015c75dde02d6bc2f6b7c4b51",
         "volcengine-image-generation": "25ee9c7d7ef939002845e1557a0c5b3cd3b7136ce2bc2151ef5c5a7955521e83",
         "volcengine-tts-narration": "e937bf14a5b7a0c533e9d5938fed413631b0d2eb892bc828f54e7f586b76a171",
         "volcengine-video-generation": "8400782c5a18f753342fe3286902c5117c177fb34f14eb0d0f81420b829e7104"

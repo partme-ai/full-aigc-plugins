@@ -214,7 +214,7 @@ See `references/pitfalls.md` for the verified evidence behind these eight.
 ### Step 3 定位风险
 重点排查“光照差异掩盖几何误差”。证据不足时标待核，不能用假设替代观测。
 ### Step 4 提出修正
-建议先先比较灰模轮廓再核对材质。实际操作按原流程的权限、工具和依赖约束执行。
+建议先比较灰模轮廓再核对材质。实际操作按原流程的权限、工具和依赖约束执行。
 ### Step 5 自检交付
 逐项列出观察、判断依据与下一步。核查原稿和未授权区域未被改动，按[交接示例](examples/review-delivery.md)列出依据和未验证项。
 

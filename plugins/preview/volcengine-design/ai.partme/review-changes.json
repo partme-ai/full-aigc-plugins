@@ -9,11 +9,11 @@
   },
   "volcengine-design-use": {
     "source": "f975a365ff26b40dd2ef14eb09facc4263395c07948a4f1a0b78289c5faa011d",
-    "packaged": "d6e4eabb76afaebca90c3d57bc734aad89eb5f9b3d2b69a4ac427a94adc11db3"
+    "packaged": "7c4ed4431afe5e51ac0e54ef73bc68354247f57ee140094d24f2947bff03f137"
   },
   "volcengine-harness": {
     "source": "1e0310f7e1fd426c28704d2a6d226deba36b81b8f3716ff4a48422e299b21e83",
-    "packaged": "b287dd7192a041a7df3bbf2a242943e8b38ca6077931bd1ca10a121db7c5882b"
+    "packaged": "c3dcd84d6e89300ec03e26d3b7cacb57028917e83b44e033350eec984355f117"
   },
   "volcengine-image-generation": {
     "source": "5de1db0233accd7699f377a9b700c13c3fc960f1e15031f0bb930a95e4d2dae5",

@@ -18,7 +18,7 @@
       "version": "0.16.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/blender-design.zip",
-        "sha256": "90f872daca141dc016a55868407f7e9deac8589f1688a00fad4a1c6b64c26740"
+        "sha256": "0ad3207dda19fce40a15130066922940881fd0f87f892fac3c615b7dc4a3f88b"
       }
     },
     {
@@ -28,7 +28,7 @@
       "version": "0.6.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/comfy-design.zip",
-        "sha256": "bf2d4cab7cf90693e270aaca6f54b077a05e8e1260580393c4643061e9d007fd"
+        "sha256": "20f9ac18c4f41d929dac5c36e7137272469d8f80fef74573aa0ac003c2aaf0c1"
       }
     },
     {
@@ -38,7 +38,7 @@
       "version": "1.0.0-rc.6.preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/content-factory.zip",
-        "sha256": "6b083b1a22eaef7b576118db61a5cce85fabe363aec561715a2524e13a7b9d79"
+        "sha256": "d95ebaed61dfabec428efe675e0e78c278f1908319276e7f6d842a7877fc9d18"
       }
     },
     {
@@ -48,7 +48,7 @@
       "version": "0.6.2-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-canvas.zip",
-        "sha256": "9978273482b7cf389da8845affb37b44e80add8afb2b6cd0a333cbc831ae48bc"
+        "sha256": "6786ee09e2805c398d40c99d79e41891298aeb31b7a75374c29ebbd918ee4138"
       }
     },
     {
@@ -58,7 +58,7 @@
       "version": "0.8.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/dreamina-design.zip",
-        "sha256": "296e8b5d28321d4ec96f6b9cf5228084809f069091286fcf4bbc26faafe3846a"
+        "sha256": "0e3738ae37dc0c16d4f4bb3419089b1d227295d63386c153463838129e274c70"
       }
     },
     {
@@ -88,7 +88,7 @@
       "version": "0.9.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/image-factory.zip",
-        "sha256": "7b382bba926b1c1d4c66dda27eef4170de74fc7bea631523c6e29cceaa0f8066"
+        "sha256": "e7877a05bc1b2fe24b95bdac298860cabb8de77a65fe6ade6784259e984503f7"
       }
     },
     {
@@ -118,7 +118,7 @@
       "version": "0.2.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/maya-design.zip",
-        "sha256": "71cf4ac1dfec1a58339ac38405430d8a5ae79d9b0eb35846c9c7ca9af3e17fc3"
+        "sha256": "19c1e067cf84902fe3702718b22cfa45d283ee6464565d694bd99e44ef350bbc"
       }
     },
     {
@@ -128,7 +128,7 @@
       "version": "0.5.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/minimax-design.zip",
-        "sha256": "bdd68c185266f374acee9d740f056d0923d67253ea4b6402d6d252543931073e"
+        "sha256": "e1eb4ffa7ff1135c6bea87c46149ec367260fdd2ecea612ce0bd5bcf68674b2f"
       }
     },
     {
@@ -138,7 +138,7 @@
       "version": "0.5.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/video-factory.zip",
-        "sha256": "0865d0006cce6c2e2267513bbc9ccc1e377bab04feb12ed4f9225c31adfd5aae"
+        "sha256": "f5fff60bd8b735415a66ee35e73eadf4df3eeca4ffb6eaefe2077b977da8ed40"
       }
     },
     {
@@ -148,7 +148,7 @@
       "version": "0.2.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/volcengine-design.zip",
-        "sha256": "d1468dda624da6c0a013ca45467f2e8b6c7830c635895c7ae179dedb1ba71644"
+        "sha256": "af05963d1a8c2989e31e101aad85643fc3b1be0beb0585bbc6e61129923cf6bd"
       }
     },
     {
@@ -158,7 +158,7 @@
       "version": "0.2.3-preview.20261227.1",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/xuanji.zip",
-        "sha256": "f4496a62ba0a8662f0b79bf849a5d930b45a7fad5156e42da81f13bee3285ae4"
+        "sha256": "9e5901b13be5ab34f93d84c9ced46a85bdec0ebbe0c0b7ed3a3bcc6257c527bd"
       }
     }
   ]

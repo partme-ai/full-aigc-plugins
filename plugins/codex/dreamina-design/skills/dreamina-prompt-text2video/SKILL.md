@@ -213,7 +213,7 @@ When the user provides an existing prompt output and asks for evaluation ("评�
 ### Step 3 定位风险
 重点排查“主体和镜头同时做矛盾运动”。证据不足时标待核，不能用假设替代观测。
 ### Step 4 提出修正
-建议先先确定一个主动作与一个机位变化。实际操作按原流程的权限、工具和依赖约束执行。
+建议先确定一个主动作与一个机位变化。实际操作按原流程的权限、工具和依赖约束执行。
 ### Step 5 自检交付
 逐项列出观察、判断依据与下一步。核查原稿和未授权区域未被改动，按[交接示例](examples/review-delivery.md)列出依据和未验证项。
 

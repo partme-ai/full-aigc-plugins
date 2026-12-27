@@ -26,6 +26,13 @@ class PreviewTest(unittest.TestCase):
             "---\nname: example-use\ndescription: 需要示例时使用\n---\n# 说明\n完整保留\n"
         )
 
+    def test_review_language(self):
+        from skill_guidance import instructions, resources
+
+        for name, case in preview.CASES.items():
+            for text in [instructions(**case), *resources(**case).values()]:
+                self.assertNotIn("先先", text, name)
+
     def test_no_fake_servers_or_skill_loss(self):
         before = self.skill.read_bytes()
         item = preview.adapt(self.pkg)

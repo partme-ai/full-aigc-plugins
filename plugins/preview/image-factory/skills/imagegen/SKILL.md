@@ -318,5 +318,5 @@ If installation is not possible in this environment, tell the user which depende
 
 什么时候复核？需要为现有照片准备局部修改说明时，先加载[复核指南](references/review-guide.md)。
 Step 1 核对修改区域、保护区域和参考图。
-Step 2 排查“全图重绘改变未授权背景”，先先给局部编辑计划和保留清单。
+Step 2 排查“全图重绘改变未授权背景”，先给局部编辑计划和保留清单。
 Step 3 验证原稿未改动。缺少证据时不适用自动签收，不上传隐私材料。

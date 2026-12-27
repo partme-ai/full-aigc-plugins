@@ -15,11 +15,11 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "imagegen": "c5a2a210bd565b8502ad12e04a2dd4aced9a3b8aabe4e9106907b08a4cd9602f",
+        "imagegen": "3850fb2417e527f66987a5f266f3afe52f9bda42f562e4e7e98474ad9c3faf3d",
         "image-factory-use": "1390f948cc3cbc5f9a1196f08b8b9b8a0f90f145d335f41931fd466dbdfd8ac6",
         "image-factory-run": "8956080f900320efe391462fdcaf508ee913add404728221c146ce25f4e7cd60",
         "image-factory-judge": "8debfaa0aba8f5a33dfd82eefe68a5137ea622388cdb3aa09654777ec5e1bf21",
-        "image-factory-recover": "6578f49b1850742de11058e0668940afc31fbd01de1c73bbf06282af6feb8a85"
+        "image-factory-recover": "900053d35b8591fe090aae9a066f523e9355543374be981fce4fdebff366c3c1"
       }
     },
     {
@@ -34,7 +34,7 @@
       ],
       "dest": "skills/",
       "sha256": {
-        "baoyu-image-gen": "7cbed1492185e1e78ecd29eb231423f589cb19e3064504ed7812caef3c8fc71b",
+        "baoyu-image-gen": "bc6edb2acfe814a73e7d06600b808adf0ad01bbaddb02d5064aad13ada5ef65a",
         "baoyu-cover-image": "c18948891820a621f0ff90fa914006c911a90f3c9bf0c3714c2964dfe5b73134",
         "baoyu-xhs-images": "ca9331a7c5300ae88601f70bd2c3b7eaaf31d94daf682198789b9e55686c109d"
       }

@@ -1,7 +1,7 @@
 {
   "blender-ai-replication": {
     "source": "a3ccad0fd43694bedfa7e257347e3ae870fc2ea5ea9a9c19917bf796a2057a1f",
-    "packaged": "96fe63496cf930f2516651f153d3ddde63bff38e943d5c1d05c13babaa7bc653"
+    "packaged": "e783b5d257b91f95751008fd79c77b5aa4ef2edd281d8c6ff1fe612837e3168f"
   },
   "blender-asset-library": {
     "source": "e8c3d8ad268499373c91fa1ee7d587d67d92a8692bf83c88d4adb0ad0b73fd24",
@@ -37,7 +37,7 @@
   },
   "blender-design-loop": {
     "source": "fadc65cb6f05ffaa4411c39328239aded9381c046b997de2585e1f351d5379ae",
-    "packaged": "5f5f87900aa5d2c01e1df7749d55336e4677b15fa0e13992d36b2af517395131"
+    "packaged": "d2a75c3b385d71c411ba613fabd07be02a11b7f0d40f58ea6b3d5c2377ff37af"
   },
   "blender-export": {
     "source": "4cba92f12a7bed89d2550ad616299562ad540e979199ddb322adc4eb012c8210",
@@ -53,7 +53,7 @@
   },
   "blender-hard-surface": {
     "source": "3531ac69a545d698aaa08477a4513d70d93db3c075af7a1c17653f1e4516a86c",
-    "packaged": "022ffced6d631fcff83acdc153099cbbce685f4b9eb249e9f727a4d73544f115"
+    "packaged": "c4e0402654ea5fb9dd7cac98cca976fe824effe1e119a31ff1d4b60ba92d24c7"
   },
   "blender-harness": {
     "source": "79156fbcd02d3aed4345f055d87671258760a00a02fe200f2d3a830137572e2f",
@@ -129,11 +129,11 @@
   },
   "blender-tracking": {
     "source": "1927fbd10eb01dc1939792c2f960165ad571e3aac8749c54ac8be3cacf710e52",
-    "packaged": "7465428e8e4f35ad41cfbafb7183d5319767b6136bff6fe8c410a1308f1d7e4a"
+    "packaged": "0cb4f58593693a74716204ffe197ca82541e5d4b10565374792ed1d88215f532"
   },
   "blender-use": {
     "source": "564661a059c45947a678ab97985de2f0d3a1ff291d19a81f712709ae56b14d88",
-    "packaged": "9cd68183fdc305131264e002df0b4f0bff1b00b86e2949a2c6d58c98395cd6aa"
+    "packaged": "8ed7d9d00b6b6bb023f4630f5cacde5ef0e860fd0589031cfe5acc3cf62a6201"
   },
   "blender-uv-material": {
     "source": "30ea782df168741825fa4b37358c4b08af4b379956b46bb9aa2caa3bf68a64fd",
