@@ -8,6 +8,11 @@ import subprocess
 from pathlib import Path
 
 
+def sorted_paths(files):
+    # WindowsPath 对大小写折叠，原锁采用逐段区分大小写的 POSIX 顺序。
+    return sorted(files, key=lambda p: p.parts)
+
+
 def digest(folder, raw=False):
     plugin = folder.parent.parent
     if plugin.name == "content-factory":
@@ -24,7 +29,7 @@ def digest(folder, raw=False):
             text=True,
         ).strip()
     result = hashlib.sha256()
-    for file in sorted(f for f in folder.rglob("*") if f.is_file()):
+    for file in sorted_paths(f for f in folder.rglob("*") if f.is_file()):
         relative = file.relative_to(folder)
         if (
             not raw

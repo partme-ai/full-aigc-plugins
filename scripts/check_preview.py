@@ -81,7 +81,10 @@ def verify(root, schemas):
                     shutil.copytree(root / path, expected)
                     google_layout(expected)
                     require(
-                        {Path(n): hashlib.sha256(z.read(n)).digest() for n in z.namelist()}
+                        {
+                            Path(n): hashlib.sha256(z.read(n)).digest()
+                            for n in z.namelist()
+                        }
                         == file_hashes(root / "antigravity/bulk" / name),
                         name + " 批量包与 ZIP 不一致",
                     )

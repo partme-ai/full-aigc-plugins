@@ -172,3 +172,17 @@ class PreviewTest(unittest.TestCase):
                 json.loads(result.stdout) if expected else result.stdout,
                 {"additional_context": expected} if expected else "",
             )
+
+    def test_lock_order_is_case_sensitive_on_windows(self):
+        from pathlib import PureWindowsPath
+
+        from preview_integrity import sorted_paths
+
+        files = [
+            PureWindowsPath(name)
+            for name in ("assets/a", "SKILL.md", "assets-old/x", "README.md")
+        ]
+        self.assertEqual(
+            [p.as_posix() for p in sorted_paths(files)],
+            ["README.md", "SKILL.md", "assets/a", "assets-old/x"],
+        )
