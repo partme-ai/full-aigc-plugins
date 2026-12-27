@@ -51,6 +51,13 @@ class ChatHosts(unittest.TestCase):
         self.assertIn((root/"skills/comfy-harness/SKILL.md").read_text(),value["additionalContext"])
         self.assertEqual(run("请计算购物车价格"),"")
         self.assertEqual(run("/comfy-help"),"")
+        request = json.dumps({"prompt":"本地 ComfyUI 商品图","hook_event_name":"UserPromptSubmit"},
+                             ensure_ascii=False).encode("utf-8")
+        code = ('import sys,runpy;sys.stdin.reconfigure(encoding="cp1252");'
+                'sys.stdout.reconfigure(encoding="cp1252");'
+                'runpy.run_path("hooks/check_comfy_intent.py",run_name="__main__")')
+        output = subprocess.check_output([sys.executable, "-I", "-B", "-c", code], cwd=root, input=request)
+        self.assertEqual(json.loads(output)["hookSpecificOutput"], value)
 
     def test_workbuddy_registration(self):
         tool = PKGS/"comfy-design/scripts/register_workbuddy.py"

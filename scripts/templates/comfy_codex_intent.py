@@ -6,7 +6,7 @@ import sys
 
 
 def main():
-    request = json.load(sys.stdin)
+    request = json.loads(sys.stdin.buffer.read().decode("utf-8"))
     if not isinstance(request, dict) or request.get("hook_event_name") != "UserPromptSubmit":
         return
     prompt = request.get("prompt")
@@ -19,7 +19,7 @@ def main():
     print(json.dumps({"hookSpecificOutput": {
         "hookEventName": "UserPromptSubmit",
         "additionalContext": f"已加载 comfy-design:comfy-harness，来源 {skill}。遵循用户授权范围。\n{content}",
-    }}, ensure_ascii=False))
+    }}, ensure_ascii=True))
 
 
 if __name__ == "__main__":
