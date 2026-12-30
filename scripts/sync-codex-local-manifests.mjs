@@ -16,7 +16,14 @@ for (const entry of codex.plugins) {
   if (!packageRoot.startsWith(`${pluginsRoot}${path.sep}`)) {
     throw new Error(`${entry.name}: local package path escapes plugins/`);
   }
-  for (const relative of ["plugin.json", ".codex-plugin/plugin.json"]) {
+  // Blender Design 的 Codex 专用包必须保持原生入口，标准包仍校验两份清单。
+  const nativeOnly = entry.name === "blender-design"
+    && packageRoot === path.join(pluginsRoot, "codex", entry.name);
+  if (nativeOnly && fs.existsSync(path.join(packageRoot, "plugin.json"))) {
+    throw new Error("blender-design: root plugin.json would override the native Codex manifest");
+  }
+  const manifests = nativeOnly ? [".codex-plugin/plugin.json"] : ["plugin.json", ".codex-plugin/plugin.json"];
+  for (const relative of manifests) {
     const file = path.join(packageRoot, relative);
     const original = fs.readFileSync(file, "utf8");
     const manifest = JSON.parse(original);

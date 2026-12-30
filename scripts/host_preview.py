@@ -4,7 +4,7 @@ import hashlib
 import shutil
 from pathlib import Path
 
-from build_preview import read, schema, write
+from build_preview import local_file, read, schema, write
 from preview_integrity import verify_lock
 
 CODEX = "plugins/codex"
@@ -30,11 +30,23 @@ SECTIONS = {
 
 
 def codex_copy(package, dest):
-    # Codex 0.180.0 优先解析 plugin.json，遇到不支持的版本直接中止。
+    omit = {"hooks.json"}
+    if package.name == "blender-design":
+        # Codex 0.180 优先加载根清单时会截断模型可见的工具。仅在 Codex
+        # 副本使用原生清单，完整保留各工具的参数、审批和按需加载行为。
+        native = read(local_file(package, ".codex-plugin/plugin.json"))
+        if native.get("name") != package.name or native.get("mcpServers") != "./.codex-plugin/mcp.json":
+            raise ValueError("Blender Design 缺少 Codex 原生 MCP 入口")
+        config = read(local_file(package, native["mcpServers"]))
+        server = config.get("mcpServers", {}).get("partme_blender", {})
+        if server.get("command") != "node" or server.get("args") != ["scripts/mcp_bootstrap.mjs"]:
+            raise ValueError("Blender Design 的 Codex 启动器与预期不符")
+        local_file(package, server["args"][0])
+        omit.add("plugin.json")
     shutil.copytree(
         package,
         dest,
-        ignore=lambda path, names: ["hooks.json"] if Path(path) == package else [],
+        ignore=lambda path, names: omit if Path(path) == package else (),
     )
     if package.name == "comfy-design":
         hook = Path(__file__).resolve().parent / "templates/comfy_codex_intent.py"
