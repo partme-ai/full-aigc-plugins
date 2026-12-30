@@ -1,18 +1,18 @@
 {
   "repository": "https://github.com/partme-ai/full-aigc-plugins.git",
   "ref": "main",
-  "release": "1.0.4",
-  "verifiedCommit": "e03aca993ecc0b12c94c1a2801b5e2b5fb06c018",
+  "release": "1.0.5",
+  "verifiedCommit": "a5836d7850d43cf29f9d8a4f302e7ff5a6ccf156",
   "plugins": {
     "blender-design": {
       "repository": "blender-design-plugin",
-      "commit": "6d3d883834b53cd5bbf7f7037102bf851309a8f2",
+      "commit": "dec53f1614575fb40b38c24eba72b5615dca5579",
       "org": "full-aigc-plugins",
       "path": "./plugins/market/blender-design",
-      "version": "0.19.2+market.2",
+      "version": "0.19.3+market.2",
       "skills": 38,
       "channel": "stable",
-      "sourceVersion": "0.19.2"
+      "sourceVersion": "0.19.3"
     },
     "comfy-design": {
       "repository": "comfy-design-plugin",
