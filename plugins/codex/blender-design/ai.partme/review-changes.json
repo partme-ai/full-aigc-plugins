@@ -32,7 +32,7 @@
     "packaged": "83c88939f8f0732a299a9e19ffe6bd8e2cfc64c6b1711732a75f2c059bb36bd2"
   },
   "blender-design": {
-    "source": "bade93d309b5d7ef2498333411e7a8d9538f2b96aed0664918d7ab8133ffa334",
+    "source": "f2219a123d60021c811baeb3e9a8e3680994774f2e6748047c0b9b80b41b98fb",
     "packaged": "121002859a4f689d2d48351334e9d499b9d6834396d93887cda47def8260340a"
   },
   "blender-design-loop": {
@@ -60,7 +60,7 @@
     "packaged": "a16666195bae101b556cd0d354dbffecf1cc8f09ba717ed9d1c14ec50e0738f7"
   },
   "blender-harness-driving": {
-    "source": "a28972a56bc6ad1223aa5702718c50f384b660f3e63491cc3c3fc0894919232d",
+    "source": "fd6474ed9a30687baede902fc498a86e860f4298069b52314c81fd275b23a198",
     "packaged": "597914bb8fe1a490ad7556acf2cb5321db95de823545a0e9ccd72f799773fed9"
   },
   "blender-inspect": {
@@ -80,7 +80,7 @@
     "packaged": "79e5e88543f2b5c00e75122cf9183f7a79b26f881f70d70b2b8f2d677d6e46d1"
   },
   "blender-previs": {
-    "source": "eb644f348a7c9726a3550acb43d5df46769a0a9b6bb41b435183308e8979db01",
+    "source": "7ec1c467aa724839e6493dcca9a58b5e2a4945dac00cb628ffdb9120e80c1e14",
     "packaged": "4707faf8c0d8730f07841c4b8f46448d0ab3772410ad5c7d948aebff2d925986"
   },
   "blender-procedural-modeling": {
@@ -132,8 +132,8 @@
     "packaged": "cf868630aa25b7829d111a8e2bfb650315d9a06fbb73de30e529cf5589ad4c63"
   },
   "blender-use": {
-    "source": "564661a059c45947a678ab97985de2f0d3a1ff291d19a81f712709ae56b14d88",
-    "packaged": "57704e3e17b211bd8d01592244ece7c722f14240372f2ee0d85650bcf0df8ea4"
+    "source": "2587cbee042d3f82d3ece26f340e51b8b3dc79d91ced2b7ffc6839917ca10464",
+    "packaged": "3d95d097930a76c7cd5a0facca45a219c5746a17c7bc69bd60658ef0c70d5d1a"
   },
   "blender-uv-material": {
     "source": "30ea782df168741825fa4b37358c4b08af4b379956b46bb9aa2caa3bf68a64fd",

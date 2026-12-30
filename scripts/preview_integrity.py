@@ -13,7 +13,7 @@ def sorted_paths(files):
     return sorted(files, key=lambda p: p.parts)
 
 
-def digest(folder, raw=False):
+def digest(folder, raw=False, *, include_all=False):
     plugin = folder.parent.parent
     if plugin.name == "content-factory":
         # 原仓用 Node 的 localeCompare 排序，复用其摘要算法。
@@ -32,7 +32,7 @@ def digest(folder, raw=False):
     for file in sorted_paths(f for f in folder.rglob("*") if f.is_file()):
         relative = file.relative_to(folder)
         if (
-            not raw
+            not raw and not include_all
             and plugin.name != "minimax-design"
             and (
                 any(
@@ -63,6 +63,26 @@ def verify_lock(root, *, package=False):
         mapping[name] = actual
 
     for source in data.get("sources", []):
+        # 只读上游内容不参与市场的技能改写，也不能在打包时重算后覆盖原摘要。
+        if root.name == "blender-design" and source.get("package") == "el4cteo-blender-skills":
+            vendor = root.resolve() / "vendor/upstream/el4cteo-blender-skills"
+            directory = vendor / "skills"
+            notice = vendor / "LICENSE"
+            if (source.get("repo") != "https://github.com/EL4CTEO/blender-skills.git"
+                    or source.get("dest") != "vendor/upstream/el4cteo-blender-skills/skills/"
+                    or directory.resolve() != directory
+                    or any(f.is_symlink() for f in vendor.rglob("*"))
+                    or source["license"]["spdx"] != "MIT"
+                    or hashlib.sha256(notice.read_bytes()).hexdigest() != source["license"]["sha256"]
+                    or set(source["skills"]) != {f.name for f in directory.iterdir()}
+                    or set(source["skills"]) != source["sha256"].keys()):
+                raise ValueError("Blender 只读来源、许可或目录不符")
+            for name in source["skills"]:
+                folder = directory / name
+                if (not (folder / "SKILL.md").is_file()
+                        or digest(folder, include_all=True) != source["sha256"][name]):
+                    raise ValueError(f"只读技能摘要不一致 {name}")
+            continue
         for name in source["skills"]:
             folder = (root / source["dest"] / name).resolve()
             if (
