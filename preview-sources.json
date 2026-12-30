@@ -13,10 +13,10 @@
     },
     "blender-design": {
       "repository": "blender-design-plugin",
-      "commit": "65ff5cb5e5450ab4a376f0ec85e16967d804d759",
+      "commit": "6d3d883834b53cd5bbf7f7037102bf851309a8f2",
       "org": "full-aigc-plugins",
       "path": "./plugins/preview/blender-design",
-      "version": "0.19.1-preview.20261227.19",
+      "version": "0.19.2-preview.20261227.19",
       "skills": 38
     },
     "comfy-design": {
