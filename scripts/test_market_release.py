@@ -16,8 +16,8 @@ class MarketRelease(unittest.TestCase):
     def test_release(self):
         catalog = read(ROOT / "catalog.json")
         release = read(ROOT / "market-release.json")
-        self.assertEqual(release["release"], "1.0.5")
-        self.assertEqual(release["verifiedCommit"], "a5836d7850d43cf29f9d8a4f302e7ff5a6ccf156")
+        self.assertEqual(release["release"], "1.0.6")
+        self.assertEqual(release["verifiedCommit"], "cfa9b7f746bad9025f87b93d89684fe3064db58e")
         entries = release["plugins"]
         stable = {p["id"]: p["version"] for p in catalog["plugins"]}
         candidates = {p["id"]: p["version"] for p in catalog["candidatePlugins"]
