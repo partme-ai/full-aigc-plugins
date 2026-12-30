@@ -46,7 +46,7 @@ jobs:
                   raise ValueError(name + " schema changed")
               pathlib.Path(name+".schema.json").write_bytes(data)
           PYTHON
-          accepted=a2da61a2b5981cccf3210b741997469c9ea8034d
+          accepted=e03aca993ecc0b12c94c1a2801b5e2b5fb06c018
           git fetch --no-tags --depth=1 origin "$accepted"
           git archive "$accepted" plugins/preview | tar -xf -
           python -B -m unittest discover -s scripts -p test_market_release.py
