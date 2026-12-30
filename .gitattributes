@@ -20,3 +20,7 @@ antigravity/bulk/** -text
 skills/** -text
 /skills export-ignore
 /gemini-extension.json export-ignore
+
+# ZCode 验收归档保留完整的标准包，旧渠道的额外副本无需携带测试与变更历史。
+/plugins/blender-design/tests export-ignore
+/plugins/blender-design/openspec export-ignore
