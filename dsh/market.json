@@ -11,12 +11,12 @@
       },
       "versions": [
         {
-          "version": "0.19.2+market.2",
-          "publishTimestamp": 1798623193,
+          "version": "0.19.3+market.2",
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/blender-design"
           }
         }
@@ -32,11 +32,11 @@
       "versions": [
         {
           "version": "0.6.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/comfy-design"
           }
         }
@@ -52,11 +52,11 @@
       "versions": [
         {
           "version": "0.6.2+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/dreamina-canvas"
           }
         }
@@ -72,11 +72,11 @@
       "versions": [
         {
           "version": "0.8.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/dreamina-design"
           }
         }
@@ -92,11 +92,11 @@
       "versions": [
         {
           "version": "0.9.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/image-factory"
           }
         }
@@ -112,11 +112,11 @@
       "versions": [
         {
           "version": "0.29.8+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/jianying-draft"
           }
         }
@@ -132,11 +132,11 @@
       "versions": [
         {
           "version": "0.2.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/maya-design"
           }
         }
@@ -152,11 +152,11 @@
       "versions": [
         {
           "version": "0.5.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/minimax-design"
           }
         }
@@ -172,11 +172,11 @@
       "versions": [
         {
           "version": "0.5.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/video-factory"
           }
         }
@@ -192,11 +192,11 @@
       "versions": [
         {
           "version": "0.2.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/volcengine-design"
           }
         }
@@ -212,11 +212,11 @@
       "versions": [
         {
           "version": "0.2.3+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/xuanji"
           }
         }
@@ -232,11 +232,11 @@
       "versions": [
         {
           "version": "1.0.0-rc.6+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/content-factory"
           }
         }
@@ -252,11 +252,11 @@
       "versions": [
         {
           "version": "0.1.0-dev.20261111.1+market.2",
-          "publishTimestamp": 1798623193,
+          "publishTimestamp": 1798634282,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "d2286469d66451b1815923ef19139529ac8b2871",
+            "commit": "3d67851b65bc40815ce6800173a5f3adbf0c6cd5",
             "path": "plugins/market/dreamina-novel"
           }
         }
