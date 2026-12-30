@@ -12,8 +12,8 @@ from host_preview import CODEX, codex_copy, google_archive
 from preview_integrity import verify_lock
 from stage_preview import REPO, REF, archive
 
-ACCEPTED = "aa770d41c5334096320a1a5c63c6287a0f0a8e60"
-VERSION = "1.0.1"
+ACCEPTED = "0a393c9f5dfa464af241413b8bec8f73d91bc6b2"
+VERSION = "1.0.2"
 
 
 def build(source, out):

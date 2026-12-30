@@ -233,6 +233,64 @@ class PreviewTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             preview.protect_blender_stdio(self.pkg)
 
+    def test_blender_read_only_guides_keep_their_own_lock(self):
+        import hashlib
+        from preview_integrity import digest, verify_lock
+
+        root = self.out / "blender-design"
+        dest = "vendor/upstream/el4cteo-blender-skills/skills/"
+        skill = root / dest / "blender-test"
+        skill.mkdir(parents=True)
+        notice = skill.parent.parent / "LICENSE"
+        notice.write_bytes(b"MIT License")
+        entry = skill / "SKILL.md"
+        entry.write_bytes(b"external guide")
+        source = {"package": "el4cteo-blender-skills", "dest": dest,
+                  "repo": "https://github.com/EL4CTEO/blender-skills.git",
+                  "license": {"spdx": "MIT", "sha256": hashlib.sha256(notice.read_bytes()).hexdigest()},
+                  "skills": [skill.name], "sha256": {skill.name: digest(skill)}}
+        preview.write(root / "skills.lock.json", {"sources": [source]})
+        verify_lock(root)
+        entry.write_bytes(b"changed")
+        with self.assertRaises(ValueError):
+            verify_lock(root, package=True)
+        entry.write_bytes(b"external guide")
+        notice.write_bytes(b"modified")
+        with self.assertRaises(ValueError):
+            verify_lock(root)
+        notice.write_bytes(b"MIT License")
+        source["dest"] = "../other/"
+        preview.write(root / "skills.lock.json", {"sources": [source]})
+        with self.assertRaises(ValueError):
+            verify_lock(root)
+
+    def test_blender_checks_stdout_in_pinned_environment_module(self):
+        import hashlib
+        import zipfile
+
+        root = self.out / "blender-design"
+        (root / "scripts").mkdir(parents=True)
+        (root / "scripts/mcp_bootstrap.py").write_text("env.install_sdk(version)\n")
+        bundle = root / "addon.zip"
+
+        def build(stream):
+            with zipfile.ZipFile(bundle, "w") as z:
+                z.writestr("partme_blender_mcp/mcp_environment.py",
+                           'subprocess.run([*cmd, "-I", "-m", "venv", folder], check=True, stdout=sys.stderr)\n'
+                           f'subprocess.run([python, "-I", "-m", "pip"], check=True, stdout={stream})\n')
+            entry = {"path": bundle.name, "sha256": hashlib.sha256(bundle.read_bytes()).hexdigest()}
+            preview.write(root / "runtime.lock.json", {"artifacts": {"managedAddon": entry}})
+
+        build("sys.stderr")
+        preview.protect_blender_stdio(root)
+        with bundle.open("ab") as f:
+            f.write(b"modified")
+        with self.assertRaises(ValueError):
+            preview.protect_blender_stdio(root)
+        build("sys.stdout")
+        with self.assertRaises(ValueError):
+            preview.protect_blender_stdio(root)
+
     def test_field_examples_keep_the_original_and_reject_overwrites(self):
         from field_cases import extend, load_cases, validate
 

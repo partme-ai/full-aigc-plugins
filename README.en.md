@@ -21,7 +21,7 @@
 
 </div>
 
-> **Marketplace v1.0.1** ships 11 stable plugins with 167 skills. Content Factory and Dreamina Novel offer 16 more skills for opt-in testing. The Gemini root extension loads only stable plugins. Marketplace builds append `+market.2` to the upstream versions listed below. See the [distribution manifest](market-release.json).
+> **Marketplace v1.0.2** ships 11 stable plugins with 167 skills. Content Factory and Dreamina Novel offer 16 more skills for opt-in testing. The Gemini root extension loads only stable plugins. Marketplace builds append `+market.2` to the upstream versions listed below. See the [distribution manifest](market-release.json).
 >
 > [Native chat setup and checks (Chinese)](docs/原生聊天验证.md) cover ComfyUI, Codex hooks, WorkBuddy connectors and Blender in ZCode.
 >
@@ -113,7 +113,7 @@ The plugins below belong to **AIGC**. Open a plugin name or repository link for 
 
 | Plugin | ID | Version | Focus | Repository |
 |--------|----|:-------:|-------|------------|
-| [🧱 **Blender Production**](https://github.com/full-aigc-plugins/blender-design-plugin) | `blender-design` | 0.16.3 | Controlled Blender production with a four-tab workbench, provider capabilities, visual milestones, and recovery checkpoints; adds `blender-ai-replication` (LLM + VLM critic reference-image replication) | [blender-design-plugin](https://github.com/full-aigc-plugins/blender-design-plugin) |
+| [🧱 **Blender Production**](https://github.com/full-aigc-plugins/blender-design-plugin) | `blender-design` | 0.19.0 | Controlled Blender production with a four-tab workbench, provider capabilities, visual milestones, recovery checkpoints, automatic Python environment detection and repair, and 28 read-only Blender guides loaded on demand. Includes `blender-ai-replication` (LLM + VLM critic reference-image replication) | [blender-design-plugin](https://github.com/full-aigc-plugins/blender-design-plugin) |
 | [🎞️ **Comfy Generation**](https://github.com/full-aigc-plugins/comfy-design-plugin) | `comfy-design` | 0.6.3 | Comfy Cloud generation workflows (image / video / audio / 3D) | [comfy-design-plugin](https://github.com/full-aigc-plugins/comfy-design-plugin) |
 | [🧪 **Content Factory (RC)**](https://github.com/full-aigc-plugins/content-factory-plugin) | `content-factory` | 1.0.0-rc.6 | Governed creation, review, formatting, and export for 16 channels; preview testing only, not production-ready | [content-factory-plugin](https://github.com/full-aigc-plugins/content-factory-plugin) |
 | [🎨 **Dreamina Canvas**](https://github.com/full-aigc-plugins/dreamina-canvas-plugin) | `dreamina-canvas` | 0.6.2 | Build and run structured Dreamina canvases and timelines (approval-aware, recoverable) | [dreamina-canvas-plugin](https://github.com/full-aigc-plugins/dreamina-canvas-plugin) |

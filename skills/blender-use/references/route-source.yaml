@@ -1,3 +1,3 @@
 
 name: blender-use
-description: Route requests to managed or Connector Blender workflows when a user wants Codex to create, modify, review, save, or export a Blender design. 需要判断现有场景该先修材质还是灯光时使用。
+description: "Blender 三维设计总入口。建模材质、商业摄影构图与动画留白、逐帧安全区、布料模拟、游戏资产优化、GLB 导出保真检查与专业制作咨询。Route Blender design, framing, rigging, simulation, asset QA and export to specialist guidance or controlled scene tools."

@@ -6,7 +6,7 @@
   },
   "blender-design": {
     "repository": "blender-design-plugin",
-    "commit": "db74dab136267ec44551d10dfe034321811ae61b",
+    "commit": "8869d1925dcc22a5f2a3459fc5086dd68c527c8c",
     "org": "full-aigc-plugins"
   },
   "cadcraft": {

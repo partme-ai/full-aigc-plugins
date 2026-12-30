@@ -8,6 +8,7 @@ import re
 import shutil
 import subprocess
 import tarfile
+import zipfile
 import tempfile
 from copy import deepcopy
 from pathlib import Path
@@ -150,6 +151,15 @@ def protect_blender_stdio(root):
     """MCP 只允许向 stdout 写协议消息，首次启动的安装日志走 stderr。"""
     launcher = root / "scripts/mcp_bootstrap.py"
     source = launcher.read_text(encoding="utf-8")
+    managed = "env.install_sdk(" in source
+    if managed:
+        # 共享安装器随锁定的 Add-on 分发，只校验包内代码，不修改 ZIP。
+        entry = read(root / "runtime.lock.json")["artifacts"]["managedAddon"]
+        archive = local_file(root, entry["path"])
+        if hashlib.sha256(archive.read_bytes()).hexdigest() != entry["sha256"]:
+            raise ValueError("Blender 配套包摘要不符")
+        with zipfile.ZipFile(archive) as package:
+            source = package.read("partme_blender_mcp/mcp_environment.py").decode("utf-8")
     updated = source
     tools = set()
     for call in ast.walk(ast.parse(source)):
@@ -158,6 +168,8 @@ def protect_blender_stdio(root):
         if not call.args or not isinstance(call.args[0], ast.List):
             continue
         args = call.args[0].elts
+        if managed and len(args) >= 4 and isinstance(args[1], ast.Constant) and args[1].value == "-I":
+            args = [args[0], *args[2:]]
         if (
             len(args) < 3
             or not isinstance(args[2], ast.Constant)
@@ -168,6 +180,8 @@ def protect_blender_stdio(root):
         options = {kw.arg: ast.unparse(kw.value) for kw in call.keywords}
         if options.get("stdout") == "sys.stderr":
             continue
+        if managed:
+            raise ValueError("Blender 配套安装器必须将安装日志写到标准错误")
         segment = ast.get_source_segment(source, call)
         if (
             "stdout" in options
@@ -180,7 +194,8 @@ def protect_blender_stdio(root):
         )
     if tools != {"venv", "pip"}:
         raise ValueError("未识别 Blender 首次启动的依赖安装步骤")
-    launcher.write_text(updated, encoding="utf-8", newline="\n")
+    if not managed:
+        launcher.write_text(updated, encoding="utf-8", newline="\n")
 
 
 def protect_minimax_preflight(root):
@@ -572,7 +587,7 @@ def build(out, editor):
         if repo.name != pins[name]["repository"] or commit != pins[name]["commit"]:
             raise ValueError("插件来源与已核对的版本不同 " + name)
         target = out / "plugins" / name
-        if (ROOT / "plugins" / name).is_dir():
+        if name != "blender-design" and (ROOT / "plugins" / name).is_dir():
             # 已在公开市场分发的内容从市场 Git 对象读，沿用发行时的路径与许可处理。
             export(ROOT, BASE + ":plugins/" + name, target)
         else:

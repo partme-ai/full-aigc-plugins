@@ -85,7 +85,7 @@
       "displayName": "Blender（三维建模）",
       "repository": "full-aigc-plugins/blender-design-plugin",
       "localDirectory": "blender-design-plugin",
-      "version": "0.16.3",
+      "version": "0.19.0",
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
       "shortDescription": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
       "category": "Creativity",
