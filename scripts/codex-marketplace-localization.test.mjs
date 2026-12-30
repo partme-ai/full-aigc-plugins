@@ -30,7 +30,12 @@ test("local Codex packages display the same names and descriptions as their card
     if (entry.source.source !== "local") continue;
     const packageRoot = path.resolve(root, entry.source.path);
     assert.ok(packageRoot.startsWith(`${path.join(root, "plugins")}${path.sep}`), `${entry.name}: local path`);
-    for (const relative of ["plugin.json", ".codex-plugin/plugin.json"]) {
+    const nativeOnly = entry.name === "blender-design" && entry.source.path === "./plugins/codex/blender-design";
+    if (nativeOnly) {
+      assert.equal(fs.existsSync(path.join(packageRoot, "plugin.json")), false, "Codex must load the native manifest");
+    }
+    const manifests = nativeOnly ? [".codex-plugin/plugin.json"] : ["plugin.json", ".codex-plugin/plugin.json"];
+    for (const relative of manifests) {
       const manifest = JSON.parse(fs.readFileSync(path.join(packageRoot, relative), "utf8"));
       const interfaceCopy = relative === "plugin.json"
         ? manifest.extensions?.["com.openai"]?.interface

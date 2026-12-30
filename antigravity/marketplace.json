@@ -5,10 +5,10 @@
       "name": "blender-design",
       "displayName": "Blender（三维建模）",
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
-      "version": "0.19.0+market.2",
+      "version": "0.19.1+market.2",
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/main/antigravity/blender-design.zip",
-        "sha256": "24e2ab393ebdce70aae750f36cf05a9123df74447bdbc9f7ef95d3f31740277b"
+        "sha256": "fd0334f6917c06225d1a85387753649eb3a526cb2dbfaa72216ddbfba58ef888"
       }
     },
     {

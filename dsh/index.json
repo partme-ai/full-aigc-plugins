@@ -8,19 +8,19 @@
       "name": "blender-design",
       "title": "Blender（三维建模）",
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/blender-design-plugin@v0.19.0/assets/official-logo.png",
+      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/blender-design-plugin@v0.19.1/assets/official-logo.png",
       "homepage": "https://github.com/full-aigc-plugins/blender-design-plugin",
       "repository": {
         "url": "https://github.com/full-aigc-plugins/blender-design-plugin"
       },
       "versions": [
         {
-          "version": "0.19.0",
-          "publishTimestamp": 1798598046,
+          "version": "0.19.1",
+          "publishTimestamp": 1798609180,
           "source": {
             "type": "git",
             "url": "https://github.com/full-aigc-plugins/blender-design-plugin",
-            "commit": "8869d1925dcc22a5f2a3459fc5086dd68c527c8c"
+            "commit": "65ff5cb5e5450ab4a376f0ec85e16967d804d759"
           }
         }
       ]

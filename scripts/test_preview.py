@@ -26,6 +26,54 @@ class PreviewTest(unittest.TestCase):
             "---\nname: example-use\ndescription: 需要示例时使用\n---\n# 说明\n完整保留\n"
         )
 
+    def test_blender_codex_uses_native_manifest_without_touching_standard_package(self):
+        from host_preview import codex_copy
+
+        source = preview.ROOT / "plugins/market/blender-design"
+        dest = self.out / "codex/blender-design"
+        original = (source / "plugin.json").read_bytes()
+        codex_copy(source, dest)
+        self.assertFalse((dest / "plugin.json").exists())
+        self.assertEqual((source / "plugin.json").read_bytes(), original)
+        native = preview.read(dest / ".codex-plugin/plugin.json")
+        self.assertEqual(native["name"], "blender-design")
+        self.assertEqual(native["version"], json.loads(original)["version"])
+        server = preview.read(dest / native["mcpServers"])["mcpServers"]["partme_blender"]
+        self.assertEqual(server["command"], "node")
+        for path in (".codex-plugin/plugin.json", native["mcpServers"], server["args"][0],
+                     "hooks/hooks.json", "scripts/plugin_mcp_adapter.py"):
+            self.assertEqual((dest / path).read_bytes(), (source / path).read_bytes())
+        self.assertEqual(
+            {p.name for p in (dest / native["skills"]).iterdir() if (p / "SKILL.md").is_file()},
+            {p.name for p in (source / "skills").iterdir() if (p / "SKILL.md").is_file()},
+        )
+
+    def test_blender_codex_rejects_missing_native_server_before_copy(self):
+        from host_preview import codex_copy
+
+        source = self.out / "standard/blender-design"
+        dest = self.out / "codex/blender-design"
+        info = dict(self.info, name="blender-design", displayName="Blender")
+        preview.write(source / "plugin.json", info)
+        preview.write(source / ".codex-plugin/plugin.json",
+                      dict(info, mcpServers="./.codex-plugin/mcp.json"))
+        for config in (None, {"mcpServers": {}}):
+            with self.subTest(config=config):
+                if config is not None:
+                    preview.write(source / ".codex-plugin/mcp.json", config)
+                with self.assertRaises(ValueError):
+                    codex_copy(source, dest)
+                self.assertFalse(dest.exists())
+
+    def test_other_codex_packages_keep_their_root_manifest(self):
+        from host_preview import codex_copy
+
+        dest = self.out / "codex/example"
+        preview.write(self.pkg / "plugin.json", dict(self.info, displayName="Example"))
+        codex_copy(self.pkg, dest)
+        self.assertEqual(preview.read(dest / "plugin.json")["name"], "example")
+        self.assertTrue((dest / ".codex-plugin/plugin.json").is_file())
+
     def test_comfy_platform_pin(self):
         rel = "vendor/comfyui-mcp-server/requirements-pinned.txt"
         base = Path(__file__).resolve().parents[1] / "plugins"
