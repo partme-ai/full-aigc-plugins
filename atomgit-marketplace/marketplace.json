@@ -245,15 +245,15 @@
       "strict": true
     },
     {
-      "name": "video-factory",
+      "name": "video-shotcraft",
       "source": {
         "source": "url",
-        "url": "https://atomgit.com/full-aigc-plugins/video-factory-plugin.git",
-        "ref": "v0.5.2"
+        "url": "https://atomgit.com/full-aigc-plugins/video-shotcraft-plugin.git",
+        "ref": "v0.6.1"
       },
-      "displayName": "Video（自动剪辑成片）",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "version": "0.5.2",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+      "version": "0.6.1",
       "category": "Creativity",
       "line": "full-aigc",
       "componentTypes": [
@@ -263,9 +263,11 @@
       "tags": [
         "video",
         "editing",
+        "remotion",
+        "shotcraft",
         "receipts"
       ],
-      "icon": "https://raw.atomgit.com/full-aigc-plugins/video-factory-plugin/raw/v0.5.2/assets/logo-approved.png",
+      "icon": "https://raw.atomgit.com/full-aigc-plugins/video-shotcraft-plugin/raw/v0.6.1/assets/logo-approved.png",
       "strict": true
     },
     {

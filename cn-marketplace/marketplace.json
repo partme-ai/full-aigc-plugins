@@ -8,11 +8,11 @@
       "source": {
         "source": "url",
         "url": "https://gitee.com/full-aigc-plugins/blender-design-plugin.git",
-        "ref": "v0.16.3"
+        "ref": "v0.19.4"
       },
       "displayName": "Blender（三维建模）",
       "description": "用自然语言搭 3D 场景：建模、材质、灯光、相机与渲染，关键节点截图，导出前可回滚。",
-      "version": "0.16.3",
+      "version": "0.19.4",
       "category": "Creativity",
       "line": "full-aigc",
       "componentTypes": [
@@ -24,7 +24,7 @@
         "3d",
         "previs"
       ],
-      "icon": "https://gitee.com/full-aigc-plugins/blender-design-plugin/raw/v0.16.3/assets/official-logo.png",
+      "icon": "https://gitee.com/full-aigc-plugins/blender-design-plugin/raw/v0.19.4/assets/official-logo.png",
       "strict": true
     },
     {
@@ -245,15 +245,15 @@
       "strict": true
     },
     {
-      "name": "video-factory",
+      "name": "video-shotcraft",
       "source": {
         "source": "url",
-        "url": "https://gitee.com/full-aigc-plugins/video-factory-plugin.git",
-        "ref": "v0.5.3"
+        "url": "https://gitee.com/full-aigc-plugins/video-shotcraft-plugin.git",
+        "ref": "v0.6.1"
       },
-      "displayName": "Video（自动剪辑成片）",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "version": "0.5.3",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+      "version": "0.6.1",
       "category": "Creativity",
       "line": "full-aigc",
       "componentTypes": [
@@ -263,9 +263,11 @@
       "tags": [
         "video",
         "editing",
+        "remotion",
+        "shotcraft",
         "receipts"
       ],
-      "icon": "https://gitee.com/full-aigc-plugins/video-factory-plugin/raw/v0.5.3/assets/logo-approved.png",
+      "icon": "https://gitee.com/full-aigc-plugins/video-shotcraft-plugin/raw/v0.6.1/assets/logo-approved.png",
       "strict": true
     },
     {

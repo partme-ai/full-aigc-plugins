@@ -109,13 +109,14 @@
       ]
     },
     {
-      "name": "video-factory",
-      "version": "0.5.3+market.2",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "source": "./plugins/market/video-factory",
-      "displayName": "Video（自动剪辑成片）",
+      "name": "video-shotcraft",
+      "version": "0.6.1+market.2",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+      "source": "./plugins/market/video-shotcraft",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
       "componentTypes": [
-        "skills"
+        "skills",
+        "mcp"
       ]
     },
     {

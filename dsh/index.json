@@ -173,22 +173,22 @@
       ]
     },
     {
-      "name": "video-factory",
-      "title": "Video（自动剪辑成片）",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-factory-plugin@v0.5.3/assets/logo-approved.png",
-      "homepage": "https://github.com/full-aigc-plugins/video-factory-plugin",
+      "name": "video-shotcraft",
+      "title": "Video Shotcraft（动效导演与剪辑成片）",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-shotcraft-plugin@v0.6.1/assets/logo-approved.png",
+      "homepage": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
       "repository": {
-        "url": "https://github.com/full-aigc-plugins/video-factory-plugin"
+        "url": "https://github.com/full-aigc-plugins/video-shotcraft-plugin"
       },
       "versions": [
         {
-          "version": "0.5.3",
-          "publishTimestamp": 1794389487,
+          "version": "0.6.1",
+          "publishTimestamp": 1798708134,
           "source": {
             "type": "git",
-            "url": "https://github.com/full-aigc-plugins/video-factory-plugin",
-            "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e"
+            "url": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+            "commit": "ad48e573efd504e286d88516750213493bceda52"
           }
         }
       ]

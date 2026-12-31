@@ -53,9 +53,9 @@
       "source": "https://github.com/partme-ai/full-aigc-plugins/tree/main/plugins/market/minimax-design"
     },
     {
-      "id": "video-factory",
-      "displayName": "Video（自动剪辑成片）",
-      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/main/plugins/market/video-factory"
+      "id": "video-shotcraft",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/main/plugins/market/video-shotcraft"
     },
     {
       "id": "volcengine-design",

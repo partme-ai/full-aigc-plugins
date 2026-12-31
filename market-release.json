@@ -1,8 +1,8 @@
 {
   "repository": "https://github.com/partme-ai/full-aigc-plugins.git",
   "ref": "main",
-  "release": "1.0.7",
-  "verifiedCommit": "cfa9b7f746bad9025f87b93d89684fe3064db58e",
+  "release": "1.0.8",
+  "verifiedCommit": "2c3c02221c11922485f18856797592195d3480c8",
   "plugins": {
     "blender-design": {
       "repository": "blender-design-plugin",
@@ -24,6 +24,16 @@
       "channel": "stable",
       "sourceVersion": "0.6.3"
     },
+    "content-factory": {
+      "repository": "content-factory-plugin",
+      "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/market/content-factory",
+      "version": "1.0.0-rc.6+market.2",
+      "skills": 8,
+      "channel": "candidate",
+      "sourceVersion": "1.0.0-rc.6"
+    },
     "dreamina-canvas": {
       "repository": "dreamina-canvas-plugin",
       "commit": "e381ec93efb4e188fe09443a59c8676b145efa86",
@@ -43,6 +53,16 @@
       "skills": 24,
       "channel": "stable",
       "sourceVersion": "0.8.3"
+    },
+    "dreamina-novel": {
+      "repository": "dreamina-novel-plugin",
+      "commit": "2ee184e2ebcd1dc48aec9f80a11ede8cda38bf97",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/market/dreamina-novel",
+      "version": "0.1.0-dev.20261111.1+market.2",
+      "skills": 8,
+      "channel": "candidate",
+      "sourceVersion": "0.1.0-dev.20261111.1"
     },
     "image-factory": {
       "repository": "image-factory-plugin",
@@ -84,15 +104,15 @@
       "channel": "stable",
       "sourceVersion": "0.5.3"
     },
-    "video-factory": {
-      "repository": "video-factory-plugin",
-      "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e",
+    "video-shotcraft": {
+      "repository": "video-shotcraft-plugin",
+      "commit": "ad48e573efd504e286d88516750213493bceda52",
       "org": "full-aigc-plugins",
-      "path": "./plugins/market/video-factory",
-      "version": "0.5.3+market.2",
+      "path": "./plugins/market/video-shotcraft",
+      "version": "0.6.1+market.2",
       "skills": 9,
       "channel": "stable",
-      "sourceVersion": "0.5.3"
+      "sourceVersion": "0.6.1"
     },
     "volcengine-design": {
       "repository": "volcengine-design-plugin",
@@ -113,41 +133,21 @@
       "skills": 10,
       "channel": "stable",
       "sourceVersion": "0.2.3"
-    },
-    "content-factory": {
-      "repository": "content-factory-plugin",
-      "commit": "a1cb75ec11696b3841abc43aeb53657ee5cf17dd",
-      "org": "full-aigc-plugins",
-      "path": "./plugins/market/content-factory",
-      "version": "1.0.0-rc.6+market.2",
-      "skills": 8,
-      "channel": "candidate",
-      "sourceVersion": "1.0.0-rc.6"
-    },
-    "dreamina-novel": {
-      "repository": "dreamina-novel-plugin",
-      "commit": "2ee184e2ebcd1dc48aec9f80a11ede8cda38bf97",
-      "org": "full-aigc-plugins",
-      "path": "./plugins/market/dreamina-novel",
-      "version": "0.1.0-dev.20261111.1+market.2",
-      "skills": 8,
-      "channel": "candidate",
-      "sourceVersion": "0.1.0-dev.20261111.1"
     }
   },
   "dsh": {
     "blender-design": "blender-design",
     "comfy-design": "comfy-design",
+    "content-factory": "@full-aigc-plugins/content-factory-plugin",
     "dreamina-canvas": "dreamina-canvas",
     "dreamina-design": "dreamina-design",
+    "dreamina-novel": "dreamina-novel",
     "image-factory": "image-factory",
     "jianying-draft": "jianying-draft",
     "maya-design": "maya-design",
     "minimax-design": "minimax-design",
-    "video-factory": "video-factory",
+    "video-shotcraft": "video-shotcraft",
     "volcengine-design": "volcengine-design",
-    "xuanji": "xuanji",
-    "content-factory": "@full-aigc-plugins/content-factory-plugin",
-    "dreamina-novel": "dreamina-novel"
+    "xuanji": "xuanji"
   }
 }

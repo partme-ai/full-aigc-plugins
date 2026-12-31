@@ -1,0 +1,21 @@
+{
+  "name": "video-shotcraft",
+  "version": "0.6.1+market.2",
+  "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+  "license": "Apache-2.0",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+  "repository": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+  "keywords": [
+    "video",
+    "editing",
+    "ffmpeg",
+    "remotion",
+    "shotcraft",
+    "reelbench",
+    "codex"
+  ]
+}

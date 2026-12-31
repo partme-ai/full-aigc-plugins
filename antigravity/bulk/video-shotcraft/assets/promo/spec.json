@@ -1,0 +1,28 @@
+{
+  "id": "video-shotcraft-official-promo",
+  "themeTokens": { "accentColor": "#34d399" },
+  "assets": [
+    { "id": "A1", "path": "brand-bg.png", "sha256": "fe8fb3e36f5eb68c79f741109f6dafb6d18f6506f07ef7c9e670bbadf01bf77d", "kind": "image" },
+    { "id": "M1", "path": "bgm-20s.wav", "sha256": "c94fb7961382b4c60226b84cfce450b28ccb7f1d1e4cdded0d9df8384064b300", "kind": "audio", "audioRole": "music", "license": "Mixkit Free License" },
+    { "id": "V1", "path": "voice-trim.wav", "sha256": "7871153502207d5fb3253c8ee945f956972e52e6ef446df6ebcdbaa5c4799d2a", "kind": "audio", "audioRole": "voice" }
+  ],
+  "shots": [
+    { "id": "C01", "card": "brand-ink-open", "style": "brand-ink-open", "props": { "subtitle": "124 动效配方卡 · 提示词直出成片" }, "durationTicks": 115 },
+    { "id": "C02", "card": "spotlight-hero-card", "style": "spotlight-hero-card", "props": { "subtitle": "前置剪辑脚本 · 确定性渲染" }, "durationTicks": 115 },
+    { "id": "C03", "card": "card-stack", "style": "card-stack", "props": { "subtitle": "10 大类 150 种动效免手写 TSX" }, "durationTicks": 115 },
+    { "id": "C04", "card": "chart-live-moves", "style": "axis-rescale-shock", "props": { "subtitle": "FFmpeg + Remotion 双引擎" }, "durationTicks": 115 },
+    { "id": "C05", "card": "outro-group-photo-launch", "style": "outro-group-photo-launch", "props": { "subtitle": "支持工作台微调与剪映草稿导出" }, "durationTicks": 115 }
+  ],
+  "output": {
+    "aspect": "16:9",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "requireAudio": true,
+    "audioTracks": [
+      { "assetId": "M1", "role": "music", "gainDb": -15, "timelineInTicks": 0 },
+      { "assetId": "V1", "role": "narration", "gainDb": 0, "timelineInTicks": 0 }
+    ],
+    "title": "Video Shotcraft Official Promo"
+  }
+}

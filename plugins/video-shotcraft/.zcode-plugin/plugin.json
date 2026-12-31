@@ -1,0 +1,29 @@
+{
+  "name": "video-shotcraft",
+  "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+  "displayName_i18n": {
+    "en": "Video Shotcraft（动效导演与剪辑成片）",
+    "zh-CN": "Video Shotcraft（动效导演与剪辑成片）"
+  },
+  "version": "0.6.1",
+  "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+  "description_i18n": {
+    "en": "Prompt-driven automated editing and 124-card Remotion/FFmpeg composition with pre-execution editing scripts and verified receipts.",
+    "zh-CN": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。"
+  },
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+  "repository": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "editing",
+    "composition",
+    "receipts"
+  ],
+  "skills": "skills",
+  "commands": "commands"
+}

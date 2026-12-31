@@ -24,7 +24,7 @@ ORGS_DEFAULT="full-aigc-skills,full-aigc-plugins,full-stack-skills,full-stack-pl
 LEGACY_SECRETS=(FULL_STACK_SKILLS_SYNC_TOKEN FULL_AIGC_SKILLS_SYNC_TOKEN)
 # 预检目标：一个技能仓 + 一个插件仓，覆盖令牌两个方向的使用场景。
 PROBE_REPOS=(
-  full-aigc-plugins/video-factory-plugin
+  full-aigc-plugins/video-shotcraft-plugin
   full-aigc-plugins/jianying-draft-plugin
   full-aigc-skills/jianying-skills
   full-stack-plugins/codeguard-plugin

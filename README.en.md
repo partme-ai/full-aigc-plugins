@@ -21,7 +21,7 @@
 
 </div>
 
-> **Marketplace v1.0.7** ships 11 stable plugins with 167 skills. Content Factory and Dreamina Novel offer 16 more skills for opt-in testing. The Gemini root extension loads only stable plugins. Marketplace builds append `+market.2` to the upstream versions listed below. See the [distribution manifest](market-release.json).
+> **Marketplace v1.0.8** ships 11 stable plugins with 167 skills. Content Factory and Dreamina Novel offer 16 more skills for opt-in testing. The Gemini root extension loads only stable plugins. Marketplace builds append `+market.2` to the upstream versions listed below. See the [distribution manifest](market-release.json).
 >
 > [Native chat setup and checks (Chinese)](docs/原生聊天验证.md) cover ComfyUI, Codex hooks, WorkBuddy connectors and Blender in ZCode.
 >
@@ -44,7 +44,7 @@ The CADCraft, DeckCraft, DesignCraft, EffectCraft, FigCraft, FilmCraft, GridCraf
 | Domain | Problem | Solution (plugins) |
 |--------|---------|--------------------|
 | **Image generation** | Text-to-image, batch production, quality evaluation | image-factory, dreamina-design, comfy-design |
-| **Video creation** | Text/image-to-video, editing to final cut | minimax-design, video-factory, jianying-draft, volcengine-design |
+| **Video creation** | Text/image-to-video, editing to final cut | minimax-design, video-shotcraft, jianying-draft, volcengine-design |
 | **3D production** | Scene building, previs, rendering | blender-design, maya-design |
 | **Multimodal workflows** | Node canvases, structured orchestration | dreamina-canvas, comfy-design, volcengine-design |
 | **Film production planning** | Story → shot list → storyboard | partme-cine-planning (planning repo, unreleased) |
@@ -89,7 +89,7 @@ codex plugin add image-factory@full-aigc-plugins
 codex plugin add jianying-draft@full-aigc-plugins
 codex plugin add maya-design@full-aigc-plugins
 codex plugin add minimax-design@full-aigc-plugins
-codex plugin add video-factory@full-aigc-plugins
+codex plugin add video-shotcraft@full-aigc-plugins
 codex plugin add volcengine-design@full-aigc-plugins
 codex plugin add xuanji@full-aigc-plugins
 codex plugin add dreamina-novel@full-aigc-plugins  # testing only
@@ -123,7 +123,7 @@ The plugins below belong to **AIGC**. Open a plugin name or repository link for 
 | [**JianYing Draft**](https://github.com/full-aigc-plugins/jianying-draft-plugin) | `jianying-draft` | 0.29.8 | Cross-host JianYing/CapCut workflow orchestration through the checksum-verified Rust jianying-cli Runtime Adapter: jianying-job/v2, editable drafts, captions, audio/TTS/ASR, batch recovery, approvals, and MCP stdio/HTTP/SSE. No Python engine or external fork runtime. | [jianying-draft-plugin](https://github.com/full-aigc-plugins/jianying-draft-plugin) |
 | [🎬 **Maya Production**](https://github.com/full-aigc-plugins/maya-design-plugin) | `maya-design` | 0.2.3 | Inspect Maya scenes, create reversible Playblasts, produce verified Jimeng links | [maya-design-plugin](https://github.com/full-aigc-plugins/maya-design-plugin) |
 | [🎵 **MiniMax Design**](https://github.com/full-aigc-plugins/minimax-design-plugin) | `minimax-design` | 0.5.3 | Generate H3 videos with MiniMax — white-model first/last-frame anchoring | [minimax-design-plugin](https://github.com/full-aigc-plugins/minimax-design-plugin) |
-| [🎥 **Video Factory**](https://github.com/full-aigc-plugins/video-factory-plugin) | `video-factory` | 0.5.3 | Edit, compose, review, and verify videos | [video-factory-plugin](https://github.com/full-aigc-plugins/video-factory-plugin) |
+| [🎬 **Video Shotcraft**](https://github.com/full-aigc-plugins/video-shotcraft-plugin) | `video-shotcraft` | 0.6.1 | Edit, compose, review, and verify videos | [video-shotcraft-plugin](https://github.com/full-aigc-plugins/video-shotcraft-plugin) |
 | [🌋 **Volcengine Design**](https://github.com/full-aigc-plugins/volcengine-design-plugin) | `volcengine-design` | 0.2.3 | Doubao ASR/TTS plus image and video generation workflows | [volcengine-design-plugin](https://github.com/full-aigc-plugins/volcengine-design-plugin) |
 | [🔮 **Xuanji Metaphysics**](https://github.com/full-aigc-plugins/xuanji-plugin) | `xuanji` | 0.2.3 | Entertainment-oriented Chinese metaphysics and tarot workflows with bounded AIGC visualization | [xuanji-plugin](https://github.com/full-aigc-plugins/xuanji-plugin) |
 
