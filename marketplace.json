@@ -100,6 +100,16 @@
       ]
     },
     {
+      "name": "jianying-draft",
+      "version": "0.29.8-preview.20261227.19",
+      "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
+      "source": "./plugins/preview/jianying-draft",
+      "displayName": "JianYing Draft（剪映草稿编排）",
+      "componentTypes": [
+        "skills"
+      ]
+    },
+    {
       "name": "jianyingcraft",
       "version": "0.1.0-preview.20261227.19",
       "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
@@ -108,16 +118,6 @@
       "componentTypes": [
         "skills",
         "mcp"
-      ]
-    },
-    {
-      "name": "jianying-draft",
-      "version": "0.29.8-preview.20261227.19",
-      "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
-      "source": "./plugins/preview/jianying-draft",
-      "displayName": "JianYing Draft（剪映草稿编排）",
-      "componentTypes": [
-        "skills"
       ]
     },
     {
@@ -141,11 +141,11 @@
       ]
     },
     {
-      "name": "video-factory",
-      "version": "0.5.3-preview.20261227.19",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "source": "./plugins/preview/video-factory",
-      "displayName": "Video（自动剪辑成片）",
+      "name": "video-shotcraft",
+      "version": "0.6.1-preview.20261227.19",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+      "source": "./plugins/preview/video-shotcraft",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
       "componentTypes": [
         "skills"
       ]

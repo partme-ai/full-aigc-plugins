@@ -11,98 +11,62 @@ description: 需要核查粗剪批准后哪些镜头需要重渲染时使用视�
 
 > [排查具体问题](references/diagnosis/decision.md) · [比较两版结果](references/acceptance/compare.md)。对外答复不记录凭据，不披露受访人联系方式、录制地点与未播画面。每个判断附依据，无法证实的内容标为待核，禁止编造。
 
-# 视频工厂调用规范
+# Video Shotcraft 调用规范
 
-执行通道是本插件随附的 Node CLI：`<插件根>/src/cli.mjs`（自动剪辑与**验证式**合成）。
-依赖：`ffmpeg/ffprobe` 在 PATH（媒体分析与合成必需）。
+执行通道是本插件随附的 Node CLI：`bin/video-shotcraft` / `src/cli.mjs`（FFmpeg + Remotion 双引擎与**验证式**合成）。
+依赖：`ffmpeg/ffprobe` 在 PATH；使用 Remotion 动效卡时首次通过 `bootstrap` 按需初始化用户级沙箱（`~/.partme/shotcraft-runtime`）并自动复用本机 Chrome/Edge。
 
 ## 1. 子命令面
 
 ```
-video-factory probe                          # 环境探测（第一步）
-video-factory analyze <video>                # 镜头分析
-video-factory analyze-finalize <shots.json> --track <track.json> --frames <dir>
-video-factory validate-plan <plan.json>      # 计划校验（未过不进 quote）
-video-factory quote <plan.json> --stage rough|final
-video-factory run <plan.json> --stage rough|final --approval <approval.json>
-video-factory review-sync <rough-cut> <shots.json>
-video-factory episode-slice <words.jsonl> --out-dir <out>   # 口播切片（词级时间轴→切点）
-video-factory episode-roughcut <cutlist.json> --output rough-cut.mp4
+video-shotcraft probe                                          # 环境与沙箱探测（第一步）
+video-shotcraft bootstrap                                      # 按需初始化 Remotion 渲染沙箱
+video-shotcraft cards list [--category <cat>] [--energy <e>] [--query <q>]
+video-shotcraft cards inspect <card-or-style>                  # 查看 124 卡/150 式的参数 Schema 与命门
+video-shotcraft tts providers                                  # 查看内置 5 家 TTS 平台就绪状态（默认关闭）
+video-shotcraft tts synthesize --provider <id> --text "..." --out voice.wav
+video-shotcraft compile-script <spec.json> [--out plan.json]   # 提示词→前置完整剪辑脚本编译
+video-shotcraft analyze <video>                                # 镜头分析
+video-shotcraft analyze-finalize <shots.json> --track <track.json> --frames <frames-dir>
+video-shotcraft validate-plan <plan.json>                      # 计划校验（未过不进 quote）
+video-shotcraft quote <plan.json> --stage rough|final
+video-shotcraft run <plan.json> --stage rough|final --approval <approval.json> [--rough-ledger <rough.job.json>]
+video-shotcraft review-sync <rough-cut> <shots.json>
+video-shotcraft workbench <plan.json> [--ledger <job.json>]    # 生成 Motion Workbench 多轨清单
+video-shotcraft export-jianying <ledger.json> <plan.json> [--out jianying-job.json]
+video-shotcraft episode-slice <words.jsonl> --out-dir <out>    # 口播切片（词级时间轴→切点）
+video-shotcraft episode-roughcut <cutlist.json> --output rough-cut.mp4
 ```
 
-`episode-*` 的 words 时间轴来自 volcengine-design 插件的豆包 ASR
-（词级毫秒时间戳）；口播场景全链见 `video-episode-slicing` 技能。
+`episode-*` 与 `wordsToSpeechMoments` 的 words 时间轴来自 `volcengine-design` 插件的豆包 ASR（词级毫秒时间戳）；口播场景全链见 `video-episode-slicing` 技能。
 
-## 2. 硬规则（来自上游验证记录）
+## 2. 硬规则（前置剪辑脚本 + 双阶段审批 + 音轨防冲突）
 
-- **final 阶段必须持 approval 文件**——没有人工批准文件不进 final 合成。
-- rough → 人工审 → final 是唯一节奏；跳过 rough 直接 final 属违规。
-- `validate-plan` 不过的问题清单要逐条解决，不许带病 quote。
+- **前置剪辑脚本硬门禁**：在任何剪辑/渲染动作（`run`）开始之前，必须先依据用户提示词与素材生成完整的确定性剪辑脚本（`VideoPlan` v1.2.0 JSON），并通过 `validate-plan` 与 `quote` 校验。
+- **124 卡 / 150 式全量无代码驱动**：所有 Shotcraft 镜头统一通过 `shotcraftClip`（`engine: "remotion"`, `card`, `style`, `props`）写入剪辑脚本；可参考 `cards/sequences/promo-energy-arc.md` 四段骨架（低开品牌 → 单主角立传 → 功能爬升 → 峰值收场）并用 `cards list` / `cards inspect` 选卡，无需手写 TSX。
+- **audioRole 唯一性**：全片 `output.audioTracks` 与 `assets[].audioRole` 中最多只允许 **1 条** `music` 主配乐；禁止未静音原视频配乐与主配乐直接叠加。
+- **rough 短样确认门禁**：`rough`（含关键短样）→ 人工审 → `final` 是唯一节奏；`final` 阶段必须持 `approval` 文件并校验前置 `rough` 已确认。
 
 ## 3. 标准工作流
 
-1. **素材分析**：`probe` → `analyze` → `analyze-finalize` 产出 shots.json。
-2. **计划与报价**：写 plan.json → `validate-plan` → `quote --stage rough`；
-   超预算/超时长约束就不 run，如实上报。
-3. **粗剪**：`run --stage rough` → 人工审粗剪 → `review-sync` 对轨。
-4. **终剪**：拿到批准后 `run --stage final`，交付成片与验证报告。
-5. **口播切片**（场景路径）：ASR 时间轴 → `episode-slice` → `episode-roughcut`，
-   交付粗剪 MP4 + SRT + 切割清单三件套，人工精修。
-6. 交付时列出：计划摘要、阶段产物路径、验证结论、未验证项。
+1. **环境与选卡**：`probe` → 根据提示词意图用 `cards list` / `cards inspect` 选定动效卡，或用 `analyze` 分析已有素材。
+2. **前置脚本编译与报价**：写脚本规格 → `compile-script` 生成 `plan.json` → `validate-plan` → `quote --stage rough`；超预算/超时长约束就不 run，如实上报。
+3. **短样 / 粗剪**：`run --stage rough` → 人工审粗剪 → `review-sync` 对轨。
+4. **终剪与多端交付**：拿到批准后 `run --stage final --rough-ledger <rough.job.json>` → `evaluate` 校验 → 输出成片 MP4、自动生成 `workbench.ts`（可在 Motion Workbench 可视化微调），或执行 `export-jianying` 输出 `jianying-job/v2` 交接给 `jianying-draft-plugin`。
 
 ## 3a. 语义一致性门（advisory，不软化硬门）
 
-`evaluate` 产出 14 个硬门 + 8 个 advisory 门。advisory 中 `semanticConsistency` 是
-**唯一**没有确定性生产者的门——它需要宿主 agent 的视觉能力来评分，CLI 只负责
-产出物证与校验回填。
+`evaluate` 产出 14 个硬门 + 8 个 advisory 门。`semanticConsistency` 由宿主 agent 的视觉能力按四维（构图/光影/材质/细节，满分 10）打分回填，永远保持 advisory：PASS 不软化硬门 FAIL，FAIL 不阻止人工批准或驳回。
 
-- `evaluate --target <image> --emit-evidence <dir>` 产出目标图 + 逐镜头关键帧
-  （S##a/S##b）+ `semantic-evidence.json` 清单（每条帧带 sha256）。该路径
-  不调用模型、不联网、不读凭据。
-- `evaluate --target <image> --semantic-evidence <score.json>` 接收宿主评分，
-  schema 校验（四维分数 0-3/0-3/0-3/0-1 + 可相加总分 + 每条缺口含帧标识、
-  成因、修复方向），并校验评分引用的每个帧确实存在于物证清单中（防编造）。
-- 该门**永远 advisory**：PASS 不软化硬门 FAIL，FAIL 不阻止人工批准或驳回。
-- 无 `--target` 时该门 `NOT_RUN`，行为与未启用该能力时完全一致。
+## 3b. 轮次纪律与素材获取阶梯
 
-## 3b. 轮次纪律（何时停下，不交回自动循环）
+- 评分必须独立上下文；连续 2 轮无提升或同一缺口出现 2 次即停手重审并交人类裁定。
+- 素材按「外部下载（默认禁止）→ 生成式素材（`image-factory` / `minimax-design` / `dreamina-design`）→ 本地建模（`blender-design`）→ 程序化」顺序判定；所有输入必须落在 `--input-root` 内并携带 `sha256`。
 
-宿主 agent 在多轮迭代视觉结果时，遵守以下纪律：
+## 4. 许可与纪律
 
-1. **评分必须独立上下文**：评分者不得继承实现该轮改动的 agent 的推理过程；
-   换一个干净上下文再评，防止"实现者自评自通过"。
-2. **跨轮回归要识别**：某一轮总分低于上一轮，下一轮评分应如实更低，不得
-   为抬分而背离上一轮结论。
-3. **停滞升级**：最佳分连续 2 轮未提升 ≥1 分，或同一缺口连续出现 2 次 →
-   停手，整体重审（素材、镜头职责、结构），不继续微调。
-4. **停滞收敛于人工**：架构级变更后仍停滞 → 交人类裁定，不自动循环、不
-   自动重试。
-
-## 3c. 素材获取阶梯（何时用哪一级，不走捷径）
-
-宿主 agent 为 plan 准备素材时，按固定顺序逐级判定，不因时间、成本或主观
-判断跳过前序级别：
-
-1. **外部下载**：默认不允许，除非用户显式授权。授权状态记入素材记录的
-   `source` 字段。
-2. **生成式素材**：不视为"下载网络素材"。具备图像生成能力时，纹理、法线、
-   天空盒应由生成式产出，禁止用纯色或程序化噪声替代——该选择对观感的贡献
-   高于几何复杂度，不属于可省略细节。
-3. **本地建模**：中性级别，由场景复杂度、可用工具与时间预算共同裁定；需要
-   精细 3D 资产且本机装有 Blender 时给出正向评估，而非默认跳过。
-4. **程序化**：最后一级。仅当它是仅剩选项，或确实产生最贴合目标的结果时才
-   采用；不接受"更快""省 token""时间紧"作为理由。
-
-每一级被判定为不可用时，记录具体不可用条件（无凭据、被显式禁止、无匹配
-模型、目标不要求该级别细节），拒绝泛化表述。该阶梯不改变授权边界：素材
-仍须落在授权根内并携带哈希，URL 仍不能直接写入 asset path。
-
-## 4. 纪律
-
-- 各 `video-factory-*` 技能（plan/run/judge/recover/use）已随插件分发：
-  **对应阶段先读对应技能**；场景级入口见 `/video-episode`。
-- CLI 每步输出是事实来源；"应该剪好了"不算数，验证结论必须来自命令输出。
-- 配额与时长约束以 quote 输出为准；ffmpeg 失败原文上报，不转述。
+- Remotion 引擎对个人与 ≤3 人小团队免费，4 人及以上公司商业使用需确认 Remotion 官方许可；`quote` 输出与 `README.md` 已显式提示。
+- CLI 每步输出是事实来源；ffmpeg / remotion 失败原文上报，不转述、不自动重试。
 
 ## 快速开始与能力边界说明
 

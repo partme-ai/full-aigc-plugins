@@ -1,0 +1,63 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "video-shotcraft",
+  "version": "0.6.1-preview.20261227.19",
+  "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI",
+    "url": "https://github.com/partme-ai"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+  "repository": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "editing",
+    "ffmpeg",
+    "remotion",
+    "shotcraft",
+    "reelbench",
+    "codex"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+        "shortDescription": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+        "longDescription": "Prompt-driven automated video editing and motion composition: pre-validated editing scripts, 124 Shotcraft recipe cards (150 styles) with Remotion, deterministic FFmpeg rough/final cuts, recovery, and verified media receipts.",
+        "developerName": "Full Stack Skills / PartMe.AI",
+        "category": "Creativity",
+        "capabilities": [
+          "Interactive",
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+        "privacyPolicyURL": "https://github.com/full-aigc-plugins/video-shotcraft-plugin/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/full-aigc-plugins/video-shotcraft-plugin/blob/main/TERMS.md",
+        "defaultPrompt": [
+          "Analyze this video into verified shots",
+          "Create an approved rough cut from these local assets",
+          "Evaluate this final video and verify its media receipt"
+        ],
+        "brandColor": "#285444",
+        "composerIcon": "./assets/logo-approved.png",
+        "logo": "./assets/logo-approved.png",
+        "logoDark": "./assets/logo-approved.png",
+        "screenshots": [],
+        "composerIconDark": "./assets/logo-approved.png"
+      }
+    },
+    "ai.nanoco.nanoclaw": {
+      "agentName": "Video Shotcraft"
+    },
+    "ai.partme": {
+      "description_i18n": {
+        "zh-CN": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。"
+      },
+      "displayName_i18n": {
+        "zh-CN": "Video Shotcraft（动效导演与剪辑成片）"
+      }
+    }
+  }
+}

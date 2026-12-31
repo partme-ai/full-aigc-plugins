@@ -92,16 +92,6 @@
       }
     },
     {
-      "name": "jianyingcraft",
-      "displayName": "JianyingCraft Use",
-      "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
-      "version": "0.1.0-preview.20261227.19",
-      "source": {
-        "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/jianyingcraft.zip",
-        "sha256": "0a90c85b159ce06f4ab2366e1deed544e39576fea1228975f6eb9b8ff0e5c71f"
-      }
-    },
-    {
       "name": "jianying-draft",
       "displayName": "JianYing Draft（剪映草稿编排）",
       "description": "剪映/卡普草稿编排，单一校验的 Rust 运行时：任务 schema、字幕、音频、特效与审批门禁。",
@@ -109,6 +99,16 @@
       "source": {
         "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/jianying-draft.zip",
         "sha256": "bb6547a10498ccc1dfc2684228317b857e1a674f2338cc21ccf1e37d94e6df84"
+      }
+    },
+    {
+      "name": "jianyingcraft",
+      "displayName": "JianyingCraft Use",
+      "description": "JianyingCraft creative workflows with an embedded Jianying draft timeline editor.",
+      "version": "0.1.0-preview.20261227.19",
+      "source": {
+        "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/jianyingcraft.zip",
+        "sha256": "0a90c85b159ce06f4ab2366e1deed544e39576fea1228975f6eb9b8ff0e5c71f"
       }
     },
     {
@@ -132,13 +132,13 @@
       }
     },
     {
-      "name": "video-factory",
-      "displayName": "Video（自动剪辑成片）",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "version": "0.5.3-preview.20261227.19",
+      "name": "video-shotcraft",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+      "version": "0.6.1-preview.20261227.19",
       "source": {
-        "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/video-factory.zip",
-        "sha256": "9e68ca2fbb02fda1a792eed0f557c9217a9ca7431b291de03cc7c8edd52e31a2"
+        "url": "https://raw.githubusercontent.com/partme-ai/full-aigc-plugins/verify-aigc-20261227/antigravity/video-shotcraft.zip",
+        "sha256": "dca96108aa98c813647e758aeb96ed63aeb9b3117bb6b5a00777bc555bb75990"
       }
     },
     {

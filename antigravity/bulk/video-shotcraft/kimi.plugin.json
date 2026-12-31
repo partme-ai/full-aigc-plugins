@@ -1,0 +1,44 @@
+{
+  "name": "video-shotcraft",
+  "version": "0.6.1-preview.20261227.19",
+  "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+  "author": {
+    "name": "Full Stack Skills / PartMe.AI"
+  },
+  "homepage": "https://github.com/full-aigc-plugins/video-shotcraft-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "video",
+    "editing",
+    "composition",
+    "remotion",
+    "shotcraft"
+  ],
+  "interface": {
+    "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+    "shortDescription": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+    "longDescription": "Prompt-driven automated editing and 124-card Remotion/FFmpeg composition with pre-execution editing scripts and verified receipts.",
+    "developerName": "Full Stack Skills / PartMe.AI",
+    "websiteURL": "https://github.com/full-aigc-plugins/video-shotcraft-plugin"
+  },
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "command": "python3 ./hooks/env_check.py",
+      "timeout": 30
+    },
+    {
+      "event": "UserPromptSubmit",
+      "command": "python3 ./hooks/check_factory_intent.py",
+      "timeout": 15
+    }
+  ],
+  "displayName_i18n": {
+    "zh-CN": "Video Shotcraft（动效导演与剪辑成片）"
+  },
+  "description_i18n": {
+    "zh-CN": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。"
+  }
+}

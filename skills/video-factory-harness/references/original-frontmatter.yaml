@@ -1,3 +1,3 @@
 
 name: video-factory-harness
-description: "Video Factory calling spec: the Node CLI surface (probe/analyze/validate-plan/quote/run/review-sync/episode-*), the rough→human-review→final approval gate, hard rules from verification records, and delivery discipline. Read this before producing or cutting any video."
+description: "Video Shotcraft calling spec: the Node CLI surface (probe/cards/compile-script/validate-plan/quote/run/workbench/export-jianying/episode-*), pre-execution editing script gate, 124-card Shotcraft library, rough-sample approval gate, audioRole conflict rules, and delivery discipline. Read this before producing or cutting any video."

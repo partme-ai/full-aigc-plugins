@@ -79,15 +79,15 @@
     "commit": "20d0d8c84620081b775d9c1854b698d25ffb9e1b",
     "org": "full-aigc-plugins"
   },
-  "jianyingcraft": {
-    "repository": "jianying-craft-plugin",
-    "commit": "4b024183b0a99b87bb51867100ee4862ac03f759",
-    "org": "full-aigc-plugins"
-  },
   "jianying-draft": {
     "repository": "jianying-draft-plugin",
     "commit": "18de4cc9935008190bcf816d1b8573e284470014",
     "org": "partme-ai"
+  },
+  "jianyingcraft": {
+    "repository": "jianying-craft-plugin",
+    "commit": "4b024183b0a99b87bb51867100ee4862ac03f759",
+    "org": "full-aigc-plugins"
   },
   "lightcraft": {
     "repository": "lightcraft-plugin",
@@ -124,9 +124,9 @@
     "commit": "a8cda796425b7619ca32aa1b94fd665b7de98632",
     "org": "full-work-plugins"
   },
-  "video-factory": {
-    "repository": "video-factory-plugin",
-    "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e",
+  "video-shotcraft": {
+    "repository": "video-shotcraft-plugin",
+    "commit": "ad48e573efd504e286d88516750213493bceda52",
     "org": "full-aigc-plugins"
   },
   "volcengine-design": {

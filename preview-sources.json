@@ -75,14 +75,6 @@
       "version": "0.9.3-preview.20261227.19",
       "skills": 10
     },
-    "jianyingcraft": {
-      "repository": "jianying-craft-plugin",
-      "commit": "4b024183b0a99b87bb51867100ee4862ac03f759",
-      "org": "full-aigc-plugins",
-      "path": "./plugins/preview/jianyingcraft",
-      "version": "0.1.0-preview.20261227.19",
-      "skills": 15
-    },
     "jianying-draft": {
       "repository": "jianying-draft-plugin",
       "commit": "18de4cc9935008190bcf816d1b8573e284470014",
@@ -90,6 +82,14 @@
       "path": "./plugins/preview/jianying-draft",
       "version": "0.29.8-preview.20261227.19",
       "skills": 24
+    },
+    "jianyingcraft": {
+      "repository": "jianying-craft-plugin",
+      "commit": "4b024183b0a99b87bb51867100ee4862ac03f759",
+      "org": "full-aigc-plugins",
+      "path": "./plugins/preview/jianyingcraft",
+      "version": "0.1.0-preview.20261227.19",
+      "skills": 15
     },
     "maya-design": {
       "repository": "maya-design-plugin",
@@ -107,12 +107,12 @@
       "version": "0.5.3-preview.20261227.19",
       "skills": 14
     },
-    "video-factory": {
-      "repository": "video-factory-plugin",
-      "commit": "ca044efa4460907c0e6aaebe1b85d1977c7af35e",
+    "video-shotcraft": {
+      "repository": "video-shotcraft-plugin",
+      "commit": "ad48e573efd504e286d88516750213493bceda52",
       "org": "full-aigc-plugins",
-      "path": "./plugins/preview/video-factory",
-      "version": "0.5.3-preview.20261227.19",
+      "path": "./plugins/preview/video-shotcraft",
+      "version": "0.6.1-preview.20261227.19",
       "skills": 9
     },
     "volcengine-design": {
@@ -142,11 +142,11 @@
     "dreamina-novel": "dreamina-novel",
     "easyeda": "easyeda",
     "image-factory": "image-factory",
-    "jianyingcraft": "jianyingcraft",
     "jianying-draft": "jianying-draft",
+    "jianyingcraft": "jianyingcraft",
     "maya-design": "maya-design",
     "minimax-design": "minimax-design",
-    "video-factory": "video-factory",
+    "video-shotcraft": "video-shotcraft",
     "volcengine-design": "volcengine-design",
     "xuanji": "xuanji"
   }

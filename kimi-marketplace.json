@@ -48,14 +48,14 @@
       "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/image-factory"
     },
     {
-      "id": "jianyingcraft",
-      "displayName": "JianyingCraft Use",
-      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/jianyingcraft"
-    },
-    {
       "id": "jianying-draft",
       "displayName": "JianYing Draft（剪映草稿编排）",
       "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/jianying-draft"
+    },
+    {
+      "id": "jianyingcraft",
+      "displayName": "JianyingCraft Use",
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/jianyingcraft"
     },
     {
       "id": "maya-design",
@@ -68,9 +68,9 @@
       "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/minimax-design"
     },
     {
-      "id": "video-factory",
-      "displayName": "Video（自动剪辑成片）",
-      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/video-factory"
+      "id": "video-shotcraft",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+      "source": "https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/plugins/preview/video-shotcraft"
     },
     {
       "id": "volcengine-design",

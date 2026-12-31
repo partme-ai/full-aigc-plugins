@@ -1,0 +1,1052 @@
+{
+  "assemble-then-type-flyin": {
+    "card": "assemble-then-type-flyin",
+    "category": "effects",
+    "stem": "AssembleThenTypeFlyin",
+    "rel": "effects/assemble-then-type-flyin/AssembleThenTypeFlyin.tsx",
+    "durExport": "ASSEMBLE_THEN_TYPE_FLYIN_DURATION"
+  },
+  "aurora-bloom-bg-flip": {
+    "card": "aurora-bloom-bg-flip",
+    "category": "effects",
+    "stem": "AuroraBloomBgFlip",
+    "rel": "effects/aurora-bloom-bg-flip/AuroraBloomBgFlip.tsx",
+    "durExport": "AURORA_BLOOM_BG_FLIP_DURATION"
+  },
+  "autolayout-gap-dial": {
+    "card": "autolayout-gap-dial",
+    "category": "interaction",
+    "stem": "AutolayoutGapDial",
+    "rel": "interaction/autolayout-gap-dial/AutolayoutGapDial.tsx",
+    "durExport": "AUTOLAYOUT_GAP_DIAL_DURATION"
+  },
+  "avatar-bracket-carousel": {
+    "card": "avatar-bracket-carousel",
+    "category": "ui-entrance",
+    "stem": "AvatarBracketCarousel",
+    "rel": "ui-entrance/avatar-bracket-carousel/AvatarBracketCarousel.tsx",
+    "durExport": "AVATAR_BRACKET_CAROUSEL_DURATION"
+  },
+  "basic-3d-scene": {
+    "card": "basic-3d-scene",
+    "category": "camera",
+    "stem": "Basic3DScene",
+    "rel": "camera/basic-3d-scene/Basic3DScene.tsx",
+    "durExport": "BASIC_3D_SCENE_DURATION"
+  },
+  "paparazzi-flash": {
+    "card": "beat-cut-moves",
+    "category": "rhythm",
+    "stem": "PaparazziFlash",
+    "rel": "rhythm/beat-cut-moves/PaparazziFlash.tsx",
+    "durExport": "PAPARAZZI_FLASH_DURATION"
+  },
+  "beat-step-list-theme-cycle": {
+    "card": "beat-step-list-theme-cycle",
+    "category": "rhythm",
+    "stem": "BeatStepListThemeCycle",
+    "rel": "rhythm/beat-step-list-theme-cycle/BeatStepListThemeCycle.tsx",
+    "durExport": "BEAT_STEP_LIST_THEME_CYCLE_DURATION"
+  },
+  "before-after-slider-scrub": {
+    "card": "before-after-slider-scrub",
+    "category": "data",
+    "stem": "BeforeAfterSliderScrub",
+    "rel": "data/before-after-slider-scrub/BeforeAfterSliderScrub.tsx",
+    "durExport": "BEFORE_AFTER_SLIDER_SCRUB_DURATION"
+  },
+  "bezier-source-converge-merge": {
+    "card": "bezier-source-converge-merge",
+    "category": "ui-entrance",
+    "stem": "BezierSourceConvergeMerge",
+    "rel": "ui-entrance/bezier-source-converge-merge/BezierSourceConvergeMerge.tsx",
+    "durExport": "BEZIER_SOURCE_CONVERGE_MERGE_DURATION"
+  },
+  "blur-slide": {
+    "card": "blur-slide",
+    "category": "typography",
+    "stem": "BlurSlide",
+    "rel": "typography/blur-slide/BlurSlide.tsx",
+    "durExport": "BLUR_SLIDE_DURATION"
+  },
+  "bottom-push-stack-wipe": {
+    "card": "bottom-push-stack-wipe",
+    "category": "transition",
+    "stem": "BottomPushStackWipe",
+    "rel": "transition/bottom-push-stack-wipe/BottomPushStackWipe.tsx",
+    "durExport": "BOTTOM_PUSH_STACK_WIPE_DURATION"
+  },
+  "brace-expand": {
+    "card": "brace-expand",
+    "category": "typography",
+    "stem": "BraceExpand",
+    "rel": "typography/brace-expand/BraceExpand.tsx",
+    "durExport": "BRACE_EXPAND_DURATION"
+  },
+  "brand-frame-snap": {
+    "card": "brand-frame-snap",
+    "category": "effects",
+    "stem": "BrandFrameSnap",
+    "rel": "effects/brand-frame-snap/BrandFrameSnap.tsx",
+    "durExport": "BRAND_FRAME_SNAP_DURATION"
+  },
+  "brand-ink-open": {
+    "card": "brand-ink-open",
+    "category": "opening",
+    "stem": "BrandInkOpen",
+    "rel": "typography/brand-ink-open/BrandInkOpen.tsx",
+    "durExport": "BRAND_INK_OPEN_DURATION"
+  },
+  "panel-to-canvas": {
+    "card": "canvas-materialize-moves",
+    "category": "interaction",
+    "stem": "PanelToCanvasMaterialize",
+    "rel": "interaction/canvas-materialize-moves/PanelToCanvasMaterialize.tsx",
+    "durExport": "PANEL_TO_CANVAS_MATERIALIZE_DURATION"
+  },
+  "diagram-cascade": {
+    "card": "canvas-materialize-moves",
+    "category": "interaction",
+    "stem": "DiagramCascadeBuild",
+    "rel": "interaction/canvas-materialize-moves/DiagramCascadeBuild.tsx",
+    "durExport": "DIAGRAM_CASCADE_BUILD_DURATION"
+  },
+  "card-flip-reveal": {
+    "card": "card-flip-reveal",
+    "category": "transition",
+    "stem": "CardFlipReveal",
+    "rel": "transition/card-flip-reveal/CardFlipReveal.tsx",
+    "durExport": "CARD_FLIP_REVEAL_DURATION"
+  },
+  "card-flock-tumble": {
+    "card": "card-flock-tumble",
+    "category": "transition",
+    "stem": "CardFlockTumble",
+    "rel": "transition/card-flock-tumble/CardFlockTumble.tsx",
+    "durExport": "CARD_FLOCK_TUMBLE_DURATION"
+  },
+  "card-stack": {
+    "card": "card-stack",
+    "category": "ui-entrance",
+    "stem": "CardStack",
+    "rel": "ui-entrance/card-stack/CardStack.tsx",
+    "durExport": "CARD_STACK_DURATION"
+  },
+  "carousel-3d": {
+    "card": "carousel-3d",
+    "category": "ui-entrance",
+    "stem": "Carousel3D",
+    "rel": "ui-entrance/carousel-3d/Carousel3D.tsx",
+    "durExport": "CAROUSEL_3D_DURATION"
+  },
+  "oscilloscope-stream": {
+    "card": "chart-live-moves",
+    "category": "data",
+    "stem": "OscilloscopeStreamV2",
+    "rel": "data/chart-live-moves/OscilloscopeStreamV2.tsx",
+    "durExport": "OSCILLOSCOPE_STREAM_V2_DURATION"
+  },
+  "unit-dot-swarm-regroup": {
+    "card": "chart-live-moves",
+    "category": "data",
+    "stem": "UnitDotSwarmRegroupV2",
+    "rel": "data/chart-live-moves/UnitDotSwarmRegroupV2.tsx",
+    "durExport": "UNIT_DOT_SWARM_REGROUP_V2_DURATION"
+  },
+  "axis-rescale-shock": {
+    "card": "chart-live-moves",
+    "category": "data",
+    "stem": "AxisRescaleShockV2",
+    "rel": "data/chart-live-moves/AxisRescaleShockV2.tsx",
+    "durExport": "AXIS_RESCALE_SHOCK_V2_DURATION"
+  },
+  "chip-grid-single-select-blackout": {
+    "card": "chip-grid-single-select-blackout",
+    "category": "interaction",
+    "stem": "ChipGridSingleSelectBlackout",
+    "rel": "interaction/chip-grid-single-select-blackout/ChipGridSingleSelectBlackout.tsx",
+    "durExport": "CHIP_GRID_SINGLE_SELECT_BLACKOUT_DURATION"
+  },
+  "circle-match-iris": {
+    "card": "circle-match-iris",
+    "category": "transition",
+    "stem": "CircleMatchIris",
+    "rel": "transition/circle-match-iris/CircleMatchIris.tsx",
+    "durExport": "CIRCLE_MATCH_IRIS_DURATION"
+  },
+  "cloner-depth-echo": {
+    "card": "cloner-depth-echo",
+    "category": "ui-entrance",
+    "stem": "ClonerDepthEcho",
+    "rel": "ui-entrance/cloner-depth-echo/ClonerDepthEcho.tsx",
+    "durExport": "CLONER_DEPTH_ECHO_DURATION"
+  },
+  "cast-ensemble": {
+    "card": "collab-cursor-moves",
+    "category": "interaction",
+    "stem": "CursorCastEnsemble",
+    "rel": "interaction/collab-cursor-moves/CursorCastEnsemble.tsx",
+    "durExport": "CURSOR_CAST_ENSEMBLE_DURATION"
+  },
+  "countdown-arc-scatter": {
+    "card": "countdown-arc-scatter",
+    "category": "typography",
+    "stem": "CountdownArcScatter",
+    "rel": "typography/countdown-arc-scatter/CountdownArcScatter.tsx",
+    "durExport": "COUNTDOWN_ARC_SCATTER_DURATION"
+  },
+  "crane-rise-reveal": {
+    "card": "crane-rise-reveal",
+    "category": "opening",
+    "stem": "CraneRiseReveal",
+    "rel": "opening/crane-rise-reveal/CraneRiseReveal.tsx",
+    "durExport": "CRANE_RISE_REVEAL_DURATION"
+  },
+  "cursor-flyover": {
+    "card": "cursor-flyover",
+    "category": "camera",
+    "stem": "CursorFlyover",
+    "rel": "camera/cursor-flyover/CursorFlyover.tsx",
+    "durExport": "CURSOR_FLYOVER_DURATION"
+  },
+  "dataviz-landscape-open": {
+    "card": "dataviz-landscape-open",
+    "category": "opening",
+    "stem": "DatavizLandscapeOpen",
+    "rel": "opening/dataviz-landscape-open/DatavizLandscapeOpen.tsx",
+    "durExport": "DATAVIZ_LANDSCAPE_OPEN_DURATION"
+  },
+  "deck-deal-flyin": {
+    "card": "deck-deal-flyin",
+    "category": "ui-entrance",
+    "stem": "DeckDealFlyin",
+    "rel": "ui-entrance/deck-deal-flyin/DeckDealFlyin.tsx",
+    "durExport": "DECK_DEAL_FLYIN_DURATION"
+  },
+  "multiplane": {
+    "card": "depth-layer-moves",
+    "category": "camera",
+    "stem": "MultiplaneReal",
+    "rel": "camera/depth-layer-moves/MultiplaneReal.tsx",
+    "durExport": "MULTIPLANE_DUR"
+  },
+  "doc-park-left-pill-deal": {
+    "card": "doc-park-left-pill-deal",
+    "category": "ui-entrance",
+    "stem": "DocParkLeftPillDeal",
+    "rel": "ui-entrance/doc-park-left-pill-deal/DocParkLeftPillDeal.tsx",
+    "durExport": "DOC_PARK_LEFT_PILL_DEAL_DURATION"
+  },
+  "document-typewriter-reveal": {
+    "card": "document-typewriter-reveal",
+    "category": "typography",
+    "stem": "DocumentTypewriterReveal",
+    "rel": "ui-entrance/document-typewriter-reveal/DocumentTypewriterReveal.tsx",
+    "durExport": "DOCUMENT_TYPEWRITER_REVEAL_DURATION"
+  },
+  "draw-svg-trace": {
+    "card": "draw-svg-trace",
+    "category": "ui-entrance",
+    "stem": "DrawSvgTrace",
+    "rel": "ui-entrance/draw-svg-trace/DrawSvgTrace.tsx",
+    "durExport": "DRAW_SVG_TRACE_DURATION"
+  },
+  "contact-shadow-lift": {
+    "card": "element-body-moves",
+    "category": "ui-entrance",
+    "stem": "ContactShadowLift",
+    "rel": "ui-entrance/element-body-moves/ContactShadowLift.tsx",
+    "durExport": "CONTACT_SHADOW_LIFT_DURATION"
+  },
+  "flying-words": {
+    "card": "flying-words",
+    "category": "typography",
+    "stem": "FlyingWords",
+    "rel": "typography/flying-words/FlyingWords.tsx",
+    "durExport": "FLYING_WORDS_DURATION"
+  },
+  "fracture": {
+    "card": "fracture",
+    "category": "opening",
+    "stem": "Fracture",
+    "rel": "opening/fracture/Fracture.tsx",
+    "durExport": "FRACTURE_DURATION"
+  },
+  "reticle-lock-on": {
+    "card": "fui-hud-moves",
+    "category": "effects",
+    "stem": "ReticleLockOn",
+    "rel": "effects/fui-hud-moves/ReticleLockOn.tsx",
+    "durExport": "RETICLE_LOCK_ON_DURATION"
+  },
+  "needle-sweep-selftest": {
+    "card": "gauge-readout-moves",
+    "category": "data",
+    "stem": "NeedleSweepSelftest",
+    "rel": "data/gauge-readout-moves/NeedleSweepSelftest.tsx",
+    "durExport": "NEEDLE_SWEEP_SELFTEST_DURATION"
+  },
+  "tape-scroll-fixed-pointer": {
+    "card": "gauge-readout-moves",
+    "category": "data",
+    "stem": "TapeScrollFixedPointer",
+    "rel": "data/gauge-readout-moves/TapeScrollFixedPointer.tsx",
+    "durExport": "TAPE_SCROLL_FIXED_POINTER_DURATION"
+  },
+  "glass-pill-dictation-typing": {
+    "card": "glass-pill-dictation-typing",
+    "category": "interaction",
+    "stem": "GlassPillDictationTyping",
+    "rel": "interaction/glass-pill-dictation-typing/GlassPillDictationTyping.tsx",
+    "durExport": "GLASS_PILL_DICTATION_TYPING_DURATION"
+  },
+  "glitch-cycle": {
+    "card": "glitch-cycle",
+    "category": "typography",
+    "stem": "GlitchCycle",
+    "rel": "typography/glitch-cycle/GlitchCycle.tsx",
+    "durExport": "GLITCH_CYCLE_DURATION"
+  },
+  "glow-orb-ambient": {
+    "card": "glow-flyline-moves",
+    "category": "effects",
+    "stem": "GlowOrbAmbient",
+    "rel": "effects/glow-flyline-moves/GlowOrbAmbient.tsx",
+    "durExport": "GLOW_ORB_AMBIENT_DURATION"
+  },
+  "flyline-arc": {
+    "card": "glow-flyline-moves",
+    "category": "effects",
+    "stem": "FlylineArc",
+    "rel": "effects/glow-flyline-moves/FlylineArc.tsx",
+    "durExport": "FLYLINE_ARC_DURATION"
+  },
+  "orb-flyline-relay": {
+    "card": "glow-flyline-moves",
+    "category": "effects",
+    "stem": "OrbFlylineRelay",
+    "rel": "effects/glow-flyline-moves/OrbFlylineRelay.tsx",
+    "durExport": "ORB_FLYLINE_RELAY_DURATION"
+  },
+  "gradient-transition": {
+    "card": "gradient-transition",
+    "category": "transition",
+    "stem": "GradientTransition",
+    "rel": "transition/gradient-transition/GradientTransition.tsx",
+    "durExport": "GRADIENT_TRANSITION_DURATION"
+  },
+  "gradient-word-sweep": {
+    "card": "gradient-word-sweep",
+    "category": "typography",
+    "stem": "GradientWordSweep",
+    "rel": "typography/gradient-word-sweep/GradientWordSweep.tsx",
+    "durExport": "GRADIENT_WORD_SWEEP_DURATION"
+  },
+  "grain-dissolve": {
+    "card": "grain-dissolve",
+    "category": "outro",
+    "stem": "GrainDissolve",
+    "rel": "outro/grain-dissolve/GrainDissolve.tsx",
+    "durExport": "GRAIN_DISSOLVE_DURATION"
+  },
+  "graze-face-tour": {
+    "card": "graze-face-tour",
+    "category": "camera",
+    "stem": "GrazeFaceTour",
+    "rel": "camera/graze-face-tour/GrazeFaceTour.tsx",
+    "durExport": "GRAZE_FACE_TOUR_DURATION"
+  },
+  "hashtag-to-pill-materialize": {
+    "card": "hashtag-to-pill-materialize",
+    "category": "interaction",
+    "stem": "HashtagToPillMaterialize",
+    "rel": "interaction/hashtag-to-pill-materialize/HashtagToPillMaterialize.tsx",
+    "durExport": "HASHTAG_TO_PILL_MATERIALIZE_DURATION"
+  },
+  "icon-field-colorize": {
+    "card": "icon-field-colorize",
+    "category": "opening",
+    "stem": "IconFieldColorize",
+    "rel": "opening/icon-field-colorize/IconFieldColorize.tsx",
+    "durExport": "ICON_FIELD_COLORIZE_DURATION"
+  },
+  "attention-bounce": {
+    "card": "icon-performance-moves",
+    "category": "effects",
+    "stem": "AttentionBounce",
+    "rel": "effects/icon-performance-moves/AttentionBounce.tsx",
+    "durExport": "ATTENTION_BOUNCE_DURATION"
+  },
+  "hit-counter": {
+    "card": "impact-feedback",
+    "category": "effects",
+    "stem": "HitCounter",
+    "rel": "effects/impact-feedback/HitCounter.tsx",
+    "durExport": "HIT_COUNTER_DURATION"
+  },
+  "anime-impact": {
+    "card": "impact-feedback",
+    "category": "effects",
+    "stem": "AnimeImpact",
+    "rel": "effects/impact-feedback/AnimeImpact.tsx",
+    "durExport": "ANIME_IMPACT_DURATION"
+  },
+  "integration-hub-map": {
+    "card": "integration-hub-map",
+    "category": "ui-entrance",
+    "stem": "IntegrationHubMap",
+    "rel": "ui-entrance/integration-hub-map/IntegrationHubMap.tsx",
+    "durExport": "INTEGRATION_HUB_MAP_DURATION"
+  },
+  "lead-word-zoom-assemble": {
+    "card": "lead-word-zoom-assemble",
+    "category": "typography",
+    "stem": "LeadWordZoomAssemble",
+    "rel": "typography/lead-word-zoom-assemble/LeadWordZoomAssemble.tsx",
+    "durExport": "LEAD_WORD_ZOOM_ASSEMBLE_DURATION"
+  },
+  "letterspace-materialize": {
+    "card": "letterspace-materialize",
+    "category": "opening",
+    "stem": "LetterspaceMaterialize",
+    "rel": "opening/letterspace-materialize/LetterspaceMaterialize.tsx",
+    "durExport": "LETTERSPACE_MATERIALIZE_DURATION"
+  },
+  "spotlight-sweep": {
+    "card": "light-play-moves",
+    "category": "effects",
+    "stem": "SpotlightSweepReveal",
+    "rel": "effects/light-play-moves/SpotlightSweepReveal.tsx",
+    "durExport": "SPOTLIGHT_SWEEP_REVEAL_DURATION"
+  },
+  "sheen-sweep": {
+    "card": "light-play-moves",
+    "category": "effects",
+    "stem": "SheenSweepRetry",
+    "rel": "effects/light-play-moves/SheenSweepRetry.tsx",
+    "durExport": "SHEEN_SWEEP_RETRY_DURATION"
+  },
+  "line-carry-transition": {
+    "card": "line-carry-transition",
+    "category": "transition",
+    "stem": "LineCarryTransition",
+    "rel": "transition/line-carry-transition/LineCarryTransition.tsx",
+    "durExport": "LINE_CARRY_TRANSITION_DURATION"
+  },
+  "list-reveal": {
+    "card": "list-reveal",
+    "category": "ui-entrance",
+    "stem": "ListReveal",
+    "rel": "ui-entrance/list-reveal/ListReveal.tsx",
+    "durExport": "LIST_REVEAL_DURATION"
+  },
+  "list-stack-press": {
+    "card": "list-stack-press",
+    "category": "ui-entrance",
+    "stem": "ListStackPress",
+    "rel": "ui-entrance/list-stack-press/ListStackPress.tsx",
+    "durExport": "LIST_STACK_PRESS_DURATION"
+  },
+  "logo-shrink-wordmark-lockup": {
+    "card": "logo-shrink-wordmark-lockup",
+    "category": "outro",
+    "stem": "LogoShrinkWordmarkLockup",
+    "rel": "outro/logo-shrink-wordmark-lockup/LogoShrinkWordmarkLockup.tsx",
+    "durExport": "LOGO_SHRINK_WORDMARK_LOCKUP_DURATION"
+  },
+  "magician-card-flourish": {
+    "card": "magician-card-flourish",
+    "category": "opening",
+    "stem": "MagicianCardFlourish",
+    "rel": "opening/magician-card-flourish/MagicianCardFlourish.tsx",
+    "durExport": "MAGICIAN_CARD_FLOURISH_DURATION"
+  },
+  "marker-underline-title": {
+    "card": "marker-underline-title",
+    "category": "typography",
+    "stem": "MarkerUnderlineTitle",
+    "rel": "typography/marker-underline-title/MarkerUnderlineTitle.tsx",
+    "durExport": "MARKER_UNDERLINE_TITLE_DURATION"
+  },
+  "mosaic-reframe": {
+    "card": "mosaic-reframe",
+    "category": "transition",
+    "stem": "MosaicReframe",
+    "rel": "transition/mosaic-reframe/MosaicReframe.tsx",
+    "durExport": "MOSAIC_REFRAME_DURATION"
+  },
+  "neon-frame-forerun": {
+    "card": "neon-frame-forerun",
+    "category": "ui-entrance",
+    "stem": "NeonFrameForerun",
+    "rel": "ui-entrance/neon-frame-forerun/NeonFrameForerun.tsx",
+    "durExport": "NEON_FRAME_FORERUN_DURATION"
+  },
+  "neon-frame-orbit-drop": {
+    "card": "neon-frame-orbit-drop",
+    "category": "ui-entrance",
+    "stem": "NeonFrameForerunOrbit",
+    "rel": "ui-entrance/neon-frame-orbit-drop/NeonFrameForerunOrbit.tsx",
+    "durExport": "NEON_FRAME_FORERUN_ORBIT_DURATION"
+  },
+  "neon-triple-marquee": {
+    "card": "neon-triple-marquee",
+    "category": "outro",
+    "stem": "NeonTripleMarquee",
+    "rel": "outro/neon-triple-marquee/NeonTripleMarquee.tsx",
+    "durExport": "NEON_TRIPLE_MARQUEE_DURATION"
+  },
+  "orbit-ring-title-open": {
+    "card": "orbit-ring-title-open",
+    "category": "opening",
+    "stem": "OrbitRingTitleOpen",
+    "rel": "opening/orbit-ring-title-open/OrbitRingTitleOpen.tsx",
+    "durExport": "ORBIT_RING_TITLE_OPEN_DURATION"
+  },
+  "outline-word-fill": {
+    "card": "outline-word-fill",
+    "category": "typography",
+    "stem": "OutlineWordFill",
+    "rel": "typography/outline-word-fill/OutlineWordFill.tsx",
+    "durExport": "OUTLINE_WORD_FILL_DURATION"
+  },
+  "outro-group-photo-launch": {
+    "card": "outro-group-photo-launch",
+    "category": "outro",
+    "stem": "OutroGroupPhotoLaunch",
+    "rel": "outro/outro-group-photo-launch/OutroGroupPhotoLaunch.tsx",
+    "durExport": "OUTRO_GROUP_PHOTO_LAUNCH_DURATION"
+  },
+  "tilt-reveal": {
+    "card": "overhead-camera-moves",
+    "category": "camera",
+    "stem": "TiltReveal",
+    "rel": "camera/overhead-camera-moves/TiltReveal.tsx",
+    "durExport": "TILT_REVEAL_DURATION"
+  },
+  "overhead-tabletop-drop": {
+    "card": "overhead-camera-moves",
+    "category": "camera",
+    "stem": "OverheadTabletopDrop",
+    "rel": "camera/overhead-camera-moves/OverheadTabletopDrop.tsx",
+    "durExport": "OVERHEAD_TABLETOP_DROP_DURATION"
+  },
+  "barn-door-split": {
+    "card": "page-turn-transitions",
+    "category": "transition",
+    "stem": "BarnDoorSplit",
+    "rel": "transition/page-turn-transitions/BarnDoorSplit.tsx",
+    "durExport": "BARN_DOOR_SPLIT_DURATION"
+  },
+  "page-waterfall-wall": {
+    "card": "page-waterfall-wall",
+    "category": "ui-entrance",
+    "stem": "PageWaterfallWall",
+    "rel": "ui-entrance/page-waterfall-wall/PageWaterfallWall.tsx",
+    "durExport": "PAGE_WATERFALL_WALL_DURATION"
+  },
+  "comic-panel-split": {
+    "card": "panel-grid-moves",
+    "category": "rhythm",
+    "stem": "ComicPanelSplit",
+    "rel": "rhythm/panel-grid-moves/ComicPanelSplit.tsx",
+    "durExport": "COMIC_PANEL_SPLIT_DURATION"
+  },
+  "paper-title-card": {
+    "card": "paper-title-card",
+    "category": "typography",
+    "stem": "PaperTitleCard",
+    "rel": "typography/paper-title-card/PaperTitleCard.tsx",
+    "durExport": "PAPER_TITLE_CARD_DURATION"
+  },
+  "picker-carousel-feature-cycle": {
+    "card": "picker-carousel-feature-cycle",
+    "category": "interaction",
+    "stem": "PickerCarouselFeatureCycle",
+    "rel": "interaction/picker-carousel-feature-cycle/PickerCarouselFeatureCycle.tsx",
+    "durExport": "PICKER_CAROUSEL_FEATURE_CYCLE_DURATION"
+  },
+  "pill-chip-slot-cycle-handled": {
+    "card": "pill-chip-slot-cycle-handled",
+    "category": "typography",
+    "stem": "PillChipSlotCycleHandled",
+    "rel": "typography/pill-chip-slot-cycle-handled/PillChipSlotCycleHandled.tsx",
+    "durExport": "PILL_CHIP_SLOT_CYCLE_HANDLED_DURATION"
+  },
+  "pill-slot-cycle": {
+    "card": "pill-slot-cycle",
+    "category": "typography",
+    "stem": "PillSlotCycle",
+    "rel": "typography/pill-slot-cycle/PillSlotCycle.tsx",
+    "durExport": "PILL_SLOT_CYCLE_DURATION"
+  },
+  "ink-bleed-reveal": {
+    "card": "print-texture-transitions",
+    "category": "transition",
+    "stem": "InkBleedReveal",
+    "rel": "transition/print-texture-transitions/InkBleedReveal.tsx",
+    "durExport": "INK_BLEED_REVEAL_DURATION"
+  },
+  "product-card-progressive-assemble": {
+    "card": "product-card-progressive-assemble",
+    "category": "ui-entrance",
+    "stem": "ProductCardProgressiveAssemble",
+    "rel": "ui-entrance/product-card-progressive-assemble/ProductCardProgressiveAssemble.tsx",
+    "durExport": "PRODUCT_CARD_PROGRESSIVE_ASSEMBLE_DURATION"
+  },
+  "quad-split-parallel-scenes": {
+    "card": "quad-split-parallel-scenes",
+    "category": "rhythm",
+    "stem": "QuadSplitParallelScenes",
+    "rel": "rhythm/quad-split-parallel-scenes/QuadSplitParallelScenes.tsx",
+    "durExport": "QUAD_SPLIT_PARALLEL_SCENES_DURATION"
+  },
+  "radial-ripple-phone-chips": {
+    "card": "radial-ripple-phone-chips",
+    "category": "effects",
+    "stem": "RadialRipplePhoneChips",
+    "rel": "effects/radial-ripple-phone-chips/RadialRipplePhoneChips.tsx",
+    "durExport": "RADIAL_RIPPLE_PHONE_CHIPS_DURATION"
+  },
+  "radial-wave": {
+    "card": "radial-wave",
+    "category": "ui-entrance",
+    "stem": "RadialWave",
+    "rel": "ui-entrance/radial-wave/RadialWave.tsx",
+    "durExport": "RADIAL_WAVE_DURATION"
+  },
+  "research-card-stack-scroll": {
+    "card": "research-card-stack-scroll",
+    "category": "ui-entrance",
+    "stem": "ResearchCardStackScroll",
+    "rel": "ui-entrance/research-card-stack-scroll/ResearchCardStackScroll.tsx",
+    "durExport": "RESEARCH_CARD_STACK_SCROLL_DURATION"
+  },
+  "jump-cut-punch-in": {
+    "card": "rhythm-interrupt-moves",
+    "category": "rhythm",
+    "stem": "JumpCutPunchIn",
+    "rel": "rhythm/rhythm-interrupt-moves/JumpCutPunchIn.tsx",
+    "durExport": "JUMP_CUT_PUNCH_IN_DURATION"
+  },
+  "misregistration-hit": {
+    "card": "riso-print-hits",
+    "category": "effects",
+    "stem": "RisoMisregistrationHit",
+    "rel": "effects/riso-print-hits/RisoMisregistrationHit.tsx",
+    "durExport": "RISO_MISREGISTRATION_HIT_DURATION"
+  },
+  "row-embed": {
+    "card": "row-embed",
+    "category": "ui-entrance",
+    "stem": "RowEmbed",
+    "rel": "ui-entrance/row-embed/RowEmbed.tsx",
+    "durExport": "ROW_EMBED_DURATION"
+  },
+  "sakuga-timing-shift": {
+    "card": "sakuga-timing-shift",
+    "category": "rhythm",
+    "stem": "SakugaTimingShift",
+    "rel": "rhythm/sakuga-timing-shift/SakugaTimingShift.tsx",
+    "durExport": "SAKUGA_TIMING_SHIFT_DURATION"
+  },
+  "scan-bracket-sweep": {
+    "card": "scan-bracket-sweep",
+    "category": "effects",
+    "stem": "ScanBracketSweep",
+    "rel": "effects/scan-bracket-sweep/ScanBracketSweep.tsx",
+    "durExport": "SCAN_BRACKET_SWEEP_DURATION"
+  },
+  "scanline-annotate-focus": {
+    "card": "scanline-annotate-focus",
+    "category": "effects",
+    "stem": "ScanlineAnnotateFocus",
+    "rel": "effects/scanline-annotate-focus/ScanlineAnnotateFocus.tsx",
+    "durExport": "SCANLINE_ANNOTATE_FOCUS_DURATION"
+  },
+  "scanline-assemble-flyin": {
+    "card": "scanline-assemble-flyin",
+    "category": "effects",
+    "stem": "ScanlineAssembleFlyin",
+    "rel": "effects/scanline-assemble-flyin/ScanlineAssembleFlyin.tsx",
+    "durExport": "SCANLINE_ASSEMBLE_FLYIN_DURATION"
+  },
+  "changelog-scroll-brake": {
+    "card": "scroll-brake-moves",
+    "category": "data",
+    "stem": "ChangelogScrollBrake",
+    "rel": "data/scroll-brake-moves/ChangelogScrollBrake.tsx",
+    "durExport": "CHANGELOG_SCROLL_BRAKE_DURATION"
+  },
+  "brake-reticle-lock": {
+    "card": "scroll-brake-moves",
+    "category": "data",
+    "stem": "BrakeReticleLock",
+    "rel": "data/scroll-brake-moves/BrakeReticleLock.tsx",
+    "durExport": "BRAKE_RETICLE_LOCK_DURATION"
+  },
+  "segmented-thumb-hero": {
+    "card": "segmented-thumb-hero",
+    "category": "interaction",
+    "stem": "SegmentedThumbHero",
+    "rel": "interaction/segmented-thumb-hero/SegmentedThumbHero.tsx",
+    "durExport": "SEGMENTED_THUMB_HERO_DURATION"
+  },
+  "kanada-perspective-snap": {
+    "card": "slam-entrance-moves",
+    "category": "effects",
+    "stem": "KanadaPerspectiveSnap",
+    "rel": "effects/slam-entrance-moves/KanadaPerspectiveSnap.tsx",
+    "durExport": "KANADA_PERSPECTIVE_SNAP_DURATION"
+  },
+  "score-slam": {
+    "card": "slam-entrance-moves",
+    "category": "effects",
+    "stem": "ScoreSlam",
+    "rel": "effects/slam-entrance-moves/ScoreSlam.tsx",
+    "durExport": "SCORE_SLAM_DURATION"
+  },
+  "impact-burst-kit": {
+    "card": "slam-entrance-moves",
+    "category": "effects",
+    "stem": "ImpactBurstKit",
+    "rel": "effects/slam-entrance-moves/ImpactBurstKit.tsx",
+    "durExport": "IMPACT_BURST_KIT_DURATION"
+  },
+  "exploded-view": {
+    "card": "space-camera-moves",
+    "category": "camera",
+    "stem": "ExplodedView",
+    "rel": "camera/space-camera-moves/ExplodedView.tsx",
+    "durExport": "EXPLODED_VIEW_DURATION"
+  },
+  "drone-dive-landing": {
+    "card": "space-camera-moves",
+    "category": "camera",
+    "stem": "DroneDiveLanding",
+    "rel": "camera/space-camera-moves/DroneDiveLanding.tsx",
+    "durExport": "DRONE_DIVE_LANDING_DURATION"
+  },
+  "freeze-annotate": {
+    "card": "speed-ramp-freeze",
+    "category": "rhythm",
+    "stem": "FreezeAnnotateReal",
+    "rel": "rhythm/speed-ramp-freeze/FreezeAnnotateReal.tsx",
+    "durExport": "FREEZEANNOTATE_DUR"
+  },
+  "spotlight-hero-card": {
+    "card": "spotlight-hero-card",
+    "category": "opening",
+    "stem": "SpotlightHeroCard",
+    "rel": "opening/spotlight-hero-card/SpotlightHeroCard.tsx",
+    "durExport": "SPOTLIGHT_HERO_CARD_DURATION"
+  },
+  "glow-wake-sleep-panel": {
+    "card": "spotlight-sweep-moves",
+    "category": "effects",
+    "stem": "GlowWakeSleepPanel",
+    "rel": "effects/spotlight-sweep-moves/GlowWakeSleepPanel.tsx",
+    "durExport": "GLOW_WAKE_SLEEP_PANEL_DURATION"
+  },
+  "slide-spotlight-pan": {
+    "card": "spotlight-sweep-moves",
+    "category": "effects",
+    "stem": "SlideSpotlightPan",
+    "rel": "effects/spotlight-sweep-moves/SlideSpotlightPan.tsx",
+    "durExport": "SLIDE_SPOTLIGHT_PAN_DURATION"
+  },
+  "corner-spotlight-reveal": {
+    "card": "spotlight-sweep-moves",
+    "category": "effects",
+    "stem": "CornerSpotlightReveal",
+    "rel": "effects/spotlight-sweep-moves/CornerSpotlightReveal.tsx",
+    "durExport": "CORNER_SPOTLIGHT_REVEAL_DURATION"
+  },
+  "steep-tilt-glide": {
+    "card": "steep-tilt-glide",
+    "category": "camera",
+    "stem": "SteepTiltGlide",
+    "rel": "camera/steep-tilt-glide/SteepTiltGlide.tsx",
+    "durExport": "STEEP_TILT_GLIDE_DURATION"
+  },
+  "stroke-segment-build": {
+    "card": "stroke-segment-build",
+    "category": "opening",
+    "stem": "StrokeSegmentBuild",
+    "rel": "opening/stroke-segment-build/StrokeSegmentBuild.tsx",
+    "durExport": "STROKE_SEGMENT_BUILD_DURATION"
+  },
+  "glitch-displace": {
+    "card": "tear-streak-transitions",
+    "category": "transition",
+    "stem": "GlitchDisplace",
+    "rel": "transition/tear-streak-transitions/GlitchDisplace.tsx",
+    "durExport": "GLITCH_DISPLACE_DURATION"
+  },
+  "bullet-time-freeze-orbit": {
+    "card": "tension-camera-moves",
+    "category": "camera",
+    "stem": "BulletTimeFreezeOrbit",
+    "rel": "camera/tension-camera-moves/BulletTimeFreezeOrbit.tsx",
+    "durExport": "BULLET_TIME_FREEZE_ORBIT_DURATION"
+  },
+  "pull-back-isolation": {
+    "card": "tension-camera-moves",
+    "category": "camera",
+    "stem": "PullBackIsolation",
+    "rel": "camera/tension-camera-moves/PullBackIsolation.tsx",
+    "durExport": "PULL_BACK_ISOLATION_DURATION"
+  },
+  "terminal-3d": {
+    "card": "terminal-3d",
+    "category": "camera",
+    "stem": "Terminal3D",
+    "rel": "camera/terminal-3d/Terminal3D.tsx",
+    "durExport": "TERMINAL_3D_DURATION"
+  },
+  "text-as-mask": {
+    "card": "text-as-mask",
+    "category": "opening",
+    "stem": "TextAsMask",
+    "rel": "opening/text-as-mask/TextAsMask.tsx",
+    "durExport": "TEXT_AS_MASK_DURATION"
+  },
+  "text-column-converge": {
+    "card": "text-column-converge",
+    "category": "typography",
+    "stem": "TextColumnConverge",
+    "rel": "typography/text-column-converge/TextColumnConverge.tsx",
+    "durExport": "TEXT_COLUMN_CONVERGE_DURATION"
+  },
+  "theme-sweep-toggle": {
+    "card": "theme-switch-moves",
+    "category": "interaction",
+    "stem": "ThemeSweepToggle",
+    "rel": "interaction/theme-switch-moves/ThemeSweepToggle.tsx",
+    "durExport": "THEME_SWEEP_TOGGLE_DURATION"
+  },
+  "palette-theme-ripple": {
+    "card": "theme-switch-moves",
+    "category": "interaction",
+    "stem": "PaletteThemeRipple",
+    "rel": "interaction/theme-switch-moves/PaletteThemeRipple.tsx",
+    "durExport": "PALETTE_THEME_RIPPLE_DURATION"
+  },
+  "timeline-travel": {
+    "card": "timeline-travel",
+    "category": "data",
+    "stem": "TimelineTravel",
+    "rel": "data/timeline-travel/TimelineTravel.tsx",
+    "durExport": "TIMELINE_TRAVEL_DURATION"
+  },
+  "title-demote-to-label": {
+    "card": "title-demote-to-label",
+    "category": "typography",
+    "stem": "TitleDemoteToLabel",
+    "rel": "typography/title-demote-to-label/TitleDemoteToLabel.tsx",
+    "durExport": "TITLE_DEMOTE_TO_LABEL_DURATION"
+  },
+  "trailer-bumper": {
+    "card": "trailer-grammar-moves",
+    "category": "rhythm",
+    "stem": "TrailerBumper",
+    "rel": "rhythm/trailer-grammar-moves/TrailerBumper.tsx",
+    "durExport": "TRAILER_BUMPER_DURATION"
+  },
+  "invisible-cut": {
+    "card": "transition-hidden-cut",
+    "category": "transition",
+    "stem": "InvisibleCut",
+    "rel": "transition/transition-hidden-cut/InvisibleCut.tsx",
+    "durExport": "INVISIBLE_CUT_DURATION"
+  },
+  "versus-slam": {
+    "card": "transition-hidden-cut",
+    "category": "transition",
+    "stem": "VersusSlam",
+    "rel": "transition/transition-hidden-cut/VersusSlam.tsx",
+    "durExport": "VERSUS_SLAM_DURATION"
+  },
+  "light-leak-burn": {
+    "card": "transition-hidden-cut",
+    "category": "transition",
+    "stem": "LightLeakBurn",
+    "rel": "transition/transition-hidden-cut/LightLeakBurn.tsx",
+    "durExport": "LIGHT_LEAK_BURN_DURATION"
+  },
+  "letterform-zoom": {
+    "card": "transition-travel",
+    "category": "transition",
+    "stem": "LetterformZoom",
+    "rel": "transition/transition-travel/LetterformZoom.tsx",
+    "durExport": "LETTERFORM_ZOOM_DURATION"
+  },
+  "type-and-filter": {
+    "card": "type-and-filter",
+    "category": "interaction",
+    "stem": "TypeAndFilter",
+    "rel": "interaction/type-and-filter/TypeAndFilter.tsx",
+    "durExport": "TYPE_AND_FILTER_DURATION"
+  },
+  "split-text-stagger": {
+    "card": "type-assembly-moves",
+    "category": "typography",
+    "stem": "SplitTextStagger",
+    "rel": "typography/type-assembly-moves/SplitTextStagger.tsx",
+    "durExport": "SPLIT_TEXT_STAGGER_DURATION"
+  },
+  "drift-assembly": {
+    "card": "type-assembly-moves",
+    "category": "typography",
+    "stem": "LetterformDriftAssembly",
+    "rel": "typography/type-assembly-moves/LetterformDriftAssembly.tsx",
+    "durExport": "LETTERFORM_DRIFT_ASSEMBLY_DURATION"
+  },
+  "text-on-path": {
+    "card": "type-assembly-moves",
+    "category": "typography",
+    "stem": "TextOnPath",
+    "rel": "typography/type-assembly-moves/TextOnPath.tsx",
+    "durExport": "TEXT_ON_PATH_DURATION"
+  },
+  "letter-drop-physics": {
+    "card": "type-entrance-moves",
+    "category": "typography",
+    "stem": "LetterDropPhysics",
+    "rel": "typography/type-entrance-moves/LetterDropPhysics.tsx",
+    "durExport": "LETTER_DROP_PHYSICS_DURATION"
+  },
+  "font-weight-pump": {
+    "card": "type-rhythm-sync",
+    "category": "typography",
+    "stem": "FontWeightPump",
+    "rel": "typography/type-rhythm-sync/FontWeightPump.tsx",
+    "durExport": "FONT_WEIGHT_PUMP_DURATION"
+  },
+  "karaoke-fill-sync": {
+    "card": "type-rhythm-sync",
+    "category": "typography",
+    "stem": "KaraokeFillSync",
+    "rel": "typography/type-rhythm-sync/KaraokeFillSync.tsx",
+    "durExport": "KARAOKE_FILL_SYNC_DURATION"
+  },
+  "error-retype": {
+    "card": "typewriter-moves",
+    "category": "typography",
+    "stem": "TypewriterErrorRetype",
+    "rel": "typography/typewriter-moves/TypewriterErrorRetype.tsx",
+    "durExport": "TYPEWRITER_ERROR_RETYPE_DURATION"
+  },
+  "ui-strip-away-outro": {
+    "card": "ui-strip-away-outro",
+    "category": "outro",
+    "stem": "UiStripAwayOutro",
+    "rel": "outro/ui-strip-away-outro/UiStripAwayOutro.tsx",
+    "durExport": "UI_STRIP_AWAY_OUTRO_DURATION"
+  },
+  "icon-flip-bloom": {
+    "card": "ui-to-brand-morph",
+    "category": "outro",
+    "stem": "IconFlipBloomLogo",
+    "rel": "outro/ui-to-brand-morph/IconFlipBloomLogo.tsx",
+    "durExport": "ICON_FLIP_BLOOM_LOGO_DURATION"
+  },
+  "value-stagger-gradient": {
+    "card": "value-stagger-gradient",
+    "category": "ui-entrance",
+    "stem": "ValueStaggerGradient",
+    "rel": "ui-entrance/value-stagger-gradient/ValueStaggerGradient.tsx",
+    "durExport": "VALUE_STAGGER_GRADIENT_DURATION"
+  },
+  "vertical-word-roll-blur-cycle": {
+    "card": "vertical-word-roll-blur-cycle",
+    "category": "typography",
+    "stem": "VerticalWordRollBlurCycle",
+    "rel": "typography/vertical-word-roll-blur-cycle/VerticalWordRollBlurCycle.tsx",
+    "durExport": "VERTICAL_WORD_ROLL_BLUR_CYCLE_DURATION"
+  },
+  "voice-waveform-live": {
+    "card": "voice-waveform-live",
+    "category": "interaction",
+    "stem": "VoiceWaveformLive",
+    "rel": "interaction/voice-waveform-live/VoiceWaveformLive.tsx",
+    "durExport": "VOICE_WAVEFORM_LIVE_DURATION"
+  },
+  "bento-light-up": {
+    "card": "wall-reveal-moves",
+    "category": "ui-entrance",
+    "stem": "BentoLightUp",
+    "rel": "ui-entrance/wall-reveal-moves/BentoLightUp.tsx",
+    "durExport": "BENTO_LIGHT_UP_DURATION"
+  },
+  "wireframe-draw-on": {
+    "card": "wall-reveal-moves",
+    "category": "ui-entrance",
+    "stem": "WireframeDrawOn",
+    "rel": "ui-entrance/wall-reveal-moves/WireframeDrawOn.tsx",
+    "durExport": "WIREFRAME_DRAW_ON_DURATION"
+  },
+  "white-flash-logo-simplify-cut": {
+    "card": "white-flash-logo-simplify-cut",
+    "category": "transition",
+    "stem": "WhiteFlashLogoSimplifyCut",
+    "rel": "transition/white-flash-logo-simplify-cut/WhiteFlashLogoSimplifyCut.tsx",
+    "durExport": "WHITE_FLASH_LOGO_SIMPLIFY_CUT_DURATION"
+  },
+  "blinds-slice": {
+    "card": "wipe-transitions",
+    "category": "transition",
+    "stem": "BlindsSlice",
+    "rel": "transition/wipe-transitions/BlindsSlice.tsx",
+    "durExport": "BLINDS_SLICE_DURATION"
+  },
+  "word-relay-filmstrip": {
+    "card": "word-relay-filmstrip",
+    "category": "typography",
+    "stem": "WordRelayFilmstrip",
+    "rel": "typography/word-relay-filmstrip/WordRelayFilmstrip.tsx",
+    "durExport": "WORD_RELAY_FILMSTRIP_DURATION"
+  },
+  "word-relay-geometry": {
+    "card": "word-relay-geometry",
+    "category": "typography",
+    "stem": "WordRelayGeometry",
+    "rel": "typography/word-relay-geometry/WordRelayGeometry.tsx",
+    "durExport": "WORD_RELAY_GEOMETRY_DURATION"
+  },
+  "crash-zoom-punch": {
+    "card": "crash-zoom-punch",
+    "category": "camera",
+    "stem": "CrashZoomReal",
+    "rel": "camera/crash-zoom-punch/CrashZoomReal.tsx",
+    "durExport": "CRASHZOOM_DUR"
+  },
+  "whip-pan": {
+    "card": "shot-transitions",
+    "category": "transition",
+    "stem": "WhipBrakeReal",
+    "rel": "transition/shot-transitions/WhipBrakeReal.tsx",
+    "durExport": "WHIPBRAKE_DUR"
+  },
+  "mask-wipe": {
+    "card": "shot-transitions",
+    "category": "transition",
+    "stem": "PortalWipeV2",
+    "rel": "transition/shot-transitions/PortalWipeV2.tsx",
+    "durExport": "PORTAL_WIPE_V2_DURATION"
+  },
+  "flash-cut": {
+    "card": "shot-transitions",
+    "category": "transition",
+    "stem": "FlashCut",
+    "rel": "../lib/FlashCut.tsx",
+    "durExport": null
+  },
+  "input-morph-assemble": {
+    "card": "ui-to-brand-morph",
+    "category": "outro",
+    "stem": "InputMorphsIntoLogo",
+    "rel": "outro/ui-to-brand-morph/InputMorphsIntoLogo.tsx",
+    "durExport": "INPUT_MORPHS_INTO_LOGO_DURATION"
+  }
+}

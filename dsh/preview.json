@@ -263,21 +263,21 @@
       ]
     },
     {
-      "name": "video-factory",
-      "title": "Video（自动剪辑成片）",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
+      "name": "video-shotcraft",
+      "title": "Video Shotcraft（动效导演与剪辑成片）",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
       "repository": {
         "url": "https://github.com/partme-ai/full-aigc-plugins.git"
       },
       "versions": [
         {
-          "version": "0.5.3-preview.20261227.19",
+          "version": "0.6.1-preview.20261227.19",
           "publishTimestamp": 1798640449,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
             "commit": "cf60e583305c333bda4961234acbb20b8de9f7b6",
-            "path": "plugins/preview/video-factory"
+            "path": "plugins/preview/video-shotcraft"
           }
         }
       ]
