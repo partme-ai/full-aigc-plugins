@@ -39,3 +39,11 @@ LightCraft 的 Nikon D2H NEF 和 PrintCraft 的两个 OCR 模型由 Git 检出�
 - [业务矩阵 38919319402](https://github.com/partme-ai/full-aigc-plugins/actions/runs/38919319402)：13/13 通过，共 52 次原生 CLI 进程调用（其中 13 次为版本检查）。
 - 同提交 [安装与原生 MCP 矩阵 38919319215](https://github.com/partme-ai/full-aigc-plugins/actions/runs/38919319215)：12 项回归测试与 13/13 安装调用通过。
 - 执行代码提交：`a898152`；各官方运行时版本与摘要见固定锁文件。失败首轮保留于 [38918983837](https://github.com/partme-ai/full-aigc-plugins/actions/runs/38918983837)。
+
+## 固定 RAW 与 OCR 输入后的 Windows 回归（2026-12-31）
+
+[Windows Server 2022 CLI 业务矩阵](https://github.com/partme-ai/full-aigc-plugins/actions/runs/52887842060)在提交 `9c4dd9208393508a810e20a307687b3ec1b1fab2` 上首次运行 13/13 通过。13 份制品中的 `result.json` 和 `calls.json` 共记录 237 条场景结果、2,201 次原生进程调用（包括版本和命令查询），所有进程退出码为 0。
+
+- [LightCraft](https://github.com/partme-ai/full-aigc-plugins/actions/runs/52887842060/job/163732313845) 使用原锁定的 Nikon D2H NEF。CLI 报告完整 RAW 解码，调整曝光后 1600 × 1056 输出像素发生变化，重开后的 RGB 与调整后逐字节一致。
+- [PrintCraft](https://github.com/partme-ai/full-aigc-plugins/actions/runs/52887842060/job/163732313918) 使用两份原锁定模型，从无文字层的扫描件识别出 PAGE ONE、PUBLIC KEEP 和 CONFIDENTIAL。600 × 400 扫描页添加英文文字层前后的 RGB 一致。
+- [Windows 打包回归与原生安装](https://github.com/partme-ai/full-aigc-plugins/actions/runs/52887842015)通过 221 项回归和 13 项安装检查，覆盖缺失、损坏和长度错误的固定输入。[市场聚合校验](https://github.com/partme-ai/full-aigc-plugins/actions/runs/52887842038)在 Windows 和 Ubuntu 通过。

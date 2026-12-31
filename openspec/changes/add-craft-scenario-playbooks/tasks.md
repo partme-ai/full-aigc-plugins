@@ -15,4 +15,4 @@
 
 - [ ] 核对13个官方最新发布与主线能力差异，补齐插件运行时、工具参数和场景指导，执行受影响的原生业务及内嵌编辑回归。
 
-- [ ] 固定 Windows 回归的 LightCraft RAW 样本及 PrintCraft OCR 模型，拒绝损坏或缺失的输入，在 Windows CLI 矩阵验证真实显影与文字识别。
+- [x] 固定 Windows 回归的 LightCraft RAW 样本及 PrintCraft OCR 模型，拒绝损坏或缺失的输入，在 Windows CLI 矩阵验证真实显影与文字识别。
