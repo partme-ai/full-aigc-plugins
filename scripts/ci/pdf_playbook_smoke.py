@@ -7,7 +7,7 @@ import re
 import zlib
 
 from craft_cli_windows import require
-from craft_windows import download
+from craft_windows import stage_fixture
 from photo_playbook_smoke import rgb_pixels
 
 
@@ -167,7 +167,7 @@ def run_playbooks(r, path):
         model_dir = original / 'ocr-models'
         model_dir.mkdir()
         for model in json.loads(Path(__file__).with_name('pdf_ocr_models.lock.json').read_text(encoding='utf-8')):
-            download(model['url'], model_dir / model['file'], model['sha256'])
+            stage_fixture(model_dir / model['file'], model)
         os.environ['PDFCRAFT_MODELS'] = str(model_dir)
         require(json.loads(r.run('run', 'ocr_status'))['available'], 'Official OCR models not available')
         files = {json.loads(file.read_text(encoding='utf-8'))['id']:file for file in Path(path).glob('printcraft-*/references/craft-steps.json')}

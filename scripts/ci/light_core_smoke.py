@@ -3,8 +3,7 @@ import hashlib
 import json
 from pathlib import Path
 import re
-from urllib.parse import quote
-from craft_windows import download
+from craft_windows import stage_fixture
 from craft_cli_windows import png_fixture
 from media_playbook_smoke import image_fixture
 from photo_playbook_smoke import rgb_pixels
@@ -63,8 +62,7 @@ def run_core(r, skill_root):
             elif name == 'raw-develop':
                 lock = json.loads(Path(__file__).with_name('light_raw_fixture.lock.json').read_text(encoding='utf-8'))
                 target = r.work / 'camera.nef'
-                download(quote(lock['sourceUrl'], safe=':/?=&'), target, lock['sha256'])
-                assert target.stat().st_size == lock['bytes'], 'Wrong fixed RAW fixture size'
+                stage_fixture(target, lock)
                 sample_name = 'camera.nef'
                 imports = [sample_name, 'guard.png']
             sources = {p: hashlib.sha256((r.work / p).read_bytes()).hexdigest() for p in imports}

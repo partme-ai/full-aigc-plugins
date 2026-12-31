@@ -78,6 +78,17 @@ def extract_package(archive, destination, name, root_name=None):
     return root
 
 
+def stage_fixture(target, lock):
+    """只复制通过锁文件校验的原始场景输入。"""
+    source = Path(__file__).with_name('fixtures') / target.name
+    data = source.read_bytes()
+    if 'bytes' in lock and len(data) != lock['bytes']:
+        raise ValueError('Fixture size mismatch: ' + target.name)
+    if hashlib.sha256(data).hexdigest() != lock['sha256']:
+        raise ValueError('Fixture checksum mismatch: ' + target.name)
+    target.write_bytes(data)
+
+
 def download(url, target, digest):
     if urlparse(url).scheme != 'https' or not re.fullmatch(r'[0-9a-f]{64}', digest):
         raise ValueError('HTTPS URL and SHA-256 required')

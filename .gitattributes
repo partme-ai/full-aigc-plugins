@@ -20,3 +20,8 @@ antigravity/bulk/** -text
 skills/** -text
 /skills export-ignore
 /gemini-extension.json export-ignore
+
+# 真实 RAW 和 OCR 输入只供 CI 检出，避免进入市场源码归档。
+/scripts/ci/fixtures export-ignore
+/scripts/ci/fixtures/*.nef binary
+/scripts/ci/fixtures/*.rten binary

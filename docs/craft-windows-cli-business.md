@@ -6,6 +6,8 @@
 
 `scripts/ci/craft_cli_windows.lock.json` 记录官方 Windows x64 portable ZIP 的版本、URL 和 SHA-256。ZIP 内包含原生 CLI；并非只有独立命名的 CLI ZIP 才能提供 Windows CLI。保留 portable 包相邻运行资源，不单独搬走 exe，不修改官方代码。
 
+LightCraft 的 Nikon D2H NEF 和 PrintCraft 的两个 OCR 模型由 Git 检出，见[固定输入与许可](../scripts/ci/fixtures/README.md)。本地复现请用 Git 检出，市场源码 ZIP 排除了这些文件。原始下载地址只用于溯源，场景执行前校验原锁文件中的 SHA-256 和已声明的大小。文件缺失或损坏会终止对应场景。官方 CLI 运行包和固定版本的场景技能仍需联网获取。
+
 | 插件 | 官方 CLI 版本 | 业务操作与断言 |
 | --- | --- | --- |
 | CADCraft | 0.7.0 | 创建圆、保存 DXF、新进程检查实体数量、导出 SVG |
