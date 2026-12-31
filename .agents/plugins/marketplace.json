@@ -1,9 +1,13 @@
 {
   "name": "full-aigc-plugins",
+  "description": "Full AIGC plugin marketplace for Codex, ZCode, and Kimi Code: image, video, audio, music, 3D, and multimodal content creation.",
   "owner": {
-    "name": "PartMe.AI"
+    "name": "PartMe.AI",
+    "url": "https://github.com/partme-ai"
   },
-  "description": "Full AIGC Plugins",
+  "interface": {
+    "displayName": "Full AIGC Plugins（内容生成工具）"
+  },
   "plugins": [
     {
       "name": "blender-design",

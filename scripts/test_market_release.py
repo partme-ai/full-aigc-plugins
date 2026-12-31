@@ -6,13 +6,36 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from build_preview import HOSTS, ROOT, read
+from build_market_release import VERSION, release_codex_market
+from build_preview import HOSTS, MARKETS, ROOT, catalogs, read
 from check_preview import file_hashes
 
 BASE = Path(os.environ.get("AIGC_TEST_PREVIEW", ROOT / "plugins/preview"))
 
 
 class MarketRelease(unittest.TestCase):
+    def test_codex_marketplace_identity(self):
+        catalog = read(ROOT / "catalog.json")
+        self.assertEqual(catalog["displayName"], "Full AIGC Plugins（内容生成工具）")
+        with tempfile.TemporaryDirectory() as tmp:
+            catalogs(Path(tmp), [])
+            for root in (ROOT, ROOT / "channels/production", Path(tmp)):
+                with self.subTest(root=root):
+                    market = read(root / MARKETS[1])
+                    self.assertEqual(market["name"], "full-aigc-plugins")
+                    self.assertEqual(market.get("interface", {}).get("displayName"),
+                                     catalog["displayName"])
+                    self.assertEqual(market["owner"]["url"], "https://github.com/partme-ai")
+                    self.assertEqual(market["description"], catalog["description"])
+
+    def test_legacy_preview_keeps_plugin_names_separate_from_market(self):
+        catalog = read(ROOT / "catalog.json")
+        catalog["displayName"] = "新市场名称"
+        entry = {"name": "example", "interface": {"displayName": "插件名", "logo": "./logo.png"}}
+        market = release_codex_market(catalog, [entry])
+        self.assertEqual(market["interface"]["displayName"], catalog["displayName"])
+        self.assertEqual(market["plugins"][0]["interface"], {"displayName": "插件名"})
+
     def test_preview_inputs_match_catalog_sources(self):
         catalog = read(ROOT / "catalog.json")
         pins = read(ROOT / "scripts/preview-inputs.json")
@@ -24,7 +47,9 @@ class MarketRelease(unittest.TestCase):
     def test_release(self):
         catalog = read(ROOT / "catalog.json")
         release = read(ROOT / "market-release.json")
-        self.assertEqual(release["release"], "1.0.8")
+        self.assertEqual(VERSION, "1.0.9")
+        self.assertEqual(release["release"], VERSION)
+        self.assertEqual(read(ROOT / "gemini-extension.json")["version"], VERSION)
         self.assertEqual(release["verifiedCommit"], "2c3c02221c11922485f18856797592195d3480c8")
         entries = release["plugins"]
         stable = {p["id"]: p["version"] for p in catalog["plugins"]}

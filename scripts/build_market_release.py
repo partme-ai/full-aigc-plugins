@@ -6,14 +6,24 @@ import shutil
 import subprocess
 from pathlib import Path
 
-from build_preview import HOSTS, MARKETS, ROOT, read, write
+from build_preview import HOSTS, MARKETS, ROOT, codex_marketplace, read, write
 from gemini_market import generate
 from host_preview import CODEX, codex_copy, google_archive
 from preview_integrity import verify_lock
 from stage_preview import REPO, REF, archive
 
 ACCEPTED = "2c3c02221c11922485f18856797592195d3480c8"
-VERSION = "1.0.8"
+VERSION = "1.0.9"
+
+
+def release_codex_market(catalog, plugins):
+    # 旧验收包可能缺少市场展示名，插件卡片也可能包含仅安装后使用的相对资源路径。
+    for plugin in plugins:
+        interface = plugin["interface"]
+        plugin["interface"] = {
+            key: interface[key] for key in ("displayName", "shortDescription") if key in interface
+        }
+    return codex_marketplace(catalog, plugins)
 
 
 def build(source, out):
@@ -73,7 +83,10 @@ def build(source, out):
                 if "displayName" in entry:
                     entry["displayName"] += "（测试候选）"
             selected.append(entry)
-        market["plugins"] = selected
+        if path == MARKETS[1]:
+            market = release_codex_market(catalog, selected)
+        else:
+            market["plugins"] = selected
         write(out / path, market)
     write(out / "market-release.json", release)
     generate(out)

@@ -443,6 +443,17 @@ def adapt(root):
     }
 
 
+def codex_marketplace(catalog, plugins):
+    """市场展示名与订阅 ID 独立，两个渠道共用目录中的市场元数据。"""
+    return {
+        "name": catalog["name"],
+        "description": catalog["description"],
+        "owner": {"name": "PartMe.AI", "url": "https://github.com/partme-ai"},
+        "interface": {"displayName": catalog["displayName"]},
+        "plugins": plugins,
+    }
+
+
 def catalogs(out, items):
     common = {
         "name": NAME,
@@ -471,7 +482,7 @@ def catalogs(out, items):
             }
         )
     write(out / MARKETS[0], dict(common, plugins=zcode))
-    write(out / MARKETS[1], dict(common, plugins=codex))
+    write(out / MARKETS[1], codex_marketplace(read(ROOT / "catalog.json"), codex))
     write(
         out / MARKETS[2],
         {"version": "2", "displayName": common["description"], "plugins": kimi},
