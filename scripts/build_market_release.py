@@ -13,7 +13,7 @@ from preview_integrity import verify_lock
 from stage_preview import REPO, REF, archive
 
 ACCEPTED = "cfa9b7f746bad9025f87b93d89684fe3064db58e"
-VERSION = "1.0.6"
+VERSION = "1.0.7"
 
 
 def build(source, out):

@@ -1,7 +1,7 @@
 {
   "repository": "https://github.com/partme-ai/full-aigc-plugins.git",
   "ref": "main",
-  "release": "1.0.6",
+  "release": "1.0.7",
   "verifiedCommit": "cfa9b7f746bad9025f87b93d89684fe3064db58e",
   "plugins": {
     "blender-design": {
