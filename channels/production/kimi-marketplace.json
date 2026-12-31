@@ -63,10 +63,10 @@
       "source": "https://github.com/full-aigc-plugins/minimax-design-plugin/releases/tag/v0.5.3"
     },
     {
-      "id": "video-factory",
-      "displayName": "Video（自动剪辑成片）",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-factory-plugin@v0.5.3/assets/logo-approved.png",
-      "source": "https://github.com/full-aigc-plugins/video-factory-plugin/releases/tag/v0.5.3"
+      "id": "video-shotcraft",
+      "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-shotcraft-plugin@v0.6.1/assets/logo-approved.png",
+      "source": "https://github.com/full-aigc-plugins/video-shotcraft-plugin/releases/tag/v0.6.1"
     },
     {
       "id": "volcengine-design",

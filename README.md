@@ -36,7 +36,7 @@
 | 领域 | 问题 | 解决方案（插件） |
 |------|------|------------------|
 | **图像生成** | 文生图、批量生产、质量评估 | image-factory、dreamina-design、comfy-design |
-| **视频创作** | 文生视频、图生视频、剪辑成片 | minimax-design、video-factory、jianying-edit、volcengine-design |
+| **视频创作** | 文生视频、图生视频、剪辑成片 | minimax-design、video-shotcraft、jianying-draft、volcengine-design |
 | **3D 制作** | 场景搭建、预演、渲染出图 | blender-design、maya-design |
 | **多模态工作流** | 节点画布、结构化编排 | dreamina-canvas、comfy-design、volcengine-design |
 | **影视制片规划** | 故事 → 镜头表 → 分镜 | cine-planning（规划仓，未发布） |
@@ -83,7 +83,7 @@ codex plugin add image-factory@full-aigc-plugins
 codex plugin add jianying-edit@full-aigc-plugins
 codex plugin add maya-design@full-aigc-plugins
 codex plugin add minimax-design@full-aigc-plugins
-codex plugin add video-factory@full-aigc-plugins
+codex plugin add video-shotcraft@full-aigc-plugins
 codex plugin add volcengine-design@full-aigc-plugins
 ```
 
@@ -118,7 +118,7 @@ CADCraft、DeckCraft、DesignCraft、EffectCraft、FigCraft、FilmCraft、GridCr
 | [**JianYing Draft**](https://github.com/full-aigc-plugins/jianying-draft-plugin) | `jianying-draft` | 0.29.8 | Cross-host JianYing/CapCut workflow orchestration through the checksum-verified Rust jianying-cli Runtime Adapter: jianying-job/v2, editable drafts, captions, audio/TTS/ASR, batch recovery, approvals, and MCP stdio/HTTP/SSE. No Python engine or external fork runtime. | [jianying-draft-plugin](https://github.com/full-aigc-plugins/jianying-draft-plugin) |
 | [🎬 **Maya 制作**](https://github.com/full-aigc-plugins/maya-design-plugin) | `maya-design` | 0.2.3 | Maya 场景检查与可逆 Playblast，产出经核验的即梦链接 | [maya-design-plugin](https://github.com/full-aigc-plugins/maya-design-plugin) |
 | [🎵 **MiniMax 设计**](https://github.com/full-aigc-plugins/minimax-design-plugin) | `minimax-design` | 0.5.3 | MiniMax H3 视频生成（白模首尾帧锚定） | [minimax-design-plugin](https://github.com/full-aigc-plugins/minimax-design-plugin) |
-| [🎥 **视频工厂**](https://github.com/full-aigc-plugins/video-factory-plugin) | `video-factory` | 0.5.3 | 视频的剪辑、合成、审校与校验 | [video-factory-plugin](https://github.com/full-aigc-plugins/video-factory-plugin) |
+| [🎬 **Video Shotcraft**](https://github.com/full-aigc-plugins/video-shotcraft-plugin) | `video-shotcraft` | 0.6.1 | 视频的剪辑、合成、审校与校验 | [video-shotcraft-plugin](https://github.com/full-aigc-plugins/video-shotcraft-plugin) |
 | [🌋 **火山引擎设计**](https://github.com/full-aigc-plugins/volcengine-design-plugin) | `volcengine-design` | 0.2.3 | 豆包 ASR/TTS 与图像、视频生成工作流 | [volcengine-design-plugin](https://github.com/full-aigc-plugins/volcengine-design-plugin) |
 | [🔮 **玄机玄学**](https://github.com/full-aigc-plugins/xuanji-plugin) | `xuanji` | 0.2.3 | 娱乐向术数六科（八字/奇门/紫微/姻缘/风水/塔罗）+ AIGC 成象（观象环 ≤3 轮） | [xuanji-plugin](https://github.com/full-aigc-plugins/xuanji-plugin) |
 

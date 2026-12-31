@@ -258,10 +258,10 @@
       }
     },
     {
-      "name": "video-factory",
+      "name": "video-shotcraft",
       "source": {
         "source": "local",
-        "path": "./plugins/video-factory"
+        "path": "./plugins/video-shotcraft"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -273,13 +273,13 @@
         "skills",
         "mcp"
       ],
-      "version": "0.5.3",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-factory-plugin@v0.5.3/assets/logo-approved.png",
+      "version": "0.6.1",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+      "icon": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-shotcraft-plugin@v0.6.1/assets/logo-approved.png",
       "interface": {
-        "displayName": "Video（自动剪辑成片）",
-        "shortDescription": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
-        "logo": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-factory-plugin@v0.5.3/assets/logo-approved.png"
+        "displayName": "Video Shotcraft（动效导演与剪辑成片）",
+        "shortDescription": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
+        "logo": "https://cdn.jsdelivr.net/gh/full-aigc-plugins/video-shotcraft-plugin@v0.6.1/assets/logo-approved.png"
       }
     },
     {

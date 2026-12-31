@@ -25,3 +25,6 @@ skills/** -text
 /plugins/*/tests export-ignore
 /plugins/*/openspec export-ignore
 /plugins/*/docs export-ignore
+
+# 预览源码包只需 plugins/preview 中的视频包，独立发行副本仍可通过 Git 检出。
+/plugins/video-shotcraft export-ignore
