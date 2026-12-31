@@ -78,6 +78,8 @@ The CADCraft, DeckCraft, DesignCraft, EffectCraft, FigCraft, FilmCraft, GridCraf
 
 ### Codex
 
+If you already use this marketplace, run `codex plugin marketplace upgrade full-aigc-plugins` first. Version 1.0.8 renames `video-factory` to `video-shotcraft`. Install the new ID and verify it works before disabling the old video plugin.
+
 ```bash
 codex plugin marketplace add https://github.com/partme-ai/full-aigc-plugins.git --ref main
 codex plugin add blender-design@full-aigc-plugins

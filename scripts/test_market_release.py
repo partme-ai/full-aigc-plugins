@@ -13,6 +13,14 @@ BASE = Path(os.environ.get("AIGC_TEST_PREVIEW", ROOT / "plugins/preview"))
 
 
 class MarketRelease(unittest.TestCase):
+    def test_preview_inputs_match_catalog_sources(self):
+        catalog = read(ROOT / "catalog.json")
+        pins = read(ROOT / "scripts/preview-inputs.json")
+        for item in catalog["plugins"] + catalog["candidatePlugins"]:
+            with self.subTest(plugin=item["id"]):
+                pin = pins[item["id"]]
+                self.assertEqual(f'{pin["org"]}/{pin["repository"]}', item["repository"])
+
     def test_release(self):
         catalog = read(ROOT / "catalog.json")
         release = read(ROOT / "market-release.json")

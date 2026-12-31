@@ -78,6 +78,8 @@
 
 ### Codex
 
+已订阅市场的用户请先运行 `codex plugin marketplace upgrade full-aigc-plugins`。v1.0.8 将 `video-factory` 更名为 `video-shotcraft`。需要视频插件时，请用新 ID 安装并确认可用后再停用旧版。
+
 ```bash
 codex plugin marketplace add https://github.com/partme-ai/full-aigc-plugins.git --ref main
 codex plugin add blender-design@full-aigc-plugins

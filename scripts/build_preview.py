@@ -41,7 +41,8 @@ MARKETS = (
     ".cursor-plugin/marketplace.json",
     ".codebuddy-plugin/marketplace.json",
 )
-BASE = "3512da495b5c3e773381d7a2ab42ccfaf62bd897"
+# v1.0.8 首次包含更名后的 plugins/video-shotcraft 正式快照。
+BASE = "0d272cf450754bf52f7234197f72e74a0d61bd9e"
 BUILD = "preview.20261227.19"
 
 

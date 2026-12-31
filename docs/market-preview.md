@@ -1,6 +1,8 @@
-# 多宿主验证分支
+# 多宿主验证标签
 
-验证入口为 `https://github.com/partme-ai/full-aigc-plugins.git` 的 `verify-aigc-20261227` 分支。它覆盖 16 个 AIGC 插件。不要将这组索引作为正式发布配置合并。原有正式快照仍在 `plugins/<名称>`，通用验证包位于 `plugins/preview/<名称>`。Codex 0.180.0 通过同仓的 `plugins/codex/<名称>` 加载 1.0.0 兼容副本，两者技能逐文件一致。原正式目录、发行标签、办公市场归属和供应商权限保持不变。
+验证入口为 `https://github.com/partme-ai/full-aigc-plugins.git` 的 `verify-aigc-20261227` 标签。它覆盖 16 个 AIGC 插件。不要将这组索引作为正式发布配置合并。原有正式快照仍在 `plugins/<名称>`，通用验证包位于 `plugins/preview/<名称>`。Codex 0.180.0 通过同仓的 `plugins/codex/<名称>` 加载 1.0.0 兼容副本，两者技能逐文件一致。原正式目录、发行标签、办公市场归属和供应商权限保持不变。
+
+此标签保留原验证分支的安装地址。正式市场使用 `main`，已发布的验收提交由 `market-release.json` 的 `verifiedCommit` 固定。后续预览请另选新的引用名称并同步更新 `scripts/stage_preview.py` 的 `REF`，不要移动归档标签。
 
 ## 验证方法
 
@@ -13,13 +15,13 @@ codex plugin add dreamina-design@full-aigc-plugins --json
 codex plugin list --json
 ```
 
-其他宿主应使用同一个仓库、分支和市场名。Kimi 清单为 `kimi-marketplace.json`，Antigravity 清单为 `antigravity/marketplace.json`（含同仓 ZIP 的 SHA-256）。Claude、CodeBuddy、Cursor 使用各自的市场清单。ZCode 使用根清单。仅支持默认分支的客户端须先确认其同步结果和版本。不能用独立插件仓、手动复制或加载本地目录替代安装验收。
+其他宿主应使用同一个仓库、标签和市场名。Kimi 清单为 `kimi-marketplace.json`，Antigravity 清单为 `antigravity/marketplace.json`（含同仓 ZIP 的 SHA-256）。Claude、CodeBuddy、Cursor 使用各自的市场清单。ZCode 使用根清单。仅支持默认分支的客户端须先确认其同步结果和版本。不能用独立插件仓、手动复制或加载本地目录替代安装验收。
 
-在从上述入口同步的验证分支执行 `node scripts/dsh-install.mjs --preview --list` 查看 DSH 预览目录，使用 `--preview --profile <临时配置名> --all --dry-run` 复核同一 Git 提交的子目录。去掉 `--dry-run` 才执行安装。未传 `--preview` 时仍使用正式索引。
+在从上述入口同步的验证标签执行 `node scripts/dsh-install.mjs --preview --list` 查看 DSH 预览目录，使用 `--preview --profile <临时配置名> --all --dry-run` 复核同一 Git 提交的子目录。去掉 `--dry-run` 才执行安装。未传 `--preview` 时仍使用正式索引。
 
 ## 构建与完整性
 
-`scripts/preview-inputs.json` 固定来源。开发工作区的 `build_preview.py` 结合已同步的即梦、EasyEDA 快照以及剪辑编辑器构建清单，生成本地对照包。`stage_preview.py` 从对照包生成独立目录，排除 13 个已归属办公市场的插件。只在验证分支使用生成的索引。源锁与安装包不同的技能在 `ai.partme/` 记录原锁及变更摘要。EasyEDA 的 V2 示例工程展开目录另以 ZIP 完整保存，避免 Windows 检出路径超限。
+`scripts/preview-inputs.json` 固定来源。开发工作区的 `build_preview.py` 结合已同步的即梦、EasyEDA 快照以及剪辑编辑器构建清单，生成本地对照包。`stage_preview.py` 从对照包生成独立目录，排除 13 个已归属办公市场的插件。只在验证标签使用生成的索引。源锁与安装包不同的技能在 `ai.partme/` 记录原锁及变更摘要。EasyEDA 的 V2 示例工程展开目录另以 ZIP 完整保存，避免 Windows 检出路径超限。
 
 按 [Agent Plugins 1.1.0](https://agent-plugins.org/specification) 和 [Agent Skills](https://agentskills.io/specification) 校验。在已含 Python、PyYAML、jsonschema 和 Node.js 的环境，把 [官方 Schema](https://agent-plugins.org/schemas) 的 plugin、mcp 和 hooks 三个 1.1.0 文件置于同一目录，运行 `python3 -B scripts/check_preview.py . --schemas <目录>`。检查不会安装插件或提交生成任务。宿主发现、授权、服务握手和成品验收分别核实。
 
@@ -27,16 +29,16 @@ codex plugin list --json
 
 Antigravity 仍使用 1.1.0。为避免 64 字符工具名限制，Blender、即梦设计、剪映时间轴在该宿主上的 MCP 服务名分别为 `b`、`d`、`j`，工具本名不变。超过 24,000 字节的技能按连续章节分段，正文链接的章节仍为必读内容。
 
-验证分支的正式入口副本位于 `channels/production/`，执行 `python3 -B scripts/check_release_channel.py` 可在独立目录重跑正式发布校验。不要在验证分支根目录使用正式市场的 `--write` 生成命令。
+验证标签的正式入口副本位于 `channels/production/`，执行 `python3 -B scripts/check_release_channel.py` 可在独立目录重跑正式发布校验。不要在验证标签根目录使用正式市场的 `--write` 生成命令。
 
-Antigravity CLI 可直接批量读取分支中的市场目录。不要省略目录，省略后会发现正式渠道的旧包。
+Antigravity CLI 可直接批量读取标签中的市场目录。不要省略目录，省略后会发现正式渠道的旧包。
 
 ```sh
 agy plugin install https://github.com/partme-ai/full-aigc-plugins/tree/verify-aigc-20261227/antigravity/bulk
 agy plugin list --json
 ```
 
-ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个条目。源码归档仅分发标准预览包及原始正式包。Codex 请用上面的 Git 市场命令直接同步兼容副本。Antigravity 通过 Git 克隆上面的分支路径，或按清单读取同仓 ZIP。重新生成、检查所有宿主包时请使用完整 Git 克隆。
+ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个条目。源码归档保留完整标准预览包，省略部分旧渠道副本和测试文件。Codex 请用上面的 Git 市场命令直接同步兼容副本。Antigravity 通过 Git 克隆上面的标签路径，或按清单读取同仓 ZIP。重新生成、检查所有宿主包时请使用完整 Git 克隆。
 
 ## DeepSeek Harness 发现页
 
@@ -46,7 +48,7 @@ ZCode 对 GitHub 源码归档有 200 MiB 上限，并且最多接受 20,000 个�
 
 ## 使用完整市场的其他宿主
 
-所有验证都使用同一个 Git 市场及验证分支。在新的隔离配置中操作，避免重名市场覆盖。安装后核对实际版本、来源和技能目录。仅查看市场列表不会安装插件。
+所有验证都使用同一个 Git 市场及验证标签。在新的隔离配置中操作，避免重名市场覆盖。安装后核对实际版本、来源和技能目录。仅查看市场列表不会安装插件。
 
 - Grok Build 使用 `grok plugin marketplace add https://github.com/partme-ai/full-aigc-plugins.git --git-ref verify-aigc-20261227`，再按该市场列出的名称选择插件。确认来源后才允许加载其工具。
 - Qoder CLI 的 `plugins marketplace add`、CodeBuddy 和 WorkBuddy 的 `plugin marketplace add` 可接收上面通过 Git 同步的**整个市场根目录**。先核对 `git remote get-url origin` 和 `git rev-parse HEAD`，然后通过 `插件名@full-aigc-plugins` 选取条目。不要使用子目录作为市场。

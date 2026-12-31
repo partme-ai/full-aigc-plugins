@@ -82,7 +82,7 @@
   "jianying-draft": {
     "repository": "jianying-draft-plugin",
     "commit": "18de4cc9935008190bcf816d1b8573e284470014",
-    "org": "partme-ai"
+    "org": "full-aigc-plugins"
   },
   "jianyingcraft": {
     "repository": "jianying-craft-plugin",
