@@ -12,11 +12,11 @@
       "versions": [
         {
           "version": "0.19.4+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/blender-design"
           }
         }
@@ -32,12 +32,32 @@
       "versions": [
         {
           "version": "0.6.3+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/comfy-design"
+          }
+        }
+      ]
+    },
+    {
+      "name": "@full-aigc-plugins/content-factory-plugin",
+      "title": "Content（多平台内容生产）",
+      "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
+      "repository": {
+        "url": "https://github.com/partme-ai/full-aigc-plugins.git"
+      },
+      "versions": [
+        {
+          "version": "1.0.0-rc.6+market.2",
+          "publishTimestamp": 1798708202,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/partme-ai/full-aigc-plugins.git",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
+            "path": "plugins/market/content-factory"
           }
         }
       ]
@@ -52,11 +72,11 @@
       "versions": [
         {
           "version": "0.6.2+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/dreamina-canvas"
           }
         }
@@ -72,12 +92,32 @@
       "versions": [
         {
           "version": "0.8.3+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/dreamina-design"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dreamina-novel",
+      "title": "Dreamina Novel（即梦短剧创作）",
+      "description": "承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付。",
+      "repository": {
+        "url": "https://github.com/partme-ai/full-aigc-plugins.git"
+      },
+      "versions": [
+        {
+          "version": "0.1.0-dev.20261111.1+market.2",
+          "publishTimestamp": 1798708202,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/partme-ai/full-aigc-plugins.git",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
+            "path": "plugins/market/dreamina-novel"
           }
         }
       ]
@@ -92,11 +132,11 @@
       "versions": [
         {
           "version": "0.9.3+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/image-factory"
           }
         }
@@ -112,11 +152,11 @@
       "versions": [
         {
           "version": "0.29.8+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/jianying-draft"
           }
         }
@@ -132,11 +172,11 @@
       "versions": [
         {
           "version": "0.2.3+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/maya-design"
           }
         }
@@ -152,32 +192,32 @@
       "versions": [
         {
           "version": "0.5.3+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/minimax-design"
           }
         }
       ]
     },
     {
-      "name": "video-factory",
-      "title": "Video（自动剪辑成片）",
-      "description": "从拉片到成片：剪辑决策、粗剪/精剪审批、合成与媒体回执，关键步骤可回退。",
+      "name": "video-shotcraft",
+      "title": "Video Shotcraft（动效导演与剪辑成片）",
+      "description": "动效导演与自动剪辑成片：124 张动效配方卡 + FFmpeg/Remotion 双引擎、前置剪辑脚本、审批回退与媒体回执。",
       "repository": {
         "url": "https://github.com/partme-ai/full-aigc-plugins.git"
       },
       "versions": [
         {
-          "version": "0.5.3+market.2",
-          "publishTimestamp": 1798685262,
+          "version": "0.6.1+market.2",
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
-            "path": "plugins/market/video-factory"
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
+            "path": "plugins/market/video-shotcraft"
           }
         }
       ]
@@ -192,11 +232,11 @@
       "versions": [
         {
           "version": "0.2.3+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/volcengine-design"
           }
         }
@@ -212,52 +252,12 @@
       "versions": [
         {
           "version": "0.2.3+market.2",
-          "publishTimestamp": 1798685262,
+          "publishTimestamp": 1798708202,
           "source": {
             "type": "git",
             "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
+            "commit": "50941dfe3021ef9931d1bdddf797766fbcaf3d0c",
             "path": "plugins/market/xuanji"
-          }
-        }
-      ]
-    },
-    {
-      "name": "@full-aigc-plugins/content-factory-plugin",
-      "title": "Content（多平台内容生产）",
-      "description": "16 个渠道的内容生产线：选题、写作、排版、审阅到导出，渠道规范始终保留。",
-      "repository": {
-        "url": "https://github.com/partme-ai/full-aigc-plugins.git"
-      },
-      "versions": [
-        {
-          "version": "1.0.0-rc.6+market.2",
-          "publishTimestamp": 1798685262,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
-            "path": "plugins/market/content-factory"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dreamina-novel",
-      "title": "Dreamina Novel（即梦短剧创作）",
-      "description": "承接创意、剧本和本地素材，按集完成角色场景、分镜、批量生成与成片交付。",
-      "repository": {
-        "url": "https://github.com/partme-ai/full-aigc-plugins.git"
-      },
-      "versions": [
-        {
-          "version": "0.1.0-dev.20261111.1+market.2",
-          "publishTimestamp": 1798685262,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/partme-ai/full-aigc-plugins.git",
-            "commit": "f8367751ec8c76a05e76760e22d1f920da15a13b",
-            "path": "plugins/market/dreamina-novel"
           }
         }
       ]
