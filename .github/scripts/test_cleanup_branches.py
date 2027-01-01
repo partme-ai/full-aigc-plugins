@@ -15,12 +15,13 @@ class CleanupTest(unittest.TestCase):
             self.assertFalse(policy.green([ok, dict(ok, path="extra.yml", conclusion=state)], "market.yml"))
         self.assertFalse(policy.green([dict(ok, status="in_progress")], "market.yml"))
 
-    def test_only_eligible_names(self):
-        for name in ("feature/new", "feat/a/b", "test/20270101"):
+    def test_all_branch_names_except_main(self):
+        for name in ("feature/new", "feat/a/b", "test/20270101", "release/v1", "fix/x",
+                     "hotfix/x", "docs/a", "verify-20270101", "testing", "自定义分支"):
             self.assertTrue(policy.eligible(name, False, set()))
             self.assertFalse(policy.eligible(name, True, set()))
             self.assertFalse(policy.eligible(name, False, {name}))
-        for name in ("main", "release/v1", "hotfix/x", "testing", "refs/tags/test/a", "fix/x"):
+        for name in ("main", "", "refs/tags/test/a"):
             self.assertFalse(policy.eligible(name, False, set()))
 
     def test_open_pr_in_either_direction(self):
@@ -57,14 +58,18 @@ class CleanupTest(unittest.TestCase):
             git("commit", "--allow-empty", "-qm", "two")
             tip = git("rev-parse", "HEAD")
             git("remote", "add", "origin", root)
-            git("branch", "test/a", tip)
-            git("tag", "test/a", tip)
-            with self.assertRaises(subprocess.CalledProcessError):
-                policy.delete("test/a", old, root)
-            self.assertEqual(git("rev-parse", "refs/heads/test/a"), tip)
-            policy.delete("test/a", tip, root)
+            with self.assertRaises(ValueError):
+                policy.delete("main", tip, root)
+            for name in ("test/a", "release/v1", "fix/x", "hotfix/x", "v1.0.9", "custom"):
+                git("branch", name, tip)
+                git("tag", name, tip)
+                with self.assertRaises(subprocess.CalledProcessError):
+                    policy.delete(name, old, root)
+                self.assertEqual(git("rev-parse", "refs/heads/" + name), tip)
+                policy.delete(name, tip, root)
+                self.assertEqual(git("rev-parse", "refs/tags/" + name), tip)
             self.assertEqual(git("for-each-ref", "--format=%(refname)", "refs/heads"), "refs/heads/main")
-            self.assertEqual(git("rev-parse", "refs/tags/test/a"), tip)
+            self.assertEqual(git("rev-parse", "refs/heads/main"), tip)
 
     @patch.dict("os.environ", GITHUB_REPOSITORY="o/r", VALIDATED_SHA="main-sha",
                 MARKET_WORKFLOW="market.yml")
@@ -87,6 +92,22 @@ class CleanupTest(unittest.TestCase):
                 if pulls or current == newer:
                     delete.assert_not_called()
             delete.assert_called_once_with("feature/a", "merged")
+
+    @patch.dict("os.environ", GITHUB_REPOSITORY="o/r", VALIDATED_SHA="main-sha",
+                MARKET_WORKFLOW="market.yml")
+    @patch.object(policy, "delete")
+    @patch.object(policy, "pages")
+    @patch.object(policy, "api")
+    def test_mixed_branches_after_green_ci(self, api, pages, delete):
+        run = dict(path="market.yml", status="completed", conclusion="success")
+        branches = [dict(name=name, protected=name == "stable", commit={"sha": tip})
+                    for name, tip in (("main", "main-sha"), ("stable", "main-sha"),
+                                      ("release/v1", "landed"), ("hotfix/new", "pending"))]
+        main = {"commit": {"sha": "main-sha"}}
+        api.side_effect = [main, {"status": "ahead"}, main, {"status": "diverged"}]
+        pages.side_effect = [[run], [], branches, [], []]
+        policy.main()
+        delete.assert_called_once_with("release/v1", "landed")
 
     @patch.object(policy, "api")
     def test_compare_order(self, api):

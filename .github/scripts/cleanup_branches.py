@@ -1,4 +1,4 @@
-"""仅清理已经进入通过 CI 的 main 的功能分支和测试分支。"""
+"""main 的推送验证全部通过后，清理已合并的非主线分支。"""
 import json
 import os
 from pathlib import Path
@@ -23,8 +23,13 @@ def green(runs, required):
         r["status"] == "completed" and r["conclusion"] == "success" for r in runs)
 
 
+def deletable_branch(name):
+    # branches API 返回分支短名，拒绝直接传入完整引用。
+    return bool(name) and name != "main" and not name.startswith("refs/")
+
+
 def eligible(name, protected, busy):
-    return name.startswith(("feature/", "feat/", "test/")) and not protected and name not in busy
+    return deletable_branch(name) and not protected and name not in busy
 
 
 def in_use(pulls):
@@ -51,6 +56,8 @@ def merged(repo, name, tip, main):
 
 
 def delete(name, tip, cwd="."):
+    if not deletable_branch(name):
+        raise ValueError(f"拒绝删除 {name!r}")
     # pre-push 复核服务端通告的旧 SHA，后续并发更新由 Git 的引用事务拒绝。
     ref = "refs/heads/" + name
     with tempfile.TemporaryDirectory() as hooks:
