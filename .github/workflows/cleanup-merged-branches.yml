@@ -1,0 +1,47 @@
+name: Clean up merged marketplace branches
+on:
+  workflow_run:
+    workflows:
+      - CADCraft room plan on Windows
+      - Craft Windows CLI business roundtrip
+      - Craft runtime regressions
+      - Craft Windows package and native MCP
+      - DeckCraft data story on Windows
+      - DesignCraft brochure inputs on Windows
+      - PhotoCraft local repair plan on Windows
+      - PrintCraft form requests on Windows
+      - SoundCraft CJK Web runtime candidate
+      - SoundCraft podcast inputs on Windows
+      - Validate aggregated marketplace
+      - WordCraft document templates on Windows
+    types: [completed]
+    branches: [main]
+
+# 仅执行默认分支中的脚本，绝不检出 PR，也不读取上游产物。
+permissions: {}
+jobs:
+  cleanup:
+    if: >-
+      github.event.workflow_run.event == 'push' &&
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      github.event.workflow_run.head_sha == github.sha
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency: cleanup-merged-marketplace-branches
+    permissions:
+      actions: read
+      contents: write
+      pull-requests: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          sparse-checkout: .github/scripts
+      - name: Test branch deletion safeguards
+        run: python3 -B -m unittest discover -s .github/scripts -p test_cleanup_branches.py
+      - name: Check all main push workflows and remove merged branches
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VALIDATED_SHA: ${{ github.event.workflow_run.head_sha }}
+          MARKET_WORKFLOW: .github/workflows/validate-aggregated-marketplace.yml
+        run: python3 -B .github/scripts/cleanup_branches.py
